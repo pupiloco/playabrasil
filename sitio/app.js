@@ -13,7 +13,7 @@ const edad = s => Math.round((pd(hoy) - pd(s)) / 864e5);
 const FAC = {abierta: 1, semi: .7, reparada: .4, bahia: 1}, EXP = {abierta: 'mar abierto', semi: 'semiabierta', reparada: 'reparada', bahia: 'dentro de la bahía'};
 const ZN = {sul: 'Zona Sul', barra: 'Barra y Grumari', buzios: 'Búzios'}, V = {si: ['✓','Andá'], ojo: ['!','Con cuidado'], no: ['✕','No te metas'], nd: ['?','Sin dato']}, OR = {si: 0, ojo: 1, nd: 2, no: 3};
 const hist = b => BO[b.zona === 'buzios' ? 'buzios' : 'rio'], ult = b => hist(b).at(-1), est = b => ult(b).puntos[b.id];
-let d = Math.max(0, CL.dias.indexOf(hoy)), capa = 'v', sel = null, apta = false, calma = false, info = false;
+let d = Math.max(0, CL.dias.indexOf(hoy)), capa = 'v', sel = null, apta = false, calma = false, info = false, zona = 'todo';
 
 function ev(b) {
   const c = CL.zonas[b.clima], ok = est(b), n = ok.length, si = ok.filter(x => x === 1).length, sin = ok.every(x => x == null), u = si / n, f = dm(ult(b).fecha);
@@ -52,9 +52,9 @@ const caja = bs => L.latLngBounds(bs.flatMap(b => b.puntos.map(p => p.ll))), mov
 const map = L.map('map', {zoomControl: false, minZoom: 7, maxZoom: 18, zoomSnap: .5, attributionControl: false});
 L.control.zoom({position: 'bottomright', zoomInTitle: 'Acercar', zoomOutTitle: 'Alejar'}).addTo(map);
 L.control.attribution({prefix: false, position: 'bottomleft'}).addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>').addTo(map);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, referrerPolicy: 'strict-origin-when-cross-origin'}).addTo(map);
 const lm = L.layerGroup().addTo(map), lp = L.layerGroup().addTo(map);
-const ir = bs => map.fitBounds(caja(bs), {paddingTopLeft: [40, movil() ? 110 : 80], paddingBottomRight: [40, 50], maxZoom: 15});
+const ir = bs => map.fitBounds(caja(bs), {paddingTopLeft: [50, movil() ? 110 : 80], paddingBottomRight: [50, 80], maxZoom: 15});
 
 function pins() {
   lm.clearLayers(); lp.clearLayers();
@@ -62,10 +62,13 @@ function pins() {
   const xs = PL.map(b => ({b, e: ev(b), p: map.project(cen(b), z)})).sort((a, b) => OR[a.e.v] - OR[b.e.v] || b.e.p - a.e.p);
   // De lejos junta por zona; de cerca, solo lo que se pisa
   for (const x of xs) { const g = z < 11 ? gs.find(g => (g.zona === 'buzios') === (x.b.zona === 'buzios')) : gs.find(g => x.b.id !== sel && g.xs[0].b.id !== sel && g.p.distanceTo(x.p) < lim); g ? g.xs.push(x) : gs.push({xs: [x], p: x.p, zona: x.b.zona}); }
+  // Rótulos: abajo, a la derecha, a la izquierda o arriba, lo primero que no se pise
+  const ocup = gs.map(g => { const n = g.xs.length > 1 ? 24 * new Set(g.xs.map(x => x.e.v)).size : 17; return [g.p.x - n, g.p.y - 17, g.p.x + n, g.p.y + 17]; });
+  const rotulo = (b, p, w) => { const a = b.nombre.length * 7.4; for (const [k, x, y] of [['ab', -a / 2, 18], ['de', w / 2 + 3, -8], ['iz', -w / 2 - a - 3, -8], ['ar', -a / 2, -34]]) { const q = [p.x + x, p.y + y, p.x + x + a, p.y + y + 16]; if (!ocup.some(o => q[0] < o[2] && q[2] > o[0] && q[1] < o[3] && q[3] > o[1])) { ocup.push(q); return `<em class="${k}">${esc(b.nombre)}</em>`; } } return ''; };
   for (const g of gs) {
     if (g.xs.length === 1) {
       const {b, e} = g.xs[0], val = K.f && K.f(e), c = K.f ? K.c(val) : e.v, t = K.f ? K.t(val) : V[e.v][0], w = K.f ? 14 + t.length * 8.5 : 32;
-      L.marker(cen(b), {title: `${b.nombre}: ${K.f ? t : V[e.v][1]}`, zIndexOffset: sel === b.id ? 900 : 0, icon: L.divIcon({className: '', iconSize: [Math.max(32, w), 32], html: `<div class="mk ${c} ${sel === b.id ? 'sel' : ''}"><span class="ic">${t}</span>${z >= 12.5 ? `<em>${esc(b.nombre)}</em>` : ''}</div>`})}).on('click', () => abrir(b.id)).addTo(lm);
+      L.marker(cen(b), {title: `${b.nombre}: ${K.f ? t : V[e.v][1]}`, zIndexOffset: sel === b.id ? 900 : 0, icon: L.divIcon({className: '', iconSize: [Math.max(32, w), 32], html: `<div class="mk ${c} ${sel === b.id ? 'sel' : ''}"><span class="ic">${t}</span>${z >= 12 ? rotulo(b, g.p, Math.max(32, w)) : ''}</div>`})}).on('click', () => abrir(b.id)).addTo(lm);
     } else {
       const bs = g.xs.map(x => x.b), tit = z < 11 ? (g.zona === 'buzios' ? 'Búzios' : 'Río de Janeiro') : '';
       let h;
@@ -89,10 +92,10 @@ function avisos() {
   return a.map(x => `<div class="aviso mal">${x}</div>`).join('');
 }
 function lista() {
-  const q = PL.map(b => ({b, e: ev(b)})).filter(x => (!apta || ['si','ojo'].includes(x.e.v)) && (!calma || x.e.ola <= .8)).sort((x, y) => OR[x.e.v] - OR[y.e.v] || y.e.p - x.e.p), f = pd(CL.dias[d]);
+  const q = PL.filter(b => zona === 'todo' || b.zona === zona).map(b => ({b, e: ev(b)})).filter(x => (!apta || ['si','ojo'].includes(x.e.v)) && (!calma || x.e.ola <= .8)).sort((x, y) => OR[x.e.v] - OR[y.e.v] || y.e.p - x.e.p), f = pd(CL.dias[d]);
   const e = z => { const x = BO[z].at(-1).fecha, n = edad(x); return `${dm(x)}${n > 0 ? ` (hace ${n} ${n === 1 ? 'día' : 'días'})` : ''}`; };
-  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">Mejores para el ${DN[f.getDay()].toLowerCase()} ${f.getDate()}</h2>
-  <div class="aviso">Agua medida: Río ${e('rio')}, Búzios ${e('buzios')}.</div>
+  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZN[zona]}, ${DN[f.getDay()].toLowerCase()} ${f.getDate()}</h2>
+  <div class="aviso">Agua medida: ${[zona !== 'buzios' && `Río ${e('rio')}`, ['todo', 'buzios'].includes(zona) && `Búzios ${e('buzios')}`].filter(Boolean).join(', ')}.</div>
   <div class="fil"><label><input type="checkbox" id="fa" ${apta ? 'checked' : ''}>Solo para meterse</label><label><input type="checkbox" id="fc" ${calma ? 'checked' : ''}>Mar calmo</label></div>
   ${q.map(({b, e}) => `<button class="it ${e.v}" data-id="${b.id}"><span class="ic">${V[e.v][0]}</span><span><b>${esc(b.nombre)}</b><small>${ZN[b.zona]}: ${e.m[0]}</small></span><span class="big">${['si','ojo'].includes(e.v) ? e.p : '–'}</span></button>`).join('') || '<p>Ninguna playa cumple los filtros ese día.</p>'}
   <button class="lk" id="in">Qué significa, comida, agua y fuentes</button>`;
@@ -131,6 +134,6 @@ function abrir(id) { sel = id; info = false; const b = PL.find(x => x.id === id)
 const boton = (id, op, act, fn) => { const w = $(id); w.innerHTML = Object.entries(op).map(([k, n]) => `<button data-k="${k}" ${act != null ? `aria-pressed="${k === String(act)}"` : ''}>${n}</button>`).join(''); w.querySelectorAll('button').forEach(b => b.onclick = () => { if (act != null) w.querySelectorAll('button').forEach(y => y.setAttribute('aria-pressed', y === b)); fn(b.dataset.k); }); };
 boton('#dias', Object.fromEntries(CL.dias.map((s, i) => [i, `${s === hoy ? 'Hoy' : DN[pd(s).getDay()]} ${pd(s).getDate()}`])), d, k => { d = +k; render(false); });
 boton('#capas', Object.fromEntries(Object.entries(CAPAS).map(([k, c]) => [k, c.n])), capa, k => { capa = k; pins(); });
-boton('#ir', {todo: 'Todo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios'}, null, k => ir(k === 'todo' ? PL : PL.filter(b => b.zona === k)));
+boton('#ir', {todo: 'Todo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios'}, zona, k => { zona = k; sel = null; info = false; ir(k === 'todo' ? PL : PL.filter(b => b.zona === k)); render(); });
 ir(PL); render();
 })();

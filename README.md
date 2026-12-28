@@ -4,9 +4,17 @@ Mapa de las playas de Río de Janeiro y Búzios para decidir a cuál ir cada dí
 
 ## Cómo se actualiza
 
-El workflow [`diario.yml`](.github/workflows/diario.yml) corre todos los días a las 06:17 (hora de Brasil y Argentina): corre los tests, baja los datos, commitea lo que cambió en `sitio/datos` y publica el sitio. También se puede disparar a mano desde **Actions > Actualización diaria > Run workflow**.
+El workflow [`diario.yml`](.github/workflows/diario.yml) corre todos los días a las 06:17 (hora de Brasil y Argentina): corre los tests, baja los datos, y commitea lo que cambió en `sitio/datos`. También se puede disparar a mano desde **Actions > Actualización diaria > Run workflow**.
 
-Para que el sitio se publique, una sola vez: **Settings > Pages > Source: GitHub Actions**.
+## Hosting
+
+Cloudflare Pages conectado a este repo: cada push a `main`, incluidos los del robot, despliega solo.
+
+| Opción | Valor |
+|---|---|
+| Framework preset | None |
+| Build command | (vacío) |
+| Build output directory | `sitio` |
 
 ## Fuentes
 
