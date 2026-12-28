@@ -1,6 +1,6 @@
 # Playas de Ubatuba, 2026-12-28
 
-Actualizado 2026-12-28T15:18:10-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-28T15:27:44-03:00. Última muestra de agua: 2026-12-20.
 
 ## Ubatuba (SP)
 
