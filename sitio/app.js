@@ -1,6 +1,6 @@
-import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=1bbde194';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=1bbde194';
-import {lista as origen} from './origen.js?v=1bbde194';
+import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=16a5e076';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=16a5e076';
+import {lista as origen} from './origen.js?v=16a5e076';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -14,7 +14,7 @@ const guardar = v => { try { localStorage.setItem('zona', v); } catch {} }, prev
 
 const IR = {todo: 'Todo', NE: 'Nordeste', ES: 'E. Santo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios', RI: 'Costa de Río', SP: 'San Pablo', S: 'Sur'};
 const en = z => z === 'todo' ? PL : PL.filter(b => b.zona === z || b.region === z || GRUPO[z]?.includes(b.norma));
-let d = Math.max(0, CL.dias.indexOf(hoy)), capa = 'v', sel = null, apta = false, calma = false, info = false, texto = '', zona = IR[previa()] ? previa() : 'todo', cache;
+const d = Math.max(0, CL.dias.indexOf(hoy)); let capa = 'v', sel = null, apta = false, calma = false, info = false, texto = '', zona = IR[previa()] ? previa() : 'todo', cache;
 const evs = () => cache?.d === d ? cache.m : (cache = {d, m: new Map(PL.map(b => [b.id, evaluar(b, CL, d, hoy)]))}).m, ev = b => evs().get(b.id);
 const lugar = b => b.region === 'rio' ? ZONA[b.zona] : b.region === 'buzios' ? 'Búzios' : `${b.municipio}, ${b.uf}`;
 const nivel = (x, a, b) => x == null ? 'nd' : x >= b ? 'no' : x >= a ? 'ojo' : 'si', sd = f => x => x == null ? 's/d' : f(x);
@@ -97,7 +97,7 @@ function filas() {
 function lista() {
   const rs = [...new Set(en(zona).map(b => b.region))].map(k => [k, en(zona).filter(b => b.region === k).reduce((m, b) => b.fecha > m ? b.fecha : m, '')]), hace = x => edad(x) > 0 ? ` (hace ${edad(x)} ${edad(x) === 1 ? 'día' : 'días'})` : '';
   const f = rs.length <= 4 ? `Agua medida: ${rs.map(([k, x]) => `${REGION[k]} ${corta(x)}${hace(x)}`).join(', ')}.` : `Último control de agua: entre el ${corta(rs.map(r => r[1]).sort()[0])} y el ${corta(rs.map(r => r[1]).sort().at(-1))}, según el estado.`;
-  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? {NE: 'Nordeste', S: 'Sur'}[zona] ?? REGION[zona]}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
+  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? {NE: 'Nordeste', S: 'Sur'}[zona] ?? REGION[zona]}${CL.dias[d] === hoy ? ' hoy' : ''}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
   <div class="aviso">${f}</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
   <div class="fil"><label><input type="checkbox" id="fa" ${apta ? 'checked' : ''}>Solo para meterse</label><label><input type="checkbox" id="fc" ${calma ? 'checked' : ''}>Mar calmo</label></div>
   <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p><div id="app"></div>`;
@@ -157,7 +157,6 @@ document.addEventListener('visibilitychange', async () => {
 
 // ---- controles ----
 const boton = (id, op, act, fn) => { const w = $(id); w.innerHTML = Object.entries(op).map(([k, n]) => `<button data-k="${k}" aria-pressed="${k === String(act)}">${n}</button>`).join(''); w.querySelectorAll('button').forEach(b => b.onclick = () => { w.querySelectorAll('button').forEach(y => y.setAttribute('aria-pressed', y === b)); fn(b.dataset.k); }); };
-boton('#dias', Object.fromEntries(CL.dias.map((s, i) => [i, `${s === hoy ? 'Hoy' : sem(s)} ${+s.slice(8)}`])), d, k => { d = +k; render(false); });
 boton('#capas', Object.fromEntries(Object.entries(CAPAS).map(([k, c]) => [k, c.n])), capa, k => { capa = k; pins(); });
 boton('#ir', IR, zona, k => { zona = k; guardar(k); if (sel || info) history.replaceState(null, '', '/'); sel = null; info = false; texto = ''; ir(en(k)); render(); });
 ir(en(zona)); mostrar();
