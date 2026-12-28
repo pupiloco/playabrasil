@@ -1,6 +1,6 @@
-import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=16a5e076';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=16a5e076';
-import {lista as origen} from './origen.js?v=16a5e076';
+import {VEREDICTO, ESTADO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=ac2e7bc6';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=ac2e7bc6';
+import {lista as origen} from './origen.js?v=ac2e7bc6';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -10,11 +10,9 @@ const {playas, clima: CL, fuentes: F, corrida} = await r.json(), PL = expandir(p
 document.documentElement.dataset.corrida = corrida; dispatchEvent(new Event('datos'));
 // Lo que solo se ve al abrir una playa (nombres de los puntos, mareas, sol) llega después de dibujar el mapa
 let DT = 0; const detalle = (async () => { await new Promise(f => setTimeout(f, location.hash ? 0 : 300)); try { const x = await fetch('/datos/detalle.json'); if (!x.ok) throw 0; sumar(PL, CL, await x.json()); DT = 1; cache = null; } catch { DT = -1; } if (sel) ficha(PL.find(b => b.id === sel)); })();
-const guardar = v => { try { localStorage.setItem('zona', v); } catch {} }, previa = () => { try { return localStorage.getItem('zona'); } catch { return null; } };
+try { localStorage.removeItem('zona'); } catch {} // la usaba el menú de zonas
 
-const IR = {todo: 'Todo', NE: 'Nordeste', ES: 'E. Santo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios', RI: 'Costa de Río', SP: 'San Pablo', S: 'Sur'};
-const en = z => z === 'todo' ? PL : PL.filter(b => b.zona === z || b.region === z || GRUPO[z]?.includes(b.norma));
-const d = Math.max(0, CL.dias.indexOf(hoy)); let capa = 'v', sel = null, apta = false, calma = false, info = false, texto = '', zona = IR[previa()] ? previa() : 'todo', cache;
+const d = Math.max(0, CL.dias.indexOf(hoy)); let capa = 'v', sel = null, apta = false, calma = false, info = false, texto = '', cache;
 const evs = () => cache?.d === d ? cache.m : (cache = {d, m: new Map(PL.map(b => [b.id, evaluar(b, CL, d, hoy)]))}).m, ev = b => evs().get(b.id);
 const lugar = b => b.region === 'rio' ? ZONA[b.zona] : b.region === 'buzios' ? 'Búzios' : `${b.municipio}, ${b.uf}`;
 const nivel = (x, a, b) => x == null ? 'nd' : x >= b ? 'no' : x >= a ? 'ojo' : 'si', sd = f => x => x == null ? 's/d' : f(x);
@@ -36,7 +34,7 @@ L.control.zoom({position: 'bottomright', zoomInTitle: 'Acercar', zoomOutTitle: '
 L.control.attribution({prefix: false, position: 'bottomleft'}).addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>').addTo(map);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, referrerPolicy: 'strict-origin-when-cross-origin'}).addTo(map);
 const lm = L.layerGroup().addTo(map), lp = L.layerGroup().addTo(map);
-const ir = bs => map.fitBounds(caja(bs), {paddingTopLeft: [50, movil() ? 110 : 80], paddingBottomRight: [50, 80], maxZoom: 15});
+const ir = bs => map.fitBounds(caja(bs), {paddingTopLeft: [50, movil() ? 64 : 70], paddingBottomRight: [50, 80], maxZoom: 15});
 
 let cuadro = 0; const pins = () => { cuadro ||= requestAnimationFrame(() => { cuadro = 0; dibujar(); }); };
 function dibujar() {
@@ -90,14 +88,14 @@ const FU = {boletines: 'Río y Búzios (INEA, vía PraiaLimpa)', sp: 'San Pablo 
 const avisos = () => [edad(CL.dias[0]) > 1 && `El pronóstico es del ${corta(CL.dias[0])}: hace ${edad(CL.dias[0])} días que no se actualiza.`, ...['boletines', 'sp', 'sc', 'resto'].filter(k => F[k] && !F[k].ok).map(k => `Falló la última lectura de ${FU[k]}. Muestro el último dato bueno.`)].filter(Boolean).map(x => `<div class="aviso mal">${x}</div>`).join('');
 const exacta = (b, t) => { const n = slug(b.nombre).replace(/^praia-(d[aeo]s?-)?/, ''), q = t.replace(/^praia-(d[aeo]s?-)?/, ''); return n === q ? 2 : n.startsWith(q) ? 1 : 0; };
 function filas() {
-  const t = slug(texto), q = en(t ? 'todo' : zona).filter(b => !t || slug(`${b.nombre} ${b.municipio}`).includes(t)).map(b => ({b, e: ev(b)})).filter(x => (!apta || ['si', 'ojo'].includes(x.e.v)) && (!calma || (x.e.ola != null && x.e.ola <= .8))).sort((x, z) => t ? exacta(z.b, t) - exacta(x.b, t) || ordenar(x, z) : ordenar(x, z));
-  $('#res').innerHTML = q.slice(0, 40).map(({b, e}) => `<button class="it ${e.v}" data-id="${b.id}"><span class="ic">${IC[e.v]}</span><span><b>${esc(b.nombre)}</b><small>${esc(lugar(b))}: ${esc(e.motivos[0])}</small></span><span class="big">${e.puntaje ?? '–'}</span></button>`).join('') + (q.length > 40 ? `<p class="mas">Hay ${q.length - 40} más. Buscá por nombre o elegí una zona.</p>` : '') || '<p class="mas">Ninguna playa coincide.</p>';
+  const t = slug(texto), q = PL.filter(b => !t || slug(`${b.nombre} ${b.municipio}`).includes(t)).map(b => ({b, e: ev(b)})).filter(x => (!apta || ['si', 'ojo'].includes(x.e.v)) && (!calma || (x.e.ola != null && x.e.ola <= .8))).sort((x, z) => t ? exacta(z.b, t) - exacta(x.b, t) || ordenar(x, z) : ordenar(x, z));
+  $('#res').innerHTML = q.slice(0, 40).map(({b, e}) => `<button class="it ${e.v}" data-id="${b.id}"><span class="ic">${IC[e.v]}</span><span><b>${esc(b.nombre)}</b><small>${esc(lugar(b))}: ${esc(e.motivos[0])}</small></span><span class="big">${e.puntaje ?? '–'}</span></button>`).join('') + (q.length > 40 ? `<p class="mas">Hay ${q.length - 40} más. Buscá por playa o ciudad.</p>` : '') || '<p class="mas">Ninguna playa coincide.</p>';
   $('#res').querySelectorAll('.it').forEach(x => x.onclick = () => abrir(x.dataset.id));
 }
 function lista() {
-  const rs = [...new Set(en(zona).map(b => b.region))].map(k => [k, en(zona).filter(b => b.region === k).reduce((m, b) => b.fecha > m ? b.fecha : m, '')]), hace = x => edad(x) > 0 ? ` (hace ${edad(x)} ${edad(x) === 1 ? 'día' : 'días'})` : '';
+  const rs = [...new Set(PL.map(b => b.region))].map(k => [k, PL.filter(b => b.region === k).reduce((m, b) => b.fecha > m ? b.fecha : m, '')]), hace = x => edad(x) > 0 ? ` (hace ${edad(x)} ${edad(x) === 1 ? 'día' : 'días'})` : '';
   const f = rs.length <= 4 ? `Agua medida: ${rs.map(([k, x]) => `${REGION[k]} ${corta(x)}${hace(x)}`).join(', ')}.` : `Último control de agua: entre el ${corta(rs.map(r => r[1]).sort()[0])} y el ${corta(rs.map(r => r[1]).sort().at(-1))}, según el estado.`;
-  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? {NE: 'Nordeste', S: 'Sur'}[zona] ?? REGION[zona]}${CL.dias[d] === hoy ? ' hoy' : ''}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
+  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">Mejores${CL.dias[d] === hoy ? ' hoy' : ''}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
   <div class="aviso">${f}</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
   <div class="fil"><label><input type="checkbox" id="fa" ${apta ? 'checked' : ''}>Solo para meterse</label><label><input type="checkbox" id="fc" ${calma ? 'checked' : ''}>Mar calmo</label></div>
   <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p><div id="app"></div>`;
@@ -158,5 +156,4 @@ document.addEventListener('visibilitychange', async () => {
 // ---- controles ----
 const boton = (id, op, act, fn) => { const w = $(id); w.innerHTML = Object.entries(op).map(([k, n]) => `<button data-k="${k}" aria-pressed="${k === String(act)}">${n}</button>`).join(''); w.querySelectorAll('button').forEach(b => b.onclick = () => { w.querySelectorAll('button').forEach(y => y.setAttribute('aria-pressed', y === b)); fn(b.dataset.k); }); };
 boton('#capas', Object.fromEntries(Object.entries(CAPAS).map(([k, c]) => [k, c.n])), capa, k => { capa = k; pins(); });
-boton('#ir', IR, zona, k => { zona = k; guardar(k); if (sel || info) history.replaceState(null, '', '/'); sel = null; info = false; texto = ''; ir(en(k)); render(); });
-ir(en(zona)); mostrar();
+ir(PL); mostrar();
