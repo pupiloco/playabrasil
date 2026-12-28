@@ -3,6 +3,9 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "rs-imbe-imbe": {
+  "9ebede43": {"n": "Av. Santa Rosa", "m": [["2026-12-21",1]]}
+ },
  "rs-imbe-mariluz": {
   "0c96ea90": {"n": "Av. Mariluz", "m": [["2026-12-21",1]]}
  },

@@ -1,0 +1,38 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-balneario": {
+  "648c2b49": {"n": "Em frente à Rua Professor Brandão Filho", "m": [["2026-12-16",1]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-centro": {
+  "44cf2e4a": {"n": "Em frente ao trevo e ao Posto Ipiranga", "m": [["2026-12-16",0]]},
+  "99ce28da": {"n": "Em frente à Praça Hermógemes Freire da Costa", "m": [["2026-12-16",1]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-iguaba-grande": {
+  "5732df99": {"n": "Em frente à Estrada da Capivara", "m": [["2026-12-16",0]]},
+  "67795fd4": {"n": "Em frente à Rodovia Amaral Peixoto n° 1656", "m": [["2026-12-16",1]]},
+  "9e2d7771": {"n": "À direita da Rua Santa Tereza, próximo ao antigo pier", "m": [["2026-12-16",0]]},
+  "acb33af1": {"n": "Em frente à Rua das Hortências", "m": [["2026-12-16",1]]},
+  "fa880d3d": {"n": "Em frente à Rua Bolívia", "m": [["2026-12-16",0]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-linda": {
+  "45fd5a68": {"n": "Em frente à Rua Tadeu Neto", "m": [["2026-12-16",0]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-pitoria": {
+  "bec7664d": {"n": "Em frente à Praia da Pitória n° 1001", "m": [["2026-12-16",1]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-ponta-da-areia": {
+  "4500576b": {"n": "Em frente à Rua Alzira Barreto", "m": [["2026-12-16",0]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-porto-d-aldeia": {
+  "5fb3a98f": {"n": "Em frente à Rua Henrique Monteiro", "m": [["2026-12-16",1]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-sol": {
+  "2ef58f54": {"n": "Em frente à Rua dos Nacaratos", "m": [["2026-12-16",1]]}
+ },
+ "rj-iguaba-grande-e-sao-pedro-d-aldeia-sudoeste": {
+  "0fb127b6": {"n": "Em frente à Estrada do Boqueirão Sudoeste", "m": [["2026-12-16",1]]}
+ }
+}}

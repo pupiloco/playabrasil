@@ -3,6 +3,11 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "rs-capao-da-canoa-capao-da-canoa": {
+  "2a6cb62e": {"n": "Praça Avezon", "m": [["2026-12-21",1]]},
+  "7576a5ca": {"n": "Edifício Yara", "m": [["2026-12-21",1]]},
+  "d347c7b0": {"n": "Edifício Aymoré", "m": [["2026-12-21",1]]}
+ },
  "rs-capao-da-canoa-capao-novo": {
   "376a7cea": {"n": "Rua do Beija-Flor", "m": [["2026-12-21",1]]}
  },

@@ -1,6 +1,6 @@
 # Playas de Itanhaém, 2026-12-28
 
-Actualizado 2026-12-28T12:19:37-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-28T12:28:26-03:00. Última muestra de agua: 2026-12-20.
 
 ## Itanhaém (SP)
 

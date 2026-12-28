@@ -1,0 +1,10 @@
+{
+ "uf": "RS",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rs-sao-jose-do-norte-baln-do-mar-grosso": {
+  "764a521a": {"n": "Estátua de Iemanjá", "m": [["2026-12-21",1]]},
+  "d77cfbdc": {"n": "Vila dos Pescadores", "m": [["2026-12-21",1]]}
+ }
+}}

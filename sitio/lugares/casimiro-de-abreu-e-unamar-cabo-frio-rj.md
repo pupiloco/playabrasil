@@ -1,0 +1,12 @@
+# Playas de Casimiro de Abreu e Unamar (Cabo Frio), 2026-12-28
+
+Actualizado 2026-12-28T12:28:26-03:00. Última muestra de agua: 2026-12-16.
+
+## Casimiro de Abreu e Unamar (Cabo Frio) (RJ)
+
+- Praião: Andá (90/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Prainha: Andá (90/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Unamar: Andá (90/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Pontal: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 16/12. Olas 0,7 m. Muestra 2026-12-16.
+
+Fuente: https://playabrasil.com/lugares/casimiro-de-abreu-e-unamar-cabo-frio-rj/

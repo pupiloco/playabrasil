@@ -1,0 +1,22 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-casimiro-de-abreu-e-unamar-cabo-frio-pontal": {
+  "842f4ff5": {"n": "Ao lado da Colônia de Pescadores", "m": [["2026-12-16",0]]}
+ },
+ "rj-casimiro-de-abreu-e-unamar-cabo-frio-praiao": {
+  "8f29fcc8": {"n": "Em frente à Rua Almirante Damandaré", "m": [["2026-12-16",1]]},
+  "9491c5dd": {"n": "Em frente à Rua Wellington Borges", "m": [["2026-12-16",1]]},
+  "bb4b5639": {"n": "Em frente à Rua Desembargador Margarino Torres", "m": [["2026-12-16",1]]}
+ },
+ "rj-casimiro-de-abreu-e-unamar-cabo-frio-prainha": {
+  "da9fa67f": {"n": "Prainha, desembocadura rio São João, margem esquerda", "m": [["2026-12-16",1]]}
+ },
+ "rj-casimiro-de-abreu-e-unamar-cabo-frio-unamar": {
+  "359732bc": {"n": "Em frente à Avenida B - Espaço Cultural", "m": [["2026-12-16",1]]},
+  "92491cd5": {"n": "Residencial Viva Mar, em frente à 2ª entrada do Condomínio Orla", "m": [["2026-12-16",1]]},
+  "945201c2": {"n": "Em frente à Rua Tatuí - Hospital de Tamoios", "m": [["2026-12-16",1]]}
+ }
+}}

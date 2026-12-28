@@ -5,5 +5,13 @@
  "playas": {
  "rs-rio-grande-praia-da-capilha": {
   "a65e2e91": {"n": "Lagoa Mirim", "m": [["2026-12-21",1]]}
+ },
+ "rs-rio-grande-praia-do-cassino": {
+  "3eb17ad0": {"n": "Molhes", "m": [["2026-12-21",1]]},
+  "6f8de824": {"n": "Rua Apolinário", "m": [["2026-12-21",1]]},
+  "8dc53285": {"n": "Rua Goiás", "m": [["2026-12-21",1]]},
+  "b2609825": {"n": "Rua Buenos Aires", "m": [["2026-12-21",1]]},
+  "c9ef7117": {"n": "Rua Farroupilha", "m": [["2026-12-21",1]]},
+  "d8bac36e": {"n": "Rua do Riacho", "m": [["2026-12-21",1]]}
  }
 }}

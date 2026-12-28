@@ -1,6 +1,6 @@
 # ¿Qué playas del nordeste de Brasil están aptas para nadar?
 
-La mayoría. Al 28/12/2026, 51 de las 281 playas del nordeste que seguimos tienen agua impropia en todos sus puntos. Entre las más buscadas, dieron aptas en todos sus puntos, en las últimas tres semanas, Praia do Futuro, Tambaú, Boa Viagem, Porto de Galinhas, Praia dos Carneiros, São Miguel dos Milagres y Praia do Francês. El estado que peor viene es Bahía, con 45 de 125 puntos impropios.
+La mayoría. Al 28/12/2026, 51 de las 282 playas del nordeste que seguimos tienen agua impropia en todos sus puntos. Entre las más buscadas, dieron aptas en todos sus puntos, en las últimas tres semanas, Praia do Futuro, Tambaú, Boa Viagem, Porto de Galinhas, Praia dos Carneiros, São Miguel dos Milagres y Praia do Francês. El estado que peor viene es Bahía, con 45 de 125 puntos impropios.
 
 Actualizado: 2026-12-28
 
@@ -35,7 +35,7 @@ Actualizado: 2026-12-28
 |---|---|---|---|---|
 | Sergipe | 19 de 19 (100%) | 17 | coliformes termotolerantes | 22/12/2026 |
 | Paraíba | 48 de 50 (96%) | 40 | coliformes termotolerantes | 22/12/2026 |
-| Ceará | 52 de 56 (93%) | 39 | coliformes termotolerantes | 23/12/2026 |
+| Ceará | 53 de 57 (93%) | 40 | coliformes termotolerantes | 23/12/2026 |
 | Maranhão | 20 de 22 (91%) | 11 | enterococos | 22/12/2026 |
 | Alagoas | 46 de 55 (84%) | 37 | E. coli | 14/12/2026 |
 | Pernambuco | 17 de 25 (68%) | 21 | coliformes termotolerantes | 23/12/2026 |

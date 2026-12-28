@@ -1,0 +1,20 @@
+{
+ "uf": "ES",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "es-linhares-pontal-do-ipiranga": {
+  "0f7c0053": {"n": "Avenida do Sol – Riozinho – Boletim vencido", "m": []},
+  "55782dde": {"n": "Avenida Júpiter – 2° – Boletim vencido", "m": []},
+  "61dc104e": {"n": "Avenida das Luas – 1° – Boletim vencido", "m": []},
+  "cd39c3a8": {"n": "Avenida Netuno – 3° – Boletim vencido", "m": []}
+ },
+ "es-linhares-povoacao": {
+  "f9e5ceba": {"n": "Avenida Caboclo Bernardo – Boletim vencido", "m": []}
+ },
+ "es-linhares-regencia": {
+  "43ed5392": {"n": "Porto de Regência – Rio Doce – Boletim vencido", "m": []},
+  "46f26965": {"n": "Avenida Careba, vila de Regência – Boletim vencido", "m": []},
+  "b884bf01": {"n": "Reserva Biológica de Comboios – Base Tamar – REBio – Boletim vencido", "m": []}
+ }
+}}

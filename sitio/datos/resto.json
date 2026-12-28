@@ -749,6 +749,29 @@
     ]
    },
    {
+    "id": "ce-camocim-camocim",
+    "nombre": "Camocim",
+    "municipio": "Camocim",
+    "puntos": [
+     {
+      "id": "7ed7dae1",
+      "nombre": "Próximo a travessia das balsas.",
+      "ll": [
+       -2.88825,
+       -40.84546
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "ce-cascavel-barra-nova",
     "nombre": "Barra Nova",
     "municipio": "Cascavel",
@@ -8149,6 +8172,29 @@
     ]
    },
    {
+    "id": "es-vitoria-praia-da-direita-ilha-do-frade",
+    "nombre": "Praia da Direita (Ilha do Frade)",
+    "municipio": "Vitória",
+    "puntos": [
+     {
+      "id": "f5504cfa",
+      "nombre": "Ponto 15 – Ilha do Frade (Praia da Direita)",
+      "ll": [
+       -20.30283,
+       -40.2858
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "es-vitoria-praia-da-ilha-do-frade-ilha-do-frade",
     "nombre": "Praia da Ilha do Frade (Ilha do Frade)",
     "municipio": "Vitória",
@@ -8347,6 +8393,29 @@
     ]
    },
    {
+    "id": "es-vitoria-praia-de-jesus-de-nazareth-jesus-de-nazareth",
+    "nombre": "Praia de Jesus de Nazareth (Jesus de Nazareth)",
+    "municipio": "Vitória",
+    "puntos": [
+     {
+      "id": "69ddcd00",
+      "nombre": "Ponto 24 – Jesus de Nazareth",
+      "ll": [
+       -20.31888,
+       -40.30276
+      ],
+      "ok": 0,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      0.0
+     ]
+    ]
+   },
+   {
     "id": "es-vitoria-praia-de-santa-helena-enseada-do-sua",
     "nombre": "Praia de Santa Helena (Enseada do Suá)",
     "municipio": "Vitória",
@@ -8386,6 +8455,52 @@
      [
       "2026-12-21",
       0.67
+     ]
+    ]
+   },
+   {
+    "id": "es-vitoria-praia-de-santa-helena-praia-do-canto",
+    "nombre": "Praia de Santa Helena (Praia do Canto)",
+    "municipio": "Vitória",
+    "puntos": [
+     {
+      "id": "2ad2dd45",
+      "nombre": "Ponto 12A – Praça dos Desejos (em frente à Escola de Velas)",
+      "ll": [
+       -20.30523,
+       -40.29068
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "es-vitoria-praia-de-santo-antonio-santo-antonio",
+    "nombre": "Praia de Santo Antônio (Santo Antônio)",
+    "municipio": "Vitória",
+    "puntos": [
+     {
+      "id": "29672d65",
+      "nombre": "Ponto 22 – Praia de Santo Antônio (Academia Popular)",
+      "ll": [
+       -20.30796,
+       -40.35541
+      ],
+      "ok": 0,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      0.0
      ]
     ]
    },
@@ -8446,6 +8561,52 @@
     ]
    },
    {
+    "id": "es-vitoria-praia-do-meio-enseada-do-sua",
+    "nombre": "Praia do Meio (Enseada do Suá)",
+    "municipio": "Vitória",
+    "puntos": [
+     {
+      "id": "18f98d3b",
+      "nombre": "Ponto 21 – Enseada do Suá (Praia do Meio - Embaixo da 3ª ponte)",
+      "ll": [
+       -20.31651,
+       -40.28881
+      ],
+      "ok": 0,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "es-vitoria-praia-do-nenel-ilha-do-boi",
+    "nombre": "Praia do Nenel (Ilha do Boi)",
+    "municipio": "Vitória",
+    "puntos": [
+     {
+      "id": "4df64613",
+      "nombre": "Ponto 18 – Ilha do Boi (Praia do Nenel)",
+      "ll": [
+       -20.30911,
+       -40.27899
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "es-vitoria-praia-do-sua-enseada-do-sua",
     "nombre": "Praia do Suá (Enseada do Suá)",
     "municipio": "Vitória",
@@ -8465,6 +8626,29 @@
      [
       "2026-12-21",
       0.0
+     ]
+    ]
+   },
+   {
+    "id": "es-vitoria-praia-grande-ilha-do-boi",
+    "nombre": "Praia Grande (Ilha do Boi)",
+    "municipio": "Vitória",
+    "puntos": [
+     {
+      "id": "1804c865",
+      "nombre": "Ponto 19 – Ilha do Boi (Praia Grande)",
+      "ll": [
+       -20.30898,
+       -40.28061
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
      ]
     ]
    }
@@ -9451,6 +9635,395 @@
      [
       "2026-12-09",
       0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-casimiro-de-abreu-e-unamar-cabo-frio-pontal",
+    "nombre": "Pontal",
+    "municipio": "Casimiro de Abreu e Unamar (Cabo Frio)",
+    "puntos": [
+     {
+      "id": "842f4ff5",
+      "nombre": "Ao lado da Colônia de Pescadores",
+      "ll": [
+       -22.59791,
+       -41.99357
+      ],
+      "ok": 0,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-casimiro-de-abreu-e-unamar-cabo-frio-praiao",
+    "nombre": "Praião",
+    "municipio": "Casimiro de Abreu e Unamar (Cabo Frio)",
+    "puntos": [
+     {
+      "id": "8f29fcc8",
+      "nombre": "Em frente à Rua Almirante Damandaré",
+      "ll": [
+       -22.59261,
+       -41.98812
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "9491c5dd",
+      "nombre": "Em frente à Rua Wellington Borges",
+      "ll": [
+       -22.58489,
+       -41.9864
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "bb4b5639",
+      "nombre": "Em frente à Rua Desembargador Margarino Torres",
+      "ll": [
+       -22.57909,
+       -41.98491
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-casimiro-de-abreu-e-unamar-cabo-frio-prainha",
+    "nombre": "Prainha",
+    "municipio": "Casimiro de Abreu e Unamar (Cabo Frio)",
+    "puntos": [
+     {
+      "id": "da9fa67f",
+      "nombre": "Prainha, desembocadura rio São João, margem esquerda",
+      "ll": [
+       -22.59803,
+       -41.99071
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-casimiro-de-abreu-e-unamar-cabo-frio-unamar",
+    "nombre": "Unamar",
+    "municipio": "Casimiro de Abreu e Unamar (Cabo Frio)",
+    "puntos": [
+     {
+      "id": "92491cd5",
+      "nombre": "Residencial Viva Mar, em frente à 2ª entrada do Condomínio Orla",
+      "ll": [
+       -22.67704,
+       -41.99561
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "359732bc",
+      "nombre": "Em frente à Avenida B - Espaço Cultural",
+      "ll": [
+       -22.6513,
+       -41.99892
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "945201c2",
+      "nombre": "Em frente à Rua Tatuí - Hospital de Tamoios",
+      "ll": [
+       -22.61145,
+       -41.998
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-balneario",
+    "nombre": "Balneário",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "648c2b49",
+      "nombre": "Em frente à Rua Professor Brandão Filho",
+      "ll": [
+       -22.84016,
+       -42.13438
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-centro",
+    "nombre": "Centro",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "44cf2e4a",
+      "nombre": "Em frente ao trevo e ao Posto Ipiranga",
+      "ll": [
+       -22.82759,
+       -42.11395
+      ],
+      "ok": 0,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "99ce28da",
+      "nombre": "Em frente à Praça Hermógemes Freire da Costa",
+      "ll": [
+       -22.83601,
+       -42.10509
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      0.5
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-iguaba-grande",
+    "nombre": "Iguaba Grande",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "fa880d3d",
+      "nombre": "Em frente à Rua Bolívia",
+      "ll": [
+       -22.84898,
+       -42.22956
+      ],
+      "ok": 0,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "9e2d7771",
+      "nombre": "À direita da Rua Santa Tereza, próximo ao antigo pier",
+      "ll": [
+       -22.84066,
+       -42.22293
+      ],
+      "ok": 0,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "67795fd4",
+      "nombre": "Em frente à Rodovia Amaral Peixoto n° 1656",
+      "ll": [
+       -22.83982,
+       -42.21778
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "5732df99",
+      "nombre": "Em frente à Estrada da Capivara",
+      "ll": [
+       -22.84149,
+       -42.21119
+      ],
+      "ok": 0,
+      "fecha": "2026-12-16"
+     },
+     {
+      "id": "acb33af1",
+      "nombre": "Em frente à Rua das Hortências",
+      "ll": [
+       -22.84433,
+       -42.2032
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      0.4
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-linda",
+    "nombre": "Linda",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "45fd5a68",
+      "nombre": "Em frente à Rua Tadeu Neto",
+      "ll": [
+       -22.84868,
+       -42.16258
+      ],
+      "ok": 0,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-pitoria",
+    "nombre": "Pitória",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "bec7664d",
+      "nombre": "Em frente à Praia da Pitória n° 1001",
+      "ll": [
+       -22.84765,
+       -42.10409
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-ponta-da-areia",
+    "nombre": "Ponta da Areia",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "4500576b",
+      "nombre": "Em frente à Rua Alzira Barreto",
+      "ll": [
+       -22.87029,
+       -42.11089
+      ],
+      "ok": 0,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-porto-d-aldeia",
+    "nombre": "Porto d' Aldeia",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "5fb3a98f",
+      "nombre": "Em frente à Rua Henrique Monteiro",
+      "ll": [
+       -22.85358,
+       -42.10003
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-sol",
+    "nombre": "Sol",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "2ef58f54",
+      "nombre": "Em frente à Rua dos Nacaratos",
+      "ll": [
+       -22.86014,
+       -42.11008
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-iguaba-grande-e-sao-pedro-d-aldeia-sudoeste",
+    "nombre": "Sudoeste",
+    "municipio": "Iguaba Grande e São Pedro d'Aldeia",
+    "puntos": [
+     {
+      "id": "0fb127b6",
+      "nombre": "Em frente à Estrada do Boqueirão Sudoeste",
+      "ll": [
+       -22.87029,
+       -42.11603
+      ],
+      "ok": 1,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-16",
+      1.0
      ]
     ]
    },
@@ -10616,6 +11189,29 @@
       "ll": [
        -23.21512,
        -44.71148
+      ],
+      "ok": 0,
+      "fecha": "2026-11-30"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-30",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-paraty-praia-do-meio-trindade",
+    "nombre": "Praia do Meio (Trindade)",
+    "municipio": "Paraty",
+    "puntos": [
+     {
+      "id": "30046996",
+      "nombre": "Centro da Praia",
+      "ll": [
+       -23.35356,
+       -44.72641
       ],
       "ok": 0,
       "fecha": "2026-11-30"
@@ -12065,6 +12661,29 @@
     ]
    },
    {
+    "id": "rs-balneario-pinhal-balneario-pinhal",
+    "nombre": "Balneário Pinhal",
+    "municipio": "Balneário Pinhal",
+    "puntos": [
+     {
+      "id": "29335363",
+      "nombre": "Av. Marechal Castelo Branco",
+      "ll": [
+       -30.24872,
+       -50.23026
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "rs-balneario-pinhal-magisterio",
     "nombre": "Magistério",
     "municipio": "Balneário Pinhal",
@@ -12075,6 +12694,49 @@
       "ll": [
        -30.28591,
        -50.24497
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-capao-da-canoa-capao-da-canoa",
+    "nombre": "Capão da Canoa",
+    "municipio": "Capão da Canoa",
+    "puntos": [
+     {
+      "id": "7576a5ca",
+      "nombre": "Edifício Yara",
+      "ll": [
+       -29.76959,
+       -50.01756
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "d347c7b0",
+      "nombre": "Edifício Aymoré",
+      "ll": [
+       -29.76959,
+       -50.01756
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "2a6cb62e",
+      "nombre": "Praça Avezon",
+      "ll": [
+       -29.75313,
+       -50.00811
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -12210,6 +12872,29 @@
     ]
    },
    {
+    "id": "rs-imbe-imbe",
+    "nombre": "Imbé",
+    "municipio": "Imbé",
+    "puntos": [
+     {
+      "id": "9ebede43",
+      "nombre": "Av. Santa Rosa",
+      "ll": [
+       -29.97011,
+       -50.1161
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "rs-imbe-mariluz",
     "nombre": "Mariluz",
     "municipio": "Imbé",
@@ -12325,6 +13010,29 @@
     ]
    },
    {
+    "id": "rs-palmares-do-sul-balneario-quintao",
+    "nombre": "Balneário Quintão",
+    "municipio": "Palmares do Sul",
+    "puntos": [
+     {
+      "id": "03193427",
+      "nombre": "Rua dos Bancários",
+      "ll": [
+       -30.34035,
+       -50.26698
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "rs-rio-grande-praia-da-capilha",
     "nombre": "Praia da Capilha",
     "municipio": "Rio Grande",
@@ -12335,6 +13043,79 @@
       "ll": [
        -32.48828,
        -52.59018
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-rio-grande-praia-do-cassino",
+    "nombre": "Praia do Cassino",
+    "municipio": "Rio Grande",
+    "puntos": [
+     {
+      "id": "c9ef7117",
+      "nombre": "Rua Farroupilha",
+      "ll": [
+       -32.16133,
+       -52.10283
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "6f8de824",
+      "nombre": "Rua Apolinário",
+      "ll": [
+       -32.20582,
+       -52.17542
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "8dc53285",
+      "nombre": "Rua Goiás",
+      "ll": [
+       -32.19218,
+       -52.15883
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "b2609825",
+      "nombre": "Rua Buenos Aires",
+      "ll": [
+       -32.18692,
+       -52.15254
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "d8bac36e",
+      "nombre": "Rua do Riacho",
+      "ll": [
+       -32.18332,
+       -52.14741
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "3eb17ad0",
+      "nombre": "Molhes",
+      "ll": [
+       -32.16133,
+       -52.10283
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -12381,6 +13162,39 @@
       "ll": [
        -33.66664,
        -53.2602
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-sao-jose-do-norte-baln-do-mar-grosso",
+    "nombre": "Baln. do Mar Grosso",
+    "municipio": "São José do Norte",
+    "puntos": [
+     {
+      "id": "764a521a",
+      "nombre": "Estátua de Iemanjá",
+      "ll": [
+       -32.05564,
+       -51.99303
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "d77cfbdc",
+      "nombre": "Vila dos Pescadores",
+      "ll": [
+       -32.05022,
+       -51.98781
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -12644,6 +13458,29 @@
       "ll": [
        -29.85384,
        -50.06153
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-xangri-la-xangri-la",
+    "nombre": "Xangri-lá",
+    "municipio": "Xangri-lá",
+    "puntos": [
+     {
+      "id": "720dfa55",
+      "nombre": "Rua Rio Tainhas",
+      "ll": [
+       -29.80205,
+       -50.0338
       ],
       "ok": 1,
       "fecha": "2026-12-21"

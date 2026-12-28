@@ -6,6 +6,9 @@
  "es-vitoria-praia-da-curva-da-jurema-enseada-do-sua": {
   "a4b33a08": {"n": "Ponto 14 – Praia de Santa Helena (Em frente as barracas da Curva da Jurema)", "m": [["2026-12-21",1]]}
  },
+ "es-vitoria-praia-da-direita-ilha-do-frade": {
+  "f5504cfa": {"n": "Ponto 15 – Ilha do Frade (Praia da Direita)", "m": [["2026-12-21",1]]}
+ },
  "es-vitoria-praia-da-ilha-do-frade-ilha-do-frade": {
   "ab7495a7": {"n": "Ponto 17 – Ilha do Frade (R. Des. Alfredo Cabral ,em frente ao n° 1255)", "m": [["2026-12-21",1]]}
  },
@@ -30,10 +33,19 @@
   "52f8a96e": {"n": "Ponto 04 – Praia de Camburi (Av. Dante Michelini - Esquina com Av. Adalberto Simão Nader)", "m": [["2026-12-21",1]]},
   "94104c09": {"n": "Ponto 05 – Praia de Camburi (Av. Dante Michelini - Esquina com Av. Nicolau Von Shilgen)", "m": [["2026-12-21",1]]}
  },
+ "es-vitoria-praia-de-jesus-de-nazareth-jesus-de-nazareth": {
+  "69ddcd00": {"n": "Ponto 24 – Jesus de Nazareth", "m": [["2026-12-21",0]]}
+ },
  "es-vitoria-praia-de-santa-helena-enseada-do-sua": {
   "385c1d24": {"n": "Ponto 12 – Praia de Santa Helena (100 metros após a ponte da Ilha do Frade)", "m": [["2026-12-21",1]]},
   "591704b8": {"n": "Ponto 13 – Praia de Santa Helena (200 metros antes das barracas da Curva da Jurema)", "m": [["2026-12-21",1]]},
   "aa8501cd": {"n": "Ponto 11A – Praia de Santa Helena / Enseada do Suá - 20 metros à direita da ponte da Ilha do Frade", "m": [["2026-12-21",0]]}
+ },
+ "es-vitoria-praia-de-santa-helena-praia-do-canto": {
+  "2ad2dd45": {"n": "Ponto 12A – Praça dos Desejos (em frente à Escola de Velas)", "m": [["2026-12-21",1]]}
+ },
+ "es-vitoria-praia-de-santo-antonio-santo-antonio": {
+  "29672d65": {"n": "Ponto 22 – Praia de Santo Antônio (Academia Popular)", "m": [["2026-12-21",0]]}
  },
  "es-vitoria-praia-do-canal-de-camburi-santa-luiza": {
   "92ee952d": {"n": "Ponto 23 – Canal da Passagem (Próximo a Ponte da Passagem -J.da Penha)", "m": [["2026-12-21",0]]}
@@ -42,7 +54,16 @@
   "1b337f25": {"n": "Ponto 10 – Praia do Canto (80 metros após o Iate Clube)", "m": [["2026-12-21",1]]},
   "8575c9e9": {"n": "Ponto 11 – Praia do Canto (80 metros antes da ponte da Ilha do Frade)", "m": [["2026-12-21",1]]}
  },
+ "es-vitoria-praia-do-meio-enseada-do-sua": {
+  "18f98d3b": {"n": "Ponto 21 – Enseada do Suá (Praia do Meio - Embaixo da 3ª ponte)", "m": [["2026-12-21",0]]}
+ },
+ "es-vitoria-praia-do-nenel-ilha-do-boi": {
+  "4df64613": {"n": "Ponto 18 – Ilha do Boi (Praia do Nenel)", "m": [["2026-12-21",1]]}
+ },
  "es-vitoria-praia-do-sua-enseada-do-sua": {
   "1a0868bf": {"n": "Ponto 20 – Enseada do Suá (Praia do Suá - Ao lado da Capitania dos Portos)", "m": [["2026-12-21",0]]}
+ },
+ "es-vitoria-praia-grande-ilha-do-boi": {
+  "1804c865": {"n": "Ponto 19 – Ilha do Boi (Praia Grande)", "m": [["2026-12-21",1]]}
  }
 }}

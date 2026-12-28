@@ -3,6 +3,9 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "rs-balneario-pinhal-balneario-pinhal": {
+  "29335363": {"n": "Av. Marechal Castelo Branco", "m": [["2026-12-21",1]]}
+ },
  "rs-balneario-pinhal-magisterio": {
   "36d151d2": {"n": "Rua General Câmara", "m": [["2026-12-21",1]]}
  }
