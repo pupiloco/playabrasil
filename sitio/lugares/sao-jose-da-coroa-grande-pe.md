@@ -1,6 +1,6 @@
 # Playas de São José da Coroa Grande, 2026-12-28
 
-Actualizado 2026-12-28T12:37:20-03:00. Última muestra de agua: 2026-12-23.
+Actualizado 2026-12-28T13:02:24-03:00. Última muestra de agua: 2026-12-23.
 
 ## São José da Coroa Grande (PE)
 

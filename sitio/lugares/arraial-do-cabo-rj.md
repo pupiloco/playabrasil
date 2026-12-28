@@ -1,6 +1,6 @@
 # Playas de Arraial do Cabo, 2026-12-28
 
-Actualizado 2026-12-28T12:37:20-03:00. Última muestra de agua: 2026-11-25.
+Actualizado 2026-12-28T13:02:24-03:00. Última muestra de agua: 2026-11-25.
 
 ## Arraial do Cabo (RJ)
 
