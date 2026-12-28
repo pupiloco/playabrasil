@@ -13,7 +13,6 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 410px;
 .ctl{position:absolute;left:12px;top:12px;right:422px;z-index:5;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}
 .seg{pointer-events:auto;display:flex;background:var(--bg);border-radius:10px;padding:3px;box-shadow:0 1px 6px #0005;max-width:100%;overflow-x:auto}.seg{scrollbar-width:thin}@media(min-width:861px){.seg{flex-wrap:wrap}}.seg button{flex:none;border:0;background:none;border-radius:8px;min-height:40px;padding:0 11px;font-size:15px;font-weight:600;white-space:nowrap}.seg [aria-pressed=true]{background:var(--sea);color:#fff}
 .aviso{border-radius:10px;background:var(--soft);padding:10px 12px;font-size:15px;margin:10px 0}.aviso.mal{border:2px solid var(--no)}
-.fil{display:flex;gap:4px 16px;flex-wrap:wrap}.fil label{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px}.fil input{width:20px;height:20px;accent-color:#0a6b86}
 .it{display:grid;grid-template-columns:32px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 2px;min-height:56px}.it:hover{background:var(--soft)}
 .it b{font-size:17px;display:block;line-height:1.2}.it small{font-size:14px;color:var(--mut);display:block;line-height:1.3}.it .big{font-size:22px;color:var(--c)}
 .ic{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:var(--on);font:700 17px/1 Barlow,sans-serif}
@@ -50,3 +49,4 @@ body{padding-bottom:calc(57px + env(safe-area-inset-bottom))}}
 @media(max-width:860px){.mk{display:grid;place-items:center;min-height:32px}.mk>.ic{min-width:26px;height:26px;padding:0 4px;font-size:13px}.mk em{font-size:12px;top:31px}.mk em.de,.mk em.iz{top:10px}.mk em.ar{top:-12px}
 .gr{font-size:13px;line-height:25px}.gr span{padding:0 7px}.gt{font-size:12.5px;transform:translate(-50%,-10px)}
 .it{grid-template-columns:26px 1fr auto;min-height:50px;padding:7px 2px}.it .ic{width:25px;height:25px;font-size:14px}.it b{font-size:15.5px}.it small{font-size:13.5px}.it .big{font-size:19px}}
+#res{margin-top:12px}
