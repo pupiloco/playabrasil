@@ -321,5 +321,80 @@
   ],
   "historial": [],
   "anual": null
+ },
+ {
+  "id": "bue-berisso-la-balandra",
+  "nombre": "La Balandra",
+  "uf": "BUE",
+  "norma": "BUE",
+  "region": "BUE",
+  "municipio": "Berisso",
+  "zona": "bue-berisso",
+  "clima": "bue-berisso",
+  "mar": "bue-berisso",
+  "exposicion": "río",
+  "nordeste": false,
+  "verano": null,
+  "texto": "El municipio la promociona como balneario habilitado.",
+  "nota": "",
+  "fecha": "2026-12-28",
+  "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+  "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+  "origen": "costa",
+  "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+  "alertas": [],
+  "prohibido": 1,
+  "puntos": [
+   {
+    "id": "costa",
+    "nombre": "La Balandra",
+    "ll": [
+     -34.92864,
+     -57.71717
+    ],
+    "ok": 0,
+    "fecha": "2026-12-28",
+    "ult": []
+   }
+  ],
+  "historial": [],
+  "anual": null
+ },
+ {
+  "id": "bue-pinamar-carilo",
+  "nombre": "Cariló",
+  "uf": "BUE",
+  "norma": "BUE",
+  "region": "BUE",
+  "municipio": "Pinamar",
+  "zona": "bue-pinamar",
+  "clima": "bue-pinamar",
+  "mar": "bue-pinamar",
+  "exposicion": "sin",
+  "nordeste": false,
+  "verano": null,
+  "texto": "Los balnearios Cozumel, Hemingway y Neruda tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados.",
+  "nota": "",
+  "fecha": "2026-12-28",
+  "fuente": "Bandera Azul Argentina",
+  "url": "https://banderaazul.org.ar/index.php/blue-flag-argentina/",
+  "origen": "costa",
+  "porque": "no encontramos un análisis de agua publicado",
+  "alertas": [],
+  "puntos": [
+   {
+    "id": "costa",
+    "nombre": "Cariló",
+    "ll": [
+     -37.16598,
+     -56.8914
+    ],
+    "ok": null,
+    "fecha": "2026-12-28",
+    "ult": []
+   }
+  ],
+  "historial": [],
+  "anual": null
  }
 ]

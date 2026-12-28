@@ -49,8 +49,9 @@ test('Argentina', async () => {
   const x = await t('estado_playa', {playa: 'Playa Grande', lugar: 'Entre Ríos'}); assert.match(x, /No te metas al agua.*\n.*57 enterococos/); assert.match(x, /Fuente: CARU, https/); assert.doesNotMatch(x, /Mar: olas|undefined|null/);
   assert.match(await t('estado_playa', {playa: 'Costanera Este'}), /no habilitó el baño/); assert.match(await t('estado_playa', {playa: 'Varese', lugar: 'Mar del Plata'}), /Dato de diciembre de 2026/); assert.match(await t('estado_playa', {playa: 'Lago Espejo'}), /Sin dato/);
   const ar = (await usar('mejores_playas', {lugar: 'Argentina'})).structuredContent, br = (await usar('mejores_playas', {lugar: 'Brasil', limite: 25})).structuredContent;
-  assert.equal(ar.evaluadas, 5); assert.ok(ar.recomendadas.every(b => b.pais === 'AR')); assert.ok(br.recomendadas.every(b => b.pais === 'BR')); assert.equal(ar.evaluadas + br.evaluadas, D.playas.length);
-  for (const h of [{playa: 'Las Palmeras'}, {playa: 'Costanera Este'}, {playa: 'Varese'}]) assert.doesNotMatch(await t('historial_playa', h), /undefined|null/);
+  assert.equal(ar.evaluadas, 7); assert.ok(ar.recomendadas.every(b => b.pais === 'AR')); assert.ok(br.recomendadas.every(b => b.pais === 'BR')); assert.equal(ar.evaluadas + br.evaluadas, D.playas.length);
+  const pi = await t('mejores_playas', {lugar: 'Pinamar'}); assert.match(pi, /Ninguna tiene un análisis de agua vigente[\s\S]*Cariló/); assert.doesNotMatch(pi, /undefined|null|impropia en todos/); assert.match(await t('estado_playa', {playa: 'La Balandra'}), /baño prohibido/);
+  for (const h of [{playa: 'Cariló'}, {playa: 'Las Palmeras'}, {playa: 'Costanera Este'}, {playa: 'Varese'}]) assert.doesNotMatch(await t('historial_playa', h), /undefined|null/);
 });
 test('historial de muestras', async () => {
   const h = await usar('historial_playa', {playa: 'Enseada', lugar: 'Ubatuba', muestras: 5}), b = h.structuredContent.playas[0];
