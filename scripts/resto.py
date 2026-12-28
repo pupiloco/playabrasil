@@ -29,6 +29,7 @@ def zona(clave, c, playa):
         if n == "ilha grande" or "angra" in n: return "Angra dos Reis"
     return "Cabo de Santo Agostinho" if n == "cabo de sto agostinho" else c
 DULCE = re.compile(r"^(rio|ribeirao|riacho|lagoa|lagoas|lagoinha do|lagamar|laguna|lago|cachoeira|fonte|represa|barragem|arroio|canal|corrego|acude|bica|foz do rio|balneario municipal)\b")
+LAGUNA = {"praia da capilha"}  # sobre la Lagoa Mirim, en Rio Grande
 MAR = {"rio vermelho", "rio das ostras", "rio doce", "lagoinha", "lagoa do pau"}  # empiezan como agua dulce y son playas de mar
 ALIAS = {"cabo de sto agostinho": "cabo de santo agostinho", "itamaraca": "ilha de itamaraca", "xangri la": "xangri la"}
 
@@ -70,7 +71,7 @@ def leer_pagina(pagina, clave):
     def sirve(x):
         c, n = norm(x[0]), norm(x[1])
         if c in FUERA.get(clave, ()) or (clave in SOLO and c not in SOLO[clave]): return False
-        return n in MAR or not DULCE.match(n)
+        return n in MAR or not (DULCE.match(n) or n in LAGUNA)
     if not out: raise ValueError(f"{clave}: PraiaLimpa no trae ninguna playa (¿cambió la página?)")
     return [x for x in out if sirve(x)]
 
