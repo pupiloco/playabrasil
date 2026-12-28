@@ -1,4 +1,4 @@
-import io, json, sys, unittest
+import contextlib, io, sys, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import actualizar as a
@@ -73,7 +73,7 @@ class Corrida(unittest.TestCase):
     def test_fuente_caida_conserva_datos(self):
         import tempfile, shutil
         orig, bajar = a.DATOS, a.bajar
-        with tempfile.TemporaryDirectory() as t:
+        with tempfile.TemporaryDirectory() as t, contextlib.redirect_stdout(io.StringIO()):
             shutil.copytree(orig, t, dirs_exist_ok=True); a.DATOS = Path(t)
             try:
                 antes = a.leer("boletines.json")
