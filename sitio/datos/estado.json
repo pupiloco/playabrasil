@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-28T03:05:15-03:00",
+ "corrida": "2026-12-28T03:22:08-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
@@ -29,7 +29,7 @@
   "historial": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "34325 muestras guardadas, 33997 con valor (Río y Búzios +235, San Pablo +17462, Santa Catarina +16628)"
+   "detalle": "34325 muestras guardadas, 33997 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0)"
   }
  }
 }

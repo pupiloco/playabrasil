@@ -1,6 +1,6 @@
 # Copacabana, Río de Janeiro: Con cuidado
 
-- Día: 2026-12-28 (actualizado 2026-12-28T03:05:15-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T03:22:08-03:00)
 - Motivo: agua apta en 3 de sus 4 puntos
 - Puntaje: 83 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
