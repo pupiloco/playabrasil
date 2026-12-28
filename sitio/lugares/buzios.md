@@ -1,6 +1,6 @@
 # Playas de Búzios, 2026-12-28
 
-Actualizado 2026-12-28T15:44:11-03:00. Última muestra de agua: 2026-12-16.
+Actualizado 2026-12-28T17:01:59-03:00. Última muestra de agua: 2026-12-16.
 
 ## Búzios (RJ)
 
@@ -11,7 +11,7 @@ Actualizado 2026-12-28T15:44:11-03:00. Última muestra de agua: 2026-12-16.
 - Manguinhos: Andá (92/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
 - Ossos: Andá (92/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
 - Tartaruga: Andá (92/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
-- Rasa: Andá (90/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
+- Rasa: Andá (91/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
 - Canto: Andá (89/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
 - Geribá: Andá (89/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.
 - Tucuns: Andá (89/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.

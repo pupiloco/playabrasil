@@ -1,6 +1,6 @@
 # Playas de Maragogi, 2026-12-28
 
-Actualizado 2026-12-28T15:44:11-03:00. Última muestra de agua: 2026-12-14.
+Actualizado 2026-12-28T17:01:59-03:00. Última muestra de agua: 2026-12-14.
 
 ## Maragogi (AL)
 

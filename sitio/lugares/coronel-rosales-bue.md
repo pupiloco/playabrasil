@@ -1,9 +1,9 @@
 # Playas de Coronel Rosales, 2026-12-28
 
-Actualizado 2026-12-28T15:44:11-03:00. Última muestra de agua: 2026-12-28.
+Actualizado 2026-12-28T17:01:59-03:00. Última muestra de agua: 2026-12-28.
 
 ## Coronel Rosales (BUE)
 
-- Pehuen Có: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
+- Pehuen Có: Sin dato. no encontramos un análisis de agua publicado; lluvia: esperá 24 horas; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/coronel-rosales-bue/

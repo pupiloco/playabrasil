@@ -1,6 +1,6 @@
 # Playas de São José de Ribamar, 2026-12-28
 
-Actualizado 2026-12-28T15:44:11-03:00. Última muestra de agua: 2026-12-22.
+Actualizado 2026-12-28T17:01:59-03:00. Última muestra de agua: 2026-12-22.
 
 ## São José de Ribamar (MA)
 

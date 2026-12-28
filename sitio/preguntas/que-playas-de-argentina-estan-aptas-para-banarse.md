@@ -9,8 +9,8 @@ Actualizado: 2026-12-28
 | Playa | Ciudad | Hoy | Por qué |
 |---|---|---|---|
 | [Ñandubaysal](https://playabrasil.com/playas/er-gualeguaychu-nandubaysal/) | Gualeguaychú | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 1 muestra reciente, y la regla pide 5 |
-| [Playa Las Palmeras](https://playabrasil.com/playas/er-concordia-playa-las-palmeras/) | Concordia | Con cuidado | hay cianobacterias en alerta 1: enjuagate con agua limpia al salir |
-| [Playa Sol](https://playabrasil.com/playas/er-concordia-playa-sol/) | Concordia | Con cuidado | la última muestra dio 39 enterococos, más del valor guía |
+| [Playa Las Palmeras](https://playabrasil.com/playas/er-concordia-playa-las-palmeras/) | Concordia | Con cuidado | hay cianobacterias en alerta 1: enjuagate con agua limpia al salir; lluvia: esperá 24 horas |
+| [Playa Sol](https://playabrasil.com/playas/er-concordia-playa-sol/) | Concordia | Con cuidado | la última muestra dio 39 enterococos, más del valor guía; lluvia: esperá 24 horas |
 | [Balneario San José](https://playabrasil.com/playas/er-san-jose-balneario-san-jose/) | San José | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 2 muestras recientes, y la regla pide 5; el 22/12 no se pudo tomar la muestra |
 | [Banco Pelay](https://playabrasil.com/playas/er-concepcion-del-uruguay-banco-pelay/) | Concepción del Uruguay | Sin dato | en la visita del 8/12 no se pudo tomar la muestra: condiciones adversas o inseguras |
 | [Playa Los Médicos](https://playabrasil.com/playas/er-concordia-playa-los-medicos/) | Concordia | Sin dato | no hay una muestra vigente (la última es del 25/3/2026) |
