@@ -1,6 +1,6 @@
 # Playas de Jaboatão dos Guararapes, 2026-12-28
 
-Actualizado 2026-12-28T13:02:24-03:00. Última muestra de agua: 2026-12-23.
+Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-23.
 
 ## Jaboatão dos Guararapes (PE)
 

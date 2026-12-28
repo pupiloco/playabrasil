@@ -1,6 +1,6 @@
 # Playas de Uruçuca, 2026-12-28
 
-Actualizado 2026-12-28T13:02:24-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-25.
 
 ## Uruçuca (BA)
 

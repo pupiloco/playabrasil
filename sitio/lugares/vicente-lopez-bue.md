@@ -1,0 +1,9 @@
+# Playas de Vicente López, 2026-12-28
+
+Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-28.
+
+## Vicente López (BUE)
+
+- Costa de Vicente López: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata. Olas s/d m. Muestra 2026-12-28.
+
+Fuente: https://playabrasil.com/lugares/vicente-lopez-bue/

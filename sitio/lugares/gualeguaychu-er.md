@@ -1,0 +1,10 @@
+# Playas de Gualeguaychú, 2026-12-28
+
+Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-14.
+
+## Gualeguaychú (ER)
+
+- Ñandubaysal: Con cuidado (87/100). el río Uruguay está crecido: la playa puede estar tapada. Olas s/d m. Muestra 2026-12-14.
+- Río Gualeguaychú: Con cuidado (87/100). apta en el control municipal; el río Uruguay está crecido: la playa puede estar tapada; el municipio no publicó los valores; la medición tiene más de 3 semanas. Olas s/d m. Muestra 2026-12-03.
+
+Fuente: https://playabrasil.com/lugares/gualeguaychu-er/

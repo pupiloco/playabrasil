@@ -1,6 +1,6 @@
 # Playa Brasil: estado de las playas
 
-Día 2026-12-28. Actualizado 2026-12-28T13:02:24-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Pinamar, Villa Gesell, Puerto Madryn, Río Negro y casi todo el resto.
+Día 2026-12-28. Actualizado 2026-12-28T15:06:58-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 43 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Pinamar, Villa Gesell, Puerto Madryn, Río Negro y casi todo el resto.
 
 Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestra de agua.
 
@@ -1371,7 +1371,113 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Rainha do Mar: Con cuidado (74/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-21.
 - Xangri-lá: Con cuidado (74/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-21.
 
+## Mar del Plata (BUE)
+
+- Balneario Alfonsina: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Balneario Marbella: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Balneario Paseo Hermitage: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Britney Beach: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Bristol: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Camet: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Constitución Norte: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Constitución Sur: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Franca: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Grande: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Las Delicias: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Las Toscas: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Punta Iglesia: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Roja: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Varese: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Playa Violeta: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Punta Mogotes: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+- Waikiki: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
+
+## Vicente López (BUE)
+
+- Costa de Vicente López: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata. Olas s/d m. Muestra 2026-12-28.
+
+## Buenos Aires (CABA)
+
+- Costanera Norte: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata. Olas s/d m. Muestra 2026-12-28.
+
+## Villa Carlos Paz (CBA)
+
+- Lago San Roque: No te metas al agua. el 10/12 se veía una floración de cianobacterias en distintos sectores del lago. Olas s/d m. Muestra 2026-12-10.
+
+## Comodoro Rivadavia (CHU)
+
+- Caleta Córdova: Sin dato. al 19/12 el municipio no había confirmado la reapertura después del derrame de diciembre. Olas 1,7 m. Muestra 2026-12-19.
+- Costanera de Comodoro: Sin dato. al 19/12 el municipio no había confirmado la reapertura después del derrame de diciembre. Olas 1,7 m. Muestra 2026-12-19.
+
+## Rada Tilly (CHU)
+
+- Rada Tilly: Con cuidado (83/100). apta según Salud de Chubut, incluso donde llegó el derrame de diciembre; el comunicado no trae los valores ni la fecha de las muestras; mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-28.
+
+## Monte Caseros (COR)
+
+- Monte Caseros: No te metas al agua. el promedio de sus últimas 5 muestras da 188 enterococos cada 100 ml, y el máximo es 35. Olas s/d m. Muestra 2026-12-15.
+
+## Chajarí (ER)
+
+- Balneario Santa Ana: No te metas al agua. el promedio de sus últimas 5 muestras da 155 enterococos cada 100 ml, y el máximo es 35. Olas s/d m. Muestra 2026-12-14.
+
+## Colón (ER)
+
+- Balneario Municipal Inkier: No te metas al agua. el promedio de sus últimas 5 muestras da 114 enterococos cada 100 ml, y el máximo es 35. Olas s/d m. Muestra 2026-12-22.
+
+## Concepción del Uruguay (ER)
+
+- Banco Pelay: Sin dato. en la visita del 8/12 no se pudo tomar la muestra: condiciones adversas o inseguras. Olas s/d m. Muestra 2026-12-08.
+
+## Concordia (ER)
+
+- Playa Los Médicos: Sin dato. no hay una muestra vigente. Olas s/d m. Muestra 2026-03-25.
+- Playa Nebel: Sin dato. no hay una muestra vigente. Olas s/d m. Muestra 2026-03-16.
+- Playa Los Sauces: No te metas al agua. el promedio de sus últimas 5 muestras da 255 enterococos cada 100 ml, y el máximo es 35. Olas s/d m. Muestra 2026-12-14.
+
+## Federación (ER)
+
+- Playa Baly: No te metas al agua. el promedio de sus últimas 5 muestras da 111 enterococos cada 100 ml, y el máximo es 35. Olas s/d m. Muestra 2026-12-21.
+- Playa Grande: No te metas al agua. el promedio de sus últimas 5 muestras da 57 enterococos cada 100 ml, y el máximo es 35. Olas s/d m. Muestra 2026-12-21.
+
+## Gualeguaychú (ER)
+
+- Ñandubaysal: Con cuidado (87/100). el río Uruguay está crecido: la playa puede estar tapada. Olas s/d m. Muestra 2026-12-14.
+- Río Gualeguaychú: Con cuidado (87/100). apta en el control municipal; el río Uruguay está crecido: la playa puede estar tapada; el municipio no publicó los valores; la medición tiene más de 3 semanas. Olas s/d m. Muestra 2026-12-03.
+
+## Puerto Yeruá (ER)
+
+- Puerto Yeruá: Sin dato. en la visita del 21/12 no se pudo tomar la muestra: condiciones adversas o inseguras. Olas s/d m. Muestra 2026-12-21.
+
+## San José (ER)
+
+- Balneario San José: No te metas al agua. el promedio de sus últimas 5 muestras da 47 enterococos cada 100 ml, y el máximo es 35. Olas s/d m. Muestra 2026-12-14.
+
+## San Martín de los Andes (NQN)
+
+- Costanera del lago Lácar: Andá (88/100). promedio de 56 E. coli cada 100 ml en cinco semanas; el máximo es 200. Olas s/d m. Muestra 2026-12-07.
+
+## Villa El Chocón (NQN)
+
+- Las Huellas: Sin dato. la provincia habló de buenos resultados el 16/12, pero no publicó los valores; el embalse El Chocón tiene avisos por algas en algunos sectores. Olas s/d m. Muestra 2026-12-16.
+
+## Villa La Angostura (NQN)
+
+- Lago Correntoso: Sin dato. la provincia habló de buenos resultados el 16/12, pero no publicó los valores. Olas s/d m. Muestra 2026-12-16.
+- Lago Espejo: Sin dato. la provincia habló de buenos resultados el 16/12, pero no publicó los valores. Olas s/d m. Muestra 2026-12-16.
+
+## Santa Fe (SFE)
+
+- Costanera Este: No te metas al agua. el municipio no habilitó el baño esta temporada por la crecida del Paraná. Olas s/d m. Muestra 2026-12-28.
+- Costanera Oeste: No te metas al agua. el municipio no habilitó el baño esta temporada por la crecida del Paraná. Olas s/d m. Muestra 2026-12-28.
+
 # Preguntas frecuentes
+
+## ¿Qué playas de Argentina están aptas para bañarse?
+
+No hay un control nacional publicado, así que depende del lugar. Al 28/12/2026, en Mar del Plata las 18 playas del mapa municipal tienen calidad buena o excelente. En el río Uruguay, 7 de las 12 playas argentinas que controla CARU pasan el valor guía de enterococos o de E. coli, o tienen alerta por algas, y en 4 no hay una muestra vigente. En el Río de la Plata, de Tigre a Berisso, está prohibido bañarse.
+
+Fuente: https://playabrasil.com/preguntas/que-playas-de-argentina-estan-aptas-para-banarse/
 
 ## ¿Cómo elegir a qué playa ir en Río y Búzios?
 

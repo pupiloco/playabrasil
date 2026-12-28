@@ -1,0 +1,1766 @@
+{
+ "BUE": {
+  "fecha": "2026-12-28",
+  "playas": [
+   {
+    "id": "bue-mar-del-plata-balneario-alfonsina",
+    "nombre": "Balneario Alfonsina",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Balneario Alfonsina",
+      "ll": [
+       -37.9942,
+       -57.543
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-balneario-marbella",
+    "nombre": "Balneario Marbella",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Balneario Marbella",
+      "ll": [
+       -38.0881,
+       -57.5408
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-balneario-paseo-hermitage",
+    "nombre": "Balneario Paseo Hermitage",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Balneario Paseo Hermitage",
+      "ll": [
+       -38.00647,
+       -57.53778
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-britney-beach",
+    "nombre": "Britney Beach",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Britney Beach",
+      "ll": [
+       -37.98148,
+       -57.54286
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-bristol",
+    "nombre": "Playa Bristol",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Bristol",
+      "ll": [
+       -38.0049,
+       -57.5395
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-camet",
+    "nombre": "Playa Camet",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Camet",
+      "ll": [
+       -37.9056,
+       -57.52292
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-constitucion-norte",
+    "nombre": "Playa Constitución Norte",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Constitución Norte",
+      "ll": [
+       -37.9708,
+       -57.5412
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-constitucion-sur",
+    "nombre": "Playa Constitución Sur",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Constitución Sur",
+      "ll": [
+       -37.9727,
+       -57.5416
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-franca",
+    "nombre": "Playa Franca",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Franca",
+      "ll": [
+       -37.87025,
+       -57.51428
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-grande",
+    "nombre": "Playa Grande",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Grande",
+      "ll": [
+       -38.0271,
+       -57.5301
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-las-delicias",
+    "nombre": "Playa Las Delicias",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Las Delicias",
+      "ll": [
+       -37.93322,
+       -57.53009
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-las-toscas",
+    "nombre": "Playa Las Toscas",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Las Toscas",
+      "ll": [
+       -38.0069,
+       -57.5344
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-punta-iglesia",
+    "nombre": "Playa Punta Iglesia",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Punta Iglesia",
+      "ll": [
+       -38.00011,
+       -57.53981
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-roja",
+    "nombre": "Playa Roja",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Roja",
+      "ll": [
+       -37.9664,
+       -57.5402
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-varese",
+    "nombre": "Playa Varese",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Varese",
+      "ll": [
+       -38.0147,
+       -57.5297
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-playa-violeta",
+    "nombre": "Playa Violeta",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Playa Violeta",
+      "ll": [
+       -37.9452,
+       -57.5339
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-punta-mogotes",
+    "nombre": "Punta Mogotes",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Punta Mogotes",
+      "ll": [
+       -38.06208,
+       -57.53862
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-mar-del-plata-waikiki",
+    "nombre": "Waikiki",
+    "municipio": "Mar del Plata",
+    "origen": "mdp",
+    "agua": "mar",
+    "fuente": "Obras Sanitarias de Mar del Plata",
+    "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+    "mes": "diciembre de 2026",
+    "alertas": [],
+    "puntos": [
+     {
+      "id": "osse",
+      "nombre": "Waikiki",
+      "ll": [
+       -38.07993,
+       -57.53884
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ],
+    "porque": "",
+    "bien": "calidad «excelente» según el municipio, diciembre de 2026"
+   },
+   {
+    "id": "bue-vicente-lopez-costa-de-vicente-lopez",
+    "nombre": "Costa de Vicente López",
+    "municipio": "Vicente López",
+    "origen": "pub",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata",
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Costa de Vicente López",
+      "ll": [
+       -34.516,
+       -58.469
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": []
+   }
+  ]
+ },
+ "CABA": {
+  "fecha": "2026-12-28",
+  "playas": [
+   {
+    "id": "caba-buenos-aires-costanera-norte",
+    "nombre": "Costanera Norte",
+    "municipio": "Buenos Aires",
+    "origen": "pub",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata",
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Costanera Norte",
+      "ll": [
+       -34.548,
+       -58.423
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": []
+   }
+  ]
+ },
+ "CBA": {
+  "fecha": "2026-12-10",
+  "playas": [
+   {
+    "id": "cba-villa-carlos-paz-lago-san-roque",
+    "nombre": "Lago San Roque",
+    "municipio": "Villa Carlos Paz",
+    "origen": "pub",
+    "agua": "lago",
+    "fuente": "Carlos Paz Vivo",
+    "url": "https://www.carlospazvivo.com/abrieron-una-compuerta-del-dique-san-roque-y-volvio-a-verse-la-tradicional-cola-de-novia-en-medio-de-un-fuerte-afloramiento-de-cianobacterias/",
+    "alertas": [],
+    "porque": "el 10/12 se veía una floración de cianobacterias en distintos sectores del lago",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Lago San Roque",
+      "ll": [
+       -31.404,
+       -64.488
+      ],
+      "ok": 0,
+      "fecha": "2026-12-10"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-10",
+      0.0
+     ]
+    ]
+   }
+  ]
+ },
+ "CHU": {
+  "fecha": "2026-12-28",
+  "playas": [
+   {
+    "id": "chu-comodoro-rivadavia-caleta-cordova",
+    "nombre": "Caleta Córdova",
+    "municipio": "Comodoro Rivadavia",
+    "origen": "pub",
+    "agua": "mar",
+    "fuente": "ADNSUR",
+    "url": "https://www.adnsur.com.ar/pulso-energetico/que-se-sabe-de-pecom--entre-las-dudas-por-el-impacto-real--las-primeras-mediciones-y-el-plan-de-comodoro-para-reabrir-las-playas_a6b2555a18995d9d337937d3b",
+    "alertas": [],
+    "porque": "al 19/12 el municipio no había confirmado la reapertura después del derrame de diciembre",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Caleta Córdova",
+      "ll": [
+       -45.749,
+       -67.368
+      ],
+      "ok": null,
+      "fecha": "2026-12-19"
+     }
+    ],
+    "historial": []
+   },
+   {
+    "id": "chu-comodoro-rivadavia-costanera-de-comodoro",
+    "nombre": "Costanera de Comodoro",
+    "municipio": "Comodoro Rivadavia",
+    "origen": "pub",
+    "agua": "mar",
+    "fuente": "ADNSUR",
+    "url": "https://www.adnsur.com.ar/pulso-energetico/que-se-sabe-de-pecom--entre-las-dudas-por-el-impacto-real--las-primeras-mediciones-y-el-plan-de-comodoro-para-reabrir-las-playas_a6b2555a18995d9d337937d3b",
+    "alertas": [],
+    "porque": "al 19/12 el municipio no había confirmado la reapertura después del derrame de diciembre",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Costanera de Comodoro",
+      "ll": [
+       -45.862,
+       -67.477
+      ],
+      "ok": null,
+      "fecha": "2026-12-19"
+     }
+    ],
+    "historial": []
+   },
+   {
+    "id": "chu-rada-tilly-rada-tilly",
+    "nombre": "Rada Tilly",
+    "municipio": "Rada Tilly",
+    "origen": "pub",
+    "agua": "mar",
+    "fuente": "Secretaría de Salud de Chubut",
+    "url": "https://www.elcomodorense.net/los-ultimos-estudios-confirmaron-que-el-agua-reune-las-condiciones-sanitarias-adecuadas-para-su-uso-recreativo",
+    "alertas": [
+     "el comunicado no trae los valores ni la fecha de las muestras"
+    ],
+    "porque": "",
+    "bien": "apta según Salud de Chubut, incluso donde llegó el derrame de diciembre",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Rada Tilly",
+      "ll": [
+       -45.932,
+       -67.548
+      ],
+      "ok": 1,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-28",
+      1.0
+     ]
+    ]
+   }
+  ]
+ },
+ "COR": {
+  "fecha": "2026-12-15",
+  "playas": [
+   {
+    "id": "cor-monte-caseros-monte-caseros",
+    "nombre": "Monte Caseros",
+    "municipio": "Monte Caseros",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Monte Caseros",
+      "ll": [
+       -30.25478,
+       -57.62205
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "porque": "el promedio de sus últimas 5 muestras da 188 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-02-10",
+      1
+     ],
+     [
+      "2026-03-10",
+      1
+     ],
+     [
+      "2026-03-18",
+      1
+     ],
+     [
+      "2026-04-21",
+      0
+     ],
+     [
+      "2026-05-20",
+      1
+     ],
+     [
+      "2026-06-23",
+      0
+     ],
+     [
+      "2026-07-21",
+      0
+     ],
+     [
+      "2026-08-26",
+      0
+     ],
+     [
+      "2026-09-15",
+      1
+     ],
+     [
+      "2026-10-20",
+      0
+     ],
+     [
+      "2026-12-09",
+      0
+     ],
+     [
+      "2026-12-15",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "ER": {
+  "fecha": "2026-12-22",
+  "playas": [
+   {
+    "id": "er-chajari-balneario-santa-ana",
+    "nombre": "Balneario Santa Ana",
+    "municipio": "Chajarí",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Balneario Santa Ana",
+      "ll": [
+       -30.89965,
+       -57.93644
+      ],
+      "ok": 0,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "porque": "el promedio de sus últimas 5 muestras da 155 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-02-09",
+      0
+     ],
+     [
+      "2026-03-09",
+      0
+     ],
+     [
+      "2026-03-16",
+      0
+     ],
+     [
+      "2026-04-20",
+      0
+     ],
+     [
+      "2026-05-19",
+      0
+     ],
+     [
+      "2026-06-24",
+      0
+     ],
+     [
+      "2026-07-21",
+      0
+     ],
+     [
+      "2026-08-26",
+      0
+     ],
+     [
+      "2026-09-14",
+      1
+     ],
+     [
+      "2026-10-19",
+      0
+     ],
+     [
+      "2026-12-08",
+      0
+     ],
+     [
+      "2026-12-14",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-colon-balneario-municipal-inkier",
+    "nombre": "Balneario Municipal Inkier",
+    "municipio": "Colón",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Balneario Municipal Inkier",
+      "ll": [
+       -32.22717,
+       -58.13025
+      ],
+      "ok": 0,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "porque": "el promedio de sus últimas 5 muestras da 114 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-01-26",
+      0
+     ],
+     [
+      "2026-02-02",
+      0
+     ],
+     [
+      "2026-02-09",
+      1
+     ],
+     [
+      "2026-02-18",
+      0
+     ],
+     [
+      "2026-02-23",
+      0
+     ],
+     [
+      "2026-03-02",
+      0
+     ],
+     [
+      "2026-03-09",
+      1
+     ],
+     [
+      "2026-03-16",
+      1
+     ],
+     [
+      "2026-03-25",
+      0
+     ],
+     [
+      "2026-12-09",
+      0
+     ],
+     [
+      "2026-12-14",
+      0
+     ],
+     [
+      "2026-12-22",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-concepcion-del-uruguay-banco-pelay",
+    "nombre": "Banco Pelay",
+    "municipio": "Concepción del Uruguay",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Banco Pelay",
+      "ll": [
+       -32.44974,
+       -58.20898
+      ],
+      "ok": null,
+      "fecha": "2026-12-08"
+     }
+    ],
+    "porque": "en la visita del 8/12 no se pudo tomar la muestra: condiciones adversas o inseguras",
+    "alertas": [],
+    "historial": [
+     [
+      "2025-12-01",
+      1
+     ],
+     [
+      "2025-12-10",
+      1
+     ],
+     [
+      "2026-01-12",
+      0
+     ],
+     [
+      "2026-01-19",
+      1
+     ],
+     [
+      "2026-02-02",
+      0
+     ],
+     [
+      "2026-02-09",
+      1
+     ],
+     [
+      "2026-03-09",
+      1
+     ],
+     [
+      "2026-03-16",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "er-concordia-playa-los-medicos",
+    "nombre": "Playa Los Médicos",
+    "municipio": "Concordia",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Playa Los Médicos",
+      "ll": [
+       -31.23557,
+       -57.9478
+      ],
+      "ok": null,
+      "fecha": "2026-03-25"
+     }
+    ],
+    "porque": "no hay una muestra vigente",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-01-05",
+      0
+     ],
+     [
+      "2026-01-12",
+      0
+     ],
+     [
+      "2026-01-19",
+      0
+     ],
+     [
+      "2026-01-26",
+      1
+     ],
+     [
+      "2026-02-02",
+      1
+     ],
+     [
+      "2026-02-09",
+      0
+     ],
+     [
+      "2026-02-18",
+      1
+     ],
+     [
+      "2026-02-23",
+      1
+     ],
+     [
+      "2026-03-03",
+      0
+     ],
+     [
+      "2026-03-09",
+      1
+     ],
+     [
+      "2026-03-16",
+      1
+     ],
+     [
+      "2026-03-25",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "er-concordia-playa-los-sauces",
+    "nombre": "Playa Los Sauces",
+    "municipio": "Concordia",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Playa Los Sauces",
+      "ll": [
+       -31.40768,
+       -58.01175
+      ],
+      "ok": 0,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "porque": "el promedio de sus últimas 5 muestras da 255 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-01-12",
+      0
+     ],
+     [
+      "2026-01-19",
+      0
+     ],
+     [
+      "2026-01-26",
+      0
+     ],
+     [
+      "2026-02-02",
+      0
+     ],
+     [
+      "2026-02-09",
+      0
+     ],
+     [
+      "2026-02-18",
+      0
+     ],
+     [
+      "2026-02-23",
+      0
+     ],
+     [
+      "2026-03-02",
+      0
+     ],
+     [
+      "2026-03-09",
+      0
+     ],
+     [
+      "2026-03-16",
+      0
+     ],
+     [
+      "2026-03-25",
+      0
+     ],
+     [
+      "2026-12-14",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-concordia-playa-nebel",
+    "nombre": "Playa Nebel",
+    "municipio": "Concordia",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Playa Nebel",
+      "ll": [
+       -31.39046,
+       -57.9872
+      ],
+      "ok": null,
+      "fecha": "2026-03-16"
+     }
+    ],
+    "porque": "no hay una muestra vigente",
+    "alertas": [],
+    "historial": [
+     [
+      "2025-12-01",
+      0
+     ],
+     [
+      "2025-12-10",
+      0
+     ],
+     [
+      "2026-01-12",
+      0
+     ],
+     [
+      "2026-01-19",
+      0
+     ],
+     [
+      "2026-02-02",
+      0
+     ],
+     [
+      "2026-02-09",
+      0
+     ],
+     [
+      "2026-03-09",
+      0
+     ],
+     [
+      "2026-03-16",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-federacion-playa-baly",
+    "nombre": "Playa Baly",
+    "municipio": "Federación",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Playa Baly",
+      "ll": [
+       -30.9891,
+       -57.91273
+      ],
+      "ok": 0,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "porque": "el promedio de sus últimas 5 muestras da 111 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-03-25",
+      0
+     ],
+     [
+      "2026-04-20",
+      0
+     ],
+     [
+      "2026-04-21",
+      0
+     ],
+     [
+      "2026-05-19",
+      0
+     ],
+     [
+      "2026-06-24",
+      1
+     ],
+     [
+      "2026-07-21",
+      0
+     ],
+     [
+      "2026-08-26",
+      0
+     ],
+     [
+      "2026-09-14",
+      1
+     ],
+     [
+      "2026-10-19",
+      0
+     ],
+     [
+      "2026-12-08",
+      0
+     ],
+     [
+      "2026-12-14",
+      0
+     ],
+     [
+      "2026-12-21",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-federacion-playa-grande",
+    "nombre": "Playa Grande",
+    "municipio": "Federación",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Playa Grande",
+      "ll": [
+       -30.98477,
+       -57.91251
+      ],
+      "ok": 0,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "porque": "el promedio de sus últimas 5 muestras da 57 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-03-25",
+      0
+     ],
+     [
+      "2026-04-20",
+      0
+     ],
+     [
+      "2026-04-21",
+      0
+     ],
+     [
+      "2026-05-19",
+      0
+     ],
+     [
+      "2026-06-24",
+      1
+     ],
+     [
+      "2026-07-21",
+      0
+     ],
+     [
+      "2026-08-26",
+      0
+     ],
+     [
+      "2026-09-14",
+      1
+     ],
+     [
+      "2026-10-19",
+      1
+     ],
+     [
+      "2026-12-08",
+      0
+     ],
+     [
+      "2026-12-14",
+      0
+     ],
+     [
+      "2026-12-21",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-gualeguaychu-nandubaysal",
+    "nombre": "Ñandubaysal",
+    "municipio": "Gualeguaychú",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Ñandubaysal",
+      "ll": [
+       -33.06747,
+       -58.38923
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "porque": "",
+    "alertas": [
+     "el río Uruguay está crecido: la playa puede estar tapada"
+    ],
+    "historial": [
+     [
+      "2025-12-01",
+      1
+     ],
+     [
+      "2025-12-11",
+      1
+     ],
+     [
+      "2026-01-12",
+      1
+     ],
+     [
+      "2026-01-20",
+      1
+     ],
+     [
+      "2026-02-02",
+      1
+     ],
+     [
+      "2026-02-09",
+      1
+     ],
+     [
+      "2026-03-09",
+      1
+     ],
+     [
+      "2026-03-16",
+      1
+     ],
+     [
+      "2026-12-14",
+      1
+     ]
+    ]
+   },
+   {
+    "id": "er-gualeguaychu-rio-gualeguaychu",
+    "nombre": "Río Gualeguaychú",
+    "municipio": "Gualeguaychú",
+    "origen": "pub",
+    "agua": "río",
+    "fuente": "Municipalidad de Gualeguaychú",
+    "url": "https://gualedigital.com.ar/los-analisis-confirmaron-que-el-agua-de-los-balnearios-de-gualeguaychu-es-apta-para-uso-recreativo/",
+    "alertas": [
+     "el río Uruguay está crecido: la playa puede estar tapada",
+     "el municipio no publicó los valores"
+    ],
+    "porque": "",
+    "bien": "apta en el control municipal",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Cinco sectores del río, laboratorio municipal",
+      "ll": [
+       -33.0085,
+       -58.506
+      ],
+      "ok": 1,
+      "fecha": "2026-12-03"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-03",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "er-puerto-yerua-puerto-yerua",
+    "nombre": "Puerto Yeruá",
+    "municipio": "Puerto Yeruá",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Puerto Yeruá",
+      "ll": [
+       -31.53207,
+       -58.01491
+      ],
+      "ok": null,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "porque": "en la visita del 21/12 no se pudo tomar la muestra: condiciones adversas o inseguras",
+    "alertas": [],
+    "historial": [
+     [
+      "2025-11-03",
+      0
+     ],
+     [
+      "2025-11-10",
+      0
+     ],
+     [
+      "2025-11-17",
+      0
+     ],
+     [
+      "2025-11-24",
+      0
+     ],
+     [
+      "2025-12-01",
+      0
+     ],
+     [
+      "2025-12-10",
+      0
+     ],
+     [
+      "2026-01-19",
+      0
+     ],
+     [
+      "2026-02-02",
+      0
+     ],
+     [
+      "2026-03-09",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-san-jose-balneario-san-jose",
+    "nombre": "Balneario San José",
+    "municipio": "San José",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Balneario San José",
+      "ll": [
+       -32.18991,
+       -58.16071
+      ],
+      "ok": 0,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "porque": "el promedio de sus últimas 5 muestras da 47 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-01-19",
+      0
+     ],
+     [
+      "2026-01-26",
+      0
+     ],
+     [
+      "2026-02-02",
+      0
+     ],
+     [
+      "2026-02-09",
+      1
+     ],
+     [
+      "2026-02-18",
+      0
+     ],
+     [
+      "2026-02-23",
+      0
+     ],
+     [
+      "2026-03-02",
+      0
+     ],
+     [
+      "2026-03-09",
+      0
+     ],
+     [
+      "2026-03-16",
+      1
+     ],
+     [
+      "2026-03-25",
+      0
+     ],
+     [
+      "2026-12-09",
+      0
+     ],
+     [
+      "2026-12-14",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "NQN": {
+  "fecha": "2026-12-16",
+  "playas": [
+   {
+    "id": "nqn-san-martin-de-los-andes-costanera-del-lago-lacar",
+    "nombre": "Costanera del lago Lácar",
+    "municipio": "San Martín de los Andes",
+    "origen": "pub",
+    "agua": "lago",
+    "fuente": "Recursos Hídricos de Neuquén",
+    "url": "https://www.mejorinformado.com/neuquen/lago-lacar-confirmaron-agua-costanera-apta-banarse_1796668930",
+    "alertas": [],
+    "porque": "",
+    "bien": "promedio de 56 E. coli cada 100 ml en cinco semanas; el máximo es 200",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Costanera del lago Lácar",
+      "ll": [
+       -40.1572,
+       -71.36
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "nqn-villa-el-chocon-las-huellas",
+    "nombre": "Las Huellas",
+    "municipio": "Villa El Chocón",
+    "origen": "pub",
+    "agua": "lago",
+    "fuente": "Recursos Hídricos de Neuquén",
+    "url": "https://www.patagonia.press/regionales/2026/12/16/calidad-del-agua-en-neuquen-como-llegan-los-40-balnearios-al-verano-25653.html",
+    "alertas": [],
+    "porque": "la provincia habló de buenos resultados el 16/12, pero no publicó los valores; el embalse El Chocón tiene avisos por algas en algunos sectores",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Las Huellas",
+      "ll": [
+       -39.261,
+       -68.78
+      ],
+      "ok": null,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": []
+   },
+   {
+    "id": "nqn-villa-la-angostura-lago-correntoso",
+    "nombre": "Lago Correntoso",
+    "municipio": "Villa La Angostura",
+    "origen": "pub",
+    "agua": "lago",
+    "fuente": "Recursos Hídricos de Neuquén",
+    "url": "https://www.patagonia.press/regionales/2026/12/16/calidad-del-agua-en-neuquen-como-llegan-los-40-balnearios-al-verano-25653.html",
+    "alertas": [],
+    "porque": "la provincia habló de buenos resultados el 16/12, pero no publicó los valores",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Lago Correntoso",
+      "ll": [
+       -40.73,
+       -71.67
+      ],
+      "ok": null,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": []
+   },
+   {
+    "id": "nqn-villa-la-angostura-lago-espejo",
+    "nombre": "Lago Espejo",
+    "municipio": "Villa La Angostura",
+    "origen": "pub",
+    "agua": "lago",
+    "fuente": "Recursos Hídricos de Neuquén",
+    "url": "https://www.patagonia.press/regionales/2026/12/16/calidad-del-agua-en-neuquen-como-llegan-los-40-balnearios-al-verano-25653.html",
+    "alertas": [],
+    "porque": "la provincia habló de buenos resultados el 16/12, pero no publicó los valores",
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Lago Espejo",
+      "ll": [
+       -40.685,
+       -71.7
+      ],
+      "ok": null,
+      "fecha": "2026-12-16"
+     }
+    ],
+    "historial": []
+   }
+  ]
+ },
+ "SFE": {
+  "fecha": "2026-12-28",
+  "playas": [
+   {
+    "id": "sfe-santa-fe-costanera-este",
+    "nombre": "Costanera Este",
+    "municipio": "Santa Fe",
+    "origen": "pub",
+    "agua": "río",
+    "fuente": "Municipalidad de Santa Fe",
+    "url": "https://agenciafe.com/nota/404621-Sin-el-Parque-Garay-ni-playas-en-las-costaneras-por-la-crecida-del-Parana-que-espacios-estaran-habilitados-para-baarse-en-Santa-Fe",
+    "alertas": [],
+    "porque": "el municipio no habilitó el baño esta temporada por la crecida del Paraná",
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Costanera Este",
+      "ll": [
+       -31.632,
+       -60.666
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": []
+   },
+   {
+    "id": "sfe-santa-fe-costanera-oeste",
+    "nombre": "Costanera Oeste",
+    "municipio": "Santa Fe",
+    "origen": "pub",
+    "agua": "río",
+    "fuente": "Municipalidad de Santa Fe",
+    "url": "https://agenciafe.com/nota/404621-Sin-el-Parque-Garay-ni-playas-en-las-costaneras-por-la-crecida-del-Parana-que-espacios-estaran-habilitados-para-baarse-en-Santa-Fe",
+    "alertas": [],
+    "porque": "el municipio no habilitó el baño esta temporada por la crecida del Paraná",
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "pub",
+      "nombre": "Costanera Oeste",
+      "ll": [
+       -31.62,
+       -60.68
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ],
+    "historial": []
+   }
+  ]
+ }
+}

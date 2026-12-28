@@ -1,0 +1,60 @@
+{
+ "uf": "BUE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "bue-mar-del-plata-balneario-alfonsina": {
+  "osse": {"n": "Balneario Alfonsina", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-balneario-marbella": {
+  "osse": {"n": "Balneario Marbella", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-balneario-paseo-hermitage": {
+  "osse": {"n": "Balneario Paseo Hermitage", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-britney-beach": {
+  "osse": {"n": "Britney Beach", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-bristol": {
+  "osse": {"n": "Playa Bristol", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-camet": {
+  "osse": {"n": "Playa Camet", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-constitucion-norte": {
+  "osse": {"n": "Playa Constitución Norte", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-constitucion-sur": {
+  "osse": {"n": "Playa Constitución Sur", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-franca": {
+  "osse": {"n": "Playa Franca", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-grande": {
+  "osse": {"n": "Playa Grande", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-las-delicias": {
+  "osse": {"n": "Playa Las Delicias", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-las-toscas": {
+  "osse": {"n": "Playa Las Toscas", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-punta-iglesia": {
+  "osse": {"n": "Playa Punta Iglesia", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-roja": {
+  "osse": {"n": "Playa Roja", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-varese": {
+  "osse": {"n": "Playa Varese", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-playa-violeta": {
+  "osse": {"n": "Playa Violeta", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-punta-mogotes": {
+  "osse": {"n": "Punta Mogotes", "m": [["2026-12-28",1]]}
+ },
+ "bue-mar-del-plata-waikiki": {
+  "osse": {"n": "Waikiki", "m": [["2026-12-28",1]]}
+ }
+}}

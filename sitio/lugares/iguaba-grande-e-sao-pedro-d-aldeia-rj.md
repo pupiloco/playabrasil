@@ -1,6 +1,6 @@
 # Playas de Iguaba Grande e São Pedro d'Aldeia, 2026-12-28
 
-Actualizado 2026-12-28T13:02:24-03:00. Última muestra de agua: 2026-12-16.
+Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-16.
 
 ## Iguaba Grande e São Pedro d'Aldeia (RJ)
 

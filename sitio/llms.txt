@@ -1,12 +1,13 @@
 # Playa Brasil
 
-> Estado diario de 845 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
+> Estado diario de 845 playas de Brasil y 43 de Argentina: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-28. Actualizado 2026-12-28T13:02:24-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Pinamar, Villa Gesell, Puerto Madryn, Río Negro y casi todo el resto.
+Día 2026-12-28. Actualizado 2026-12-28T15:06:58-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 43 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Pinamar, Villa Gesell, Puerto Madryn, Río Negro y casi todo el resto.
 
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. En Argentina no hay calificación nacional: en el río Uruguay el resultado es una cuenta propia con los valores de CARU (35 enterococos y 200 E. coli de promedio); en los demás lugares se cita al organismo o a la prensa. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
 ## Preguntas frecuentes
+- [¿Qué playas de Argentina están aptas para bañarse?](https://playabrasil.com/preguntas/que-playas-de-argentina-estan-aptas-para-banarse.md): No hay un control nacional publicado, así que depende del lugar.
 - [¿Cómo elegir a qué playa ir en Río y Búzios?](https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios.md): Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente.
 - [¿Qué mide cada estado de Brasil para decir si una playa está apta?](https://playabrasil.com/preguntas/que-mide-cada-estado-para-decir-si-una-playa-esta-apta.md): Todos siguen la norma nacional CONAMA 274, pero no miden lo mismo.
 - [¿Qué valor de enterococos o E. coli es peligroso en el mar?](https://playabrasil.com/preguntas/que-valor-de-enterococos-o-e-coli-es-peligroso.md): Cada 100 ml de agua, en Brasil, hasta 100 enterococos u 800 E.
@@ -214,6 +215,25 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Torres, RS](https://playabrasil.com/lugares/torres-rs.md): 5 playas, ninguna impropia hoy
 - [Tramandaí, RS](https://playabrasil.com/lugares/tramandai-rs.md): 3 playas, ninguna impropia hoy
 - [Xangri-lá, RS](https://playabrasil.com/lugares/xangri-la-rs.md): 3 playas, ninguna impropia hoy
+- [Mar del Plata, BUE](https://playabrasil.com/lugares/mar-del-plata-bue.md): 18 playas, ninguna no apta hoy
+- [Vicente López, BUE](https://playabrasil.com/lugares/vicente-lopez-bue.md): 1 playa, 1 no apta hoy
+- [Buenos Aires, CABA](https://playabrasil.com/lugares/buenos-aires-caba.md): 1 playa, 1 no apta hoy
+- [Villa Carlos Paz, CBA](https://playabrasil.com/lugares/villa-carlos-paz-cba.md): 1 playa, 1 no apta hoy
+- [Comodoro Rivadavia, CHU](https://playabrasil.com/lugares/comodoro-rivadavia-chu.md): 2 playas, sin dato hoy
+- [Rada Tilly, CHU](https://playabrasil.com/lugares/rada-tilly-chu.md): 1 playa, ninguna no apta hoy
+- [Monte Caseros, COR](https://playabrasil.com/lugares/monte-caseros-cor.md): 1 playa, 1 no apta hoy
+- [Chajarí, ER](https://playabrasil.com/lugares/chajari-er.md): 1 playa, 1 no apta hoy
+- [Colón, ER](https://playabrasil.com/lugares/colon-er.md): 1 playa, 1 no apta hoy
+- [Concepción del Uruguay, ER](https://playabrasil.com/lugares/concepcion-del-uruguay-er.md): 1 playa, sin dato hoy
+- [Concordia, ER](https://playabrasil.com/lugares/concordia-er.md): 3 playas, 1 no apta hoy
+- [Federación, ER](https://playabrasil.com/lugares/federacion-er.md): 2 playas, 2 no aptas hoy
+- [Gualeguaychú, ER](https://playabrasil.com/lugares/gualeguaychu-er.md): 2 playas, ninguna no apta hoy
+- [Puerto Yeruá, ER](https://playabrasil.com/lugares/puerto-yerua-er.md): 1 playa, sin dato hoy
+- [San José, ER](https://playabrasil.com/lugares/san-jose-er.md): 1 playa, 1 no apta hoy
+- [San Martín de los Andes, NQN](https://playabrasil.com/lugares/san-martin-de-los-andes-nqn.md): 1 playa, ninguna no apta hoy
+- [Villa El Chocón, NQN](https://playabrasil.com/lugares/villa-el-chocon-nqn.md): 1 playa, sin dato hoy
+- [Villa La Angostura, NQN](https://playabrasil.com/lugares/villa-la-angostura-nqn.md): 2 playas, sin dato hoy
+- [Santa Fe, SFE](https://playabrasil.com/lugares/santa-fe-sfe.md): 2 playas, 2 no aptas hoy
 
 ## Playas de Río y Búzios
 - [Arpoador](https://playabrasil.com/playas/arpoador.md): Andá

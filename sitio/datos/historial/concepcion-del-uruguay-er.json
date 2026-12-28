@@ -1,0 +1,12 @@
+{
+ "uf": "ER",
+ "unidad": "UFC de enterococos por 100 ml",
+ "limites": [35,35],
+ "playas": {
+ "er-concepcion-del-uruguay-banco-pelay": {
+  "caru": {"n": "Banco Pelay", "m": [["2025-12-01",1,"<10",null,20,0],["2025-12-10",1,10,null,"<10",0],["2026-01-12",0,120,null,90,0],["2026-01-19",1,"<10",null,20,0],["2026-02-02",0,90,null,40,0],["2026-02-09",1,10,null,"<10",1],["2026-03-09",1,10,null,"<10",0],["2026-03-16",1,"<10",null,20,0],["2026-12-08",null]]}
+ },
+ "er-concepcion-del-uruguay-isla-del-puerto": {
+  "caru": {"n": "Isla del Puerto", "m": [["2026-12-22",0,80,null,30]]}
+ }
+}}

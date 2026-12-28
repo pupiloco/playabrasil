@@ -1,0 +1,9 @@
+{
+ "uf": "CBA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "cba-villa-carlos-paz-lago-san-roque": {
+  "pub": {"n": "Lago San Roque", "m": [["2026-12-10",0]]}
+ }
+}}

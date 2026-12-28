@@ -1,0 +1,93 @@
+{
+ "leidos": [
+  "13QsjWKUYket1S9Pn3xHZ73hOOiIoU4VN",
+  "13ZhFIx4QY8AwrstBwvP-S63-1giXvtth",
+  "14QZdodXADzFnzea7N2ARfqObJXhsDMBa",
+  "14RYOtHnQB6yKti9pcN67r6K6eAYQbNWJ",
+  "16RGVZe4dDBHwCF07316m4JJnWOFhfNsy",
+  "16jAhviESq5GdBPUsiMikvGxSthev3ljk",
+  "19lZxvLkM6O1xo-heKkXfzwtCobwKneuJ",
+  "1B6flEb8eeAWSjgdukECdk514ceXQlTMO",
+  "1B_VOXKa-fPLnfyQKehl_ZbqjM-ooB8GV",
+  "1CBLcroIdqY0LoZediw6nem487UJJWjEW",
+  "1G2q1JDC4HwkvsS_HN0QFk51EP1fpwvfd",
+  "1HrJxnEBOF5z8a42VswjCEiG0B8iaFpN_",
+  "1LdsI0h4EkldQ573gefwSpKqSnUoUuXaL",
+  "1Ns9G8nbV2La39YBdmRwobUvAz0NntRH4",
+  "1RmatNwwMI6JSB9yGYRgSDAKwUV_GMBnp",
+  "1S0hXk2aUUxgM8fuAYovEhr4_Jq-0_EyH",
+  "1TD6lYrmWzNab8KyO1uLs53FbgZ7Lzznh",
+  "1WNjpJ1d9ykJkPml5u_HfwqTuYzF7DRD8",
+  "1X1pUQjIcanifC3PMY9srMYs-iaJjy-d4",
+  "1Xgkw4r1s4ZDHWithV46CtJwfa0vPv-wr",
+  "1eidFNcQtaYAR6mkKhYXrjN3S54tZLl_H",
+  "1lxV6cacdIOIecWmrwRQKFJiLvsHjzGIp",
+  "1mJrl1-mGScR7VlJX2Llr6fxXWX-rjPAq",
+  "1rds84PQUbL9M1RQIRJ30eC3y1Vf4svOV",
+  "1tYHoB6ofW72UjXwgBIBwis3uiy65V6ox",
+  "1yl6HrfvMdNgVTZyskQPq-stM3GSSeZ6M"
+ ],
+ "ultimo": "2026-12-21",
+ "marcas": {
+  "cor-monte-caseros-monte-caseros": [
+   -30.25478,
+   -57.62205,
+   "Monte Caseros"
+  ],
+  "er-chajari-balneario-santa-ana": [
+   -30.89965,
+   -57.93644,
+   "Santa Ana"
+  ],
+  "er-colon-balneario-municipal-inkier": [
+   -32.22717,
+   -58.13025,
+   "Balneario Inkier Colón"
+  ],
+  "er-concepcion-del-uruguay-banco-pelay": [
+   -32.44974,
+   -58.20898,
+   "Banco Pelay CdelU"
+  ],
+  "er-concordia-playa-los-medicos": [
+   -31.23557,
+   -57.9478,
+   "Playa Los Médicos"
+  ],
+  "er-concordia-playa-los-sauces": [
+   -31.40768,
+   -58.01175,
+   "Playa Los Sauces"
+  ],
+  "er-concordia-playa-nebel": [
+   -31.39046,
+   -57.9872,
+   "Playa Nébel"
+  ],
+  "er-federacion-playa-baly": [
+   -30.9891,
+   -57.91273,
+   "Playa Baly"
+  ],
+  "er-federacion-playa-grande": [
+   -30.98477,
+   -57.91251,
+   "Playa Grande"
+  ],
+  "er-gualeguaychu-nandubaysal": [
+   -33.06747,
+   -58.38923,
+   "Ñandubaysal"
+  ],
+  "er-puerto-yerua-puerto-yerua": [
+   -31.53207,
+   -58.01491,
+   "Puerto Yeruá"
+  ],
+  "er-san-jose-balneario-san-jose": [
+   -32.18991,
+   -58.16071,
+   "Balneario San José"
+  ]
+ }
+}
