@@ -1,6 +1,6 @@
 # Pepino, Río de Janeiro: No te metas al agua
 
-- Día: 2026-12-28 (actualizado 2026-12-28T10:41:00-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T10:45:41-03:00)
 - Motivo: demasiada bacteria fecal en su único punto, según el control del 21/12
 - Puntaje: no aplica
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
