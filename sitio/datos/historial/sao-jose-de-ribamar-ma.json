@@ -3,6 +3,10 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "ma-sao-jose-de-ribamar-aracagy": {
+  "8b1f29be": {"n": "Em frente ao Bar da Atalaia", "m": [["2026-12-22",1]]},
+  "fc8065d4": {"n": "Em frente à rampa principal de acesso à praia", "m": [["2026-12-22",1]]}
+ },
  "ma-sao-jose-de-ribamar-praia-do-meio": {
   "01d69af8": {"n": "Próximo ao Bar e Restaurante Capiau 2", "m": [["2026-12-22",1]]},
   "389afbe7": {"n": "Próximo ao Kacthus Bar e Restaurante", "m": [["2026-12-22",1]]}

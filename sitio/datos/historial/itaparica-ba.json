@@ -1,0 +1,15 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-itaparica-amoreiras": {
+  "c6b620ab": {"n": "Em frente à Pousada de Amoreiras, próximo ao píer.", "m": [["2026-12-25",0]]}
+ },
+ "ba-itaparica-itaparica": {
+  "dc6687a8": {"n": "Em frente ao Forte de São Lourenço.", "m": [["2026-12-25",1]]}
+ },
+ "ba-itaparica-ponta-de-areia": {
+  "de724cd5": {"n": "Em frente ao Restaurante/Barraca Port. Munícipio de Itaparica.", "m": [["2026-12-25",1]]}
+ }
+}}

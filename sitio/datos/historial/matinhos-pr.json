@@ -1,0 +1,42 @@
+{
+ "uf": "PR",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pr-matinhos-balneario-costa-azul": {
+  "ebd9dd98": {"n": "Rua Amisterdan", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-balneario-flamingo": {
+  "977edb71": {"n": "500m à Esquerda do Rio Matinhos", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-balneario-florida": {
+  "c961a4b4": {"n": "Rua Orquídea", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-balneario-gaivotas": {
+  "a9d629a5": {"n": "Direita Rua Padre Osvaldo Gomes (120m)", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-balneario-ipacaray": {
+  "9827fc4d": {"n": "Rua Ponta Grossa", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-balneario-riviera": {
+  "35d73fed": {"n": "Rua Toledo (1.700m do Rio Matinhos)", "m": [["2026-12-25",1]]},
+  "9987c5a4": {"n": "Rua Tamboara (2.500m do Rio Matinhos)", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-balneario-solymar": {
+  "90722b4e": {"n": "Direita do Camping Club (180m)", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-caioba-praia-brava": {
+  "b5348d1a": {"n": "Rua Londrina (Posto Policial/Salva Vidas)", "m": [["2026-12-25",1]]},
+  "cf8751d7": {"n": "Rua Alvorada", "m": [["2026-12-25",1]]},
+  "d7435ce3": {"n": "Rua Jacarezinho", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-caioba-praia-mansa": {
+  "2280feab": {"n": "Rua Céu Azul", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-matinhos-direita-do-morro": {
+  "a1031c09": {"n": "SESC", "m": [["2026-12-25",1]]}
+ },
+ "pr-matinhos-matinhos-praia-central": {
+  "b731edf9": {"n": "Esquerda do Morro (130m)", "m": [["2026-12-25",1]]}
+ }
+}}

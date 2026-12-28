@@ -1,0 +1,22 @@
+{
+ "uf": "PR",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pr-paranagua-encantadas-baia-ilha-do-mel": {
+  "352ba6b7": {"n": "Dir. do Trapiche (250m)", "m": [["2026-12-25",1]]},
+  "a7d5c158": {"n": "Pontinha - em Frente ao Módulo Policial", "m": [["2026-12-25",1]]}
+ },
+ "pr-paranagua-encantadas-mar-de-fora-ilha-do-mel": {
+  "8a92f6c3": {"n": "Praça de Alimentação", "m": [["2026-12-25",1]]}
+ },
+ "pr-paranagua-farol-praia-de-fora-ilha-do-mel": {
+  "03312ee7": {"n": "Direita das Pedras (190m)", "m": [["2026-12-25",1]]}
+ },
+ "pr-paranagua-farol-praia-do-farol-ilha-do-mel": {
+  "a6a20ce5": {"n": "Em Frente a Trilha do Trapiche", "m": [["2026-12-25",1]]}
+ },
+ "pr-paranagua-farol-praia-grande-ilha-do-mel": {
+  "50a6f4b3": {"n": "Direita do Morro (200m)", "m": [["2026-12-25",1]]}
+ }
+}}

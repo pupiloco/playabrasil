@@ -1,0 +1,52 @@
+{
+ "uf": "ES",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "es-serra-balneario-de-carapebus": {
+  "191092e1": {"n": "Ponto 23", "m": [["2026-12-24",1]]},
+  "31f2f7a4": {"n": "Ponto 29 – Balneário de Carapebus II", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-bicanga": {
+  "3ba74b98": {"n": "Ponto 21 – Bicanga I", "m": [["2026-12-24",1]]},
+  "bc219fe2": {"n": "Ponto 22 – Bicanga II", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-capuba": {
+  "c9da58c8": {"n": "Ponto 5", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-carapebus": {
+  "550a3545": {"n": "Ponto 26 – Carapebus II", "m": [["2026-12-24",1]]},
+  "ec395924": {"n": "Ponto 25 – Carapebus I", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-costa-bela": {
+  "3fde5de0": {"n": "Ponto 4", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-jacaraipe": {
+  "1dcb7831": {"n": "Ponto 12 – Jacaraípe VI", "m": [["2026-12-24",0]]},
+  "4a9428f6": {"n": "Ponto 8 – Jacaraípe III", "m": [["2026-12-24",1]]},
+  "7b81a7bd": {"n": "Ponto 13 – Jacaraípe VII", "m": [["2026-12-24",1]]},
+  "90c0813e": {"n": "Ponto 6 – Jacaraípe I", "m": [["2026-12-24",1]]},
+  "9c6ff347": {"n": "Ponto 10 – Jacaraípe V Curva da Baleia", "m": [["2026-12-24",1]]},
+  "aeacf104": {"n": "Ponto 9 – Jacaraípe IV - Solemar", "m": [["2026-12-24",1]]},
+  "d51c83f9": {"n": "Ponto 7 – Jacaraípe II - Barrote", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-manguinhos": {
+  "206f12bc": {"n": "Ponto 16 – Manguinhos I", "m": [["2026-12-24",1]]},
+  "3101a99a": {"n": "Ponto 19 – Manguinhos IV", "m": [["2026-12-24",1]]},
+  "959293a0": {"n": "Ponto 17 – Manguinhos II", "m": [["2026-12-24",1]]},
+  "ab6de950": {"n": "Ponto 18 – Manguinhos III", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-marbella": {
+  "c6714fb6": {"n": "Ponto 27", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-nova-almeida": {
+  "0f6bcd7f": {"n": "Ponto 2 – Nova Almeida I", "m": [["2026-12-24",1]]},
+  "fa029b8b": {"n": "Ponto 3 – Nova Almeida II", "m": [["2026-12-24",1]]}
+ },
+ "es-serra-reis-magos": {
+  "85a00983": {"n": "Ponto 1", "m": [["2026-12-24",0]]}
+ },
+ "es-serra-sao-francisco": {
+  "97050e15": {"n": "Ponto 28", "m": [["2026-12-24",1]]}
+ }
+}}

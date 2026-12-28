@@ -1,0 +1,31 @@
+{
+ "uf": "PR",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pr-pontal-do-parana-balneario-atami-sul": {
+  "56a74ec1": {"n": "Rua Venezuela", "m": [["2026-12-25",1]]}
+ },
+ "pr-pontal-do-parana-balneario-ipanema": {
+  "3f8c5d1f": {"n": "Rua Pará", "m": [["2026-12-25",1]]},
+  "91de8aec": {"n": "Rua São Luiz", "m": [["2026-12-25",1]]}
+ },
+ "pr-pontal-do-parana-balneario-olho-d-agua": {
+  "f01b2091": {"n": "Avenida Principal (Ponte)", "m": [["2026-12-25",1]]}
+ },
+ "pr-pontal-do-parana-balneario-santa-terezinha": {
+  "80612eb4": {"n": "Rua Osvaldo Cruz", "m": [["2026-12-25",1]]}
+ },
+ "pr-pontal-do-parana-balneario-shangri-la": {
+  "48df2b49": {"n": "Entre as Ruas Campeche e João Caxias", "m": [["2026-12-25",1]]},
+  "668df7f4": {"n": "Avenida Paranaguá", "m": [["2026-12-25",1]]},
+  "bf5c8ae4": {"n": "Rua Nepturnas", "m": [["2026-12-25",1]]}
+ },
+ "pr-pontal-do-parana-pontal-do-sul": {
+  "0a9c9655": {"n": "Rua Principal", "m": [["2026-12-25",1]]}
+ },
+ "pr-pontal-do-parana-praia-de-leste": {
+  "7720e968": {"n": "Esquerda da Avenida Copacabana (150m)", "m": [["2026-12-25",1]]},
+  "934664cd": {"n": "Rua Baronesa do Cerro Azul", "m": [["2026-12-25",1]]}
+ }
+}}

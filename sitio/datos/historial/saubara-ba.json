@@ -1,0 +1,15 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-saubara-bom-jesus-dos-pobres": {
+  "09d9fb9d": {"n": "Em frente à barraca de praia Joia Rara.", "m": [["2026-12-25",1]]}
+ },
+ "ba-saubara-cabucu": {
+  "92039913": {"n": "Em frente às barracas da Rua do Porto.", "m": [["2026-12-25",1]]}
+ },
+ "ba-saubara-pedras-altas": {
+  "255db422": {"n": "Em frente às barracas de praia.", "m": [["2026-12-25",1]]}
+ }
+}}

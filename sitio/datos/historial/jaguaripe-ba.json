@@ -1,0 +1,12 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-jaguaripe-cacoes": {
+  "2a11eb79": {"n": "Proximo à Escola Ruy Barbosa e à Igreja Nossa Senhora Coração de Jesus.", "m": [["2026-12-25",0]]}
+ },
+ "ba-jaguaripe-muta": {
+  "af95e5ca": {"n": "Em frente à Ponte de Mutá, no lado esquerdo.", "m": [["2026-12-25",1]]}
+ }
+}}

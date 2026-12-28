@@ -1,0 +1,12 @@
+{
+ "uf": "RS",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rs-mostardas-balneario-mostardense": {
+  "da39a3ee": {"n": "Balneário Mostardense", "m": [["2026-12-21",1]]}
+ },
+ "rs-mostardas-praia-do-bacopari": {
+  "da39a3ee": {"n": "Praia do Bacoparí", "m": [["2026-12-21",1]]}
+ }
+}}

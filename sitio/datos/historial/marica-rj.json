@@ -1,0 +1,16 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-marica-itaipuacu": {
+  "2cc1c2b5": {"n": "Em frente a Avenida XV de Novembro", "m": [["2026-12-09",1]]},
+  "9fca98d8": {"n": "Em frente a Avenida Dois", "m": [["2026-12-09",1]]}
+ },
+ "rj-marica-marica": {
+  "909532dc": {"n": "Em frente à Rua Cinco (Loteamento)", "m": [["2026-12-09",1]]}
+ },
+ "rj-marica-ponta-negra": {
+  "f76a24f2": {"n": "Lado esquerdo da praia", "m": [["2026-12-09",1]]}
+ }
+}}

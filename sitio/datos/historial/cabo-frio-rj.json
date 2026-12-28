@@ -1,0 +1,29 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-cabo-frio-conchas": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-09",1]]}
+ },
+ "rj-cabo-frio-foguete": {
+  "fc87953a": {"n": "Em frente a Avenida dos Planetas, ao lado direitro do Clube Militar", "m": [["2026-12-09",1]]}
+ },
+ "rj-cabo-frio-forte": {
+  "5ee8f551": {"n": "Em frente ao Hotel Malibu", "m": [["2026-12-09",1]]},
+  "650deed8": {"n": "Em frente a Secretaria do Turismo", "m": [["2026-12-09",1]]},
+  "7d9be544": {"n": "Á direita da Praça do Forte", "m": [["2026-12-09",1]]}
+ },
+ "rj-cabo-frio-palmeiras": {
+  "58c4b5dc": {"n": "Ao lado do Quiosque Azul", "m": [["2026-12-09",0]]}
+ },
+ "rj-cabo-frio-passagem": {
+  "b98350a6": {"n": "Em frente da Pousada Recanto da Passagem", "m": [["2026-12-09",1]]}
+ },
+ "rj-cabo-frio-pero": {
+  "29bb5de3": {"n": "Em frente ao Nº 101", "m": [["2026-12-09",1]]}
+ },
+ "rj-cabo-frio-siqueira": {
+  "ce11089f": {"n": "Em frente à Rua Luiz Feliciano Cardoso nº 171", "m": [["2026-12-09",0]]}
+ }
+}}

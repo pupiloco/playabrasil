@@ -1,0 +1,19 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-saquarema-boqueirao": {
+  "5024933b": {"n": "Em frente à Rua Professor Walquiades de Souza Lima", "m": [["2026-12-09",1]]}
+ },
+ "rj-saquarema-gravata": {
+  "1d412331": {"n": "Em frente à Rua Noventa e Seis", "m": [["2026-12-09",1]]}
+ },
+ "rj-saquarema-itauna": {
+  "48e1c4c1": {"n": "Em frente à Rua das Graças", "m": [["2026-12-09",1]]},
+  "4c0e3774": {"n": "Em frente à Avenida Vila Mar", "m": [["2026-12-09",1]]}
+ },
+ "rj-saquarema-saquarema": {
+  "79765552": {"n": "Em frente à Rua Rui Barbosa", "m": [["2026-12-09",1]]}
+ }
+}}

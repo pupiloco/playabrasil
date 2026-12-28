@@ -1,0 +1,51 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-araruama-amores": {
+  "cc88b795": {"n": "Em frente ao quiosque Lual", "m": [["2026-12-09",1]]}
+ },
+ "rj-araruama-areal": {
+  "3f858061": {"n": "Em frente à Rua Copacabana", "m": [["2026-12-09",0]]},
+  "46616152": {"n": "Em frente à Rua dos Flamboyans", "m": [["2026-12-09",0]]},
+  "d7078938": {"n": "Em frente à Rua Gama", "m": [["2026-12-09",0]]}
+ },
+ "rj-araruama-bananeiras": {
+  "29bb5de3": {"n": "Em frente ao nº 101", "m": [["2026-12-09",1]]}
+ },
+ "rj-araruama-barbudo": {
+  "4f21a148": {"n": "Em frente as quadras poliesportivas", "m": [["2026-12-09",1]]},
+  "815aac17": {"n": "Ao lado da saída do Canal do Itajurú", "m": [["2026-12-09",1]]},
+  "dd238704": {"n": "Ao lado direito do quiosque do Barbudo", "m": [["2026-12-09",0]]}
+ },
+ "rj-araruama-centro": {
+  "18106c78": {"n": "Em frente ao quiosque Beliscão", "m": [["2026-12-09",1]]},
+  "2de57caf": {"n": "Em frente à Rua México", "m": [["2026-12-09",0]]},
+  "b9da8eb1": {"n": "Em frente à Rua Honduras", "m": [["2026-12-09",0]]}
+ },
+ "rj-araruama-coqueiral": {
+  "0770e8c7": {"n": "Em frente ao nº 1135", "m": [["2026-12-09",1]]}
+ },
+ "rj-araruama-gaviao": {
+  "e5065867": {"n": "Em frente à Rua Senzala Hotel", "m": [["2026-12-09",1]]}
+ },
+ "rj-araruama-hospicio": {
+  "286de641": {"n": "Em frente ao nº 1700", "m": [["2026-12-09",0]]}
+ },
+ "rj-araruama-iguabinha": {
+  "01086ebf": {"n": "Em frente à Rua Tupi", "m": [["2026-12-09",1]]},
+  "5967efec": {"n": "Em frente ao nº 698", "m": [["2026-12-09",0]]},
+  "7d0e5c2e": {"n": "Em frente à Rua Washington Luiz", "m": [["2026-12-09",0]]}
+ },
+ "rj-araruama-nobres": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-12-09",0]]}
+ },
+ "rj-araruama-pontinha": {
+  "1a04ff1c": {"n": "Em frente ao nº 777", "m": [["2026-12-09",1]]},
+  "4a3248f8": {"n": "Em frente ao kitepoint, próximo ao Clube Náutico", "m": [["2026-12-09",0]]}
+ },
+ "rj-araruama-seca-lagoa": {
+  "a3354860": {"n": "Em frente ao Romeu's Restaurante", "m": [["2026-12-09",0]]}
+ }
+}}

@@ -1,0 +1,24 @@
+{
+ "uf": "ES",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "es-aracruz-barra-do-riacho": {
+  "85a00983": {"n": "Ponto 1", "m": [["2026-12-02",0]]}
+ },
+ "es-aracruz-barra-do-sahy": {
+  "920ab14e": {"n": "Ponto 5 – Barra do Sahy (Próximo à foz do Rio Guaxindiba)", "m": [["2026-12-02",1]]},
+  "9db176f9": {"n": "Ponto 3", "m": [["2026-12-02",1]]},
+  "ab1dde65": {"n": "Ponto 2 – Barra do Sahy (Próximo à foz do Rio Sahy)", "m": [["2026-12-02",1]]},
+  "cdaef031": {"n": "Ponto 4 – Barra do Sahy (Praça dos Corais)", "m": [["2026-12-02",1]]}
+ },
+ "es-aracruz-praia-do-saue": {
+  "63b6349c": {"n": "Ponto 9", "m": [["2026-12-02",1]]}
+ },
+ "es-aracruz-praia-dos-padres": {
+  "27d3a788": {"n": "Ponto 10", "m": [["2026-12-02",1]]}
+ },
+ "es-aracruz-praia-formosa": {
+  "7212d208": {"n": "Ponto 15", "m": [["2026-12-02",1]]}
+ }
+}}

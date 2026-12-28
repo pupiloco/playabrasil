@@ -1,0 +1,24 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-porto-seguro-aracaipe": {
+  "95e3bf5f": {"n": "Chegada, no trecho principal da praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-porto-seguro-coqueiros": {
+  "95e3bf5f": {"n": "Chegada, no trecho principal da praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-porto-seguro-mucuge": {
+  "ce6eac57": {"n": "Arraial d'Ajuda. Em frente às barracas de praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-porto-seguro-mundai": {
+  "15c14c21": {"n": "Próximo à foz do Rio Mundaí.", "m": [["2026-12-25",1]]}
+ },
+ "ba-porto-seguro-nativos": {
+  "c30c4d93": {"n": "Em frente às barracas e próximo à foz do Rio Trancoso.", "m": [["2026-12-25",1]]}
+ },
+ "ba-porto-seguro-taperapua": {
+  "509335b0": {"n": "Em frente ao Hotel Porto Belo.", "m": [["2026-12-25",1]]}
+ }
+}}

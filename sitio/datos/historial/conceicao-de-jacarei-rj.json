@@ -1,0 +1,11 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-conceicao-de-jacarei-conceicao-de-jacarei": {
+  "1b86a437": {"n": "Em frente à Rua Wanderley do Nascimento Simões", "m": [["2026-12-07",1]]},
+  "238ce540": {"n": "100m à esquerda do Costão Rochoso ou 50m à direita da foz do canal", "m": [["2026-12-07",0]]},
+  "9760a5e7": {"n": "Em frente à Igreja de Santo Antônio", "m": [["2026-12-07",1]]}
+ }
+}}

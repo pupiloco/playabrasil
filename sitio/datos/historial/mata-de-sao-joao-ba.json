@@ -1,0 +1,15 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-mata-de-sao-joao-c-turistico-sauipe": {
+  "25d5bc9b": {"n": "Em frente ao Hotel Costa do Sauípe Conventions.", "m": [["2026-12-25",1]]}
+ },
+ "ba-mata-de-sao-joao-imbassai": {
+  "f0ed74f3": {"n": "Em frente às barracas de praias da localidade, próximo à foz do Rio Imbassaí.", "m": [["2026-12-25",1]]}
+ },
+ "ba-mata-de-sao-joao-praia-do-forte": {
+  "60d4599e": {"n": "Em frente à igrejinha.", "m": [["2026-12-25",1]]}
+ }
+}}

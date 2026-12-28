@@ -1,0 +1,12 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-nova-vicosa-nova-vicosa": {
+  "255db422": {"n": "Em frente às barracas de praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-nova-vicosa-pontal-da-barra": {
+  "95e3bf5f": {"n": "Chegada, no trecho principal da praia.", "m": [["2026-12-25",1]]}
+ }
+}}

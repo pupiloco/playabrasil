@@ -1,0 +1,13 @@
+{
+ "uf": "PE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pe-paulista-praia-de-maria-farinha": {
+  "7362a1ef": {"n": "Em frente ao Cabanga Iate Clube", "m": [["2026-12-23",0]]}
+ },
+ "pe-paulista-praia-do-janga": {
+  "7f31a8d2": {"n": "Em frente à Rua Cláudio S. Bastos Nº 190 (Cond. Roberto Barbosa)", "m": [["2026-12-23",0]]},
+  "fbd75304": {"n": "Em frente à Rua Betânia", "m": [["2026-12-23",0]]}
+ }
+}}

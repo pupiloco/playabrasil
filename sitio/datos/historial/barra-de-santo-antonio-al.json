@@ -1,0 +1,12 @@
+{
+ "uf": "AL",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "al-barra-de-santo-antonio-praia-de-barra-de-santo-antonio": {
+  "3f394ec8": {"n": "Rua Projetada Um, frente à entrada do Loteamento Tabuba", "m": [["2026-12-14",1]]}
+ },
+ "al-barra-de-santo-antonio-praia-de-mare-mansa": {
+  "6f26b8ca": {"n": "Barra de Santo Antônio, Rua Projetada 110, Loteamento Barra Norte", "m": [["2026-12-14",1]]}
+ }
+}}

@@ -1,0 +1,18 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-salinas-da-margarida-cairu-de-salinas": {
+  "f3995c62": {"n": "Em frente às casas de nativos.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salinas-da-margarida-conceicao-de-salinas": {
+  "1f2dd3d5": {"n": "Em frente à rampa de acesso à praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salinas-da-margarida-encarnacao": {
+  "9b2c491b": {"n": "Em frente à Colônia de Pescadores.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salinas-da-margarida-salinas": {
+  "08604828": {"n": "Proximo ao píer, em frente ao Hotel de Salinas.", "m": [["2026-12-25",0]]}
+ }
+}}

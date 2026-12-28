@@ -1,0 +1,15 @@
+{
+ "uf": "AL",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "al-porto-de-pedras-praia-de-lages": {
+  "9830e352": {"n": "Acesso Principal, em frente ao Quiosqui Sol, Lua e Mar", "m": [["2026-12-14",1]]}
+ },
+ "al-porto-de-pedras-praia-de-porto-de-pedras": {
+  "6c7443ed": {"n": "Frente à Rua Coronel Avelino", "m": [["2026-12-14",1]]}
+ },
+ "al-porto-de-pedras-praia-do-patacho": {
+  "2e59cc33": {"n": "Rua do Posto Patacho", "m": [["2026-12-14",1]]}
+ }
+}}

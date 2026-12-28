@@ -1,0 +1,21 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-cairu-1a-praia-de-morro-de-sao-paulo": {
+  "a5822a61": {"n": "Início da primeira praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-cairu-2a-praia-de-morro-de-sao-paulo": {
+  "0c971c46": {"n": "Início da segunda praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-cairu-3a-praia-de-morro-de-sao-paulo": {
+  "7456db29": {"n": "Início da terceira praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-cairu-4a-praia-de-morro-de-sao-paulo": {
+  "aee3cbd5": {"n": "Início da quarta praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-cairu-gamboa": {
+  "6b555539": {"n": "Em frente ao píer de Gamboa.", "m": [["2026-12-25",1]]}
+ }
+}}

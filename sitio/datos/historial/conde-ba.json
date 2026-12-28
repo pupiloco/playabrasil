@@ -1,0 +1,15 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-conde-barra-de-itariri": {
+  "087748f4": {"n": "A cerca de 50 m da foz do Rio Itariri.", "m": [["2026-12-25",1]]}
+ },
+ "ba-conde-siribinha": {
+  "eeceb305": {"n": "Em frente à Pousada Sol de Verão e à torre de telefonia celular.", "m": [["2026-12-25",1]]}
+ },
+ "ba-conde-sitio-do-conde": {
+  "d95548fa": {"n": "Em frente às barracas de praia da localidade (Bar do Zé).", "m": [["2026-12-25",1]]}
+ }
+}}

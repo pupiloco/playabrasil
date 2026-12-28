@@ -1,0 +1,24 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-paraty-cepilho": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-11-30",1]]}
+ },
+ "rj-paraty-jabaquara": {
+  "ad8cc83c": {"n": "Em frente à Estrada para Caboclo", "m": [["2026-11-30",0]]}
+ },
+ "rj-paraty-paraty-mirim": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-11-30",1]]}
+ },
+ "rj-paraty-pontal": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-11-30",0]]}
+ },
+ "rj-paraty-prainha-de-mambucaba": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-11-30",1]]}
+ },
+ "rj-paraty-tarituba": {
+  "b29122b1": {"n": "Centro da Praia a Esquerda do Píer", "m": [["2026-11-30",1]]}
+ }
+}}

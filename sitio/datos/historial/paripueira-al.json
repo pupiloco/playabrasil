@@ -1,0 +1,13 @@
+{
+ "uf": "AL",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "al-paripueira-praia-de-paripueira": {
+  "c1bd73de": {"n": "Rua Jair Mendonça, ± 900 m da rua principal de acesso", "m": [["2026-12-14",1]]},
+  "c60a5ffd": {"n": "Av. Beira Mar, frente a Barraca do Osvaldo", "m": [["2026-12-14",1]]}
+ },
+ "al-paripueira-praia-de-sonho-verde": {
+  "3e954620": {"n": "Frente à ao Condomínio Sonho Verde", "m": [["2026-12-14",1]]}
+ }
+}}

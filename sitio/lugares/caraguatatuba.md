@@ -1,6 +1,6 @@
 # Playas de Caraguatatuba, 2026-12-28
 
-Actualizado 2026-12-28T11:56:08-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-28T12:05:52-03:00. Última muestra de agua: 2026-12-20.
 
 ## Caraguatatuba (SP)
 

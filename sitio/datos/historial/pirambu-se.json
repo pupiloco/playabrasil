@@ -1,0 +1,10 @@
+{
+ "uf": "SE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "se-pirambu-praia-de-pirambu": {
+  "4d01eef0": {"n": "Em frente ao Terminal Turístico", "m": [["2026-12-22",1]]},
+  "cc07b59f": {"n": "Próximo a foz do rio Japaratuba", "m": [["2026-12-22",1]]}
+ }
+}}

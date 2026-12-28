@@ -1,0 +1,63 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-niteroi-adao": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-boa-viagem": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-camboinhas": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-21",1]]},
+  "4ce58aca": {"n": "À 100m do Canal da Lagoa de Itaipu", "m": [["2026-12-21",1]]}
+ },
+ "rj-niteroi-charitas": {
+  "26283de7": {"n": "Em frente à Avenida Quintino Bocaiúva n° 355", "m": [["2026-12-21",0]]},
+  "56820baa": {"n": "Lado direito do Clube Naval de Charitas", "m": [["2026-12-21",0]]},
+  "eab1ce90": {"n": "Em frente à Travessa Santa Cândida", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-eva": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-flechas": {
+  "53bf45e4": {"n": "Em frente à Rua Praia de Icaraí n° 163", "m": [["2026-12-21",0]]},
+  "c0dedb6c": {"n": "Em frente à Rua Nilo Peçanha", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-gragoata": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-icarai": {
+  "020925ea": {"n": "À esquerda da Pedra de Itapuca", "m": [["2026-12-21",0]]},
+  "248dc296": {"n": "Em frente à Rua Otávio Carneiro", "m": [["2026-12-21",0]]},
+  "488077e1": {"n": "Em frente à Praça Getúlio Vargas", "m": [["2026-12-21",0]]},
+  "688f1ebb": {"n": "Em frente à Rua Mariz e Barros", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-itacoatiara": {
+  "c0610678": {"n": "Em frente à Rua das Papoulas", "m": [["2026-12-21",1]]},
+  "e1fa3e86": {"n": "Em frente à Rua das Azaléias", "m": [["2026-12-21",1]]}
+ },
+ "rj-niteroi-itaipu": {
+  "9c2a03c0": {"n": "Em frente ao Restaurante Varandão", "m": [["2026-12-21",1]]},
+  "c0c086e8": {"n": "Em frente à Praia de Itaipú n° 21", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-jurujuba": {
+  "872a626d": {"n": "Em frente à Avenida Carlos Ermelindo Marins n° 1935", "m": [["2026-12-21",0]]},
+  "cb70e47c": {"n": "Saída da Alameda Mal.Pessoa Leal na Av.Carlos Ermelindo Martins, 1565", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-piratininga": {
+  "208b588d": {"n": "Em frente à Rua Orestes Barbosa", "m": [["2026-12-21",1]]},
+  "20ce0445": {"n": "Em frente à Rua General Rubens Rosado Teixeira", "m": [["2026-12-21",1]]},
+  "ecd4ffb6": {"n": "Em frente à Rua João Gomes da Silva", "m": [["2026-12-21",1]]},
+  "f2788ede": {"n": "Em frente à Avenida Doutor Acúrcio Torres", "m": [["2026-12-21",1]]}
+ },
+ "rj-niteroi-sao-francisco": {
+  "0b004a89": {"n": "Em frente à Igreja São Francisco", "m": [["2026-12-21",0]]},
+  "967350fd": {"n": "Em frente à Rua Caraíbas", "m": [["2026-12-21",0]]},
+  "cfa402f7": {"n": "Em frente à Avenida Quintino Bocaiúva n° 233", "m": [["2026-12-21",0]]}
+ },
+ "rj-niteroi-sossego": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-21",1]]}
+ }
+}}

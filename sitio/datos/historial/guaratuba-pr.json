@@ -1,0 +1,31 @@
+{
+ "uf": "PR",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pr-guaratuba-balneario-brejatuba": {
+  "4efcb713": {"n": "Rua Pedro Álvares Cabral", "m": [["2026-12-25",1]]},
+  "d7435ce3": {"n": "Rua Jacarezinho", "m": [["2026-12-25",1]]}
+ },
+ "pr-guaratuba-balneario-nereidas-eliane": {
+  "799f9676": {"n": "Rua Costa Rica", "m": [["2026-12-25",1]]},
+  "c0d14217": {"n": "Esquerda da Rua Reo Benet (50m)", "m": [["2026-12-25",1]]}
+ },
+ "pr-guaratuba-barra-do-sai": {
+  "3ae1f129": {"n": "Rua Guairacá", "m": [["2026-12-25",1]]}
+ },
+ "pr-guaratuba-caieiras": {
+  "096c593a": {"n": "Rua Frederico Nascimento - 200 m à esquerda", "m": [["2026-12-25",1]]},
+  "efd8d8e9": {"n": "Esquerda das Pedras (250m)", "m": [["2026-12-25",1]]}
+ },
+ "pr-guaratuba-guaratuba": {
+  "50fc2619": {"n": "Esquerda da Rua Ponta Grossa (10m)", "m": [["2026-12-25",1]]},
+  "5645059a": {"n": "Rua Alois Cicatka", "m": [["2026-12-25",1]]},
+  "5a81b9a1": {"n": "Rua Generoso Marques", "m": [["2026-12-25",1]]},
+  "e9209762": {"n": "Rua Dilba Bevervanso", "m": [["2026-12-25",1]]},
+  "f78311a8": {"n": "Esquerda do Morro do Cristo (100m)", "m": [["2026-12-25",1]]}
+ },
+ "pr-guaratuba-prainha": {
+  "0e40de62": {"n": "Esquerda do Córrego (80m)", "m": [["2026-12-25",1]]}
+ }
+}}

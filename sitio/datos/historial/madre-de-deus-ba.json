@@ -1,0 +1,11 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-madre-de-deus-madre-de-deus": {
+  "2570f1ec": {"n": "Sob a ponte em Madre de Deus.", "m": [["2026-12-25",1]]},
+  "4cdf27da": {"n": "Em frente à Câmara Municipal de Madre de Deus.", "m": [["2026-12-25",1]]},
+  "b3ea5a11": {"n": "Em frente à Igreja.", "m": [["2026-12-25",0]]}
+ }
+}}

@@ -1,0 +1,19 @@
+{
+ "uf": "SE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "se-barra-dos-coqueiros-praia-da-costa": {
+  "5cc9aae3": {"n": "Em frente aos Bares (Boletim: 21/12/2026)", "m": [["2026-12-22",1]]}
+ },
+ "se-barra-dos-coqueiros-praia-de-atalaia-nova": {
+  "235da4f5": {"n": "No Rio Sergipe próximo (antigo terminal hidroviário) (Boletim: 21/12/2026)", "m": [["2026-12-22",1]]},
+  "8266f8d4": {"n": "Em frente ao Farol (Boletim: 21/12/2026)", "m": [["2026-12-22",1]]}
+ },
+ "se-barra-dos-coqueiros-praia-do-jatoba": {
+  "d3779495": {"n": "Terminal Portuário", "m": [["2026-12-22",1]]}
+ },
+ "se-barra-dos-coqueiros-praia-do-porto": {
+  "460266f2": {"n": "No Loteamento Praia do Porto", "m": [["2026-12-22",1]]}
+ }
+}}

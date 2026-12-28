@@ -1,0 +1,106 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-salvador-amaralina": {
+  "5fd02e91": {"n": "Em frente à rua do Balneário, ao Edifício Atlântico e à Praça do Budião.", "m": [["2026-12-25",1]]},
+  "6921ddd7": {"n": "No fundo da Escola Cupertino de Lacerda, em frente ao painel do artista plástico Bel Borba.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-armacao": {
+  "d59cd00d": {"n": "Em frente ao Hotel Alah Mar e a Rua João Mendes da Costa.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-boa-viagem": {
+  "c7a1e3a1": {"n": "Ao lado do forte Monte Serrat, em frente ao muro lateral da Fundação Luís Eduardo Magalhães, junto à rampa de acesso à praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-boca-do-rio": {
+  "af060db0": {"n": "Em frente ao posto Salva Vidas.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-bogari": {
+  "d56b860e": {"n": "Em frente ao Colégio da PM (antigo Colégio João Florêncio Gomes).", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-bonfim": {
+  "99c66796": {"n": "Ao lado da quadra de esportes, em frente à rampa de acesso à praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-buracao": {
+  "f19533d3": {"n": "Em frente às escadarias de acesso à praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-canta-galo": {
+  "167fe89c": {"n": "Atrás das antigas instalações da FIB, Rua Agrário Menezes. Junto à rede coletora de esgotos do Bahia Azul.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-corsario": {
+  "af060db0": {"n": "Em frente ao posto Salva Vidas.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-farol-da-barra": {
+  "a609ba09": {"n": "Em frente às escadas de acesso à praia, na Rua Dias d'Ávila.", "m": [["2026-12-25",0]]},
+  "ba5e9353": {"n": "Próximo ao Barra Vento e escada de acesso à praia, em frente à Av. Oceânica.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-farol-de-itapua": {
+  "c93d3b6f": {"n": "Em frente à Rua da Música (Rua K).", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-flamengo": {
+  "32636cde": {"n": "Em frente à barraca Doce Vida.", "m": [["2026-12-25",1]]},
+  "66ab20a2": {"n": "Em frente à barraca da Pipa, próximo ao Módulo Policial.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-ipitanga": {
+  "e191f382": {"n": "Em frente ao Restaurante Beach Stop, na Rua A.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-itapua": {
+  "c0b0f938": {"n": "Próximo à escada de acesso à praia, em frente à Rua Sargento Waldir Xavier.", "m": [["2026-12-25",0]]},
+  "ec8dcacc": {"n": "Em frente à Sereia de Itapuã.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-marina-contorno": {
+  "702d01ea": {"n": "Na Av. Contorno, entre a Marina e o Restaurante do Amado.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-nossa-senhora": {
+  "4b69ea90": {"n": "Entre as escadarias, em frente ao convento.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-ondina": {
+  "22ef939a": {"n": "Próximo à escada de acesso à praia, em frente à Rua Milton Santos, ao posto BR e o Hotel Bahia Sol.", "m": [["2026-12-25",1]]},
+  "67457aeb": {"n": "Próximo ao Morro da Sereia, em frente ao Ed. Maria José.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-patamares": {
+  "1c9aa921": {"n": "Em frente ao posto Salva Vidas Patamares. Próximo ao Coliseu do Forró e Caranguejo de Sergipe.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-pedra-furada": {
+  "9e7213b2": {"n": "Atrás do Hospital Sagrada Familia, em frente à ladeira que dá acesso à praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-penha": {
+  "f526e65d": {"n": "Em frente à barraca do Valença.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-periperi": {
+  "f2835b03": {"n": "Na saída de acesso à praia, após travessia da via férrea.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-piata": {
+  "fb0b5927": {"n": "Em frente ao posto Salva Vidas, próximo ao Clube Costa Verde.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-pituba": {
+  "50abce61": {"n": "Em frente à escada de acesso à praia, em frente à Portinox e a Rua Paraíba.", "m": [["2026-12-25",0]]},
+  "818c0eca": {"n": "Próximo à rampa de acesso à praia, em frente ao Ed. Atlântico Empresarial e à Rua Paraná. Atrás da praça (antigo clube Português).", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-placafor": {
+  "af060db0": {"n": "Em frente ao posto Salva Vidas.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-porto-da-barra": {
+  "2f55aa8c": {"n": "Av. Sete de Setembro, em frente à Rua César Zama, junto à escada de acesso a praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-rio-vermelho": {
+  "87392b1c": {"n": "Em frente à Rua Bartolomeu de Gusmão. próximo à escada de acesso à praia, ao lado da Rua Morro da Paciência.", "m": [["2026-12-25",1]]},
+  "e5dc3b2a": {"n": "Próximo à escada de acesso à praia, em frente à igreja Nossa Senhora de Santana.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-roma": {
+  "bd8e7cb1": {"n": "Rua Prof. Roberto Correia, junto à descida de acesso à praia, fundo do Hospital São Jorge.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-santa-maria": {
+  "63670460": {"n": "Em frente ao Mar Azul hotel, limítrofe ao Hospital Espanhol, em frente à escada de acesso à praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-sao-tome-de-paripe": {
+  "885d4930": {"n": "Em frente à casa Vila Maria, ao lado da rampa de acesso à praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-salvador-stella-mares": {
+  "41ab2a88": {"n": "Em frente ao Hotel Grande Stella Maris.", "m": [["2026-12-25",1]]}
+ },
+ "ba-salvador-tubarao": {
+  "a2900f50": {"n": "Em frente ao conjunto habitacional abandonado, próximo à antiga fabrica de cimento.", "m": [["2026-12-25",0]]}
+ }
+}}

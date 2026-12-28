@@ -1,0 +1,15 @@
+{
+ "uf": "SE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "se-estancia-praia-das-dunas": {
+  "a2b5d1e5": {"n": "Em Frente ao loteamento Zé de Loia", "m": [["2026-12-21",1]]}
+ },
+ "se-estancia-praia-do-abais": {
+  "c57dc918": {"n": "Em frente a praça de eventos", "m": [["2026-12-21",1]]}
+ },
+ "se-estancia-praia-do-saco": {
+  "7885bb67": {"n": "Em frente a rua principal", "m": [["2026-12-21",1]]}
+ }
+}}

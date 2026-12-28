@@ -1,0 +1,42 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-vera-cruz-aratuba": {
+  "734b61d5": {"n": "Em frente à Barraca Maré Cheia, acesso pela rua principal do povoado.", "m": [["2026-12-25",1]]}
+ },
+ "ba-vera-cruz-barra-de-tairu": {
+  "1507d3c1": {"n": "Em frente ao Bar e Restaurante Rio do Mar.", "m": [["2026-12-25",1]]}
+ },
+ "ba-vera-cruz-barra-do-gil": {
+  "255db422": {"n": "Em frente às barracas de praia.", "m": [["2026-12-25",0]]}
+ },
+ "ba-vera-cruz-barra-do-pote": {
+  "e9b86b1c": {"n": "Em frente à Barraca Veleiro", "m": [["2026-12-25",1]]}
+ },
+ "ba-vera-cruz-barra-grande-bts": {
+  "933e6fb8": {"n": "Ao lado do Cais de Barra Grande.", "m": [["2026-12-25",1]]}
+ },
+ "ba-vera-cruz-berlinque": {
+  "3137d89b": {"n": "Em frente à Igreja Nossa Senhora da Conceição.", "m": [["2026-12-25",1]]}
+ },
+ "ba-vera-cruz-cacha-prego": {
+  "6cbf59ea": {"n": "Em frente à Praça de Caixa Prego.", "m": [["2026-12-25",0]]}
+ },
+ "ba-vera-cruz-conceicao": {
+  "3137d89b": {"n": "Em frente à Igreja Nossa Senhora da Conceição.", "m": [["2026-12-25",1]]}
+ },
+ "ba-vera-cruz-coroa": {
+  "b0ab1d71": {"n": "Em frente à Capela Nossa Senhora de Vera Cruz.", "m": [["2026-12-25",1]]}
+ },
+ "ba-vera-cruz-gameleira": {
+  "712401f5": {"n": "Em frente à Cruz da Gameleira.", "m": [["2026-12-25",0]]}
+ },
+ "ba-vera-cruz-mar-grande": {
+  "8f1ad873": {"n": "Em frente à Praça principal, ao lado do Banco do Brasil.", "m": [["2026-12-25",0]]}
+ },
+ "ba-vera-cruz-penha-bts": {
+  "a60692cc": {"n": "Em frente ao Restaurante Farol da Penha.", "m": [["2026-12-25",1]]}
+ }
+}}

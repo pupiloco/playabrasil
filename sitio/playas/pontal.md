@@ -1,6 +1,6 @@
 # Pontal, Río de Janeiro: Con cuidado
 
-- Día: 2026-12-28 (actualizado 2026-12-28T11:56:08-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T12:05:52-03:00)
 - Motivo: en los últimos boletines cambió seguido
 - Puntaje: 81 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)

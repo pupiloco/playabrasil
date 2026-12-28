@@ -3,8 +3,14 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "pe-olinda-praia-de-bairro-novo": {
+  "51a18024": {"n": "Em frente à Av. Ministro Marcos Freire Nº 2039 (Quartel da PE)", "m": [["2026-12-23",1]]}
+ },
  "pe-olinda-praia-de-rio-doce": {
   "a528e29b": {"n": "Em frente à Rua Paulo N. Queiroz, próximo à foz do Rio Doce", "m": [["2026-12-23",0]]}
+ },
+ "pe-olinda-praia-do-carmo": {
+  "8972ef5d": {"n": "Em frente à Praça João Pessoa, por trás dos CORREIOS", "m": [["2026-12-23",1]]}
  },
  "pe-olinda-praia-dos-milagres": {
   "0265d5f9": {"n": "Em frente à Praça dos Milagres", "m": [["2026-12-23",0]]}

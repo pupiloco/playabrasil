@@ -1,0 +1,42 @@
+{
+ "uf": "ES",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "es-vila-velha-praia-da-barrinha": {
+  "8ef9fff5": {"n": "Ponto 7 – Sistematicamente imprópria", "m": [["2026-12-21",0]]}
+ },
+ "es-vila-velha-praia-da-concha": {
+  "971461d6": {"n": "Ponto 17", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-praia-da-costa": {
+  "03624861": {"n": "Ponto 11 – Praia da Costa I - Champagnat", "m": [["2026-12-21",1]]},
+  "d824ddd2": {"n": "Ponto 12 – Praia da Costa II - Praia da Sereia", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-praia-de-itaparica": {
+  "44838ceb": {"n": "Ponto 9 – Praia de Itaparica II", "m": [["2026-12-21",1]]},
+  "ac8c05f0": {"n": "Ponto 8 – Praia de Itaparica I", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-praia-de-itapua": {
+  "fd60671c": {"n": "Ponto 10 – Praia de Itapuã - 'Beverly Hills'", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-praia-de-ponta-da-fruta": {
+  "1e1be44b": {"n": "Ponto 5 – Praia de Ponta da Fruta I", "m": [["2026-12-21",1]]},
+  "d77da70c": {"n": "Ponto 6 – Praia de Ponta da Fruta II", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-praia-do-bananal": {
+  "4a61958a": {"n": "Ponto 16", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-praia-do-barrao": {
+  "9db176f9": {"n": "Ponto 3", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-praia-do-ribeiro": {
+  "f65ed7fa": {"n": "Ponto 13 – Sistematicamente imprópria", "m": [["2026-12-21",0]]}
+ },
+ "es-vila-velha-praia-dos-recifes": {
+  "3fde5de0": {"n": "Ponto 4", "m": [["2026-12-21",1]]}
+ },
+ "es-vila-velha-prainha": {
+  "68d75178": {"n": "Ponto 14 – Sistematicamente imprópria", "m": [["2026-12-21",0]]}
+ }
+}}

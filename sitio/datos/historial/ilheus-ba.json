@@ -1,0 +1,45 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-ilheus-avenida": {
+  "7b581947": {"n": "Próximo à lanchonete Subway.", "m": [["2026-12-25",0]]}
+ },
+ "ba-ilheus-barra-de-sao-miguel": {
+  "c66ae538": {"n": "Em frente à rua de acesso à praia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-ceplus-jusante": {
+  "f2eafc38": {"n": "Atrás da cabana Guarany.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-ceplus-montante": {
+  "8aa06ccb": {"n": "À montante da ETE da Embasa.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-corurupe": {
+  "b52cdbe9": {"n": "Próximo à Cabana Marysol.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-cristo": {
+  "c215f90b": {"n": "Próximo à Barraca Point Conde Badaró.", "m": [["2026-12-25",0]]}
+ },
+ "ba-ilheus-malhado": {
+  "dc26b374": {"n": "Próximo à escultura da sereia.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-marciano": {
+  "b286fc56": {"n": "Próximo ao Bar Litrão.", "m": [["2026-12-25",0]]}
+ },
+ "ba-ilheus-milionarios": {
+  "e3a6d769": {"n": "Nas imediações da Cabana Gabriela.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-olivenca": {
+  "53f903c5": {"n": "100 metros após a foz do riacho.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-opaba": {
+  "b715469d": {"n": "Próximo à barraca Brilho do Luau.", "m": [["2026-12-25",0]]}
+ },
+ "ba-ilheus-ponta-da-tulha": {
+  "830ba960": {"n": "Praia do Litoral Norte de Ilhéus, Km 20.", "m": [["2026-12-25",1]]}
+ },
+ "ba-ilheus-sul": {
+  "3175d837": {"n": "Em frente às barracas, acesso Km 0, em direção ao Aeroporto de Ilhéus.", "m": [["2026-12-25",1]]}
+ }
+}}

@@ -1,0 +1,18 @@
+{
+ "uf": "AL",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "al-coruripe-praia-da-lagoa-do-pau": {
+  "e49352dc": {"n": "Frente da Barraca Carraspana, Poxim", "m": [["2026-12-14",1]]}
+ },
+ "al-coruripe-praia-de-miai-de-baixo": {
+  "9e6413e9": {"n": "Frente à Rua de Acesso à Praia", "m": [["2026-12-14",1]]}
+ },
+ "al-coruripe-praia-de-miai-de-cima": {
+  "f9b85585": {"n": "Frente a Rua da Praia", "m": [["2026-12-14",1]]}
+ },
+ "al-coruripe-praia-do-pontal-de-coruripe": {
+  "c77c294b": {"n": "Frente ao Farol do Pontal, Frente ao Bar e Restaurante do Baiano", "m": [["2026-12-14",1]]}
+ }
+}}

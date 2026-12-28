@@ -1,0 +1,33 @@
+{
+ "uf": "SE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "se-aracaju-praia-de-aruana": {
+  "6cb24a05": {"n": "Em frente ao Loteamento Aruana", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-de-atalaia-velha": {
+  "6e233923": {"n": "Em frente aos Arcos da Orla", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-do-banho-doce": {
+  "50f7b872": {"n": "Em frente ao Chafariz", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-do-bonanza": {
+  "f7ec7e22": {"n": "Em frente a Passarela dos Caranguejos", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-do-hawaizinho": {
+  "a3f765d5": {"n": "Em frente a Praça de Eventos da Orla", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-do-refugio": {
+  "0a865161": {"n": "Em frente ao Condomínio Lago Paranoá", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-do-robalo": {
+  "d8895cf1": {"n": "Em frente ao Clube do Banco do Brasil AABB", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-dos-artistas": {
+  "6f3c46d4": {"n": "Coroa do Meio em frente ao Novo Farol", "m": [["2026-12-21",1]]}
+ },
+ "se-aracaju-praia-dos-naufragos": {
+  "85b2cdd5": {"n": "Viral", "m": [["2026-12-21",1]]}
+ }
+}}

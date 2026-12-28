@@ -1,0 +1,25 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-arraial-do-cabo-anjos": {
+  "85a34009": {"n": "Canal da Avenida Liberdade", "m": [["2026-11-25",0]]},
+  "b3ea5a11": {"n": "Em frente a Igreja", "m": [["2026-11-25",0]]}
+ },
+ "rj-arraial-do-cabo-figueira": {
+  "8618949d": {"n": "Em frente ao campo de futebol", "m": [["2026-11-25",0]]}
+ },
+ "rj-arraial-do-cabo-monte-alto": {
+  "ecfab020": {"n": "Atrás Escola Munic. Monte Alto", "m": [["2026-11-25",0]]}
+ },
+ "rj-arraial-do-cabo-pontal": {
+  "695bbf3d": {"n": "Ao lado esquerdo da Colônia de Pescadores", "m": [["2026-11-25",1]]}
+ },
+ "rj-arraial-do-cabo-praia-grande": {
+  "114d9ca7": {"n": "Em frente ao Pancho Loco", "m": [["2026-11-25",1]]}
+ },
+ "rj-arraial-do-cabo-prainha": {
+  "d07e8dc0": {"n": "Em frente ao Quiosque Tia Matilde", "m": [["2026-11-25",1]]}
+ }
+}}

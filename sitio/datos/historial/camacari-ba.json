@@ -1,0 +1,24 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-camacari-arembepe": {
+  "0e06e23d": {"n": "Em frente à casa dos pescadores e Igreja de Arembepe.", "m": [["2026-12-25",1]]}
+ },
+ "ba-camacari-barra-do-jacuipe": {
+  "baf80a42": {"n": "Em frente ao Condomínio Sol Marina Jacuípe.", "m": [["2026-12-25",0]]}
+ },
+ "ba-camacari-busca-vida": {
+  "f42eb6f8": {"n": "Em frente à guarita de segurança no 42 – Lote 42A", "m": [["2026-12-25",1]]}
+ },
+ "ba-camacari-guarajuba": {
+  "415ce672": {"n": "Em frente ao restaurante Laguna.", "m": [["2026-12-25",1]]}
+ },
+ "ba-camacari-itacimirim-espera": {
+  "c301df5a": {"n": "Em frente à Rua da Paz, próximo ao antigo Hotel Itacimirim.", "m": [["2026-12-25",1]]}
+ },
+ "ba-camacari-jaua": {
+  "b1d199a6": {"n": "Na Orla de Jauá, em frente ao Condominio Sol do Jauá.", "m": [["2026-12-25",1]]}
+ }
+}}

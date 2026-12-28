@@ -1,0 +1,27 @@
+{
+ "uf": "AL",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "al-maragogi-praia-de-antunes": {
+  "4ab7f146": {"n": "Barra Grande, Área de frequência de banhistas", "m": [["2026-12-14",1]]}
+ },
+ "al-maragogi-praia-de-burgalhau": {
+  "409b8769": {"n": "Frente ao Restaurante Burgalhau – Barra Grande", "m": [["2026-12-14",1]]}
+ },
+ "al-maragogi-praia-de-maragogi": {
+  "166620b2": {"n": "Av. Senador Rui Plameira, Frente ao Restaurante Maragomar", "m": [["2026-12-14",1]]},
+  "20c1f39b": {"n": "Barra Grande, frente à Av. Jubarte", "m": [["2026-12-14",1]]},
+  "318f53f5": {"n": "Av. Senador Rui Palmeira, Frente ao Hotel Areias Belas", "m": [["2026-12-14",1]]},
+  "96a90ef3": {"n": "Foz do Rio Maragogi, AL-101 Norte", "m": [["2026-12-14",0]]},
+  "a791a811": {"n": "Frente à Foz do Rio Salgado", "m": [["2026-12-14",0]]},
+  "bcbebe8b": {"n": "Frente à Escola Manoel M. Costa, Povoado São Bento", "m": [["2026-12-14",1]]},
+  "fee69ae4": {"n": "Frente à Foz do Rio Persinunga", "m": [["2026-12-14",0]]}
+ },
+ "al-maragogi-praia-de-ponta-de-mangue": {
+  "af0eaf69": {"n": "Av. Estrela do Mar, frente ao Bar da Praia Porto do Sal", "m": [["2026-12-14",1]]}
+ },
+ "al-maragogi-praia-peroba": {
+  "ef896818": {"n": "Frente ao acesso principal, Área de frequência de banhistas", "m": [["2026-12-14",1]]}
+ }
+}}

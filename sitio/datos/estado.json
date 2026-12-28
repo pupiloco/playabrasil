@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-28T11:56:08-03:00",
+ "corrida": "2026-12-28T12:05:52-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
@@ -9,7 +9,7 @@
   "clima": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "86 zonas, del 2026-12-28 al 2027-01-04"
+   "detalle": "158 zonas, del 2026-12-28 al 2027-01-04"
   },
   "valores": {
    "ok": false,
@@ -29,12 +29,12 @@
   "historial": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "34477 muestras guardadas, 33997 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +152)"
+   "detalle": "34903 muestras guardadas, 33997 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +426)"
   },
   "resto": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "107 playas en 5 estados; 470 sin ubicar. Con problemas: Coordenadas del Ministerio: ValueError: MMA: falta la columna ('nome', 'ponto'); OpenStreetMap: HTTPError: HTTP Error 503: first byte timeout; SE: SE: llegaron solo 0 puntos; BA: BA: llegaron solo 0 puntos; ES: ES: llegaron solo 0 puntos; RI: "
+   "detalle": "427 playas en 11 estados; 150 sin ubicar. Con problemas: Quedan playas sin ubicar para la próxima corrida"
   }
  }
 }

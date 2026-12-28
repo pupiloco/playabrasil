@@ -1,0 +1,15 @@
+{
+ "uf": "BA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ba-lauro-de-freitas-buraquinho": {
+  "aa945a58": {"n": "A cerca de 200 m da foz do Rio Joanes.", "m": [["2026-12-25",0]]}
+ },
+ "ba-lauro-de-freitas-ipitanga": {
+  "a28bfe3d": {"n": "Rua Vereador José Barbosa, em frente à rotatória.", "m": [["2026-12-25",1]]}
+ },
+ "ba-lauro-de-freitas-vilas-do-atlantico": {
+  "0d567ff3": {"n": "Trecho situado entre a Praia de Paquetá e Leblon.", "m": [["2026-12-25",1]]}
+ }
+}}
