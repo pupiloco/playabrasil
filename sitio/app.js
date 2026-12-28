@@ -1,6 +1,6 @@
-import {VEREDICTO, ESTADO, esAR, enTexto, cuando, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=2a3d20bf';
-import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=2a3d20bf';
-import {lista as origen} from './origen.js?v=2a3d20bf';
+import {VEREDICTO, ESTADO, esAR, enTexto, cuando, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=78aa3a99';
+import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=78aa3a99';
+import {lista as origen} from './origen.js?v=78aa3a99';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};

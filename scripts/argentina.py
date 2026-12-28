@@ -20,7 +20,8 @@ OSSE = "https://www.osmgp.gov.ar/osse/banabilidad/"
 CARPETA = "https://drive.google.com/embeddedfolderview?id={}#list"
 PDF = "https://drive.google.com/uc?export=download&id={}"
 KML = "https://www.google.com/maps/d/kml?mid={}&forcekml=1"
-ENT, ECO, VENCE = 35, 200, 60
+ENT, ECO, VENCE, VENTANA = 35, 200, 60, 150  # VENTANA: días hacia atrás que entran en el promedio, para no mezclar temporadas
+FIJAS = {"er-concepcion-del-uruguay-isla-del-puerto": [-32.475, -58.215, "aproximada, no está en el mapa de CARU"]}
 PROV = {"entre rios": "ER", "corrientes": "COR"}
 CAJA = (-55.2, -21.7, -73.6, -53.6)
 PUBLICADOS = Path(__file__).resolve().parent / "argentina_publicados.json"
@@ -83,9 +84,9 @@ def media(v):
 def decidir(ms, hoy):
     """(ok, por qué, alertas) a partir de las muestras de una playa, en orden de fecha."""
     ms = [list(m) + [None] * (6 - len(m)) for m in ms]; edad = lambda f: (date.fromisoformat(hoy) - date.fromisoformat(f)).days
-    con = [m for m in ms if m[2] is not None or m[4] is not None]; v = con[-5:]; vacia = ms and (not con or ms[-1][0] > con[-1][0])
+    con = [m for m in ms if m[2] is not None or m[4] is not None]; v = [m for m in con if edad(m[0]) <= VENTANA][-5:]; vacia = ms and (not con or ms[-1][0] > con[-1][0])
     if not v or edad(v[-1][0]) > VENCE:
-        return None, (f"en la visita del {corta(ms[-1][0])} no se pudo tomar la muestra: condiciones adversas o inseguras" if vacia else "no hay una muestra vigente"), []
+        return None, (f"en la visita del {corta(ms[-1][0])} no se pudo tomar la muestra: condiciones adversas o inseguras" if vacia else "no hay una muestra vigente" + (f" (la última es del {corta(con[-1][0])}/{con[-1][0][:4]})" if con else "")), []
     n, algas = len(v), [m[5] for m in ms if m[5] is not None and edad(m[0]) <= 30]; en, ec = media([m[2] for m in v]), media([m[4] for m in v])
     if algas and algas[-1] == 2: return 0, "hay una floración de cianobacterias en alerta 2: CARU recomienda no bañarse", []
     mal = [(x, t, b) for x, t, b in ((en, ENT, "enterococos"), (ec, ECO, "E. coli")) if x is not None and x > t]
@@ -93,7 +94,7 @@ def decidir(ms, hoy):
         x, t, b = max(mal, key=lambda z: z[0] / z[1])
         return 0, f"{'su única muestra reciente dio' if n == 1 else f'el promedio de sus últimas {n} muestras da'} {mil(x)} {b} cada 100 ml, y el máximo es {t}", []
     al, u = [], v[-1]
-    if n < 5: al.append(f"tiene solo {n} {'muestra' if n == 1 else 'muestras'}, y la regla pide 5")
+    if n < 5: al.append(f"tiene solo {n} {'muestra reciente' if n == 1 else 'muestras recientes'}, y la regla pide 5")
     if not dentro(u[2], u[4], 0):
         b, x = ("enterococos", u[2]) if (num(u[2]) or 0) > ENT else ("E. coli", u[4]); al.append(f"la última muestra dio {x} {b}, más del valor guía")
     if vacia: al.append(f"el {corta(ms[-1][0])} no se pudo tomar la muestra")
@@ -129,6 +130,8 @@ def simple(s): return re.sub(r"^(playa|balneario|camping|municipal|embalse|parqu
 def cruzar(nombre, municipio, marcas):
     """La marca del mapa de CARU que corresponde a una playa: por nombre, y si no por ciudad cuando hay una sola."""
     def p(x):
+        if norm(x[0]) == norm(nombre): return 1.2
+        if " " in norm(nombre) and norm(x[0]).startswith(norm(nombre) + " "): return 1.1
         a, b = simple(nombre), simple(x[0]); r = SequenceMatcher(None, a, b).ratio()
         return max(r, .92 if len(a) > 4 and (f" {a} " in f" {norm(x[0])} " or f" {b} " in f" {norm(nombre)} " and len(b) > 4) else 0)
     c = sorted(((p(x), i) for i, x in enumerate(marcas)), reverse=True)
@@ -181,7 +184,7 @@ def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
             k = hist.lugar(uf, mun); d = hist.abrir(dir_, k, uf)
             for ms in tandas[::-1]: hist.agregar(d, playa_id(uf, mun, n), "caru", n, ms)
             hist.guardar(dir_, k, d)
-        marcas = estado.get("marcas", {})
+        marcas = FIJAS | estado.get("marcas", {})
         faltan_ll = [x for x in series if playa_id(*[x[0], x[1], x[2]]) not in marcas]
         if faltan_ll:
             m = []

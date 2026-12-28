@@ -40,11 +40,18 @@ class Caru(unittest.TestCase):
         ok, porque, _ = f("Playa Los Sauces"); self.assertEqual(ok, 0); self.assertIn("única muestra", porque)
         ok, porque, _ = f("Banco Pelay"); self.assertIsNone(ok); self.assertIn("8/12", porque)
         ok, _, al = f("Ñandubaysal"); self.assertEqual(ok, 1); self.assertIn("solo 1 muestra", al[0])
+        vieja = [[f"2026-03-{d}", 0, 900, None, 900, 0] for d in (10, 16, 25)]; self.assertEqual(A.decidir(vieja + self.d["Ñandubaysal"][2], HOY)[0], 1)  # la temporada pasada no entra
+        self.assertIn("25/3/2026", A.decidir(vieja, HOY)[1])
 
     def test_alerta_2_y_vencida(self):
         ms = [["2026-12-20", 0, 3, None, 5, 2]]; self.assertEqual(A.decidir(ms, HOY)[0], 0); self.assertIn("cianobacterias", A.decidir(ms, HOY)[1])
         self.assertIsNone(A.decidir([["2026-09-01", 1, 3, None, 5, 0]], HOY)[0])
         self.assertIsNone(A.decidir([], HOY)[0])
+
+    def test_cruzar(self):
+        m = [(n, {}, -31 - i / 10, -58) for i, n in enumerate(["Las Palmeras", "Playa Las Perdices", "Playa Las Palmeras", "Playa Sol Salto Grande", "Playa Salto Chico", "Playa Nébel"])]
+        self.assertEqual([A.cruzar(n, "Concordia", m)[0] for n in ("Playa Las Palmeras", "Playa Sol", "Playa Nebel")], ["Playa Las Palmeras", "Playa Sol Salto Grande", "Playa Nébel"])
+        self.assertIsNone(A.cruzar("Isla del Puerto", "Concepción del Uruguay", m))
 
     def test_informe_ilegible(self):
         with self.assertRaises(ValueError): A.leer_informe("otra cosa")
