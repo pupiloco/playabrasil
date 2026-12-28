@@ -1,7 +1,10 @@
 name: Actualización diaria
 on:
   schedule:
-    - cron: "17 9 * * *" # 06:17 en Brasil y Argentina
+    # GitHub puede demorar o saltear una corrida programada: con tres por día, si falta una la cubre la siguiente.
+    - cron: "17 9 * * *"  # 06:17 en Brasil y Argentina
+    - cron: "56 12 * * *" # 09:56
+    - cron: "43 19 * * *" # 16:43, por los boletines que salen durante el día
   workflow_dispatch: {}
   push:
     branches: [main]

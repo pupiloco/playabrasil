@@ -6,7 +6,7 @@
 
 ## Cómo se actualiza
 
-[`diario.yml`](.github/workflows/diario.yml) corre todos los días a las 06:17 (hora de Brasil y Argentina): prueba el código, baja los datos, arma las páginas, prueba el MCP y pushea. Cloudflare despliega cada push. También se dispara a mano desde **Actions > Actualización diaria > Run workflow**.
+[`diario.yml`](.github/workflows/diario.yml) corre todos los días a las 06:17, 09:56 y 16:43 (hora de Brasil y Argentina), por si GitHub saltea una: prueba el código, baja los datos, arma las páginas, prueba el MCP y pushea. Cloudflare despliega cada push. También se dispara a mano desde **Actions > Actualización diaria > Run workflow**.
 
 | Dato | Fuente | Archivo en `sitio/datos` |
 |---|---|---|
