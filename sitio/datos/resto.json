@@ -13033,29 +13033,6 @@
     ]
    },
    {
-    "id": "rs-rio-grande-praia-da-capilha",
-    "nombre": "Praia da Capilha",
-    "municipio": "Rio Grande",
-    "puntos": [
-     {
-      "id": "a65e2e91",
-      "nombre": "Lagoa Mirim",
-      "ll": [
-       -32.48828,
-       -52.59018
-      ],
-      "ok": 1,
-      "fecha": "2026-12-21"
-     }
-    ],
-    "historial": [
-     [
-      "2026-12-21",
-      1.0
-     ]
-    ]
-   },
-   {
     "id": "rs-rio-grande-praia-do-cassino",
     "nombre": "Praia do Cassino",
     "municipio": "Rio Grande",

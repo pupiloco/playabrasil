@@ -1,6 +1,6 @@
 # ¿Qué playas de Brasil están contaminadas hoy?
 
-Al 28/12/2026, 199 de las 846 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control. En la ciudad de Río son 9: Ipanema, Leblon, São Conrado, Pepino, Urca, Botafogo, Flamengo, Glória y Barra de Guaratiba. En Búzios, ninguna. Cambia con cada boletín, en general una vez por semana.
+Al 28/12/2026, 199 de las 845 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control. En la ciudad de Río son 9: Ipanema, Leblon, São Conrado, Pepino, Urca, Botafogo, Flamengo, Glória y Barra de Guaratiba. En Búzios, ninguna. Cambia con cada boletín, en general una vez por semana.
 
 Actualizado: 2026-12-28
 

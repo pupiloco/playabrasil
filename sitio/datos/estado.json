@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-28T12:28:26-03:00",
+ "corrida": "2026-12-28T12:37:20-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
@@ -29,12 +29,12 @@
   "historial": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "35015 muestras guardadas, 33997 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +45)"
+   "detalle": "35015 muestras guardadas, 33997 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +0)"
   },
   "resto": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "502 playas en 11 estados; 55 sin ubicar"
+   "detalle": "501 playas en 11 estados; 55 sin ubicar"
   }
  }
 }

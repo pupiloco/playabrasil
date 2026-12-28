@@ -1,8 +1,8 @@
 # Playa Brasil
 
-> Estado diario de 846 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
+> Estado diario de 845 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-28. Actualizado 2026-12-28T12:28:26-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T12:37:20-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
@@ -18,7 +18,7 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 28/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Porto de Galinhas, 30 °C en Fortaleza, 29 °C en Guarujá, 29 °C en Salvador, 27 °C en Florianópolis, 27 °C en Bombinhas, 27 °C en Río de Janeiro, 25 °C en Búzios y 24 °C en Imbituba.
 - [¿Cómo saber si el mar está peligroso para nadar?](https://playabrasil.com/preguntas/como-saber-si-el-mar-esta-peligroso-para-nadar.md): Mirá la bandera del puesto de guardavidas y preguntá dónde bañarte.
 - [¿A qué hora conviene ir a la playa en Brasil?](https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil.md): Antes de las 10:00 o después de las 14:00.
-- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 199 de las 846 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control.
+- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 199 de las 845 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control.
 - [¿Se puede nadar en Copacabana, Ipanema y Leblon?](https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon.md): Depende de la semana y del tramo.
 - [¿Qué significa que una playa sea “imprópria” en Brasil?](https://playabrasil.com/preguntas/que-significa-praia-impropria.md): “Imprópria para banho” significa que el agua tiene más enterococos o E.
 - [¿Qué pasa si me meto en una playa impropia?](https://playabrasil.com/preguntas/que-pasa-si-me-meto-en-una-playa-impropia.md): Aumenta el riesgo de enfermarte, pero no es seguro que pase.
@@ -207,7 +207,7 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Mostardas, RS](https://playabrasil.com/lugares/mostardas-rs.md): 2 playas, ninguna impropia hoy
 - [Osório, RS](https://playabrasil.com/lugares/osorio-rs.md): 1 playa, ninguna impropia hoy
 - [Palmares do Sul, RS](https://playabrasil.com/lugares/palmares-do-sul-rs.md): 1 playa, ninguna impropia hoy
-- [Rio Grande, RS](https://playabrasil.com/lugares/rio-grande-rs.md): 2 playas, ninguna impropia hoy
+- [Rio Grande, RS](https://playabrasil.com/lugares/rio-grande-rs.md): 1 playa, ninguna impropia hoy
 - [Santa Vitória do Palmar, RS](https://playabrasil.com/lugares/santa-vitoria-do-palmar-rs.md): 2 playas, ninguna impropia hoy
 - [São José do Norte, RS](https://playabrasil.com/lugares/sao-jose-do-norte-rs.md): 1 playa, ninguna impropia hoy
 - [Tavares, RS](https://playabrasil.com/lugares/tavares-rs.md): 1 playa, ninguna impropia hoy

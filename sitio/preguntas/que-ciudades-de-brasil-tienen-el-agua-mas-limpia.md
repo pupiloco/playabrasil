@@ -19,13 +19,13 @@ Actualizado: 2026-12-28
 | [Santos](https://playabrasil.com/lugares/santos/) | 100% | 7 de 7 | SP |
 | [Laguna](https://playabrasil.com/lugares/laguna/) | 100% | 7 de 7 | SC |
 | [Aquiraz](https://playabrasil.com/lugares/aquiraz-ce/) | 100% | 7 de 7 | CE |
-| [Rio Grande](https://playabrasil.com/lugares/rio-grande-rs/) | 100% | 7 de 7 | RS |
 | [Itapoá](https://playabrasil.com/lugares/itapoa/) | 100% | 6 de 6 | SC |
 | [Conde](https://playabrasil.com/lugares/conde-pb/) | 100% | 6 de 6 | PB |
 | [Lucena](https://playabrasil.com/lugares/lucena-pb/) | 100% | 6 de 6 | PB |
 | [Porto Seguro](https://playabrasil.com/lugares/porto-seguro-ba/) | 100% | 6 de 6 | BA |
 | [Paranaguá](https://playabrasil.com/lugares/paranagua-pr/) | 100% | 6 de 6 | PR |
 | [Capão da Canoa](https://playabrasil.com/lugares/capao-da-canoa-rs/) | 100% | 6 de 6 | RS |
+| [Rio Grande](https://playabrasil.com/lugares/rio-grande-rs/) | 100% | 6 de 6 | RS |
 | [Itajaí](https://playabrasil.com/lugares/itajai/) | 100% | 5 de 5 | SC |
 | [Pitimbu](https://playabrasil.com/lugares/pitimbu-pb/) | 100% | 5 de 5 | PB |
 | [Barra dos Coqueiros](https://playabrasil.com/lugares/barra-dos-coqueiros-se/) | 100% | 5 de 5 | SE |

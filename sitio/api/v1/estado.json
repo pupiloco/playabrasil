@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T12:28:26-03:00",
+ "actualizado": "2026-12-28T12:37:20-03:00",
  "licencia": "Citar INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo (CC BY 4.0)",
  "documentacion": "https://playabrasil.com/conectar/",
  "playas": [
@@ -29940,40 +29940,6 @@
    "url": "https://playabrasil.com/playas/rs-palmares-do-sul-balneario-quintao/"
   },
   {
-   "id": "rs-rio-grande-praia-da-capilha",
-   "playa": "Praia da Capilha",
-   "municipio": "Rio Grande",
-   "estado": "RS",
-   "lat": -32.48828,
-   "lon": -52.59018,
-   "veredicto": "con_cuidado",
-   "motivos": [
-    "lluvia: esperá 24 horas"
-   ],
-   "puntaje": 85,
-   "fecha_muestra": "2026-12-21",
-   "fuente_agua": "FEPAM, vía PraiaLimpa",
-   "puntos_aptos": 1,
-   "puntos_medidos": 1,
-   "muestras_12_meses": null,
-   "sobre_el_limite_12_meses": null,
-   "ultima_muestra": [
-    {
-     "punto": "Lagoa Mirim",
-     "fecha": "2026-12-21",
-     "valor": null
-    }
-   ],
-   "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.1,
-   "agua_c": 24.1,
-   "sensacion_c": 25.3,
-   "lluvia_prob_pct": 73,
-   "rafagas_kmh": 52.2,
-   "uv": 6.8,
-   "url": "https://playabrasil.com/playas/rs-rio-grande-praia-da-capilha/"
-  },
-  {
    "id": "rs-rio-grande-praia-do-cassino",
    "playa": "Praia do Cassino",
    "municipio": "Rio Grande",
@@ -30025,7 +29991,7 @@
    ],
    "unidad_valor": "E. coli cada 100 ml",
    "olas_m": 1.1,
-   "agua_c": 24.1,
+   "agua_c": 24.2,
    "sensacion_c": 25.3,
    "lluvia_prob_pct": 73,
    "rafagas_kmh": 52.2,

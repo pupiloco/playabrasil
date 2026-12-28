@@ -1,6 +1,6 @@
 # Playas de Araranguá, 2026-12-28
 
-Actualizado 2026-12-28T12:28:26-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T12:37:20-03:00. Última muestra de agua: 2026-12-21.
 
 ## Araranguá (SC)
 

@@ -1,6 +1,6 @@
 # Reserva, Río de Janeiro: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T12:28:26-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T12:37:20-03:00)
 - Motivo: agua apta y con buen historial
 - Puntaje: 88 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
