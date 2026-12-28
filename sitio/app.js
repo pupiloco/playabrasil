@@ -1,6 +1,6 @@
-import {VEREDICTO, ESTADO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=ac2e7bc6';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=ac2e7bc6';
-import {lista as origen} from './origen.js?v=ac2e7bc6';
+import {VEREDICTO, ESTADO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=5f8ae3b1';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=5f8ae3b1';
+import {lista as origen} from './origen.js?v=5f8ae3b1';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -39,17 +39,17 @@ const ir = bs => map.fitBounds(caja(bs), {paddingTopLeft: [50, movil() ? 64 : 70
 let cuadro = 0; const pins = () => { cuadro ||= requestAnimationFrame(() => { cuadro = 0; dibujar(); }); };
 function dibujar() {
   lm.clearLayers(); lp.clearLayers();
-  const z = map.getZoom(), K = CAPAS[capa], vista = map.getBounds().pad(.3), lejos = z < 11, clave = b => z < 7 ? b.region : b.region === 'rio' || b.region === 'buzios' ? b.region : b.zona;
+  const z = map.getZoom(), ch = movil() ? .84 : 1, K = CAPAS[capa], vista = map.getBounds().pad(.3), lejos = z < 11, clave = b => z < 7 ? b.region : b.region === 'rio' || b.region === 'buzios' ? b.region : b.zona;
   const xs = PL.filter(b => lejos || vista.contains(cen(b))).map(b => ({b, e: ev(b), p: map.project(cen(b), z)})).sort(ordenar);
   let gs = [];
   if (lejos) { // de lejos: por estado y después por ciudad, juntando las que se pisan
     const m = new Map(); for (const x of xs) { const k = clave(x.b); m.has(k) ? m.get(k).push(x) : m.set(k, [x]); }
     const cs = [...m.values()].map(v => ({xs: v, p: map.project(caja(v.map(x => x.b)).getCenter(), z), nombre: z < 7 || ['rio', 'buzios'].includes(v[0].b.region) ? REGION[v[0].b.region] : v[0].b.municipio})).sort((a, b) => b.xs.length - a.xs.length);
-    for (const g of cs) { const c = gs.find(o => Math.abs(o.p.x - g.p.x) < 110 && Math.abs(o.p.y - g.p.y) < 52); c ? (c.xs.push(...g.xs), (c.mas ??= []).push(g.nombre)) : gs.push(g); }
-  } else { const lim = z >= 15 ? 0 : z >= 13 ? 30 : 46; for (const x of xs) { const g = gs.find(g => x.b.id !== sel && g.xs[0].b.id !== sel && g.p.distanceTo(x.p) < lim); g ? g.xs.push(x) : gs.push({xs: [x], p: x.p}); } }
+    for (const g of cs) { const c = gs.find(o => Math.abs(o.p.x - g.p.x) < 110 * ch && Math.abs(o.p.y - g.p.y) < 52 * ch); c ? (c.xs.push(...g.xs), (c.mas ??= []).push(g.nombre)) : gs.push(g); }
+  } else { const lim = ch * (z >= 15 ? 0 : z >= 13 ? 30 : 46); for (const x of xs) { const g = gs.find(g => x.b.id !== sel && g.xs[0].b.id !== sel && g.p.distanceTo(x.p) < lim); g ? g.xs.push(x) : gs.push({xs: [x], p: x.p}); } }
   // Rótulos: abajo, a la derecha, a la izquierda o arriba, lo primero que no se pise
-  const ocup = gs.map(g => { const n = g.xs.length > 1 ? 24 * new Set(g.xs.map(x => x.e.v)).size : 17; return [g.p.x - n, g.p.y - 17, g.p.x + n, g.p.y + 17]; });
-  const rotulo = (b, p, w) => { const a = b.nombre.length * 7.4; for (const [k, x, y] of [['ab', -a / 2, 18], ['de', w / 2 + 3, -8], ['iz', -w / 2 - a - 3, -8], ['ar', -a / 2, -34]]) { const q = [p.x + x, p.y + y, p.x + x + a, p.y + y + 16]; if (!ocup.some(o => q[0] < o[2] && q[2] > o[0] && q[1] < o[3] && q[3] > o[1])) { ocup.push(q); return `<em class="${k}">${esc(b.nombre)}</em>`; } } return ''; };
+  const ocup = gs.map(g => { const n = ch * (g.xs.length > 1 ? 24 * new Set(g.xs.map(x => x.e.v)).size : 17); return [g.p.x - n, g.p.y - 17 * ch, g.p.x + n, g.p.y + 17 * ch]; });
+  const rotulo = (b, p, w) => { const a = b.nombre.length * 7.4 * ch; for (const [k, x, y] of [['ab', -a / 2, 18 * ch], ['de', w / 2 + 3, -8], ['iz', -w / 2 - a - 3, -8], ['ar', -a / 2, -34 * ch]]) { const q = [p.x + x, p.y + y, p.x + x + a, p.y + y + 16]; if (!ocup.some(o => q[0] < o[2] && q[2] > o[0] && q[1] < o[3] && q[3] > o[1])) { ocup.push(q); return `<em class="${k}">${esc(b.nombre)}</em>`; } } return ''; };
   for (const g of gs) {
     if (g.xs.length === 1 && !lejos) {
       const {b, e} = g.xs[0], val = K.f && K.f(e), c = K.f ? K.c(val) : e.v, t = K.f ? K.t(val) : IC[e.v], w = K.f ? 14 + t.length * 8.5 : 32;
