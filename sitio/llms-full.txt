@@ -1,23 +1,23 @@
 # Playa Brasil: estado de las playas
 
-Día 2026-12-28. Actualizado 2026-12-28T03:22:08-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T09:27:16-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
 Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestra de agua.
 
 ## Río de Janeiro (RJ)
 
-- Leme: Andá (96/100). agua apta y con buen historial. Olas 0,5 m. Muestra 2026-12-21.
-- Vermelha: Andá (96/100). agua apta y con buen historial. Olas 0,3 m. Muestra 2026-12-21.
+- Leme: Andá (95/100). agua apta y con buen historial. Olas 0,5 m. Muestra 2026-12-21.
+- Vermelha: Andá (95/100). agua apta y con buen historial. Olas 0,3 m. Muestra 2026-12-21.
 - Arpoador: Andá (93/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Diabo: Andá (91/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Prainha: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Reserva: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Recreio: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Diabo: Andá (90/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Prainha: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Reserva: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Recreio: Andá (88/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
 - Vidigal: Con cuidado (85/100). en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
 - Copacabana: Con cuidado (83/100). agua apta en 3 de sus 4 puntos. Olas 0,5 m. Muestra 2026-12-21.
-- Pontal: Con cuidado (83/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
-- Grumari: Con cuidado (70/100). agua apta en 1 de sus 2 puntos. Olas 0,8 m. Muestra 2026-12-21.
-- Barra da Tijuca: Con cuidado (61/100). agua apta en 2 de sus 4 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Pontal: Con cuidado (82/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Grumari: Con cuidado (69/100). agua apta en 1 de sus 2 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Barra da Tijuca: Con cuidado (60/100). agua apta en 2 de sus 4 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
 - Joatinga: Sin dato. no hay una muestra vigente (la última es del 21/12). Olas 0,8 m. Muestra 2026-12-21.
 - Barra de Guaratiba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
 - Botafogo: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
@@ -31,19 +31,19 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Búzios (RJ)
 
-- Azeda: Andá (94/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
-- Ferradura: Andá (94/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
-- Forno: Andá (94/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
-- João Fernandes: Andá (94/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
-- Manguinhos: Andá (94/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
-- Ossos: Andá (94/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
-- Tartaruga: Andá (94/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
-- Rasa: Andá (92/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
-- Canto: Andá (91/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
-- Geribá: Andá (91/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.
-- Tucuns: Andá (91/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.
-- Brava: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.
-- Armação: Con cuidado (84/100). el verano pasado dio casi siempre impropia. Olas 0,3 m. Muestra 2026-12-16.
+- Azeda: Andá (92/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
+- Ferradura: Andá (92/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
+- Forno: Andá (92/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
+- João Fernandes: Andá (92/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
+- Manguinhos: Andá (92/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
+- Ossos: Andá (92/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
+- Tartaruga: Andá (92/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
+- Rasa: Andá (90/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-16.
+- Canto: Andá (89/100). agua apta en el último control. Olas 0,3 m. Muestra 2026-12-16.
+- Geribá: Andá (89/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.
+- Tucuns: Andá (89/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.
+- Brava: Andá (88/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-16.
+- Armação: Con cuidado (82/100). el verano pasado dio casi siempre impropia. Olas 0,3 m. Muestra 2026-12-16.
 
 ## Bertioga (SP)
 
@@ -59,7 +59,7 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Massaguaçu: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Mocóca: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Porto Novo: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
-- Palmeiras: Con cuidado (90/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Palmeiras: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Tabatinga: Con cuidado (72/100). agua apta en 1 de sus 2 puntos; lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Aruan: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
 - Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
@@ -70,39 +70,39 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Cubatão (SP)
 
-- Rio Perequê: Con cuidado (82/100). lluvia: esperá 24 horas. Olas s/d m. Muestra 2026-12-20.
+- Rio Perequê: Con cuidado (81/100). lluvia: esperá 24 horas. Olas s/d m. Muestra 2026-12-20.
 
 ## Guarujá (SP)
 
-- Iporanga: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
-- Pernambuco: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
-- Tombo: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
-- Guaiúba: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
-- Astúrias: Con cuidado (80/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
-- Enseada: Con cuidado (64/100). agua apta en 3 de sus 4 puntos; en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
-- Pitangueiras: Con cuidado (62/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Iporanga: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Pernambuco: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Tombo: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Guaiúba: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Astúrias: Con cuidado (79/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Enseada: Con cuidado (62/100). agua apta en 3 de sus 4 puntos; en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Pitangueiras: Con cuidado (61/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
 - Perequê: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 
 ## Iguape (SP)
 
-- Juréia: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,1 m. Muestra 2026-02-01.
+- Juréia: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,2 m. Muestra 2026-02-01.
 
 ## Ilha Comprida (SP)
 
-- Balneário Adriana: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
-- Centro: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
-- Pontal: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
-- Prainha (Balsa): Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
+- Balneário Adriana: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,0 m. Muestra 2026-02-01.
+- Centro: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,0 m. Muestra 2026-02-01.
+- Pontal: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,0 m. Muestra 2026-02-01.
+- Prainha (Balsa): Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,0 m. Muestra 2026-02-01.
 
 ## Ilhabela (SP)
 
-- Armação: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
-- Barreiros Norte: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
-- Engenho D'Água: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
-- Feiticeira: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
-- Saco da Capela: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
-- Siriúba: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Armação: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Barreiros Norte: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Engenho D'Água: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Feiticeira: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
 - Grande: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Saco da Capela: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Siriúba: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
 - Perequê: Andá (88/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
 - Itaguaçu: Andá (87/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
 - Sino: Andá (87/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
@@ -110,15 +110,15 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Curral: Andá (86/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
 - Veloso: Andá (86/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
 - Barreiros Sul: Con cuidado (85/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-20.
-- Julião: Con cuidado (84/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-20.
 - Pinto: Con cuidado (84/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-20.
-- Portinho: Con cuidado (83/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-20.
+- Julião: Con cuidado (83/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-20.
+- Portinho: Con cuidado (82/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-20.
 - Ilha das Cabras: Con cuidado (81/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-20.
 - Itaquanduba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
 
 ## Itanhaém (SP)
 
-- Sonho: Con cuidado (74/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Sonho: Con cuidado (73/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
 - Jardim São Fernando: Con cuidado (72/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
 - Praia dos Pescadores: Con cuidado (71/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
 - Suarão: Con cuidado (70/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
@@ -133,26 +133,26 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Mongaguá (SP)
 
-- Agenor de Campos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Central: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Flórida Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Itaóca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Santa Eugênia: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Vera Cruz: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Vila São Paulo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Agenor de Campos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Central: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Flórida Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Itaóca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Santa Eugênia: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Vera Cruz: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Vila São Paulo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 
 ## Peruíbe (SP)
 
-- Guaraú: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
-- Prainha: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
-- Baln. S. J. Batista: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Icaraíba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
-- Parque Turístico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Guaraú: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Prainha: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Baln. S. J. Batista: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Icaraíba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Parque Turístico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 
 ## Praia Grande (SP)
 
-- Ocian: Con cuidado (76/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Ocian: Con cuidado (75/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
 - Aviação: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 - Balneario Flórida: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 - Boqueirão: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
@@ -171,32 +171,32 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Boqueirão: Con cuidado (70/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 - Gonzaga: Con cuidado (70/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 - Ponta da Praia: Con cuidado (69/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
-- Embaré: Con cuidado (66/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Embaré: Con cuidado (65/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 - Pompeia: Con cuidado (63/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 - José Menino: Con cuidado (62/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 
 ## São Sebastião (SP)
 
-- Arrastão: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Baleia: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Barequeçaba: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Boiçucanga: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Camburizinho: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Cigarras: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Engenho: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Grande: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Guaecá: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Juqueí: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Juréia do Norte: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Maresias: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Paúba: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Preta: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Saí: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Santiago: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Toque-Toque Grande: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Una: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Arrastão: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Baleia: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Barequeçaba: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Boiçucanga: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
 - Boracéia: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Camburi: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Camburizinho: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Cigarras: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Engenho: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Grande: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Guaecá: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Juqueí: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Juréia do Norte: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Maresias: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Paúba: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Preta: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Saí: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Santiago: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Toque-Toque Grande: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Una: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Camburi: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
 - Deserta: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
 - Porto Grande: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
 - Pontal da Cruz: Con cuidado (80/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
@@ -252,46 +252,46 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Araranguá (SC)
 
-- Praia do Morro dos Conventos: Andá (80/100). agua apta y con buen historial. Olas 1,4 m. Muestra 2026-12-21.
+- Praia do Morro dos Conventos: Andá (78/100). agua apta y con buen historial. Olas 1,5 m. Muestra 2026-12-21.
 
 ## Balneário Arroio do Silva (SC)
 
-- Praia do Arroio do Silva: Con cuidado (67/100). agua apta en 5 de sus 6 puntos. Olas 1,5 m. Muestra 2026-12-21.
+- Praia do Arroio do Silva: Con cuidado (65/100). agua apta en 5 de sus 6 puntos; lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-21.
 
 ## Balneário Barra do Sul (SC)
 
-- Praia da Barra do Sul: Andá (89/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-21.
-- Lagoa Boca da Barra - Na Foz do Canal do Linguado: Con cuidado (84/100). el verano pasado dio casi siempre impropia. Olas 1,0 m. Muestra 2026-12-21.
+- Praia da Barra do Sul: Andá (86/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-21.
+- Lagoa Boca da Barra - Na Foz do Canal do Linguado: Con cuidado (82/100). el verano pasado dio casi siempre impropia. Olas 1,0 m. Muestra 2026-12-21.
 - Canal do Linguado: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Balneário Camboriú (SC)
 
-- Praia das Laranjeiras: Andá (92/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
-- Praia de Taquaras: Andá (92/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
-- Praia do Estaleirinho: Andá (92/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
-- Praia do Estaleiro: Andá (92/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
-- Praia Central: Con cuidado (52/100). agua apta en 2 de sus 10 puntos; en los últimos boletines cambió seguido. Olas 0,9 m. Muestra 2026-12-21.
+- Praia das Laranjeiras: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
+- Praia de Taquaras: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
+- Praia do Estaleirinho: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
+- Praia do Estaleiro: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
+- Praia Central: Con cuidado (48/100). agua apta en 2 de sus 10 puntos; en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Balneário Gaivota (SC)
 
-- Praia das Gaivotas: Con cuidado (72/100). agua apta en 6 de sus 7 puntos; lluvia: esperá 24 horas. Olas 1,4 m. Muestra 2026-12-21.
+- Praia das Gaivotas: Con cuidado (72/100). agua apta en 6 de sus 7 puntos; lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
 
 ## Balneário Piçarras (SC)
 
-- Praia de Piçarras: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Piçarras: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Balneário Rincão (SC)
 
-- Lagoa do Faxinal: Andá (81/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
-- Lagoa dos Esteves: Andá (78/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
-- Lagoa dos Freitas: Con cuidado (75/100). el verano pasado dio casi siempre impropia. Olas 1,3 m. Muestra 2026-12-21.
-- Praia do Rincão: Con cuidado (65/100). agua apta en 4 de sus 5 puntos; el verano pasado dio casi siempre impropia. Olas 1,3 m. Muestra 2026-12-21.
+- Lagoa do Faxinal: Andá (80/100). agua apta y con buen historial. Olas 1,4 m. Muestra 2026-12-21.
+- Lagoa dos Esteves: Andá (77/100). agua apta y con buen historial. Olas 1,4 m. Muestra 2026-12-21.
+- Lagoa dos Freitas: Con cuidado (74/100). el verano pasado dio casi siempre impropia. Olas 1,4 m. Muestra 2026-12-21.
+- Praia do Rincão: Con cuidado (64/100). agua apta en 4 de sus 5 puntos; el verano pasado dio casi siempre impropia. Olas 1,4 m. Muestra 2026-12-21.
 
 ## Barra Velha (SC)
 
-- Praia do Cerro: Andá (91/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
-- Praia de Barra Velha: Con cuidado (63/100). agua apta en 2 de sus 3 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,9 m. Muestra 2026-12-21.
-- Lagoa de Barra Velha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Cerro: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
+- Praia de Barra Velha: Con cuidado (60/100). agua apta en 2 de sus 3 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
+- Lagoa de Barra Velha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Biguaçu (SC)
 
@@ -299,84 +299,84 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Bombinhas (SC)
 
-- Praia da Conceição: Andá (94/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Quatro Ilhas: Andá (94/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Canto Grande - Mar de Fora: Andá (94/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Mariscal: Andá (94/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Retiro dos Padres: Andá (94/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Canto Grande: Con cuidado (87/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Bombas: Con cuidado (73/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Bombinhas: Con cuidado (72/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Zimbros: Con cuidado (64/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Morrinhos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Conceição: Andá (91/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Quatro Ilhas: Andá (91/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Canto Grande - Mar de Fora: Andá (91/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Mariscal: Andá (91/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Retiro dos Padres: Andá (91/100). agua apta y con buen historial. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Canto Grande: Con cuidado (83/100). el verano pasado dio casi siempre impropia. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Bombas: Con cuidado (70/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Bombinhas: Con cuidado (69/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Zimbros: Con cuidado (61/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Morrinhos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Florianópolis (SC)
 
-- Lagoa do Peri: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Barra da Lagoa: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Cachoeira do Bom Jesus: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Lagoinha do Norte: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Solidão: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Jurerê Internacional: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Cachoeira do Bom Jesus: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Campeche: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Forte: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Moçambique: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Morro das Pedras: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Santinho: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia Mole: Andá (96/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Daniela: Andá (95/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Pântano do Sul: Andá (95/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Joaquina: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Canajurê: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Canasvieiras: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Ponta das Canas: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Jurerê: Andá (93/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Santo Antônio de Lisboa: Andá (93/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Sambaqui: Andá (91/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia dos Ingleses: Con cuidado (86/100). agua apta en 7 de sus 8 puntos. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Itaguaçu: Con cuidado (85/100). el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Base Aérea: Con cuidado (84/100). en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Meio: Con cuidado (83/100). en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
-- Praia Brava: Con cuidado (81/100). agua apta en 3 de sus 4 puntos. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Saudade: Con cuidado (78/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Armação do Pântano do Sul: Con cuidado (76/100). agua apta en 2 de sus 3 puntos; en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
-- Lagoa da Conceição: Con cuidado (71/100). agua apta en 5 de sus 9 puntos; en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Cacupé: Con cuidado (65/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-21.
-- Beira-Mar Norte: No te metas al agua. demasiada bacteria fecal en sus 3 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Caiacangaçú: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Tapera: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia das Palmeiras: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Balneário: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Bom Abrigo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Jardim Atlântico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do José Mendes: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Matadouro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Ribeirão da Ilha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Lagoa do Peri: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Barra da Lagoa: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Cachoeira do Bom Jesus: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Lagoinha do Norte: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Solidão: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Jurerê Internacional: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Cachoeira do Bom Jesus: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Campeche: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Forte: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Moçambique: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Morro das Pedras: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Santinho: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia Mole: Andá (93/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Daniela: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Pântano do Sul: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Canasvieiras: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Ponta das Canas: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Joaquina: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Canajurê: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Jurerê: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Santo Antônio de Lisboa: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Sambaqui: Andá (87/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia dos Ingleses: Con cuidado (82/100). agua apta en 7 de sus 8 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Itaguaçu: Con cuidado (81/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Base Aérea: Con cuidado (80/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Meio: Con cuidado (80/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Praia Brava: Con cuidado (78/100). agua apta en 3 de sus 4 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Saudade: Con cuidado (75/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Armação do Pântano do Sul: Con cuidado (73/100). agua apta en 2 de sus 3 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Lagoa da Conceição: Con cuidado (67/100). agua apta en 5 de sus 9 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Cacupé: Con cuidado (62/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
+- Beira-Mar Norte: No te metas al agua. demasiada bacteria fecal en sus 3 puntos, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Caiacangaçú: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Tapera: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia das Palmeiras: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Balneário: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Bom Abrigo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Jardim Atlântico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do José Mendes: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Matadouro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Ribeirão da Ilha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 
 ## Garopaba (SC)
 
-- Praia da Vigia: Andá (86/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia do Siriú: Andá (86/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia de Garopaba: Con cuidado (82/100). el verano pasado dio casi siempre impropia. Olas 1,2 m. Muestra 2026-12-21.
-- Lagoa da Ferrugem: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Vigia: Andá (82/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Praia do Siriú: Andá (81/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Praia de Garopaba: Con cuidado (77/100). el verano pasado dio casi siempre impropia. Olas 1,3 m. Muestra 2026-12-21.
+- Lagoa da Ferrugem: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 1,3 m. Muestra 2026-12-21.
 
 ## Governador Celso Ramos (SC)
 
-- Praia da Costeira da Armação- Baía dos Golfinhos: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
-- Praia da Figueira: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia das Cordas: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
-- Praia do Antônio Correa: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Fayet: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Magalhães: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
-- Praia do Passador: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia do Tinguá: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia dos Currais: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia Grande: Andá (97/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
-- Praia de Palmas: Con cuidado (92/100). el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-16.
-- Praia da Armação da Piedade: Con cuidado (87/100). el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-16.
-- Praia do Antenor: Con cuidado (70/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-16.
-- Praia da Fazenda da Armação: Con cuidado (66/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Figueira: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Praia das Cordas: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
+- Praia do Antônio Correa: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Fayet: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Magalhães: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
+- Praia do Passador: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Tinguá: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Praia dos Currais: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Praia Grande: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Costeira da Armação- Baía dos Golfinhos: Andá (93/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-16.
+- Praia de Palmas: Con cuidado (89/100). el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Armação da Piedade: Con cuidado (84/100). el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-16.
+- Praia do Antenor: Con cuidado (67/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Fazenda da Armação: Con cuidado (63/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-16.
 - Praia da Caieira do Norte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
 - Praia da Camboa: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas 0,7 m. Muestra 2026-12-16.
 - Praia da Leca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
@@ -389,93 +389,93 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Imbituba (SC)
 
-- Praia da Barra de Ibiraquera: Andá (87/100). agua apta y con buen historial. Olas 1,1 m. Muestra 2026-12-21.
-- Praia da Ribanceira: Andá (87/100). agua apta y con buen historial. Olas 1,1 m. Muestra 2026-12-21.
-- Praia da Vila: Andá (87/100). agua apta y con buen historial. Olas 1,1 m. Muestra 2026-12-21.
-- Praia do Porto: Andá (87/100). agua apta y con buen historial. Olas 1,1 m. Muestra 2026-12-21.
-- Praia do Rosa: Andá (87/100). agua apta y con buen historial. Olas 1,1 m. Muestra 2026-12-21.
-- Lagoa de Ibiraquera: Andá (85/100). agua apta y con buen historial. Olas 1,1 m. Muestra 2026-12-21.
+- Praia da Barra de Ibiraquera: Andá (84/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Ribanceira: Andá (84/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Vila: Andá (84/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Porto: Andá (84/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Rosa: Andá (84/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
+- Lagoa de Ibiraquera: Andá (82/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
 
 ## Itajaí (SC)
 
-- Praia de Cabeçudas: Andá (91/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-21.
-- Praia do Atalaia: Andá (91/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-21.
-- Praia Brava: Andá (88/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-21.
+- Praia de Cabeçudas: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-21.
+- Praia do Atalaia: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-21.
+- Praia Brava: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-21.
 
 ## Itapema (SC)
 
-- Praia de Itapema: Con cuidado (70/100). agua apta en 5 de sus 8 puntos. Olas 0,9 m. Muestra 2026-12-21.
-- Praia da Ilhota: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Itapema: Con cuidado (66/100). agua apta en 5 de sus 8 puntos. Olas 1,0 m. Muestra 2026-12-21.
+- Praia da Ilhota: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Itapoá (SC)
 
-- Praia de Itapoá: Con cuidado (90/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-21.
-- Praia do Pontal Norte: Con cuidado (87/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-21.
-- Praia de Itapoá - No Rio: Con cuidado (76/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-21.
+- Praia de Itapoá: Andá (90/100). agua apta y con buen historial. Olas 0,5 m. Muestra 2026-12-21.
+- Praia do Pontal Norte: Con cuidado (87/100). el verano pasado dio casi siempre impropia. Olas 0,5 m. Muestra 2026-12-21.
+- Praia de Itapoá - No Rio: Con cuidado (76/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,5 m. Muestra 2026-12-21.
 
 ## Jaguaruna (SC)
 
-- Canal do Camacho: Andá (83/100). agua apta y con buen historial. Olas 1,4 m. Muestra 2026-12-21.
-- Lagoa do Arroio Corrente: Andá (83/100). agua apta y con buen historial. Olas 1,4 m. Muestra 2026-12-21.
-- Praia do Arroio Corrente: Andá (83/100). agua apta y con buen historial. Olas 1,4 m. Muestra 2026-12-21.
+- Canal do Camacho: Andá (81/100). agua apta y con buen historial. Olas 1,5 m. Muestra 2026-12-21.
+- Lagoa do Arroio Corrente: Andá (81/100). agua apta y con buen historial. Olas 1,5 m. Muestra 2026-12-21.
+- Praia do Arroio Corrente: Andá (81/100). agua apta y con buen historial. Olas 1,5 m. Muestra 2026-12-21.
 
 ## Joinville (SC)
 
-- Praia do Vigorelli: Con cuidado (88/100). el verano pasado dio casi siempre impropia. Olas 0,6 m. Muestra 2026-12-21.
+- Praia do Vigorelli: Con cuidado (86/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-21.
 
 ## Laguna (SC)
 
-- Praia de Itapirubá: Andá (85/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia do Cardoso: Andá (85/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia do Gi: Andá (85/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia do Mar Grosso: Andá (85/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia da Tereza: Andá (84/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Prainha do Farol: Andá (82/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Lagoa de Cabeçuda: Con cuidado (68/100). en los últimos boletines cambió seguido. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Tereza: Andá (83/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Praia de Itapirubá: Andá (83/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Praia do Cardoso: Andá (83/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Praia do Gi: Andá (83/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Praia do Mar Grosso: Andá (83/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Prainha do Farol: Andá (80/100). agua apta y con buen historial. Olas 1,3 m. Muestra 2026-12-21.
+- Lagoa de Cabeçuda: Con cuidado (67/100). en los últimos boletines cambió seguido. Olas 1,3 m. Muestra 2026-12-21.
 
 ## Navegantes (SC)
 
-- Praia de Navegantes: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
-- Praia do Gravatá: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Navegantes: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
+- Praia do Gravatá: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Palhoça (SC)
 
-- Praia do Sonho: Andá (95/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Guarda do Embaú: Con cuidado (87/100). en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
-- Praia da Pinheira: Con cuidado (77/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Fora: Con cuidado (70/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Sonho: Andá (92/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Guarda do Embaú: Con cuidado (83/100). en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Pinheira: Con cuidado (74/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Fora: Con cuidado (66/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido. Olas 0,7 m. Muestra 2026-12-21.
 
 ## Passo de Torres (SC)
 
-- Praia de Passo de Torres: Con cuidado (70/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-21.
+- Praia de Passo de Torres: Con cuidado (69/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 
 ## Paulo Lopes (SC)
 
-- Praia da Guarda do Embaú: Andá (95/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Guarda do Embaú: Andá (92/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
 
 ## Penha (SC)
 
-- Bacia da Vovó: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
-- Praia Grande: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
-- Praia Vermelha: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
-- Praia do Quilombo: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
-- Praia de São Miguel: Con cuidado (74/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Bacia da Vovó: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia Grande: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia Vermelha: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Quilombo: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de São Miguel: Con cuidado (71/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 - Praia Alegre: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 - Praia da Armação do Itapocorói: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 - Praia da Fortaleza: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Porto Belo (SC)
 
-- Praia de Porto Belo: Andá (94/100). agua apta y con buen historial. Olas 0,7 m. Muestra 2026-12-21.
-- Praia de Perequê: Con cuidado (80/100). agua apta en 2 de sus 3 puntos. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Porto Belo: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Perequê: Con cuidado (76/100). agua apta en 2 de sus 3 puntos. Olas 0,8 m. Muestra 2026-12-21.
 
 ## São Francisco do Sul (SC)
 
-- Praia de Itaguaçú: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Ubatuba: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Capri: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Prainha: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Enseada: Con cuidado (82/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Itaguaçú: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Ubatuba: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Capri: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Prainha: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Enseada: Con cuidado (79/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
 - Praia da Figueira: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 - Praia dos Ingleses: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 
@@ -487,7 +487,7 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## ¿Cómo elegir a qué playa ir en Río y Búzios?
 
-Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente. Para el 28/12/2026, las mejor ubicadas son Leme, Vermelha, Azeda, Ferradura y Forno.
+Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente. Para el 28/12/2026, las mejor ubicadas son Leme, Vermelha, Arpoador, Azeda y Ferradura.
 
 Fuente: https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios/
 
@@ -547,7 +547,7 @@ Fuente: https://playabrasil.com/preguntas/como-saber-si-el-mar-esta-peligroso-pa
 
 ## ¿A qué hora conviene ir a la playa en Brasil?
 
-Antes de las 10:00 o después de las 14:00. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las 11:54. El 28/12/2026 el índice UV llega a 7; la OMS recomienda protegerse desde 3.
+Antes de las 10:00 o después de las 14:00. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las 11:54. El 28/12/2026 el índice UV llega a 8; la OMS recomienda protegerse desde 3.
 
 Fuente: https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil/
 

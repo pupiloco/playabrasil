@@ -24,10 +24,10 @@ Actualizado: 2026-12-28
 
 | Playa | Dentro del límite | Muestras | La más alta | Hoy |
 |---|---|---|---|---|
-| [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | 100% | 32 | 617 | Andá |
-| [Praia do Estaleiro](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleiro/) | 100% | 32 | 98 | Andá |
-| [Praia do Estaleirinho](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleirinho/) | 97% | 32 | 2.851 | Andá |
-| [Praia de Taquaras](https://playabrasil.com/playas/balneario-camboriu-praia-de-taquaras/) | 94% | 32 | 6.867 | Andá |
+| [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | 100% | 32 | 617 | Con cuidado |
+| [Praia do Estaleiro](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleiro/) | 100% | 32 | 98 | Con cuidado |
+| [Praia do Estaleirinho](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleirinho/) | 97% | 32 | 2.851 | Con cuidado |
+| [Praia de Taquaras](https://playabrasil.com/playas/balneario-camboriu-praia-de-taquaras/) | 94% | 32 | 6.867 | Con cuidado |
 | [Praia Central](https://playabrasil.com/playas/balneario-camboriu-praia-central/) | 85% | 510 | 12.997 | Con cuidado |
 
 ## Las mejores de Bombinhas
