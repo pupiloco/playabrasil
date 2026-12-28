@@ -1,9 +1,9 @@
-import {VEREDICTO, ESTADO, esAR, enTexto, cuando, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=ddcaf9db';
-import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=ddcaf9db';
-import {lista as origen} from './origen.js?v=ddcaf9db';
+import {VEREDICTO, ESTADO, esAR, enTexto, cuando, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=eef4a5d2';
+import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=eef4a5d2';
+import {lista as origen} from './origen.js?v=eef4a5d2';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
+const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Agua sin dato'};
 const r = await fetch('/datos/mapa.json').catch(() => null);
 if (!r?.ok) { $('#panel').insertAdjacentHTML('afterbegin', '<div class="aviso mal">No se pudo cargar el mapa. Recargá la página en un rato.</div>'); throw new Error('sin datos'); }
 const {playas, clima: CL, fuentes: F, corrida} = await r.json(), PL = expandir(playas), hoy = hoyBrasil(), edad = s => dias(hoy, s), movil = () => innerWidth <= 860;
@@ -72,6 +72,7 @@ const txt = o => o === 1 ? 'apto' : o === 0 ? 'impropio' : 'sin muestra', kl = o
 const impropia = k => { const {bac, lim, org, n} = ESTADO[k], [x, y] = lim ?? []; return `<p>“Impropia” quiere decir que el agua pasó el límite de <b>${bac}</b>, señal de cloaca. ${lim ? `En ${n}, ${org === 'cada municipio' ? 'el municipio' : org} la declara así si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de <b>${mil(y)}</b> cada 100 ml;</li><li>al menos <b>2 de las últimas 5</b> dieron más de <b>${mil(x)}</b>.</li></ul>` : 'El INEA mira la última muestra y las últimas cinco.</p>'}<p>Por eso puede figurar impropia aunque la última muestra haya dado bien.</p>`; };
 const guiaAR = b => b.origen === 'caru' ? '<p>CARU, el organismo de Argentina y Uruguay para el río, publica los valores pero no dice “apta” o “impropia”. Nosotros los comparamos con el valor guía: el promedio (media geométrica) de las últimas 5 muestras no puede pasar de <b>35 enterococos</b> ni de <b>200 E. coli</b> cada 100 ml.</p><p>Es un valor más bajo que el de Brasil: 100 enterococos u 800 E. coli. También miramos las cianobacterias: con alerta 2, no hay que bañarse.</p>'
   : b.origen === 'mdp' ? '<p>Obras Sanitarias controla las playas cada 15 días de diciembre a marzo y publica una categoría, sin el valor. En la provincia de Buenos Aires, el promedio de las últimas 5 muestras no puede pasar de <b>35 enterococos</b> cada 100 ml.</p>'
+  : b.origen === 'costa' ? '<p>No encontramos un análisis de agua publicado para esta playa: por eso no decimos si está apta. Que falte el dato no quiere decir que esté contaminada. Las olas, el viento, la marea y el clima sí están al día.</p><p>De San Isidro a Berisso rige una prohibición de bañarse por la contaminación del río. Ahí y en Magdalena sumamos el riesgo por cianobacterias, que la Provincia informa cada semana.</p>'
   : '<p>Acá no hay un boletín que podamos leer todos los días. Mostramos lo último que informó un organismo o la prensa, con su fecha y el enlace.</p>';
 const HI = {}; let pto = 0;
 const traer = b => HI[lugarId(b)] ??= fetch(`/datos/historial/${lugarId(b)}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)).catch(e => { delete HI[lugarId(b)]; throw e; });
@@ -112,7 +113,7 @@ function ficha(b) {
   <div><span class="big">${num(c?.rafagas, 0)} ${cardinal(c?.viento_dir)}</span>ráfagas, km/h${e.viento ? ', de frente' : ''}</div><div><span class="big">${cu(c?.sensacion, '°C', 0)}</span>sensación</div><div><span class="big">${c ? c.lluvia_prob + '%' : 's/d'}</span>lluvia</div>
   <div><span class="big">${num(c?.uv, 0)}</span>índice UV</div><div><span class="big">${c?.sol?.[0] ?? 's/d'}</span>amanece</div><div><span class="big">${c?.sol?.[1] ?? 's/d'}</span>atardece</div></div>
   <div ${DT ? '' : 'hidden'}>${e.marea.length ? `<p>Marea estimada: ${e.marea.map(m => `${m[1]} ${m[0]}`).join(', ')}.</p>` : ''}
-  ${esAR(b) ? `<p style="color:var(--mut)">${cuando(b)}Fuente: <a href="${esc(b.url)}">${esc(b.fuente)}</a>.</p>` : `<h3>Puntos medidos</h3><ul class="pts">${b.puntos.map(p => `<li class="${kl(p.ok)}"><div class="f"><i></i><span>${esc(p.nombre)}</span><b>${txt(p.ok)}</b></div></li>`).join('')}</ul>
+  ${esAR(b) ? `<p style="color:var(--mut)">${b.url ? `${cuando(b)}Fuente: <a href="${esc(b.url)}">${esc(b.fuente)}</a>.` : 'Preguntá en el municipio y a los guardavidas cómo está el agua.'}</p>` : `<h3>Puntos medidos</h3><ul class="pts">${b.puntos.map(p => `<li class="${kl(p.ok)}"><div class="f"><i></i><span>${esc(p.nombre)}</span><b>${txt(p.ok)}</b></div></li>`).join('')}</ul>
   <p style="color:var(--mut)">Muestra del ${corta(b.fecha)}, ${esc(b.fuente)}.</p>`}
   ${sinHistoria(b) ? '' : '<h3>Historial de muestras</h3><div id="hi"><p>Cargando…</p></div>'}
   <details><summary>${esAR(b) ? 'Cómo se decide acá' : 'Qué significa impropia'}</summary>${esAR(b) ? guiaAR(b) : impropia(b.norma)}</details>

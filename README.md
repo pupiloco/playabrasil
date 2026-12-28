@@ -17,6 +17,8 @@
 | Ubicación de esas playas | [Ministerio de Ambiente](https://dados.mma.gov.br/dataset/combate_lixo_mar) (CC BY) y OpenStreetMap; se busca una sola vez | `coordenadas.json` |
 | Agua en el río Uruguay: enterococos, E. coli y cianobacterias | Informes en PDF de [CARU](https://caru.org.uy/nuevositio/vigilancia-de-playas/) | `argentina.json`, `caru.json` |
 | Agua en Mar del Plata: categoría por playa | [Obras Sanitarias](https://www.osmgp.gov.ar/osse/banabilidad/) | `argentina.json` |
+| Costa bonaerense: lista y lo que se sabe | A mano en `scripts/argentina_costa.json`; ubicación, de OpenStreetMap | `argentina.json` |
+| Cianobacterias en el Río de la Plata | [Cianosemáforo](https://www.gba.gob.ar/cianobacterias) de la Provincia, CSV semanal | `argentina.json` |
 | Agua en otros lugares de Argentina | Comunicados y prensa, a mano en `scripts/argentina_publicados.json` | `argentina.json` |
 | Pronóstico, mar, marea y sol, 8 días | [Open-Meteo](https://open-meteo.com/) (CC BY 4.0) | `clima.json` |
 | Historial de muestras de San Pablo: valores y calificación desde 2025 | [CETESB](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos) | `historial/<ciudad>.json` |

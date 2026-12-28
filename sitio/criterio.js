@@ -31,8 +31,8 @@ export const cardinal = g => g == null ? '' : ['N', 'NE', 'E', 'SE', 'S', 'SO', 
 export const num = (x, n = 1) => x == null ? 's/d' : x.toFixed(n).replace('.', ',');
 const MES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
 /** Cuándo se midió, para Argentina: Mar del Plata informa solo el mes. */
-export const cuando = b => b.prohibido ? '' : b.origen === 'mdp' ? `Dato de ${MES[+b.fecha.slice(5, 7) - 1]} de ${b.fecha.slice(0, 4)}. ` : `Dato del ${+b.fecha.slice(8)}/${+b.fecha.slice(5, 7)}/${b.fecha.slice(0, 4)}. `;
-export const sinHistoria = b => b.prohibido || (b.origen === 'pub' && !b.historial.length);
+export const cuando = b => b.prohibido || b.origen === 'costa' ? '' : b.origen === 'mdp' ? `Dato de ${MES[+b.fecha.slice(5, 7) - 1]} de ${b.fecha.slice(0, 4)}. ` : `Dato del ${+b.fecha.slice(8)}/${+b.fecha.slice(5, 7)}/${b.fecha.slice(0, 4)}. `;
+export const sinHistoria = b => b.prohibido || b.origen === 'costa' || (b.origen === 'pub' && !b.historial.length);
 /** «Mar del Plata, Provincia de Buenos Aires» o «Ubatuba, SP». */
 export const enTexto = b => esAR(b) ? (b.norma === 'CABA' || b.municipio === REGION[b.norma] ? REGION[b.norma] : `${b.municipio}, ${REGION[b.norma]}`) : `${b.municipio}, ${b.uf}`;
 const entre = (x, a, b) => Math.min(b, Math.max(a, x)), frac = v => v.filter(x => x === 1).length / v.length;
@@ -42,10 +42,10 @@ const fuente = k => k === 'SP' ? 'CETESB' : k === 'SC' ? 'IMA' : `${ESTADO[k].or
 export function compactar(L, clima) {
   const sin = (o, ks) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, Object.fromEntries(Object.entries(v).filter(([c]) => !ks.includes(c)))])), con = (o, ks) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, Object.fromEntries(ks.filter(c => v[c]).map(c => [c, v[c]]))]));
   return {mapa: {clima: {dias: clima.dias, zonas: sin(clima.zonas, ['sol', 'uv']), mar: sin(clima.mar, ['marea', 'periodo'])}, playas: L.map(b => ({id: b.id, n: b.nombre, k: b.norma, m: b.municipio, f: b.fecha, v: b.verano ?? undefined, h: b.historial.slice(-6).map(e => e[1]), p: b.puntos.map(p => [+p.ll[0].toFixed(4), +p.ll[1].toFixed(4), p.ok]),
-      a: esAR(b) ? [b.exposicion, b.origen, b.fuente, b.url, b.porque || undefined, b.bien, b.alertas.length ? b.alertas : undefined, b.prohibido] : undefined, r: b.norma === 'RJ' ? {region: b.region, zona: b.zona, clima: b.clima, mar: b.mar, exposicion: b.exposicion, nordeste: b.nordeste, texto: b.texto, nota: b.nota} : undefined}))},
+      a: esAR(b) ? [b.exposicion, b.origen, b.fuente, b.url, b.porque || undefined, b.bien, b.alertas.length ? b.alertas : undefined, b.prohibido, b.texto || undefined] : undefined, r: b.norma === 'RJ' ? {region: b.region, zona: b.zona, clima: b.clima, mar: b.mar, exposicion: b.exposicion, nordeste: b.nordeste, texto: b.texto, nota: b.nota} : undefined}))},
     detalle: {zonas: con(clima.zonas, ['sol', 'uv']), mar: con(clima.mar, ['marea', 'periodo']), puntos: Object.fromEntries(L.map(b => [b.id, b.puntos.map(p => [p.id, p.nombre])]))}};
 }
-export const expandir = ps => ps.map(x => { const z = zonaDe(x.k, x.m); return {id: x.id, nombre: x.n, uf: x.k === 'RI' ? 'RJ' : x.k, norma: x.k, region: x.k, municipio: x.m, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: x.v ?? null, texto: '', nota: '', fecha: x.f, fuente: x.a ? '' : fuente(x.k), historial: x.h.map(v => ['', v]), puntos: x.p.map(([a, o, ok], i) => ({id: null, nombre: `Punto ${i + 1}`, ll: [a, o], ok})), ...x.r, ...(x.a && (([exposicion, origen, fuente, url, porque, bien, alertas, prohibido]) => ({exposicion, origen, fuente, url, porque: porque ?? '', bien: bien ?? undefined, alertas: alertas ?? [], prohibido: prohibido ?? undefined}))(x.a))}; });
+export const expandir = ps => ps.map(x => { const z = zonaDe(x.k, x.m); return {id: x.id, nombre: x.n, uf: x.k === 'RI' ? 'RJ' : x.k, norma: x.k, region: x.k, municipio: x.m, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: x.v ?? null, texto: '', nota: '', fecha: x.f, fuente: x.a ? '' : fuente(x.k), historial: x.h.map(v => ['', v]), puntos: x.p.map(([a, o, ok], i) => ({id: null, nombre: `Punto ${i + 1}`, ll: [a, o], ok})), ...x.r, ...(x.a && (([exposicion, origen, fuente, url, porque, bien, alertas, prohibido, texto]) => ({texto: texto ?? '', exposicion, origen, fuente, url, porque: porque ?? '', bien: bien ?? undefined, alertas: alertas ?? [], prohibido: prohibido ?? undefined}))(x.a))}; });
 export function sumar(L, clima, dt) {
   for (const c of ['zonas', 'mar']) for (const [k, v] of Object.entries(dt[c])) if (clima[c][k]) Object.assign(clima[c][k], v);
   for (const b of L) dt.puntos[b.id]?.forEach(([id, nombre], i) => { if (b.puntos[i]) Object.assign(b.puntos[i], {id, nombre}); });
@@ -67,7 +67,7 @@ export function armar({playas, boletines, otros, resto = {}, argentina = {}}) {
   }
   for (const [norma, d] of Object.entries(argentina)) for (const b of d.playas) {
     const z = zonaDe(norma, b.municipio);
-    a.push({id: b.id, nombre: b.nombre, uf: norma, norma, region: norma, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: b.agua === 'mar' ? 'sin' : b.agua, nordeste: false, verano: null, texto: '', nota: '',
+    a.push({id: b.id, nombre: b.nombre, uf: norma, norma, region: norma, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: b.agua === 'mar' ? 'sin' : b.agua, nordeste: false, verano: null, texto: b.texto ?? '', nota: '',
       fecha: b.puntos[0].fecha, fuente: b.fuente, url: b.url, origen: b.origen, porque: b.porque ?? '', bien: b.bien, alertas: b.alertas ?? [], prohibido: b.prohibido, puntos: b.puntos, historial: b.historial});
   }
   return a;
@@ -80,7 +80,7 @@ export function evaluar(b, clima, d, hoy = hoyBrasil()) {
   const ola = M?.olas?.[d] == null ? null : M.olas[d] * FACTOR[b.exposicion], raf = c?.rafagas[d], llueve = c ? Math.max(c.lluvia_mm[d], d ? c.lluvia_mm[d - 1] : c.lluvia_ayer) >= 5 : false;
   const AR = esAR(b), viento = !!(c && b.nordeste && raf >= 45 && c.viento_dir[d] <= 100), m = [];
   let v = 'si';
-  if (AR && !si) { v = con.length ? 'no' : 'nd'; m.push(b.porque || `no hay una muestra vigente (la última es del ${f})`); }
+  if (AR && !si) { v = con.length ? 'no' : 'nd'; m.push(b.porque || `no hay una muestra vigente (la última es del ${f})`); if (v === 'nd' && b.origen === 'costa') m.push(...[llueve && 'lluvia: esperá 24 horas', ola > 1.5 && 'mar fuerte para nadar', raf >= 50 && 'mucho viento'].filter(Boolean)); }
   else if (!con.length) { v = 'nd'; m.push(`no hay una muestra vigente (la última es del ${f})`); }
   else if (!si) { v = 'no'; m.push(`impropia por ${ESTADO[b.norma].bac} en ${n > 1 ? `sus ${n} puntos` : 'su único punto'}, según el control del ${f}`); }
   else {
@@ -120,9 +120,9 @@ export function buscar(L, texto) {
   const r = L.map(b => [p(b), b]).filter(x => x[0]), mx = Math.max(0, ...r.map(x => x[0]));
   return r.filter(x => x[0] === mx).map(x => x[1]);
 }
-const ALIAS = {...Object.fromEntries(Object.entries(PROVINCIA).filter(([k]) => k !== 'BUE').map(([k, e]) => [slug(e.n), k])), 'provincia-de-buenos-aires': 'BUE', 'capital-federal': 'CABA', 'costa-atlantica': 'mar-del-plata', brazil: 'brasil', ...Object.fromEntries(Object.entries(ESTADO).filter(([k]) => !['RJ', 'RI'].includes(k)).flatMap(([k, e]) => [[k.toLowerCase(), k], [slug(e.n), k]])), nordeste: 'NE', northeast: 'NE', norte: 'NE', sur: 'S', south: 'S', 'estado-de-rio': 'RI', recife: 'recife', noronha: 'fernando-de-noronha', rj: 'rio', rio: 'rio', 'rio-de-janeiro': 'rio', 'armacao-dos-buzios': 'buzios', sp: 'SP', 'sao-paulo': 'SP', 'san-pablo': 'SP', sc: 'SC', 'santa-catarina': 'SC', santa: 'SC', floripa: 'florianopolis', camboriu: 'balneario-camboriu', 'balneario': 'balneario-camboriu', 'zona-sul': 'sul', 'zona-sul-de-rio': 'sul', barra: 'barra', 'barra-y-grumari': 'barra'};
+const ALIAS = {...Object.fromEntries(Object.entries(PROVINCIA).filter(([k]) => k !== 'BUE').map(([k, e]) => [slug(e.n), k])), 'provincia-de-buenos-aires': 'BUE', 'capital-federal': 'CABA', 'costa-bonaerense': 'costa-atlantica', gesell: 'villa-gesell', 'la-costa': 'partido-de-la-costa', miramar: 'general-alvarado', brazil: 'brasil', ...Object.fromEntries(Object.entries(ESTADO).filter(([k]) => !['RJ', 'RI'].includes(k)).flatMap(([k, e]) => [[k.toLowerCase(), k], [slug(e.n), k]])), nordeste: 'NE', northeast: 'NE', norte: 'NE', sur: 'S', south: 'S', 'estado-de-rio': 'RI', recife: 'recife', noronha: 'fernando-de-noronha', rj: 'rio', rio: 'rio', 'rio-de-janeiro': 'rio', 'armacao-dos-buzios': 'buzios', sp: 'SP', 'sao-paulo': 'SP', 'san-pablo': 'SP', sc: 'SC', 'santa-catarina': 'SC', santa: 'SC', floripa: 'florianopolis', camboriu: 'balneario-camboriu', 'balneario': 'balneario-camboriu', 'zona-sul': 'sul', 'zona-sul-de-rio': 'sul', barra: 'barra', 'barra-y-grumari': 'barra'};
 export function enLugar(L, texto) {
   const s = slug(texto); if (!s || ['todo', 'todas'].includes(s)) return L;
-  const k = ALIAS[s] ?? s, t = L.filter(b => GRUPO[k]?.includes(b.norma) || b.region === k || b.region === k.toUpperCase() || b.zona === k || slug(b.municipio) === k);
+  const k = ALIAS[s] ?? s, t = L.filter(b => (k === 'costa-atlantica' && b.norma === 'BUE' && b.exposicion === 'sin') || GRUPO[k]?.includes(b.norma) || b.region === k || b.region === k.toUpperCase() || b.zona === k || slug(b.municipio) === k);
   return t.length ? t : L.filter(b => k.length > 3 && slug(b.municipio).includes(k));
 }

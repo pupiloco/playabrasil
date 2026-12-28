@@ -2,13 +2,15 @@
 
   caru  río Uruguay: informes semanales en PDF, con enterococos, E. coli y cianobacterias de cada playa
   mdp   Mar del Plata: mapa de Obras Sanitarias con una categoría por playa, sin valor ni fecha exacta
+  costa la costa bonaerense sin boletín (argentina_costa.json): pronóstico y lo que se sepa. En el Río de la Plata suma el
+        Cianosemáforo de la Provincia: riesgo por cianobacterias, semanal, en un CSV
   pub   resultados y prohibiciones que solo salieron en un comunicado o en la prensa: argentina_publicados.json, a mano
 
 Regla (CARU y Autoridad del Agua bonaerense): el promedio, como media geométrica, de las últimas 5 muestras no puede pasar
 de 35 enterococos ni de 200 E. coli cada 100 ml. CARU publica los valores, no un «apto»: la calificación es cuenta nuestra.
 Muestra: [fecha, 1 dentro del valor guía o 0, enterococos, null, E. coli, cianobacterias 0 a 2]
 """
-import html, io, json, math, re, time
+import csv, html, io, json, math, re, time, urllib.parse
 import xml.etree.ElementTree as ET
 from calendar import monthrange
 from datetime import date
@@ -20,10 +22,14 @@ OSSE = "https://www.osmgp.gov.ar/osse/banabilidad/"
 CARPETA = "https://drive.google.com/embeddedfolderview?id={}#list"
 PDF = "https://drive.google.com/uc?export=download&id={}"
 KML = "https://www.google.com/maps/d/kml?mid={}&forcekml=1"
+CIANO = "https://www.minfra.gba.gob.ar/visorciano/datos.csv"
+NOMINATIM = "https://nominatim.openstreetmap.org/search?"
+OVERPASS = "https://overpass-api.de/api/interpreter"
 ENT, ECO, VENCE, VENTANA = 35, 200, 60, 150  # VENTANA: días hacia atrás que entran en el promedio, para no mezclar temporadas
 FIJAS = {"er-concepcion-del-uruguay-isla-del-puerto": [-32.475, -58.215, "aproximada, no está en el mapa de CARU"]}
 PROV = {"entre rios": "ER", "corrientes": "COR"}
 CAJA = (-55.2, -21.7, -73.6, -53.6)
+COSTA = Path(__file__).resolve().parent / "argentina_costa.json"
 PUBLICADOS = Path(__file__).resolve().parent / "argentina_publicados.json"
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 
@@ -156,6 +162,56 @@ def leer_osse(pagina, kmls, hoy):
     return min(fin, hoy), f"{MESES[mes - 1]} de {anio}", list(out.values()), raras
 
 
+# ---------- costa bonaerense ----------
+def leer_ciano(t, minimo=40):
+    """{(municipio, punto): (color, fecha, lat, lon)} del CSV del Cianosemáforo."""
+    out = {}
+    for f in csv.DictReader(io.StringIO(t.lstrip("\ufeff"))):
+        c = re.match(r"\s*(\d+)\D+(\d+)\D+([\d.]+)\D*?S\s+(\d+)\D+(\d+)\D+([\d.]+)", f.get("COORDENADAS DEL LUGAR") or ""); d = re.search(r"(\d\d)/(\d\d)/(?:20)?(\d\d)\b", f.get("SITUACIÓN") or "")
+        if not c: continue
+        g = [float(x) for x in c.groups()]; color = norm(f.get("COLOR CIANO FINAL")).split(" ")[0]
+        out[norm(f["MUNICIPIO"]), norm(f["PUNTO"])] = (color if color in CIANOS else None, f"20{d[3]}-{d[2]}-{d[1]}" if d else None, round(-(g[0] + g[1] / 60 + g[2] / 3600), 5), round(-(g[3] + g[4] / 60 + g[5] / 3600), 5))
+    if len(out) < minimo: raise ValueError(f"trae {len(out)} puntos")
+    return out
+
+
+CIANOS = {"verde": "sin riesgo", "amarillo": "riesgo bajo", "naranja": "riesgo medio", "rojo": "riesgo alto"}
+def km(a, b): return math.hypot(a[0] - b[0], (a[1] - b[1]) * math.cos(math.radians(a[0]))) * 111.2
+
+
+def a_la_costa(p, lineas):
+    """El punto de la línea de costa más cercano a p: ([lat, lon], km)."""
+    mejor = (None, 1e9); k = math.cos(math.radians(p[0]))
+    for l in lineas:
+        for (a, b), (c, d) in zip(l, l[1:]):
+            x, y, u, v = (d - b) * k, c - a, (p[1] - b) * k, p[0] - a; t = max(0, min(1, (u * x + v * y) / (x * x + y * y or 1))); q = [a + t * (c - a), b + t * (d - b)]; z = km(p, q)
+            if z < mejor[1]: mejor = (q, z)
+    return mejor
+
+
+def ubicar_costa(xs, marcas, bajar):
+    """Busca cada localidad en OpenStreetMap y la lleva a la costa. Se hace una sola vez por playa. xs: [(id, playa)]"""
+    falta, avisos, anclas = [(i, x) for i, x in xs if i not in marcas], [], {}
+    for i, x in falta:
+        anclas[i] = x["ll"]
+        try:
+            q = json.loads(bajar(NOMINATIM + urllib.parse.urlencode(dict(q=f"{x['nombre']}, Buenos Aires, Argentina", format="jsonv2", limit=8, countrycodes="ar")), 40)); time.sleep(1.5)
+            c = sorted((km(x["ll"], ll), ll) for r in q if (ll := [float(r["lat"]), float(r["lon"])]))
+            if c and c[0][0] < 12: anclas[i] = c[0][1]
+            else: avisos.append(f"OpenStreetMap no encuentra {x['nombre']} cerca de lo esperado")
+        except Exception as e: avisos.append(f"ubicar {x['nombre']}: {type(e).__name__}: {e}"[:140])
+    if not falta: return avisos
+    try:
+        q = "[out:json][timeout:120];(" + "".join(f'way(around:5000,{a[0]:.5f},{a[1]:.5f})["natural"="coastline"];' for a in anclas.values()) + ");out geom;"
+        lineas = [[(g["lat"], g["lon"]) for g in w["geometry"]] for w in json.loads(bajar(OVERPASS, 180, urllib.parse.urlencode({"data": q}).encode()))["elements"]]
+        for i, x in falta:
+            ll, d = a_la_costa(anclas[i], lineas)
+            if ll and d < 5: marcas[i] = [round(ll[0], 5), round(ll[1], 5), "costa de OpenStreetMap"]
+            else: avisos.append(f"sin costa cerca: {x['nombre']}")
+    except Exception as e: avisos.append(f"línea de costa: {type(e).__name__}: {e}"[:160])
+    return avisos
+
+
 # ---------- armado ----------
 def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
     """Devuelve (datos por provincia, avisos). Cada fuente es independiente: si una falla, quedan sus playas de antes."""
@@ -231,8 +287,24 @@ def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
         b.update(puntos=[dict(id="pub", nombre=x.get("punto", x["nombre"]), ll=x["ll"], ok=None if vence else x["ok"], fecha=hoy if x.get("prohibido") else x["fecha"])], historial=[] if x.get("prohibido") or x["ok"] is None else [[x["fecha"], x["ok"]]])
         nuevas["pub"].append((x["prov"], b))
 
+    C = json.loads(COSTA.read_text("utf-8"))["playas"]; ids = [(playa_id("BUE", x["municipio"], x["nombre"]), x) for x in C]; marcas = estado.setdefault("marcas", {}); nuevas["costa"] = []
+    try: estado["ciano"] = {"|".join(k): list(v) for k, v in leer_ciano(bajar(CIANO).decode("utf-8", "replace")).items()}
+    except Exception as e: avisos.append(f"Cianosemáforo: {type(e).__name__}: {e}"[:160])
+    ciano = {tuple(k.split("|")): v for k, v in estado.get("ciano", {}).items()}
+    avisos += ubicar_costa([(i, x) for i, x in ids if "ciano" not in x], marcas, bajar)
+    for i, x in ids:
+        c = ciano.get(tuple(map(norm, x["ciano"]))) if "ciano" in x else None; ll = [c[2], c[3]] if c else marcas.get(i, x["ll"])[:2]; ok, porque = (0, "está prohibido bañarse por la contaminación del Río de la Plata") if x.get("prohibido") else (None, x.get("porque", "no encontramos un análisis de agua publicado")); al = []
+        if c and c[0] and c[1] and (date.fromisoformat(hoy) - date.fromisoformat(c[1])).days <= 21:
+            if c[0] in ("naranja", "rojo"): ok, porque = 0, (porque + "; además, " if ok == 0 else "") + f"hay {CIANOS[c[0]]} por cianobacterias, según el Cianosemáforo del {corta(c[1])}"
+            else: porque += f"; por cianobacterias, {CIANOS[c[0]]} al {corta(c[1])}"
+        b = base("BUE", x["nombre"], x["municipio"], origen="costa", agua=x["agua"], fuente=x.get("fuente", ""), url=x.get("url", ""), alertas=al, porque=porque, historial=[])
+        if x.get("texto"): b["texto"] = x["texto"]
+        if x.get("prohibido"): b["prohibido"] = 1
+        if x["agua"] == "río" and not b["url"]: b["fuente"], b["url"] = "Cianosemáforo de la Provincia de Buenos Aires", "https://www.gba.gob.ar/cianobacterias"
+        b["puntos"] = [dict(id="costa", nombre=x["nombre"], ll=ll, ok=ok, fecha=hoy)]; nuevas["costa"].append(("BUE", b))
+
     out = {}
-    for o in ("caru", "mdp", "pub"):
+    for o in ("caru", "mdp", "pub", "costa"):
         for uf, b in nuevas[o]:
             b["alertas"] = [a for a in b["alertas"] if a not in [x["texto"] for x in P["avisos"]]]
             if b["puntos"][0]["ok"] == 1 and b["agua"] == "río": b["alertas"] = [x["texto"] for x in P["avisos"] if uf in x["prov"] and b["municipio"] in x.get("ciudades", [b["municipio"]]) and x["hasta"] >= hoy] + b["alertas"]

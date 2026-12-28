@@ -1,6 +1,6 @@
 // De dónde sale cada número. Lo usan la ficha del mapa y la página /fuentes/: si cambia una fuente, se cambia acá.
-import {ESTADO, esAR, EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=ddcaf9db';
-import {BACTERIA, LIMITES, mil} from './historial.js?v=ddcaf9db';
+import {ESTADO, esAR, EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=eef4a5d2';
+import {BACTERIA, LIMITES, mil} from './historial.js?v=eef4a5d2';
 
 export const TIPO = {of: 'Dato oficial', mo: 'Modelo', cu: 'Cuenta nuestra', fa: 'Falta', pr: 'Prensa'};
 const a = (u, t) => `<a href="${u}">${t}</a>`, u1 = (x, u, n = 1) => x == null ? 's/d' : `${num(x, n)}${u}`;
@@ -37,14 +37,17 @@ export const agua = (uf, nota) => [
   ...(VERANO[uf] ? [['Verano 2025/26', 'cu', VERANO[uf]]] : []),
   ...(uf === 'RJ' && (nota == null || /En 2026|Folha/.test(nota)) ? [['Datos de la descripción', 'pr', PRENSA]] : [])];
 
-/** Agua en Argentina: cada organismo publica a su manera. o: caru, mdp o pub. */
+/** Agua en Argentina: cada organismo publica a su manera. o: caru, mdp, pub o costa. */
 export const aguaAR = (o, u, f) => o === 'caru' ? [
   ['Enterococos, E. coli y cianobacterias', 'of', `Los mide la Comisión Administradora del Río Uruguay. Los leemos de sus ${a('https://caru.org.uy/nuevositio/vigilancia-de-playas/', 'informes de vigilancia de playas')}, en PDF.`],
   ['Si está dentro del valor guía', 'cu', 'CARU no publica un “apto”. Calculamos la media geométrica de las últimas 5 muestras, de hasta 150 días atrás, y la comparamos con 35 enterococos y 200 E. coli cada 100 ml. Con cianobacterias en alerta 2 la damos por no apta, como recomienda CARU.'],
   ['Ubicación', 'of', 'El mapa que publica CARU en la misma página. La de Isla del Puerto es aproximada.']] : o === 'mdp' ? [
   ['Calidad de la playa, y su mes', 'of', `La publica Obras Sanitarias de Mar del Plata en su ${a('https://www.osmgp.gov.ar/osse/banabilidad/', 'mapa de bañabilidad')}.`],
   ['Valor cada 100 ml', 'fa', 'No está publicado, y tampoco la fecha de cada muestra. Obras Sanitarias dice que controla cada 15 días de diciembre a marzo.'],
-  ['Ubicación', 'of', 'La del mismo mapa.']] : [
+  ['Ubicación', 'of', 'La del mismo mapa.']] : o === 'costa' ? [
+  ['Análisis de bacterias', 'fa', `No encontramos uno publicado para esta playa.${u ? ` Lo que contamos sale de: ${a(u, f)}.` : ''}`],
+  ['Cianobacterias en el Río de la Plata', 'of', `${a('https://www.gba.gob.ar/cianobacterias', 'Cianosemáforo')} de la Provincia de Buenos Aires, semanal. No mide bacterias de cloaca.`],
+  ['Ubicación', 'cu', `El punto de la costa más cercano a la localidad, según ${a('https://www.openstreetmap.org/copyright', 'OpenStreetMap')}, o la del Cianosemáforo.`]] : [
   ['Estado del agua', 'pr', `Salió en un comunicado o en la prensa: ${a(u, f)}. Lo cargamos a mano y vence a los 60 días, salvo que sea una prohibición.`],
   ['Ubicación', 'cu', 'Aproximada, puesta a mano.']];
 

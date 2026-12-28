@@ -73,9 +73,6 @@ Dato de diciembre de 2026. Obras Sanitarias publica una categoría por playa, si
 
 ## Dónde no encontramos resultados de esta temporada
 
-- Pinamar, Valeria del Mar y Cariló: se mide, pero no se publica. La Fundación Ecológica Pinamar cuenta que toma muestras todos los meses de E. coli y enterococos para el programa Bandera Azul, sin dar los resultados. En la temporada 2025/26 tuvieron Bandera Azul Cozumel, Hemingway y Neruda en Cariló, y Hemingway y La Pérgola en Valeria del Mar. El sello pide agua de calidad excelente, pero no reemplaza un control del día.
-- Miramar: el municipio informó a mediados de 2026 que el agua de mar cumplía la norma, sin valores por playa.
-- Villa Gesell y el Partido de la Costa.
 - Río Negro: la provincia toma muestras en ríos y lagos, pero no encontramos los resultados de este verano.
 - Neuquén: analizó 40 balnearios y no publicó la lista completa.
 - Chubut: Puerto Madryn y Playa Unión.
@@ -89,6 +86,7 @@ En el río Uruguay y en la provincia de Buenos Aires el valor guía es de 35 ent
 ## Fuentes
 - [CARU, vigilancia de playas del río Uruguay: informes y mapa](https://caru.org.uy/nuevositio/vigilancia-de-playas/)
 - [Obras Sanitarias de Mar del Plata, mapa de bañabilidad](https://www.osmgp.gov.ar/osse/banabilidad/)
+- [Cianosemáforo de la Provincia de Buenos Aires](https://www.gba.gob.ar/cianobacterias)
 - [Chequeado, qué se sabe y qué no de la contaminación en las playas de Argentina](https://chequeado.com/el-explicador/verano-2026-que-se-sabe-y-que-no-la-contaminacion-en-las-playas-de-argentina-y-uruguay/)
 - [Fundación Ecológica Pinamar, 16/3/2026, muestreo mensual del agua de mar](https://www.fundacionecologicapinamar.org/post/sab%C3%ADas-que-pinamar-tiene-playas-con-est%C3%A1ndares-europeos-la-ciencia-detr%C3%A1s-de-la-bandera-azul)
 - [Bandera Azul Argentina, balnearios de la temporada 2025/26](https://banderaazul.org.ar/index.php/blue-flag-argentina/)
