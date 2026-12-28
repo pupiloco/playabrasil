@@ -1,8 +1,8 @@
 // De dónde sale cada número. Lo usan la ficha del mapa y la página /fuentes/: si cambia una fuente, se cambia acá.
-import {EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=8ed5da4b';
-import {BACTERIA, LIMITES, mil} from './historial.js?v=8ed5da4b';
+import {EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=7d8fe369';
+import {BACTERIA, LIMITES, mil} from './historial.js?v=7d8fe369';
 
-export const TIPO = {of: 'Dato oficial', mo: 'Modelo', cu: 'Cuenta nuestra', fa: 'Falta'};
+export const TIPO = {of: 'Dato oficial', mo: 'Modelo', cu: 'Cuenta nuestra', fa: 'Falta', pr: 'Prensa'};
 const a = (u, t) => `<a href="${u}">${t}</a>`, u1 = (x, u, n = 1) => x == null ? 's/d' : `${num(x, n)}${u}`;
 const OM = a('https://open-meteo.com/en/docs', 'Open-Meteo'), OMM = a('https://open-meteo.com/en/docs/marine-weather-api', 'Open-Meteo, modelo de mar');
 export const ZONA_CLIMA = b => b.region === 'rio' ? 'la Zona Sul o de Barra, según la playa' : `la costa de ${b.region === 'buzios' ? 'Búzios' : b.municipio}`;
@@ -24,14 +24,18 @@ const VERANO = {
   SP: 'Parte de las calificaciones aptas entre el 21/12/2025 y el 20/3/2026, sobre las que guardamos de CETESB.',
   SC: 'Parte de las calificaciones aptas entre el 21/12/2025 y el 20/3/2026, sobre las que guardamos del IMA.'};
 
-/** Agua, por estado: [nombre, tipo, texto] */
-export const agua = uf => [
+// Los números de las descripciones de Río que no salen de nuestros datos
+const PRENSA = `Los porcentajes de Ipanema y Leblon en 2026 son datos del INEA publicados por ${a('https://correiodobrasil.com.br/a/qualidade-praias-cariocas-piorado-constata-inea', 'Correio do Brasil')}. Las categorías “mala” y “pésima” son del relevamiento anual de la Folha, según ${a('https://diariodorio.com/meio-ambiente/2026/12/21/qualidade-da-agua-piora-em-todos-os-pontos-de-ipanema-leblon-e-flamengo-na-chegada-do-verao.html', 'Diário do Rio')}.`;
+
+/** Agua, por estado: [nombre, tipo, texto]. nota: descripción de la playa, para no citar la prensa donde no se usa. */
+export const agua = (uf, nota) => [
   ['Apto o impropio, y su fecha', 'of', CALIF[uf]],
   ['Valor cada 100 ml', uf === 'RJ' ? 'fa' : 'of', VALOR[uf]],
   ['Calificaciones anteriores', 'of', PASADO[uf]],
   ...(uf === 'SC' ? [['Lluvia de cada muestra', 'of', 'La anota el IMA al tomar la muestra. No es el pronóstico.']] : []),
   ...(uf === 'RJ' ? [] : [['Por qué está apta o impropia, y cuentas de 12 meses', 'cu', `Contamos las muestras guardadas que pasan de ${mil(LIMITES[uf][0])} ${BACTERIA[uf]}, el límite de la norma.`]]),
-  ['Verano 2025/26', 'cu', VERANO[uf]]];
+  ['Verano 2025/26', 'cu', VERANO[uf]],
+  ...(uf === 'RJ' && (nota == null || /En 2026|Folha/.test(nota)) ? [['Datos de la descripción', 'pr', PRENSA]] : [])];
 
 /** Mar y clima: [nombre, valor de hoy, tipo, texto]. b y e: playa y su evaluación. */
 export const dia = (b, e) => { const c = e.dia, f = FACTOR[b.exposicion]; return [
@@ -50,4 +54,4 @@ export const decision = e => [
   ['Puntaje', e.puntaje == null ? 'no aplica' : `${e.puntaje} de 100`, 'cu', `60 puntos salen del agua y 40 del mar y el clima. ${a('/metodo/', 'Ver la fórmula')}.`]];
 
 /** Lista para la ficha de una playa en el mapa. */
-export const lista = (b, e) => `<ul class="or">${[...agua(b.uf).map(([n, t, x]) => [n, n.startsWith('Apto') ? corta(b.fecha) : '', t, x]), ...dia(b, e), ...decision(e)].map(([n, v, t, x]) => `<li><b>${n}${v ? `: ${v}` : ''}</b> <i class="${t}">${TIPO[t]}</i><br>${x}</li>`).join('')}</ul><p>El pronóstico es para un punto de ${ZONA_CLIMA(b)}, no para cada playa. <a href="/fuentes/">Todas las fuentes</a>.</p>`;
+export const lista = (b, e) => `<ul class="or">${[...agua(b.uf, b.nota ?? '').map(([n, t, x]) => [n, n.startsWith('Apto') ? corta(b.fecha) : '', t, x]), ...dia(b, e), ...decision(e)].map(([n, v, t, x]) => `<li><b>${n}${v ? `: ${v}` : ''}</b> <i class="${t}">${TIPO[t]}</i><br>${x}</li>`).join('')}</ul><p>El pronóstico es para un punto de ${ZONA_CLIMA(b)}, no para cada playa. <a href="/fuentes/">Todas las fuentes</a>.</p>`;
