@@ -1,6 +1,6 @@
 # Playas de Linhares, 2026-12-28
 
-Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-14.
+Actualizado 2026-12-28T15:12:40-03:00. Última muestra de agua: 2026-12-14.
 
 ## Linhares (ES)
 

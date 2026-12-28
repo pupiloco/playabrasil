@@ -49,6 +49,16 @@
    -58.20898,
    "Banco Pelay CdelU"
   ],
+  "er-concepcion-del-uruguay-isla-del-puerto": [
+   -32.475,
+   -58.215,
+   "aproximada, no está en el mapa de CARU"
+  ],
+  "er-concordia-playa-las-palmeras": [
+   -31.23921,
+   -57.95606,
+   "Playa Las Palmeras"
+  ],
   "er-concordia-playa-los-medicos": [
    -31.23557,
    -57.9478,
@@ -63,6 +73,11 @@
    -31.39046,
    -57.9872,
    "Playa Nébel"
+  ],
+  "er-concordia-playa-sol": [
+   -31.25338,
+   -57.94763,
+   "Playa Sol Salto Grande"
   ],
   "er-federacion-playa-baly": [
    -30.9891,

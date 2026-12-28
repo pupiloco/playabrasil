@@ -1,6 +1,6 @@
 # ¿Qué playas de Argentina están aptas para bañarse?
 
-No hay un control nacional publicado, así que depende del lugar. Al 28/12/2026, en Mar del Plata las 18 playas del mapa municipal tienen calidad buena o excelente. En el río Uruguay, 7 de las 12 playas argentinas que controla CARU pasan el valor guía de enterococos o de E. coli, o tienen alerta por algas, y en 4 no hay una muestra vigente. En el Río de la Plata, de Tigre a Berisso, está prohibido bañarse.
+No hay un control nacional publicado, así que depende del lugar. Al 28/12/2026, en Mar del Plata las 18 playas del mapa municipal tienen calidad buena o excelente. En el río Uruguay, 7 de las 15 playas argentinas que controla CARU pasan el valor guía de enterococos o de E. coli, o tienen alerta por algas, y en 4 no hay una muestra vigente. En el Río de la Plata, de Tigre a Berisso, está prohibido bañarse.
 
 Actualizado: 2026-12-28
 
@@ -8,18 +8,21 @@ Actualizado: 2026-12-28
 
 | Playa | Ciudad | Hoy | Por qué |
 |---|---|---|---|
-| [Ñandubaysal](https://playabrasil.com/playas/er-gualeguaychu-nandubaysal/) | Gualeguaychú | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada |
+| [Ñandubaysal](https://playabrasil.com/playas/er-gualeguaychu-nandubaysal/) | Gualeguaychú | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 1 muestra reciente, y la regla pide 5 |
+| [Playa Las Palmeras](https://playabrasil.com/playas/er-concordia-playa-las-palmeras/) | Concordia | Con cuidado | hay cianobacterias en alerta 1: enjuagate con agua limpia al salir |
+| [Playa Sol](https://playabrasil.com/playas/er-concordia-playa-sol/) | Concordia | Con cuidado | la última muestra dio 39 enterococos, más del valor guía |
+| [Balneario San José](https://playabrasil.com/playas/er-san-jose-balneario-san-jose/) | San José | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 2 muestras recientes, y la regla pide 5; el 22/12 no se pudo tomar la muestra |
 | [Banco Pelay](https://playabrasil.com/playas/er-concepcion-del-uruguay-banco-pelay/) | Concepción del Uruguay | Sin dato | en la visita del 8/12 no se pudo tomar la muestra: condiciones adversas o inseguras |
-| [Playa Los Médicos](https://playabrasil.com/playas/er-concordia-playa-los-medicos/) | Concordia | Sin dato | no hay una muestra vigente |
-| [Playa Nebel](https://playabrasil.com/playas/er-concordia-playa-nebel/) | Concordia | Sin dato | no hay una muestra vigente |
+| [Playa Los Médicos](https://playabrasil.com/playas/er-concordia-playa-los-medicos/) | Concordia | Sin dato | no hay una muestra vigente (la última es del 25/3/2026) |
+| [Playa Nebel](https://playabrasil.com/playas/er-concordia-playa-nebel/) | Concordia | Sin dato | no hay una muestra vigente (la última es del 16/3/2026) |
 | [Puerto Yeruá](https://playabrasil.com/playas/er-puerto-yerua-puerto-yerua/) | Puerto Yeruá | Sin dato | en la visita del 21/12 no se pudo tomar la muestra: condiciones adversas o inseguras |
-| [Balneario Municipal Inkier](https://playabrasil.com/playas/er-colon-balneario-municipal-inkier/) | Colón | No te metas al agua | el promedio de sus últimas 5 muestras da 114 enterococos cada 100 ml, y el máximo es 35 |
-| [Balneario San José](https://playabrasil.com/playas/er-san-jose-balneario-san-jose/) | San José | No te metas al agua | el promedio de sus últimas 5 muestras da 47 enterococos cada 100 ml, y el máximo es 35 |
+| [Balneario Municipal Inkier](https://playabrasil.com/playas/er-colon-balneario-municipal-inkier/) | Colón | No te metas al agua | el promedio de sus últimas 3 muestras da 111 enterococos cada 100 ml, y el máximo es 35 |
 | [Balneario Santa Ana](https://playabrasil.com/playas/er-chajari-balneario-santa-ana/) | Chajarí | No te metas al agua | el promedio de sus últimas 5 muestras da 155 enterococos cada 100 ml, y el máximo es 35 |
+| [Isla del Puerto](https://playabrasil.com/playas/er-concepcion-del-uruguay-isla-del-puerto/) | Concepción del Uruguay | No te metas al agua | su única muestra reciente dio 80 enterococos cada 100 ml, y el máximo es 35 |
 | [Monte Caseros](https://playabrasil.com/playas/cor-monte-caseros-monte-caseros/) | Monte Caseros | No te metas al agua | el promedio de sus últimas 5 muestras da 188 enterococos cada 100 ml, y el máximo es 35 |
 | [Playa Baly](https://playabrasil.com/playas/er-federacion-playa-baly/) | Federación | No te metas al agua | el promedio de sus últimas 5 muestras da 111 enterococos cada 100 ml, y el máximo es 35 |
 | [Playa Grande](https://playabrasil.com/playas/er-federacion-playa-grande/) | Federación | No te metas al agua | el promedio de sus últimas 5 muestras da 57 enterococos cada 100 ml, y el máximo es 35 |
-| [Playa Los Sauces](https://playabrasil.com/playas/er-concordia-playa-los-sauces/) | Concordia | No te metas al agua | el promedio de sus últimas 5 muestras da 255 enterococos cada 100 ml, y el máximo es 35 |
+| [Playa Los Sauces](https://playabrasil.com/playas/er-concordia-playa-los-sauces/) | Concordia | No te metas al agua | su única muestra reciente dio 440 enterococos cada 100 ml, y el máximo es 35 |
 
 CARU publica los valores, no un “apto”. Los comparamos con el valor guía: la media geométrica de las últimas 5 muestras no puede pasar de 35 enterococos ni de 200 E. coli cada 100 ml.
 

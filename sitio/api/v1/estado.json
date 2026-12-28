@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T15:06:58-03:00",
+ "actualizado": "2026-12-28T15:12:40-03:00",
  "licencia": "Citar INEA vía PraiaLimpa, CETESB, IMA, CARU, Obras Sanitarias de Mar del Plata y Open-Meteo (CC BY 4.0)",
  "documentacion": "https://playabrasil.com/conectar/",
  "playas": [
@@ -32316,7 +32316,7 @@
    "lon": -58.13025,
    "veredicto": "no_apta",
    "motivos": [
-    "el promedio de sus últimas 5 muestras da 114 enterococos cada 100 ml, y el máximo es 35"
+    "el promedio de sus últimas 3 muestras da 111 enterococos cada 100 ml, y el máximo es 35"
    ],
    "puntaje": null,
    "fecha_muestra": "2026-12-22",
@@ -32381,6 +32381,80 @@
    "url": "https://playabrasil.com/playas/er-concepcion-del-uruguay-banco-pelay/"
   },
   {
+   "id": "er-concepcion-del-uruguay-isla-del-puerto",
+   "playa": "Isla del Puerto",
+   "municipio": "Concepción del Uruguay",
+   "estado": "ER",
+   "pais": "AR",
+   "lat": -32.475,
+   "lon": -58.215,
+   "veredicto": "no_apta",
+   "motivos": [
+    "su única muestra reciente dio 80 enterococos cada 100 ml, y el máximo es 35"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-22",
+   "fuente_agua": "CARU",
+   "fuente_url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Isla del Puerto",
+     "fecha": "2026-12-22",
+     "valor": 80
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "e_coli": 30,
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 33.4,
+   "lluvia_prob_pct": 51,
+   "rafagas_kmh": 27.7,
+   "uv": 9.4,
+   "url": "https://playabrasil.com/playas/er-concepcion-del-uruguay-isla-del-puerto/"
+  },
+  {
+   "id": "er-concordia-playa-las-palmeras",
+   "playa": "Playa Las Palmeras",
+   "municipio": "Concordia",
+   "estado": "ER",
+   "pais": "AR",
+   "lat": -31.23921,
+   "lon": -57.95606,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "hay cianobacterias en alerta 1: enjuagate con agua limpia al salir"
+   ],
+   "puntaje": 78,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "CARU",
+   "fuente_url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": 11,
+   "sobre_el_limite_12_meses": 3,
+   "ultima_muestra": [
+    {
+     "punto": "Playa Las Palmeras",
+     "fecha": "2026-12-21",
+     "valor": 3
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "e_coli": 92,
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 27.7,
+   "lluvia_prob_pct": 52,
+   "rafagas_kmh": 43.2,
+   "uv": 6.8,
+   "url": "https://playabrasil.com/playas/er-concordia-playa-las-palmeras/"
+  },
+  {
    "id": "er-concordia-playa-los-medicos",
    "playa": "Playa Los Médicos",
    "municipio": "Concordia",
@@ -32390,7 +32464,7 @@
    "lon": -57.9478,
    "veredicto": "sin_dato",
    "motivos": [
-    "no hay una muestra vigente"
+    "no hay una muestra vigente (la última es del 25/3/2026)"
    ],
    "puntaje": null,
    "fecha_muestra": "2026-03-25",
@@ -32411,10 +32485,10 @@
    "e_coli": 18,
    "olas_m": null,
    "agua_c": null,
-   "sensacion_c": 29.4,
-   "lluvia_prob_pct": 35,
-   "rafagas_kmh": 36,
-   "uv": 7.7,
+   "sensacion_c": 27.7,
+   "lluvia_prob_pct": 52,
+   "rafagas_kmh": 43.2,
+   "uv": 6.8,
    "url": "https://playabrasil.com/playas/er-concordia-playa-los-medicos/"
   },
   {
@@ -32427,7 +32501,7 @@
    "lon": -58.01175,
    "veredicto": "no_apta",
    "motivos": [
-    "el promedio de sus últimas 5 muestras da 255 enterococos cada 100 ml, y el máximo es 35"
+    "su única muestra reciente dio 440 enterococos cada 100 ml, y el máximo es 35"
    ],
    "puntaje": null,
    "fecha_muestra": "2026-12-14",
@@ -32448,10 +32522,10 @@
    "e_coli": null,
    "olas_m": null,
    "agua_c": null,
-   "sensacion_c": 29.4,
-   "lluvia_prob_pct": 35,
-   "rafagas_kmh": 36,
-   "uv": 7.7,
+   "sensacion_c": 27.7,
+   "lluvia_prob_pct": 52,
+   "rafagas_kmh": 43.2,
+   "uv": 6.8,
    "url": "https://playabrasil.com/playas/er-concordia-playa-los-sauces/"
   },
   {
@@ -32464,7 +32538,7 @@
    "lon": -57.9872,
    "veredicto": "sin_dato",
    "motivos": [
-    "no hay una muestra vigente"
+    "no hay una muestra vigente (la última es del 16/3/2026)"
    ],
    "puntaje": null,
    "fecha_muestra": "2026-03-16",
@@ -32485,11 +32559,48 @@
    "e_coli": 120,
    "olas_m": null,
    "agua_c": null,
-   "sensacion_c": 29.4,
-   "lluvia_prob_pct": 35,
-   "rafagas_kmh": 36,
-   "uv": 7.7,
+   "sensacion_c": 27.7,
+   "lluvia_prob_pct": 52,
+   "rafagas_kmh": 43.2,
+   "uv": 6.8,
    "url": "https://playabrasil.com/playas/er-concordia-playa-nebel/"
+  },
+  {
+   "id": "er-concordia-playa-sol",
+   "playa": "Playa Sol",
+   "municipio": "Concordia",
+   "estado": "ER",
+   "pais": "AR",
+   "lat": -31.25338,
+   "lon": -57.94763,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "la última muestra dio 39 enterococos, más del valor guía"
+   ],
+   "puntaje": 78,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "CARU",
+   "fuente_url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": 24,
+   "sobre_el_limite_12_meses": 8,
+   "ultima_muestra": [
+    {
+     "punto": "Playa Sol",
+     "fecha": "2026-12-21",
+     "valor": 39
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "e_coli": 192,
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 27.7,
+   "lluvia_prob_pct": 52,
+   "rafagas_kmh": 43.2,
+   "uv": 6.8,
+   "url": "https://playabrasil.com/playas/er-concordia-playa-sol/"
   },
   {
    "id": "er-federacion-playa-baly",
@@ -32575,7 +32686,8 @@
    "lon": -58.38923,
    "veredicto": "con_cuidado",
    "motivos": [
-    "el río Uruguay está crecido: la playa puede estar tapada"
+    "el río Uruguay está crecido: la playa puede estar tapada",
+    "tiene solo 1 muestra reciente, y la regla pide 5"
    ],
    "puntaje": 87,
    "fecha_muestra": "2026-12-14",
@@ -32686,15 +32798,17 @@
    "pais": "AR",
    "lat": -32.18991,
    "lon": -58.16071,
-   "veredicto": "no_apta",
+   "veredicto": "con_cuidado",
    "motivos": [
-    "el promedio de sus últimas 5 muestras da 47 enterococos cada 100 ml, y el máximo es 35"
+    "el río Uruguay está crecido: la playa puede estar tapada",
+    "tiene solo 2 muestras recientes, y la regla pide 5",
+    "el 22/12 no se pudo tomar la muestra"
    ],
-   "puntaje": null,
+   "puntaje": 70,
    "fecha_muestra": "2026-12-14",
    "fuente_agua": "CARU",
    "fuente_url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
-   "puntos_aptos": 0,
+   "puntos_aptos": 1,
    "puntos_medidos": 1,
    "muestras_12_meses": 15,
    "sobre_el_limite_12_meses": 11,

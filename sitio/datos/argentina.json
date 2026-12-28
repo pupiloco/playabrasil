@@ -910,7 +910,7 @@
       "fecha": "2026-12-22"
      }
     ],
-    "porque": "el promedio de sus últimas 5 muestras da 114 enterococos cada 100 ml, y el máximo es 35",
+    "porque": "el promedio de sus últimas 3 muestras da 111 enterococos cada 100 ml, y el máximo es 35",
     "alertas": [],
     "historial": [
      [
@@ -1021,6 +1021,110 @@
     ]
    },
    {
+    "id": "er-concepcion-del-uruguay-isla-del-puerto",
+    "nombre": "Isla del Puerto",
+    "municipio": "Concepción del Uruguay",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Isla del Puerto",
+      "ll": [
+       -32.475,
+       -58.215
+      ],
+      "ok": 0,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "porque": "su única muestra reciente dio 80 enterococos cada 100 ml, y el máximo es 35",
+    "alertas": [],
+    "historial": [
+     [
+      "2026-12-22",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-concordia-playa-las-palmeras",
+    "nombre": "Playa Las Palmeras",
+    "municipio": "Concordia",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Playa Las Palmeras",
+      "ll": [
+       -31.23921,
+       -57.95606
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "porque": "",
+    "alertas": [
+     "hay cianobacterias en alerta 1: enjuagate con agua limpia al salir"
+    ],
+    "historial": [
+     [
+      "2025-11-17",
+      1
+     ],
+     [
+      "2026-04-20",
+      1
+     ],
+     [
+      "2026-05-19",
+      0
+     ],
+     [
+      "2026-06-22",
+      1
+     ],
+     [
+      "2026-07-27",
+      1
+     ],
+     [
+      "2026-08-26",
+      0
+     ],
+     [
+      "2026-09-15",
+      1
+     ],
+     [
+      "2026-10-19",
+      0
+     ],
+     [
+      "2026-11-17",
+      1
+     ],
+     [
+      "2026-12-07",
+      1
+     ],
+     [
+      "2026-12-14",
+      0
+     ],
+     [
+      "2026-12-21",
+      1
+     ]
+    ]
+   },
+   {
     "id": "er-concordia-playa-los-medicos",
     "nombre": "Playa Los Médicos",
     "municipio": "Concordia",
@@ -1040,7 +1144,7 @@
       "fecha": "2026-03-25"
      }
     ],
-    "porque": "no hay una muestra vigente",
+    "porque": "no hay una muestra vigente (la última es del 25/3/2026)",
     "alertas": [],
     "historial": [
      [
@@ -1113,7 +1217,7 @@
       "fecha": "2026-12-14"
      }
     ],
-    "porque": "el promedio de sus últimas 5 muestras da 255 enterococos cada 100 ml, y el máximo es 35",
+    "porque": "su única muestra reciente dio 440 enterococos cada 100 ml, y el máximo es 35",
     "alertas": [],
     "historial": [
      [
@@ -1186,7 +1290,7 @@
       "fecha": "2026-03-16"
      }
     ],
-    "porque": "no hay una muestra vigente",
+    "porque": "no hay una muestra vigente (la última es del 16/3/2026)",
     "alertas": [],
     "historial": [
      [
@@ -1219,6 +1323,81 @@
      ],
      [
       "2026-03-16",
+      0
+     ]
+    ]
+   },
+   {
+    "id": "er-concordia-playa-sol",
+    "nombre": "Playa Sol",
+    "municipio": "Concordia",
+    "origen": "caru",
+    "agua": "río",
+    "fuente": "CARU",
+    "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+    "puntos": [
+     {
+      "id": "caru",
+      "nombre": "Playa Sol",
+      "ll": [
+       -31.25338,
+       -57.94763
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "porque": "",
+    "alertas": [
+     "la última muestra dio 39 enterococos, más del valor guía"
+    ],
+    "historial": [
+     [
+      "2026-03-25",
+      1
+     ],
+     [
+      "2026-04-20",
+      1
+     ],
+     [
+      "2026-05-19",
+      0
+     ],
+     [
+      "2026-06-22",
+      1
+     ],
+     [
+      "2026-07-27",
+      0
+     ],
+     [
+      "2026-08-26",
+      0
+     ],
+     [
+      "2026-09-15",
+      1
+     ],
+     [
+      "2026-10-19",
+      1
+     ],
+     [
+      "2026-11-17",
+      0
+     ],
+     [
+      "2026-12-07",
+      1
+     ],
+     [
+      "2026-12-14",
+      1
+     ],
+     [
+      "2026-12-21",
       0
      ]
     ]
@@ -1391,7 +1570,8 @@
     ],
     "porque": "",
     "alertas": [
-     "el río Uruguay está crecido: la playa puede estar tapada"
+     "el río Uruguay está crecido: la playa puede estar tapada",
+     "tiene solo 1 muestra reciente, y la regla pide 5"
     ],
     "historial": [
      [
@@ -1542,12 +1722,16 @@
        -32.18991,
        -58.16071
       ],
-      "ok": 0,
+      "ok": 1,
       "fecha": "2026-12-14"
      }
     ],
-    "porque": "el promedio de sus últimas 5 muestras da 47 enterococos cada 100 ml, y el máximo es 35",
-    "alertas": [],
+    "porque": "",
+    "alertas": [
+     "el río Uruguay está crecido: la playa puede estar tapada",
+     "tiene solo 2 muestras recientes, y la regla pide 5",
+     "el 22/12 no se pudo tomar la muestra"
+    ],
     "historial": [
      [
       "2026-01-19",

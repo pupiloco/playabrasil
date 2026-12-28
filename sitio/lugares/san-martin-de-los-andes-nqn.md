@@ -1,6 +1,6 @@
 # Playas de San Martín de los Andes, 2026-12-28
 
-Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-07.
+Actualizado 2026-12-28T15:12:40-03:00. Última muestra de agua: 2026-12-07.
 
 ## San Martín de los Andes (NQN)
 

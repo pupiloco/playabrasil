@@ -1,6 +1,6 @@
 # Grumari, Río de Janeiro: Con cuidado
 
-- Día: 2026-12-28 (actualizado 2026-12-28T15:06:58-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T15:12:40-03:00)
 - Motivo: agua apta en 1 de sus 2 puntos
 - Puntaje: 68 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)

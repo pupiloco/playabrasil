@@ -1,6 +1,6 @@
 # Playas de Arroio do Sal, 2026-12-28
 
-Actualizado 2026-12-28T15:06:58-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T15:12:40-03:00. Última muestra de agua: 2026-12-21.
 
 ## Arroio do Sal (RS)
 
