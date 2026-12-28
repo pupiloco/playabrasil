@@ -17,14 +17,14 @@ Actualizado 2026-12-28T10:45:41-03:00. Última muestra de agua: 2026-12-21.
 - Grumari: Con cuidado (69/100). agua apta en 1 de sus 2 puntos. Olas 0,8 m. Muestra 2026-12-21.
 - Barra da Tijuca: Con cuidado (60/100). agua apta en 2 de sus 4 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
 - Joatinga: Sin dato. no hay una muestra vigente (la última es del 21/12). Olas 0,8 m. Muestra 2026-12-21.
-- Barra de Guaratiba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
-- Botafogo: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
-- Flamengo: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
-- Glória: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
-- Ipanema: No te metas al agua. demasiada bacteria fecal en sus 3 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Leblon: No te metas al agua. demasiada bacteria fecal en sus 3 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Pepino: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- São Conrado: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
-- Urca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
+- Barra de Guaratiba: No te metas al agua. impropia por enterococos en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
+- Botafogo: No te metas al agua. impropia por enterococos en sus 2 puntos, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
+- Flamengo: No te metas al agua. impropia por enterococos en sus 2 puntos, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
+- Glória: No te metas al agua. impropia por enterococos en su único punto, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
+- Ipanema: No te metas al agua. impropia por enterococos en sus 3 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Leblon: No te metas al agua. impropia por enterococos en sus 3 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Pepino: No te metas al agua. impropia por enterococos en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- São Conrado: No te metas al agua. impropia por enterococos en sus 2 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Urca: No te metas al agua. impropia por enterococos en su único punto, según el control del 21/12. Olas 0,4 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/rio-de-janeiro/

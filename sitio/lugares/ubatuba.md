@@ -35,7 +35,7 @@ Actualizado 2026-12-28T10:45:41-03:00. Última muestra de agua: 2026-12-20.
 - Enseada: Con cuidado (80/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Picinguaba: Con cuidado (80/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Rio Itamambuca: Con cuidado (77/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Itaguá: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
-- Perequê-Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
+- Itaguá: No te metas al agua. impropia por enterococos en sus 2 puntos, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
+- Perequê-Mirim: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
 
 Fuente: https://playabrasil.com/lugares/ubatuba/

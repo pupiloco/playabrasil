@@ -22,6 +22,6 @@ Actualizado 2026-12-28T10:45:41-03:00. Última muestra de agua: 2026-12-20.
 - Pinto: Con cuidado (83/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-20.
 - Portinho: Con cuidado (82/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-20.
 - Ilha das Cabras: Con cuidado (81/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-20.
-- Itaquanduba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
+- Itaquanduba: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
 
 Fuente: https://playabrasil.com/lugares/ilhabela/

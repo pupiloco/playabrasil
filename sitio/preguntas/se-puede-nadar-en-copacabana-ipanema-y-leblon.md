@@ -29,7 +29,7 @@ Actualizado: 2026-12-28
 | [Diabo](https://playabrasil.com/playas/diabo/) | Andá | agua apta y con buen historial |
 | [Vidigal](https://playabrasil.com/playas/vidigal/) | Con cuidado | en los últimos boletines cambió seguido |
 | [Copacabana](https://playabrasil.com/playas/copacabana/) | Con cuidado | agua apta en 3 de sus 4 puntos |
-| [Botafogo](https://playabrasil.com/playas/botafogo/) | No te metas al agua | demasiada bacteria fecal en sus 2 puntos, según el control del 21/12 |
+| [Botafogo](https://playabrasil.com/playas/botafogo/) | No te metas al agua | impropia por enterococos en sus 2 puntos, según el control del 21/12 |
 
 ## Por qué cambia tanto
 El agua de mar abierto se renueva rápido. Lo que la ensucia es lo que baja de la ciudad: canales, desagües pluviales y conexiones de cloaca irregulares, sobre todo cuando llueve. Por eso el resultado es distinto entre un punto y otro de la misma playa.

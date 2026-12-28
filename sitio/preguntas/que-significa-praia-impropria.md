@@ -1,6 +1,6 @@
 # ¿Qué significa que una playa sea “imprópria” en Brasil?
 
-“Imprópria para banho” significa que el agua tiene más bacterias de origen fecal que las permitidas para bañarse, según la norma nacional CONAMA 274 de 2000. No es un cierre de la playa: podés estar en la arena, pero el organismo ambiental recomienda no entrar al mar. “Própria” quiere decir apta.
+“Imprópria para banho” significa que el agua tiene más enterococos o E. coli que lo permitido para bañarse, según la norma nacional CONAMA 274 de 2000. No es un cierre de la playa: podés estar en la arena, pero el organismo ambiental recomienda no entrar al mar. “Própria” quiere decir apta.
 
 Revisado: 2026-12-28
 

@@ -1,6 +1,6 @@
 // De dónde sale cada número. Lo usan la ficha del mapa y la página /fuentes/: si cambia una fuente, se cambia acá.
-import {EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=bc6786d9';
-import {BACTERIA, LIMITES, mil} from './historial.js?v=bc6786d9';
+import {EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=8ed5da4b';
+import {BACTERIA, LIMITES, mil} from './historial.js?v=8ed5da4b';
 
 export const TIPO = {of: 'Dato oficial', mo: 'Modelo', cu: 'Cuenta nuestra', fa: 'Falta'};
 const a = (u, t) => `<a href="${u}">${t}</a>`, u1 = (x, u, n = 1) => x == null ? 's/d' : `${num(x, n)}${u}`;

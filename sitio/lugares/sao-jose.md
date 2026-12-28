@@ -4,6 +4,6 @@ Actualizado 2026-12-28T10:45:41-03:00. Última muestra de agua: 2026-12-21.
 
 ## São José (SC)
 
-- Praia de Guararema: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
+- Praia de Guararema: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/sao-jose/

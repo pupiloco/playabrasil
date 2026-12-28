@@ -27,9 +27,9 @@ Actualizado 2026-12-28T10:45:41-03:00. Última muestra de agua: 2026-12-20.
 - Deserta: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
 - Porto Grande: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
 - Pontal da Cruz: Con cuidado (80/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
-- Prainha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
-- Preta do Norte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
-- São Francisco: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
-- Toque-Toque Pequeno: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
+- Prainha: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
+- Preta do Norte: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
+- São Francisco: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
+- Toque-Toque Pequeno: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
 
 Fuente: https://playabrasil.com/lugares/sao-sebastiao/

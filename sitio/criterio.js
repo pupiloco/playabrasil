@@ -40,7 +40,7 @@ export function evaluar(b, clima, d, hoy = hoyBrasil()) {
   const viento = !!(c && b.nordeste && raf >= 45 && c.viento_dir[d] <= 100), m = [];
   let v = 'si';
   if (!con.length) { v = 'nd'; m.push(`no hay una muestra vigente (la última es del ${f})`); }
-  else if (!si) { v = 'no'; m.push(`demasiada bacteria fecal en ${n > 1 ? `sus ${n} puntos` : 'su único punto'}, según el control del ${f}`); }
+  else if (!si) { v = 'no'; m.push(`impropia por ${b.uf === 'SC' ? 'E. coli' : 'enterococos'} en ${n > 1 ? `sus ${n} puntos` : 'su único punto'}, según el control del ${f}`); }
   else {
     if (u < 1) m.push(`agua apta en ${si} de sus ${n} puntos`);
     if (h.length > 2 && r < .7) m.push('en los últimos boletines cambió seguido');

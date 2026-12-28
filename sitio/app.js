@@ -1,6 +1,6 @@
-import {VEREDICTO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=bc6786d9';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=bc6786d9';
-import {lista as origen} from './origen.js?v=bc6786d9';
+import {VEREDICTO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=8ed5da4b';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=8ed5da4b';
+import {lista as origen} from './origen.js?v=8ed5da4b';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -67,7 +67,7 @@ const txt = o => o === 1 ? 'apto' : o === 0 ? 'impropio' : 'sin muestra', kl = o
 
 // ---- panel ----
 const QUIEN = {RJ: 'el INEA', SP: 'CETESB', SC: 'el IMA'};
-const impropia = uf => { const [x, y] = LIMITES[uf]; return `<p>“Impropia” quiere decir que el agua tiene demasiada <b>bacteria fecal</b>, señal de cloaca. ${uf === 'RJ' ? 'En Río' : uf === 'SP' ? 'En San Pablo' : 'En Santa Catarina'}, ${QUIEN[uf]} la declara así si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de <b>${mil(y)}</b> ${BACTERIA[uf]} cada 100 ml;</li><li>al menos <b>2 de las últimas 5</b> dieron más de <b>${mil(x)}</b>.</li></ul><p>Por eso puede figurar impropia aunque la última muestra haya dado bien.</p>`; };
+const impropia = uf => { const [x, y] = LIMITES[uf]; return `<p>“Impropia” quiere decir que el agua pasó el límite de <b>${BACTERIA[uf]}</b>, señal de cloaca. ${uf === 'RJ' ? 'En Río' : uf === 'SP' ? 'En San Pablo' : 'En Santa Catarina'}, ${QUIEN[uf]} la declara así si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de <b>${mil(y)}</b> ${BACTERIA[uf]} cada 100 ml;</li><li>al menos <b>2 de las últimas 5</b> dieron más de <b>${mil(x)}</b>.</li></ul><p>Por eso puede figurar impropia aunque la última muestra haya dado bien.</p>`; };
 const HI = {}; let pto = 0;
 const traer = b => HI[lugarId(b)] ??= fetch(`/datos/historial/${lugarId(b)}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)).catch(e => { delete HI[lugarId(b)]; throw e; });
 async function historia(b) {

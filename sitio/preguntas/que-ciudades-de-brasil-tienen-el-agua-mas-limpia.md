@@ -1,6 +1,6 @@
 # ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 33 ciudades de Río, San Pablo y Santa Catarina con al menos 4 puntos de control vigentes, 8 tienen todos los puntos aptos al 28/12/2026: Búzios, Bertioga, Imbituba, Santos, Laguna, Itapoá, Itajaí y Navegantes. Las peores son São Vicente (0%), Mongaguá (0%) y Praia Grande (8%). Mide bacterias en el agua, no transparencia ni basura.
+De las 33 ciudades de Río, San Pablo y Santa Catarina con al menos 4 puntos de control vigentes, 8 tienen todos los puntos aptos al 28/12/2026: Búzios, Bertioga, Imbituba, Santos, Laguna, Itapoá, Itajaí y Navegantes. Las peores son São Vicente (0%), Mongaguá (0%) y Praia Grande (8%). Mide enterococos o E. coli en el agua, no transparencia ni basura.
 
 Actualizado: 2026-12-28
 

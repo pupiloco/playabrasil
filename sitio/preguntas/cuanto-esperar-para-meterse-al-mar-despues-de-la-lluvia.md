@@ -5,7 +5,7 @@ Al menos 24 horas después de una lluvia intensa, aunque la playa figure apta. E
 Actualizado: 2026-12-28
 
 ## Por qué la lluvia ensucia el mar
-El agua de lluvia baja por desagües, arroyos y canales con todo lo que encuentra: residuos, materia fecal de animales y cloaca de conexiones irregulares. Las bacterias en el mar suben de golpe cerca de esas salidas.
+El agua de lluvia baja por desagües, arroyos y canales con todo lo que encuentra: residuos, excremento de animales y cloaca de conexiones irregulares. Las bacterias en el mar suben de golpe cerca de esas salidas.
 
 ## Cuánto empeora, con datos
 Cruzamos 16.628 muestras del IMA en Santa Catarina desde enero de 2025 con la lluvia anotada al tomarlas. Con lluvia intensa, el agua pasa el límite 2,3 veces más que sin lluvia:

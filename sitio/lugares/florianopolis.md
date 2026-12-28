@@ -35,15 +35,15 @@ Actualizado 2026-12-28T10:45:41-03:00. Última muestra de agua: 2026-12-21.
 - Praia da Armação do Pântano do Sul: Con cuidado (73/100). agua apta en 2 de sus 3 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
 - Lagoa da Conceição: Con cuidado (67/100). agua apta en 5 de sus 9 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
 - Praia do Cacupé: Con cuidado (62/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
-- Beira-Mar Norte: No te metas al agua. demasiada bacteria fecal en sus 3 puntos, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Caiacangaçú: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Tapera: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia das Palmeiras: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Balneário: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Bom Abrigo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Jardim Atlântico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do José Mendes: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Matadouro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Ribeirão da Ilha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Beira-Mar Norte: No te metas al agua. impropia por E. coli en sus 3 puntos, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Caiacangaçú: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Tapera: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia das Palmeiras: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Balneário: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Bom Abrigo: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Jardim Atlântico: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do José Mendes: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Matadouro: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Ribeirão da Ilha: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/florianopolis/
