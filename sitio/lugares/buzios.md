@@ -1,6 +1,6 @@
 # Playas de Búzios, 2026-12-28
 
-Actualizado 2026-12-28T01:50:29-03:00. Última muestra de agua: 2026-12-16.
+Actualizado 2026-12-28T02:12:40-03:00. Última muestra de agua: 2026-12-16.
 
 ## Búzios (RJ)
 

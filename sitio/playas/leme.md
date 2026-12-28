@@ -1,6 +1,6 @@
 # Leme, Río de Janeiro: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T01:50:29-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T02:12:40-03:00)
 - Motivo: agua apta y con buen historial
 - Puntaje: 96 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)

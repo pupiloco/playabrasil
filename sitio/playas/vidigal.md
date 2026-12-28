@@ -1,6 +1,6 @@
 # Vidigal, Río de Janeiro: Con cuidado
 
-- Día: 2026-12-28 (actualizado 2026-12-28T01:50:29-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T02:12:40-03:00)
 - Motivo: en los últimos boletines cambió seguido
 - Puntaje: 85 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)

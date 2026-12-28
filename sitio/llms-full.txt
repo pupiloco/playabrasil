@@ -1,6 +1,6 @@
 # Playa Brasil: estado de las playas
 
-Día 2026-12-28. Actualizado 2026-12-28T01:50:29-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T02:12:40-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
 Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestra de agua.
 
@@ -47,438 +47,438 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Bertioga (SP)
 
-- Boracéia: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Enseada: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Guaratuba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- São Lourenço: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
+- Boracéia: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- Enseada: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- Guaratuba: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- São Lourenço: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
 
 ## Caraguatatuba (SP)
 
-- Capricórnio: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Lagoa Azul: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Massaguaçu: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Mocóca: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Palmeiras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Porto Novo: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Tabatinga: Con cuidado (50/100). agua apta en 1 de sus 2 puntos. Olas s/d m. Muestra 2026-12-20.
-- Aruan: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Cocanha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Indaiá: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Martim de Sá: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Prainha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Capricórnio: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Lagoa Azul: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Massaguaçu: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Mocóca: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Palmeiras: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Porto Novo: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Tabatinga: Con cuidado (62/100). agua apta en 1 de sus 2 puntos; lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Aruan: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
+- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
+- Cocanha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
+- Indaiá: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
+- Martim de Sá: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
+- Prainha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
 
 ## Cubatão (SP)
 
-- Rio Perequê: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
+- Rio Perequê: Con cuidado (82/100). lluvia: esperá 24 horas. Olas s/d m. Muestra 2026-12-20.
 
 ## Guarujá (SP)
 
-- Astúrias: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Guaiúba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Iporanga: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Pernambuco: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Tombo: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Enseada: Con cuidado (65/100). agua apta en 3 de sus 4 puntos. Olas s/d m. Muestra 2026-12-20.
-- Pitangueiras: Con cuidado (50/100). agua apta en 1 de sus 2 puntos. Olas s/d m. Muestra 2026-12-20.
-- Perequê: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Astúrias: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Guaiúba: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Iporanga: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Pernambuco: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Tombo: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Enseada: Con cuidado (70/100). agua apta en 3 de sus 4 puntos; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Pitangueiras: Con cuidado (55/100). agua apta en 1 de sus 2 puntos; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Perequê: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 
 ## Iguape (SP)
 
-- Juréia: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas s/d m. Muestra 2026-02-01.
+- Juréia: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,1 m. Muestra 2026-02-01.
 
 ## Ilha Comprida (SP)
 
-- Balneário Adriana: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas s/d m. Muestra 2026-02-01.
-- Centro: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas s/d m. Muestra 2026-02-01.
-- Pontal: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas s/d m. Muestra 2026-02-01.
-- Prainha (Balsa): Sin dato. no hay una muestra vigente (la última es del 1/2). Olas s/d m. Muestra 2026-02-01.
+- Balneário Adriana: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
+- Centro: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
+- Pontal: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
+- Prainha (Balsa): Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
 
 ## Ilhabela (SP)
 
-- Armação: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Barreiros Norte: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Barreiros Sul: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Curral: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Engenho D'Água: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Feiticeira: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Ilha das Cabras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Itaguaçu: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Julião: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Perequê: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Pinto: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Portinho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Saco da Capela: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Sino: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Siriúba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Veloso: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Viana: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Itaquanduba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Armação: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Barreiros Norte: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Barreiros Sul: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Curral: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Engenho D'Água: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Feiticeira: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Grande: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Ilha das Cabras: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Itaguaçu: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Julião: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Perequê: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Pinto: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Portinho: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Saco da Capela: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Sino: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Siriúba: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Veloso: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Viana: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-20.
+- Itaquanduba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
 
 ## Itanhaém (SP)
 
-- Jardim São Fernando: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Praia dos Pescadores: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Sonho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Suarão: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Balneário Gaivota: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Balneário Jd Regina: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Campos Elíseos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Estância Balneária: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Jardim Cibratel: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Jardim Suarão: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Parque Balneário: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Jardim São Fernando: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Praia dos Pescadores: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Sonho: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Suarão: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Balneário Gaivota: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Balneário Jd Regina: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Campos Elíseos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Estância Balneária: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Jardim Cibratel: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Jardim Suarão: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Parque Balneário: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
 
 ## Mongaguá (SP)
 
-- Agenor de Campos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Central: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Flórida Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Itaóca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Santa Eugênia: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Vera Cruz: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Vila São Paulo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Agenor de Campos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Central: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Flórida Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Itaóca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Santa Eugênia: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Vera Cruz: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Vila São Paulo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
 
 ## Peruíbe (SP)
 
-- Guaraú: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Prainha: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Baln. S. J. Batista: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Icaraíba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Parque Turístico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Guaraú: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Prainha: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Baln. S. J. Batista: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Icaraíba: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
+- Parque Turístico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
 
 ## Praia Grande (SP)
 
-- Ocian: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Aviação: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Balneario Flórida: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Boqueirão: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Canto do Forte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Guilhermina: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Jardim Solemar: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Maracanã: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Real: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Vila Caiçara: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Vila Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Vila Tupi: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Ocian: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Aviação: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Balneario Flórida: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Boqueirão: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Canto do Forte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Guilhermina: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Jardim Solemar: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Maracanã: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Real: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Vila Caiçara: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Vila Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Vila Tupi: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 
 ## Santos (SP)
 
-- Aparecida: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Boqueirão: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Embaré: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Gonzaga: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- José Menino: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Pompeia: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Ponta da Praia: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Aparecida: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Boqueirão: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Embaré: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Gonzaga: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- José Menino: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Pompeia: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Ponta da Praia: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 
 ## São Sebastião (SP)
 
-- Arrastão: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Baleia: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Barequeçaba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Boiçucanga: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Boracéia: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Camburi: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Camburizinho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Cigarras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Deserta: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Engenho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Guaecá: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Juqueí: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Juréia do Norte: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Maresias: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Paúba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Pontal da Cruz: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Porto Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Preta: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Saí: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Santiago: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Toque-Toque Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Una: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Prainha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Preta do Norte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- São Francisco: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Toque-Toque Pequeno: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Arrastão: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Baleia: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Barequeçaba: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Boiçucanga: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Boracéia: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Camburi: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Camburizinho: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Cigarras: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Deserta: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Engenho: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Grande: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Guaecá: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Juqueí: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Juréia do Norte: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Maresias: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Paúba: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Pontal da Cruz: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Porto Grande: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Preta: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Saí: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Santiago: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Toque-Toque Grande: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Una: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-20.
+- Prainha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
+- Preta do Norte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
+- São Francisco: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
+- Toque-Toque Pequeno: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,9 m. Muestra 2026-12-20.
 
 ## São Vicente (SP)
 
-- Gonzaguinha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Itararé: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Milionários: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Praia da Divisa: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Praia da Ilha Porchat: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Prainha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Gonzaguinha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Itararé: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Milionários: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Praia da Divisa: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Praia da Ilha Porchat: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
+- Prainha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 
 ## Ubatuba (SP)
 
-- Domingas Dias: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Dura: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Enseada: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Félix: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Fortaleza: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Iperoig: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Itamambuca: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Lagoa Prumirim: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Lagoinha: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Lázaro: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Maranduba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Perequê-Açu: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Picinguaba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Praia das Palmas (Ilha Anchieta): Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Praia de Fora (Ilha Anchieta): Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Praia do Presídio (Ilha Anchieta): Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Praia do Prumirim: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Praia do Sapateiro (Ilha Anchieta): Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Praia do Sul (Ilha Anchieta): Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Prainha do Engenho (Ilha Anchieta): Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Prainha do Leste (Ilha Anchieta): Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Pulso: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Rio Itamambuca: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Santa Rita: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Sapé: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Sununga: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Tenório: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Toninhas: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Vermelha: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Vermelha do Norte: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
-- Itaguá: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
-- Perequê-Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas s/d m. Muestra 2026-12-20.
+- Domingas Dias: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Dura: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Enseada: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Félix: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Fortaleza: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Grande: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Iperoig: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Itamambuca: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Lagoa Prumirim: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Lagoinha: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Lázaro: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Maranduba: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Perequê-Açu: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Picinguaba: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Praia das Palmas (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Praia de Fora (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Praia do Presídio (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Praia do Prumirim: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Praia do Sapateiro (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Praia do Sul (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Prainha do Engenho (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Prainha do Leste (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Pulso: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Rio Itamambuca: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Santa Rita: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Sapé: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Sununga: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Tenório: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Toninhas: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Vermelha: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Vermelha do Norte: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Itaguá: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
+- Perequê-Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
 
 ## Araranguá (SC)
 
-- Praia do Morro dos Conventos: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia do Morro dos Conventos: Andá (80/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-21.
 
 ## Balneário Arroio do Silva (SC)
 
-- Praia do Arroio do Silva: Con cuidado (70/100). agua apta en 5 de sus 6 puntos. Olas s/d m. Muestra 2026-12-21.
+- Praia do Arroio do Silva: Con cuidado (69/100). agua apta en 5 de sus 6 puntos. Olas 1,5 m. Muestra 2026-12-21.
 
 ## Balneário Barra do Sul (SC)
 
-- Lagoa Boca da Barra - Na Foz do Canal do Linguado: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Barra do Sul: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Canal do Linguado: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Lagoa Boca da Barra - Na Foz do Canal do Linguado: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
+- Praia da Barra do Sul: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
+- Canal do Linguado: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Balneário Camboriú (SC)
 
-- Praia das Laranjeiras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Taquaras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Estaleirinho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Estaleiro: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia Central: Con cuidado (32/100). agua apta en 2 de sus 10 puntos. Olas s/d m. Muestra 2026-12-21.
+- Praia das Laranjeiras: Andá (92/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Taquaras: Andá (92/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Estaleirinho: Andá (92/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Estaleiro: Andá (92/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-21.
+- Praia Central: Con cuidado (44/100). agua apta en 2 de sus 10 puntos. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Balneário Gaivota (SC)
 
-- Praia das Gaivotas: Con cuidado (72/100). agua apta en 6 de sus 7 puntos. Olas s/d m. Muestra 2026-12-21.
+- Praia das Gaivotas: Con cuidado (72/100). agua apta en 6 de sus 7 puntos; lluvia: esperá 24 horas. Olas 1,4 m. Muestra 2026-12-21.
 
 ## Balneário Piçarras (SC)
 
-- Praia de Piçarras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia de Piçarras: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Balneário Rincão (SC)
 
-- Lagoa do Faxinal: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Lagoa dos Esteves: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Lagoa dos Freitas: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Rincão: Con cuidado (68/100). agua apta en 4 de sus 5 puntos. Olas s/d m. Muestra 2026-12-21.
+- Lagoa do Faxinal: Andá (81/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-21.
+- Lagoa dos Esteves: Andá (81/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-21.
+- Lagoa dos Freitas: Andá (81/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-21.
+- Praia do Rincão: Con cuidado (69/100). agua apta en 4 de sus 5 puntos. Olas 1,3 m. Muestra 2026-12-21.
 
 ## Barra Velha (SC)
 
-- Praia do Cerro: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Barra Velha: Con cuidado (60/100). agua apta en 2 de sus 3 puntos. Olas s/d m. Muestra 2026-12-21.
-- Lagoa de Barra Velha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Praia do Cerro: Andá (91/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Barra Velha: Con cuidado (71/100). agua apta en 2 de sus 3 puntos. Olas 0,9 m. Muestra 2026-12-21.
+- Lagoa de Barra Velha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Biguaçu (SC)
 
-- Praia de São Miguel: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas s/d m. Muestra 2026-12-16.
+- Praia de São Miguel: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas 0,6 m. Muestra 2026-12-16.
 
 ## Bombinhas (SC)
 
-- Praia da Conceição: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Quatro Ilhas: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Canto Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Canto Grande - Mar de Fora: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Mariscal: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Retiro dos Padres: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Bombas: Con cuidado (60/100). agua apta en 2 de sus 3 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia de Bombinhas: Con cuidado (60/100). agua apta en 2 de sus 3 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia de Zimbros: Con cuidado (50/100). agua apta en 1 de sus 2 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia de Morrinhos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Praia da Conceição: Andá (94/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Quatro Ilhas: Andá (94/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Canto Grande: Andá (94/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Canto Grande - Mar de Fora: Andá (94/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Mariscal: Andá (94/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Retiro dos Padres: Andá (94/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Bombas: Con cuidado (74/100). agua apta en 2 de sus 3 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Bombinhas: Con cuidado (74/100). agua apta en 2 de sus 3 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Zimbros: Con cuidado (64/100). agua apta en 1 de sus 2 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Morrinhos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 
 ## Florianópolis (SC)
 
-- Lagoa do Peri: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Barra da Lagoa: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Base Aérea: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Cachoeira do Bom Jesus: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Daniela: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Joaquina: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Lagoinha do Norte: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Saudade: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Solidão: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Canajurê: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Canasvieiras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Jurerê: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Jurerê Internacional: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Ponta das Canas: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Santo Antônio de Lisboa: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Cachoeira do Bom Jesus: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Campeche: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Forte: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Itaguaçu: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Meio: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Moçambique: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Morro das Pedras: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Pântano do Sul: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Sambaqui: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Santinho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia Mole: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia dos Ingleses: Con cuidado (73/100). agua apta en 7 de sus 8 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia Brava: Con cuidado (65/100). agua apta en 3 de sus 4 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia da Armação do Pântano do Sul: Con cuidado (60/100). agua apta en 2 de sus 3 puntos. Olas s/d m. Muestra 2026-12-21.
-- Lagoa da Conceição: Con cuidado (57/100). agua apta en 5 de sus 9 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia do Cacupé: Con cuidado (50/100). agua apta en 1 de sus 2 puntos. Olas s/d m. Muestra 2026-12-21.
-- Beira-Mar Norte: No te metas al agua. demasiada bacteria fecal en sus 3 puntos, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia da Caiacangaçú: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia da Tapera: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia das Palmeiras: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia do Balneário: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia do Bom Abrigo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia do Jardim Atlântico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia do José Mendes: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia do Matadouro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia do Ribeirão da Ilha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Lagoa do Peri: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Barra da Lagoa: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Base Aérea: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Cachoeira do Bom Jesus: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Daniela: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Joaquina: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Lagoinha do Norte: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Saudade: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Solidão: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Canajurê: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Canasvieiras: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Jurerê: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Jurerê Internacional: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Ponta das Canas: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Santo Antônio de Lisboa: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Cachoeira do Bom Jesus: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Campeche: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Forte: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Itaguaçu: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Meio: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Moçambique: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Morro das Pedras: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Pântano do Sul: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Sambaqui: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Santinho: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia Mole: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia dos Ingleses: Con cuidado (89/100). agua apta en 7 de sus 8 puntos. Olas 0,7 m. Muestra 2026-12-21.
+- Praia Brava: Con cuidado (81/100). agua apta en 3 de sus 4 puntos. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Armação do Pântano do Sul: Con cuidado (76/100). agua apta en 2 de sus 3 puntos. Olas 0,7 m. Muestra 2026-12-21.
+- Lagoa da Conceição: Con cuidado (74/100). agua apta en 5 de sus 9 puntos. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Cacupé: Con cuidado (66/100). agua apta en 1 de sus 2 puntos. Olas 0,7 m. Muestra 2026-12-21.
+- Beira-Mar Norte: No te metas al agua. demasiada bacteria fecal en sus 3 puntos, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Caiacangaçú: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Tapera: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia das Palmeiras: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Balneário: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Bom Abrigo: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Jardim Atlântico: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do José Mendes: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Matadouro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Ribeirão da Ilha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
 
 ## Garopaba (SC)
 
-- Praia da Vigia: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Garopaba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Siriú: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Lagoa da Ferrugem: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Praia da Vigia: Andá (86/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Praia de Garopaba: Andá (86/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Siriú: Andá (86/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Lagoa da Ferrugem: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 1,2 m. Muestra 2026-12-21.
 
 ## Governador Celso Ramos (SC)
 
-- Praia da Armação da Piedade: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-16.
-- Praia da Costeira da Armação- Baía dos Golfinhos: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-16.
-- Praia da Figueira: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia das Cordas: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-16.
-- Praia de Palmas: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-16.
-- Praia do Antônio Correa: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Fayet: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Magalhães: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-16.
-- Praia do Passador: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Tinguá: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia dos Currais: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-16.
-- Praia da Fazenda da Armação: Con cuidado (50/100). agua apta en 1 de sus 2 puntos. Olas s/d m. Muestra 2026-12-16.
-- Praia do Antenor: Con cuidado (50/100). agua apta en 1 de sus 2 puntos. Olas s/d m. Muestra 2026-12-16.
-- Praia da Caieira do Norte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia da Camboa: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas s/d m. Muestra 2026-12-16.
-- Praia da Leca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia de Calheiros: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas s/d m. Muestra 2026-12-16.
-- Praia de Canto de Ganchos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas s/d m. Muestra 2026-12-16.
-- Praia de Ganchos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas s/d m. Muestra 2026-12-16.
-- Praia de Ganchos de Fora: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas s/d m. Muestra 2026-12-16.
-- Praia de Ganchos do Meio: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia do Leco: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Praia da Armação da Piedade: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Costeira da Armação- Baía dos Golfinhos: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Figueira: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia das Cordas: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Praia de Palmas: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Praia do Antônio Correa: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Fayet: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Magalhães: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Praia do Passador: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Tinguá: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia dos Currais: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia Grande: Andá (97/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Fazenda da Armação: Con cuidado (67/100). agua apta en 1 de sus 2 puntos. Olas 0,7 m. Muestra 2026-12-16.
+- Praia do Antenor: Con cuidado (67/100). agua apta en 1 de sus 2 puntos. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Caieira do Norte: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Camboa: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas 0,7 m. Muestra 2026-12-16.
+- Praia da Leca: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Calheiros: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas 0,7 m. Muestra 2026-12-16.
+- Praia de Canto de Ganchos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas 0,7 m. Muestra 2026-12-16.
+- Praia de Ganchos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas 0,7 m. Muestra 2026-12-16.
+- Praia de Ganchos de Fora: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 16/12. Olas 0,7 m. Muestra 2026-12-16.
+- Praia de Ganchos do Meio: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Leco: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
 
 ## Imbituba (SC)
 
-- Lagoa de Ibiraquera: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Barra de Ibiraquera: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Ribanceira: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Vila: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Porto: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Rosa: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Lagoa de Ibiraquera: Andá (87/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-21.
+- Praia da Barra de Ibiraquera: Andá (87/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-21.
+- Praia da Ribanceira: Andá (87/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-21.
+- Praia da Vila: Andá (87/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-21.
+- Praia do Porto: Andá (87/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-21.
+- Praia do Rosa: Andá (87/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-21.
 
 ## Itajaí (SC)
 
-- Praia Brava: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Cabeçudas: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Atalaia: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia Brava: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
+- Praia de Cabeçudas: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
+- Praia do Atalaia: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Itapema (SC)
 
-- Praia de Itapema: Con cuidado (57/100). agua apta en 5 de sus 8 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia da Ilhota: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Praia de Itapema: Con cuidado (69/100). agua apta en 5 de sus 8 puntos. Olas 0,9 m. Muestra 2026-12-21.
+- Praia da Ilhota: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Itapoá (SC)
 
-- Praia de Itapoá: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Itapoá - No Rio: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Pontal Norte: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia de Itapoá: Con cuidado (93/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-21.
+- Praia de Itapoá - No Rio: Con cuidado (93/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-21.
+- Praia do Pontal Norte: Con cuidado (93/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-21.
 
 ## Jaguaruna (SC)
 
-- Canal do Camacho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Lagoa do Arroio Corrente: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Arroio Corrente: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Canal do Camacho: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-21.
+- Lagoa do Arroio Corrente: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-21.
+- Praia do Arroio Corrente: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-21.
 
 ## Joinville (SC)
 
-- Praia do Vigorelli: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia do Vigorelli: Andá (95/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
 
 ## Laguna (SC)
 
-- Lagoa de Cabeçuda: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Tereza: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Itapirubá: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Cardoso: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Gi: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Mar Grosso: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Prainha do Farol: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Lagoa de Cabeçuda: Andá (85/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Tereza: Andá (85/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Praia de Itapirubá: Andá (85/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Cardoso: Andá (85/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Gi: Andá (85/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Mar Grosso: Andá (85/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
+- Prainha do Farol: Andá (85/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-21.
 
 ## Navegantes (SC)
 
-- Praia de Navegantes: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Gravatá: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia de Navegantes: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Gravatá: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Palhoça (SC)
 
-- Guarda do Embaú: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Sonho: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Pinheira: Con cuidado (60/100). agua apta en 2 de sus 3 puntos. Olas s/d m. Muestra 2026-12-21.
-- Praia de Fora: Con cuidado (50/100). agua apta en 1 de sus 2 puntos. Olas s/d m. Muestra 2026-12-21.
+- Guarda do Embaú: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia do Sonho: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Pinheira: Con cuidado (76/100). agua apta en 2 de sus 3 puntos. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Fora: Con cuidado (66/100). agua apta en 1 de sus 2 puntos. Olas 0,7 m. Muestra 2026-12-21.
 
 ## Passo de Torres (SC)
 
-- Praia de Passo de Torres: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia de Passo de Torres: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-21.
 
 ## Paulo Lopes (SC)
 
-- Praia da Guarda do Embaú: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+- Praia da Guarda do Embaú: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
 
 ## Penha (SC)
 
-- Bacia da Vovó: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de São Miguel: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Quilombo: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia Grande: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia Vermelha: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia Alegre: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia da Armação do Itapocorói: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia da Fortaleza: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Bacia da Vovó: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de São Miguel: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia do Quilombo: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia Grande: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia Vermelha: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia Alegre: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
+- Praia da Armação do Itapocorói: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
+- Praia da Fortaleza: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 
 ## Porto Belo (SC)
 
-- Praia de Porto Belo: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Perequê: Con cuidado (60/100). agua apta en 2 de sus 3 puntos. Olas s/d m. Muestra 2026-12-21.
+- Praia de Porto Belo: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-21.
+- Praia de Perequê: Con cuidado (76/100). agua apta en 2 de sus 3 puntos. Olas 0,7 m. Muestra 2026-12-21.
 
 ## São Francisco do Sul (SC)
 
-- Praia da Enseada: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Itaguaçú: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia de Ubatuba: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia do Capri: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Prainha: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
-- Praia da Figueira: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
-- Praia dos Ingleses: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Praia da Enseada: Andá (92/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Itaguaçú: Andá (92/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Ubatuba: Andá (92/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Capri: Andá (92/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Prainha: Andá (92/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Figueira: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
+- Praia dos Ingleses: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 
 ## São José (SC)
 
-- Praia de Guararema: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas s/d m. Muestra 2026-12-21.
+- Praia de Guararema: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.

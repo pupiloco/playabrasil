@@ -1,9 +1,9 @@
 # Playas de Cubatão, 2026-12-28
 
-Actualizado 2026-12-28T01:50:29-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-28T02:12:40-03:00. Última muestra de agua: 2026-12-20.
 
 ## Cubatão (SP)
 
-- Rio Perequê: Andá (80/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-20.
+- Rio Perequê: Con cuidado (82/100). lluvia: esperá 24 horas. Olas s/d m. Muestra 2026-12-20.
 
 Fuente: https://playabrasil.com/lugares/cubatao/

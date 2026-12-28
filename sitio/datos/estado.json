@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-28T01:50:29-03:00",
+ "corrida": "2026-12-28T02:12:40-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
@@ -9,12 +9,22 @@
   "clima": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "Pronóstico del 2026-12-28 al 2027-01-04"
+   "detalle": "46 zonas, del 2026-12-28 al 2027-01-04"
   },
   "valores": {
    "ok": false,
    "ultimo_ok": null,
    "detalle": "ValueError: no encontré el enlace a Dados Brutos. URLError: <urlopen error timed out>; URLError: <urlopen error timed out>"
+  },
+  "sp": {
+   "ok": true,
+   "ultimo_ok": "2026-12-28",
+   "detalle": "175 puntos al 2026-12-21: 116 aptos, 54 impropios, 5 sin control vigente"
+  },
+  "sc": {
+   "ok": true,
+   "ultimo_ok": "2026-12-28",
+   "detalle": "265 puntos al 2026-12-21: 199 aptos, 64 impropios, 2 sin control vigente"
   }
  }
 }

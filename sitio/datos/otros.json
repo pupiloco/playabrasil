@@ -41,7 +41,7 @@
      {
       "nombre": "Indaiá",
       "ll": [
-       -23.81668,
+       -23.81667,
        -46.04913
       ],
       "ok": 1,
@@ -706,7 +706,7 @@
      {
       "nombre": "Centro",
       "ll": [
-       -24.74983,
+       -24.74982,
        -47.55189
       ],
       "ok": null,
@@ -802,7 +802,7 @@
       "nombre": "Barreiros Sul",
       "ll": [
        -23.7645,
-       -45.34893
+       -45.34892
       ],
       "ok": 1,
       "fecha": "2026-12-20"
@@ -1726,7 +1726,7 @@
       "nombre": "Aviação",
       "ll": [
        -24.01854,
-       -46.44118
+       -46.44117
       ],
       "ok": 0,
       "fecha": "2026-12-20"
@@ -1879,7 +1879,7 @@
      {
       "nombre": "Ocian",
       "ll": [
-       -24.02958,
+       -24.02957,
        -46.47376
       ],
       "ok": 1,
@@ -2034,7 +2034,7 @@
       "nombre": "Embaré",
       "ll": [
        -23.97622,
-       -46.31898
+       -46.31897
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -2425,7 +2425,7 @@
      {
       "nombre": "R. Cristiana",
       "ll": [
-       -23.76713,
+       -23.76712,
        -45.74297
       ],
       "ok": 1,
@@ -4285,7 +4285,7 @@
       "nombre": "Ponto 06, Entre as Ruas Maria Athanisia da Costa Chaves e Chapecó, ao lado do Posto de Guarda-Vidas",
       "ll": [
        -26.70322,
-       -48.68162
+       -48.68161
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -4391,7 +4391,7 @@
       "nombre": "Ponto 06, Avenida Vereador Manoel dos Santos, n°1555",
       "ll": [
        -27.14834,
-       -48.48342
+       -48.48343
       ],
       "ok": 0,
       "fecha": "2026-12-21"
@@ -4589,7 +4589,7 @@
      {
       "nombre": "Ponto 17, Ao final da Avenida Garoupas",
       "ll": [
-       -27.14511,
+       -27.1451,
        -48.47675
       ],
       "ok": 1,
@@ -4835,7 +4835,7 @@
       "nombre": "Ponto 92, Rodovia Francisco Thomaz dos Santos, SC-406, n°3512, no mar",
       "ll": [
        -27.72683,
-       -48.5068
+       -48.50681
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -5250,7 +5250,7 @@
      {
       "nombre": "Ponto 19, Em frente à Rodovia Jornalista Maurício Sirotski Sobrinho, n°721",
       "ll": [
-       -27.43818,
+       -27.43817,
        -48.48638
       ],
       "ok": 1,
@@ -5260,7 +5260,7 @@
       "nombre": "Ponto 76, Em frente à Avenida dos Búzios",
       "ll": [
        -27.43275,
-       -48.51315
+       -48.51316
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -5313,7 +5313,7 @@
       "nombre": "Ponto 70, Em frente à Rua Alcina Janis, n°244, no mar",
       "ll": [
        -27.41366,
-       -48.42815
+       -48.42814
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -5418,7 +5418,7 @@
      {
       "nombre": "Ponto 56, Em frente à Rua do Paraíso, n°73",
       "ll": [
-       -27.42056,
+       -27.42057,
        -48.43477
       ],
       "ok": 1,
@@ -5521,7 +5521,7 @@
       "nombre": "Ponto 17, Servidão José Cardoso de Oliveira, n°87, na entrada da praia ao lado do Posto de Guarda-Vidas",
       "ll": [
        -27.43426,
-       -48.51969
+       -48.51968
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -5564,7 +5564,7 @@
      {
       "nombre": "Ponto 01, Em frente à Rua Elesbão Pinto da Luz",
       "ll": [
-       -27.57397,
+       -27.57396,
        -48.59741
       ],
       "ok": 0,
@@ -6095,7 +6095,7 @@
       "nombre": "Ponto 08, Final da Rua Gerino Belmiro dos Santos, próximo ao riacho",
       "ll": [
        -27.36499,
-       -48.55197
+       -48.55196
       ],
       "ok": 0,
       "fecha": "2026-12-16"
@@ -6983,7 +6983,7 @@
      {
       "nombre": "Ponto 05, Em frente à Avenida 11 Dom Henrique II, no final da rampa, no rio",
       "ll": [
-       -26.00597,
+       -26.00598,
        -48.6046
       ],
       "ok": 1,
@@ -7575,7 +7575,7 @@
       "nombre": "Ponto 04, Em frente à Rua Blumenau",
       "ll": [
        -26.79063,
-       -48.61543
+       -48.61542
       ],
       "ok": 0,
       "fecha": "2026-12-21"
@@ -7618,7 +7618,7 @@
      {
       "nombre": "Ponto 03, Em frente à Rua Inês de Souza",
       "ll": [
-       -26.77322,
+       -26.77321,
        -48.63825
       ],
       "ok": 1,
@@ -7671,7 +7671,7 @@
      {
       "nombre": "Ponto 09, Em frente à Rua Antônio Benjamin da Costa, ao lado do Posto de Guarda-Vidas",
       "ll": [
-       -26.80335,
+       -26.80334,
        -48.59723
       ],
       "ok": 1,
@@ -7693,7 +7693,7 @@
      {
       "nombre": "Ponto 03, Avenida Senador Atílio Fontana, n°266, foz do Rio Perequizinho",
       "ll": [
-       -27.15553,
+       -27.15552,
        -48.56435
       ],
       "ok": 0,
@@ -7703,7 +7703,7 @@
       "nombre": "Ponto 05, Em frente à Avenida Almirante Fonseca Neves",
       "ll": [
        -27.1458,
-       -48.58329
+       -48.5833
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -7742,7 +7742,7 @@
      {
       "nombre": "Ponto 02, Ao final da Rua João Benedito Guerreiro",
       "ll": [
-       -27.15757,
+       -27.15756,
        -48.55264
       ],
       "ok": 1,
@@ -7783,7 +7783,7 @@
       "nombre": "Ponto 08, Avenida Atlântica, n°20347, ao lado do Posto de Guarda-Vidas",
       "ll": [
        -26.22387,
-       -48.51517
+       -48.51516
       ],
       "ok": 1,
       "fecha": "2026-12-21"
