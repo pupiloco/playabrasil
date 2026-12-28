@@ -4,7 +4,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {compactar, expandir, sumar, evaluar, lugarId, ruta} from '../sitio/criterio.js';
 
-const {playas, clima} = JSON.parse(fs.readFileSync(new URL('datos.json', import.meta.url)));
+const {playas, clima} = JSON.parse(fs.readFileSync(new URL('datos.json', import.meta.url))), AR = JSON.parse(fs.readFileSync(new URL('argentina.json', import.meta.url)));
+playas.push(...AR); for (const b of AR) { clima.zonas[b.clima] ??= Object.values(clima.zonas)[0]; if (b.mar) clima.mar[b.mar] ??= Object.values(clima.mar)[0]; }
 const copia = x => JSON.parse(JSON.stringify(x)), {mapa, detalle} = copia(compactar(playas, clima)), L = expandir(mapa.playas), HOY = clima.dias[0];
 
 test('mismo veredicto, motivos y puntaje, todas las playas y todos los días', () => {
@@ -15,7 +16,7 @@ test('con el detalle queda completo', () => {
   sumar(L, mapa.clima, detalle);
   for (const [k, b] of playas.entries()) {
     assert.deepEqual(L[k].puntos.map(p => [p.id, p.nombre, p.ok]), b.puntos.map(p => [p.id, p.nombre, p.ok]));
-    for (const c of ['nombre', 'uf', 'norma', 'region', 'municipio', 'zona', 'clima', 'mar', 'exposicion', 'nordeste', 'verano', 'texto', 'nota', 'fecha', 'fuente']) assert.equal(L[k][c], b[c], `${b.id} ${c}`);
+    for (const c of ['nombre', 'uf', 'norma', 'region', 'municipio', 'zona', 'clima', 'mar', 'exposicion', 'nordeste', 'verano', 'texto', 'nota', 'fecha', 'fuente', 'url', 'origen', 'porque', 'bien', 'alertas', 'prohibido']) assert.deepEqual(L[k][c], b[c], `${b.id} ${c}`);
     assert.equal(lugarId(L[k]), lugarId(b)); assert.equal(ruta(L[k]), ruta(b));
     assert.deepEqual(evaluar(L[k], mapa.clima, 0, HOY), evaluar(b, clima, 0, HOY));
   }

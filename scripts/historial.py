@@ -6,6 +6,8 @@ Muestra: [fecha, calificación, valor, lluvia]
   calificación  1 apto, 0 impropio, null no informada, 0.5 solo se sabe que la playa dio apta en parte de sus puntos
   valor         bacterias cada 100 ml; texto si el laboratorio informó un límite ("<10", ">24196"); null si no se publicó
   lluvia        0 sin lluvia, 1 débil, 2 moderada, 3 intensa (solo Santa Catarina). Los null del final no se escriben.
+En el río Uruguay (CARU) siguen dos más: E. coli cada 100 ml y cianobacterias (0 vigilancia, 1 alerta 1, 2 alerta 2);
+  ahí la calificación dice si esa muestra quedó dentro del valor guía, y es cuenta nuestra.
 """
 import csv, html, io, json, re, sys, time, unicodedata, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
@@ -16,9 +18,9 @@ SEMANAL = "https://sistemasinter.cetesb.sp.gov.br/praias/qualipraias-web.html"
 MICRO = "https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos"
 IMA_CSV = "https://balneabilidade.ima.sc.gov.br/relatorio/exportarCSV"
 DESDE = 2025
-UNIDAD = {"RJ": "NMP de enterococos por 100 ml", "SP": "UFC de enterococos por 100 ml", "SC": "NMP de E. coli por 100 ml"}
-LIMITES = {"RJ": [100, 400], "SP": [100, 400], "SC": [800, 2000]}
-PROPIOS = set(UNIDAD)  # estados con lector propio; de los demás solo hay calificación
+UNIDAD = {"ER": "UFC de enterococos por 100 ml", "COR": "UFC de enterococos por 100 ml", "RJ": "NMP de enterococos por 100 ml", "SP": "UFC de enterococos por 100 ml", "SC": "NMP de E. coli por 100 ml"}
+LIMITES = {"ER": [35, 35], "COR": [35, 35], "RJ": [100, 400], "SP": [100, 400], "SC": [800, 2000]}
+PROPIOS = {"RJ", "SP", "SC"}  # estados con lector propio; de los demás solo hay calificación
 LLUVIA = {"ausente": 0, "fraca": 1, "moderada": 2, "intensa": 3}
 
 
@@ -55,9 +57,9 @@ def fundir(viejas, nuevas, tolerancia=0):
 
     tolerancia: días de diferencia que se consideran la misma muestra (CETESB titula la semana por el domingo).
     """
-    s = {m[0]: list(m) + [None] * (4 - len(m)) for m in viejas}
+    s = {m[0]: list(m) + [None] * (6 - len(m)) for m in viejas}
     for n in nuevas:
-        n = list(n) + [None] * (4 - len(n)); d = date.fromisoformat(n[0])
+        n = list(n) + [None] * (6 - len(n)); d = date.fromisoformat(n[0])
         k = n[0] if n[0] in s else next((f for f in (str(d + timedelta(days=i * z)) for i in range(1, tolerancia + 1) for z in (1, -1)) if f in s), None)
         if k is None: s[n[0]] = n
         else: s[k] = [k] + [b if b is not None else a for a, b in zip(s[k][1:], n[1:])]

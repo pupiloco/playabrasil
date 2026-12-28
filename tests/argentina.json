@@ -1,0 +1,325 @@
+[
+ {
+  "id": "bue-mar-del-plata-varese",
+  "nombre": "Varese",
+  "uf": "BUE",
+  "norma": "BUE",
+  "region": "BUE",
+  "municipio": "Mar del Plata",
+  "zona": "bue-mar-del-plata",
+  "clima": "bue-mar-del-plata",
+  "mar": "bue-mar-del-plata",
+  "exposicion": "sin",
+  "nordeste": false,
+  "verano": null,
+  "texto": "",
+  "nota": "",
+  "fecha": "2026-12-28",
+  "fuente": "Obras Sanitarias de Mar del Plata",
+  "url": "https://www.osmgp.gov.ar/osse/banabilidad/",
+  "origen": "mdp",
+  "porque": "",
+  "bien": "calidad «excelente» según el municipio, diciembre de 2026",
+  "alertas": [],
+  "puntos": [
+   {
+    "id": "osse",
+    "nombre": "Varese",
+    "ll": [
+     -38.0056,
+     -57.55
+    ],
+    "ok": 1,
+    "fecha": "2026-12-28",
+    "ult": [
+     [
+      "2026-12-28",
+      1
+     ]
+    ]
+   }
+  ],
+  "historial": [
+   [
+    "2026-12-28",
+    1
+   ]
+  ],
+  "anual": null
+ },
+ {
+  "id": "er-concordia-playa-las-palmeras",
+  "nombre": "Playa Las Palmeras",
+  "uf": "ER",
+  "norma": "ER",
+  "region": "ER",
+  "municipio": "Concordia",
+  "zona": "er-concordia",
+  "clima": "er-concordia",
+  "mar": "er-concordia",
+  "exposicion": "río",
+  "nordeste": false,
+  "verano": null,
+  "texto": "",
+  "nota": "",
+  "fecha": "2026-12-21",
+  "fuente": "CARU",
+  "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+  "origen": "caru",
+  "porque": "",
+  "alertas": [
+   "hay cianobacterias en alerta 1: enjuagate con agua limpia al salir"
+  ],
+  "puntos": [
+   {
+    "id": "caru",
+    "nombre": "Playa Las Palmeras",
+    "ll": [
+     -31.2,
+     -57.95
+    ],
+    "ok": 1,
+    "fecha": "2026-12-21",
+    "ult": [
+     [
+      "2026-10-19",
+      0,
+      82,
+      null,
+      358,
+      0
+     ],
+     [
+      "2026-11-17",
+      1,
+      17,
+      null,
+      64,
+      0
+     ],
+     [
+      "2026-12-07",
+      1,
+      16,
+      null,
+      102,
+      0
+     ],
+     [
+      "2026-12-14",
+      0,
+      9,
+      null,
+      59,
+      2
+     ],
+     [
+      "2026-12-21",
+      1,
+      3,
+      null,
+      92,
+      1
+     ]
+    ]
+   }
+  ],
+  "historial": [
+   [
+    "2026-10-19",
+    0
+   ],
+   [
+    "2026-11-17",
+    1
+   ],
+   [
+    "2026-12-07",
+    1
+   ],
+   [
+    "2026-12-14",
+    0
+   ],
+   [
+    "2026-12-21",
+    1
+   ]
+  ],
+  "anual": null
+ },
+ {
+  "id": "er-federacion-playa-grande",
+  "nombre": "Playa Grande",
+  "uf": "ER",
+  "norma": "ER",
+  "region": "ER",
+  "municipio": "Federación",
+  "zona": "er-federacion",
+  "clima": "er-federacion",
+  "mar": "er-federacion",
+  "exposicion": "río",
+  "nordeste": false,
+  "verano": null,
+  "texto": "",
+  "nota": "",
+  "fecha": "2026-12-21",
+  "fuente": "CARU",
+  "url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
+  "origen": "caru",
+  "porque": "el promedio de sus últimas 5 muestras da 57 enterococos cada 100 ml, y el máximo es 35",
+  "alertas": [],
+  "puntos": [
+   {
+    "id": "caru",
+    "nombre": "Playa Grande",
+    "ll": [
+     -31,
+     -57.89
+    ],
+    "ok": 0,
+    "fecha": "2026-12-21",
+    "ult": [
+     [
+      "2026-09-14",
+      1,
+      8,
+      null,
+      32,
+      0
+     ],
+     [
+      "2026-10-19",
+      1,
+      14,
+      null,
+      8,
+      0
+     ],
+     [
+      "2026-12-08",
+      0,
+      50,
+      null,
+      166,
+      0
+     ],
+     [
+      "2026-12-14",
+      0,
+      200,
+      null,
+      180,
+      0
+     ],
+     [
+      "2026-12-21",
+      0,
+      515,
+      null,
+      160,
+      0
+     ]
+    ]
+   }
+  ],
+  "historial": [
+   [
+    "2026-09-14",
+    1
+   ],
+   [
+    "2026-10-19",
+    1
+   ],
+   [
+    "2026-12-08",
+    0
+   ],
+   [
+    "2026-12-14",
+    0
+   ],
+   [
+    "2026-12-21",
+    0
+   ]
+  ],
+  "anual": null
+ },
+ {
+  "id": "nqn-villa-la-angostura-lago-espejo",
+  "nombre": "Lago Espejo",
+  "uf": "NQN",
+  "norma": "NQN",
+  "region": "NQN",
+  "municipio": "Villa La Angostura",
+  "zona": "nqn-villa-la-angostura",
+  "clima": "nqn-villa-la-angostura",
+  "mar": "nqn-villa-la-angostura",
+  "exposicion": "lago",
+  "nordeste": false,
+  "verano": null,
+  "texto": "",
+  "nota": "",
+  "fecha": "2026-12-16",
+  "fuente": "Recursos Hídricos de Neuquén",
+  "url": "https://www.patagonia.press/regionales/2026/12/16/calidad-del-agua-en-neuquen-como-llegan-los-40-balnearios-al-verano-25653.html",
+  "origen": "pub",
+  "porque": "la provincia habló de buenos resultados el 16/12, pero no publicó los valores",
+  "alertas": [],
+  "puntos": [
+   {
+    "id": "pub",
+    "nombre": "Lago Espejo",
+    "ll": [
+     -40.685,
+     -71.7
+    ],
+    "ok": null,
+    "fecha": "2026-12-16",
+    "ult": []
+   }
+  ],
+  "historial": [],
+  "anual": null
+ },
+ {
+  "id": "sfe-santa-fe-costanera-este",
+  "nombre": "Costanera Este",
+  "uf": "SFE",
+  "norma": "SFE",
+  "region": "SFE",
+  "municipio": "Santa Fe",
+  "zona": "sfe-santa-fe",
+  "clima": "sfe-santa-fe",
+  "mar": "sfe-santa-fe",
+  "exposicion": "río",
+  "nordeste": false,
+  "verano": null,
+  "texto": "",
+  "nota": "",
+  "fecha": "2026-12-28",
+  "fuente": "Municipalidad de Santa Fe",
+  "url": "https://agenciafe.com/nota/404621-Sin-el-Parque-Garay-ni-playas-en-las-costaneras-por-la-crecida-del-Parana-que-espacios-estaran-habilitados-para-baarse-en-Santa-Fe",
+  "origen": "pub",
+  "porque": "el municipio no habilitó el baño esta temporada por la crecida del Paraná",
+  "alertas": [],
+  "prohibido": 1,
+  "puntos": [
+   {
+    "id": "pub",
+    "nombre": "Costanera Este",
+    "ll": [
+     -31.632,
+     -60.666
+    ],
+    "ok": 0,
+    "fecha": "2026-12-28",
+    "ult": []
+   }
+  ],
+  "historial": [],
+  "anual": null
+ }
+]

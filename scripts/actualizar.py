@@ -9,7 +9,8 @@ queda anotado en estado.json y la página lo muestra.
   4. clima:     pronóstico, mar, marea y sol (Open-Meteo)
   5. valores:   enterococos por 100 ml en Río (archivo "Dados Brutos" del INEA)
   6. resto:     apta / impropia por punto en los demás estados (PraiaLimpa, ver resto.py)
-  7. historial: valor medido y calificación de cada muestra, por punto (ver historial.py)
+  7. argentina: río Uruguay (CARU), Mar del Plata (OSSE) y resultados publicados en comunicados (ver argentina.py)
+  8. historial: valor medido y calificación de cada muestra, por punto (ver historial.py)
 """
 import csv, html, io, json, os, re, sys, unicodedata, urllib.parse, urllib.request, zipfile
 from datetime import date, datetime, timedelta, timezone
@@ -17,7 +18,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import historial, resto
+import argentina, historial, resto
 
 DATOS = Path(__file__).resolve().parent.parent / "sitio" / "datos"
 BRT = timezone(timedelta(hours=-3))
@@ -190,7 +191,17 @@ def otros_estados():
     return f"{sum(len(e['playas']) for e in o.values())} playas en {len(o)} estados; {len(sin)} sin ubicar" + (f". Con problemas: {'; '.join(mal)}"[:260] if mal else "")
 
 
-# ---------- 7. historial ----------
+# ---------- 7. Argentina ----------
+def argentina_():
+    f, g = DATOS / "argentina.json", DATOS / "caru.json"; abrir = lambda x: json.loads(x.read_text("utf-8")) if x.exists() else {}
+    est, previo = abrir(g), abrir(f); d, avisos = argentina.correr(bajar, DATOS / "historial", previo, est, datetime.now(BRT).date().isoformat(), historial, playa_id)
+    if sum(len(e["playas"]) for e in d.values()) < sum(len(e["playas"]) for e in previo.values()) * .6: raise ValueError("quedaron muchas menos playas que antes: " + "; ".join(avisos)[:300])
+    escribir("argentina.json", d); escribir("caru.json", est)
+    for a in avisos: print(f"::notice title=argentina::{a}")
+    return f"{sum(len(e['playas']) for e in d.values())} playas en {len(d)} provincias; último informe de CARU, {est.get('ultimo', 's/d')}" + (f". {len(avisos)} avisos" if avisos else "")
+
+
+# ---------- 8. historial ----------
 VERANO = ("2025-12-21", "2026-03-20")
 def guardar_historial():
     d, partes, avisos = DATOS / "historial", [], []
@@ -223,7 +234,12 @@ def zonas_otros():
     f = DATOS / "resto.json"
     for uf, d in (leer("otros.json") | (json.loads(f.read_text("utf-8")) if f.exists() else {})).items():
         for b in d["playas"]: z.setdefault(f"{uf.lower()}-{slug(b['municipio'])}", []).extend(p["ll"] for p in b["puntos"])
-    return {k: tuple(sorted(v)[len(v) // 2]) for k, v in z.items()}
+    z, m = {k: tuple(sorted(v)[len(v) // 2]) for k, v in z.items()}, {}; f = DATOS / "argentina.json"
+    # En Argentina hay ríos y lagos: ahí no se piden olas ni mareas
+    for uf, d in (json.loads(f.read_text("utf-8")) if f.exists() else {}).items():
+        for b in d["playas"]: m.setdefault((f"{uf.lower()}-{slug(b['municipio'])}", b["agua"] == "mar"), []).extend(p["ll"] for p in b["puntos"])
+    a = {k: (tuple(sorted(v)[len(v) // 2]), mar) for (k, mar), v in m.items()}
+    return z | {k: v for k, (v, _) in a.items()}, z | {k: v for k, (v, mar) in a.items() if mar}
 
 
 def mareas(horas, nivel, dias):
@@ -269,7 +285,7 @@ def armar_clima(met, mar, ahora, cz=CLIMA, cm=MAR):
 
 
 def clima():
-    extra = zonas_otros(); cz, cm = CLIMA | extra, MAR | extra
+    ez, em = zonas_otros(); cz, cm = CLIMA | ez, MAR | em
     met = om("api.open-meteo.com", "forecast", cz.values(), past_days=1, forecast_days=DIAS,
              daily="temperature_2m_max,apparent_temperature_max,precipitation_sum,precipitation_probability_max,uv_index_max,wind_gusts_10m_max,wind_direction_10m_dominant,sunrise,sunset")
     mar = om("marine-api.open-meteo.com", "marine", cm.values(), forecast_days=DIAS, daily="wave_height_max,wave_period_max,wave_direction_dominant",
@@ -363,7 +379,7 @@ def valores():
 
 def main():
     est, bien, hoy = leer("estado.json"), 0, datetime.now(BRT)
-    for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("resto", otros_estados), ("clima", clima), ("valores", valores), ("historial", guardar_historial)):
+    for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("resto", otros_estados), ("argentina", argentina_), ("clima", clima), ("valores", valores), ("historial", guardar_historial)):
         try:
             d = f(); est["fuentes"][nombre] = dict(ok=True, ultimo_ok=hoy.date().isoformat(), detalle=d); bien += 1; print("OK   ", nombre, d)
         except Exception as e:

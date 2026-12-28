@@ -2,9 +2,9 @@
 
 > Estado diario de 845 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-28. Actualizado 2026-12-28T13:02:24-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T13:02:24-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Pinamar, Villa Gesell, Puerto Madryn, Río Negro y casi todo el resto.
 
-Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
+Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. En Argentina no hay calificación nacional: en el río Uruguay el resultado es una cuenta propia con los valores de CARU (35 enterococos y 200 E. coli de promedio); en los demás lugares se cita al organismo o a la prensa. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
 ## Preguntas frecuentes
 - [¿Cómo elegir a qué playa ir en Río y Búzios?](https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios.md): Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente.
@@ -36,7 +36,7 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Servidor MCP](https://playabrasil.com/mcp): Streamable HTTP, sin autenticación. Herramientas: estado_playa, mejores_playas, historial_playa, cobertura
 - [Estado de hoy, JSON](https://playabrasil.com/api/v1/estado.json): todas las playas
 - [Estado de hoy, texto](https://playabrasil.com/llms-full.txt): todas las playas, por ciudad
-- Historial de muestras por ciudad, JSON: https://playabrasil.com/datos/historial/{ciudad}.json (por ejemplo florianopolis, ubatuba, rio-de-janeiro). Muestra = [fecha, 1 apto o 0 impropio, valor cada 100 ml, lluvia 0 a 3]
+- Historial de muestras por ciudad, JSON: https://playabrasil.com/datos/historial/{ciudad}.json (por ejemplo florianopolis, ubatuba, rio-de-janeiro, concordia-er). Muestra = [fecha, 1 apto o 0 impropio, valor cada 100 ml, lluvia 0 a 3, E. coli, cianobacterias 0 a 2]; los dos últimos, solo en el río Uruguay
 - Página de cada playa, con historial y pronóstico: https://playabrasil.com/playas/
 
 ## Ciudades

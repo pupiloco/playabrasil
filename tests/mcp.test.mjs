@@ -7,6 +7,7 @@ import {porque} from '../sitio/historial.js';
 
 // Muestra fija de los datos publicados, con el pronóstico corrido para que empiece hoy
 const D = JSON.parse(fs.readFileSync(new URL('./datos.json', import.meta.url), 'utf8')), hoy = hoyBrasil();
+D.playas.push(...JSON.parse(fs.readFileSync(new URL('./argentina.json', import.meta.url), 'utf8')));
 D.clima.dias = D.clima.dias.map((_, i) => new Date(Date.parse(hoy + 'T12:00Z') + i * 864e5).toISOString().slice(0, 10));
 const H = fs.readFileSync(new URL('./historial.json', import.meta.url), 'utf8'), env = {ASSETS: {fetch: async u => String(u).includes('/historial/') ? new Response(String(u).endsWith('/ubatuba.json') ? H : '{"playas":{}}') : new Response(JSON.stringify(D))}}, V = '2026-07-28', K = 'io.modelcontextprotocol/';
 const post = async (m, h = {}) => { const r = await F.onRequestPost({env, request: new Request('https://playabrasil.com/mcp', {method: 'POST', headers: {'Content-Type': 'application/json', ...h}, body: typeof m === 'string' ? m : JSON.stringify(m)})}); const t = await r.text(); return {s: r.status, b: t ? JSON.parse(t) : null}; };
@@ -42,6 +43,14 @@ test('respuestas', async () => {
   const ba = await usar('mejores_playas', {lugar: 'nordeste', limite: 25}); assert.ok(ba.structuredContent.evaluadas > 5); assert.ok(ba.structuredContent.recomendadas.every(x => ['BA', 'PE'].includes(x.estado)));
   assert.match((await usar('historial_playa', {playa: 'Porto da Barra'})).content[0].text, /solo la calificación.*E\. coli/);
   assert.equal((await usar('cobertura', {})).structuredContent.lugares.reduce((n, l) => n + l.playas, 0), D.playas.length);
+});
+test('Argentina', async () => {
+  const t = async (h, a) => (await usar(h, a)).content[0].text;
+  const x = await t('estado_playa', {playa: 'Playa Grande', lugar: 'Entre Ríos'}); assert.match(x, /No te metas al agua.*\n.*57 enterococos/); assert.match(x, /Fuente: CARU, https/); assert.doesNotMatch(x, /Mar: olas|undefined|null/);
+  assert.match(await t('estado_playa', {playa: 'Costanera Este'}), /no habilitó el baño/); assert.match(await t('estado_playa', {playa: 'Varese', lugar: 'Mar del Plata'}), /Dato de diciembre de 2026/); assert.match(await t('estado_playa', {playa: 'Lago Espejo'}), /Sin dato/);
+  const ar = (await usar('mejores_playas', {lugar: 'Argentina'})).structuredContent, br = (await usar('mejores_playas', {lugar: 'Brasil', limite: 25})).structuredContent;
+  assert.equal(ar.evaluadas, 5); assert.ok(ar.recomendadas.every(b => b.pais === 'AR')); assert.ok(br.recomendadas.every(b => b.pais === 'BR')); assert.equal(ar.evaluadas + br.evaluadas, D.playas.length);
+  for (const h of [{playa: 'Las Palmeras'}, {playa: 'Costanera Este'}, {playa: 'Varese'}]) assert.doesNotMatch(await t('historial_playa', h), /undefined|null/);
 });
 test('historial de muestras', async () => {
   const h = await usar('historial_playa', {playa: 'Enseada', lugar: 'Ubatuba', muestras: 5}), b = h.structuredContent.playas[0];

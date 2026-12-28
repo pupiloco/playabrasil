@@ -1,0 +1,29 @@
+Informe de vigilancia de playas. Semana del 21/12/2026
+“Los Pinos”, Bella Unión (Artigas, ROU)
+Fecha Escherichia coli (UFC/100 mL) Enterococos (UFC/100 mL) Floraciones algales
+09/12/2026 70 1570 Vigilancia
+15/12/2026 1400 5900 Vigilancia
+“Monte Caseros”, Monte Caseros (Monte Caseros, Corrientes, RA)
+Fecha Escherichia coli (UFC/100 mL) Enterococos (UFC/100 mL) Floraciones algales
+26/08/2026 230 100 Vigilancia
+15/09/2026 42 20 Vigilancia
+20/10/2026 28 64 Vigilancia
+09/12/2026 80 1170 Vigilancia
+15/12/2026 505 1580 Vigilancia
+“Playa Las Palmeras”, Embalse Salto Grande (Concordia, Entre Ríos, RA)
+Fecha Escherichia coli (UFC/100 mL) Enterococos (UFC/100 mL) Floraciones algales
+19/10/2026 358 82 Vigilancia
+17/11/2026 64 17 Vigilancia
+07/12/2026 102 16 Vigilancia
+14/12/2026 59 9 Alerta 2
+21/12/2026 92 3 Alerta 1
+“Playa Los Sauces”, Concordia (Concordia, Entre Ríos, RA)
+Fecha Escherichia coli (UFC/100 mL) Enterococos (UFC/100 mL) Floraciones algales
+14/12/2026 480 440 Vigilancia
+21/12/2026 * * n/c
+“La Concordia” (Soriano, ROU)
+21/12/2026 150 2000 Vigilancia
+“Banco Pelay”, Concepción del Uruguay (Uruguay, Entre Ríos, RA)
+08/12/2026 * * *
+“Ñandubaysal”, Gualeguaychú (Gualeguaychú, Entre Ríos, RA)
+14/12/2026 <10 < 10 Vigilancia

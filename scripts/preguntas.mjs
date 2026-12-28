@@ -4,7 +4,7 @@
 // fuentes. Los números salen de los datos del día. Lo normativo y sanitario está escrito a mano: REVISADO dice cuándo se
 // verificó por última vez contra las fuentes. Para sumar una pregunta, agregá un objeto a la lista de `preguntas`.
 import {LIMITES, crudo, mil} from '../sitio/historial.js';
-import {GRUPO, ESTADO} from '../sitio/criterio.js';
+import {GRUPO, ESTADO, cuando} from '../sitio/criterio.js';
 
 export const PUBLICADO = '2026-12-28', REVISADO = '2026-12-28';
 
@@ -46,12 +46,18 @@ const F = {
   banderas: ['Estado de Minas, qué significan las banderas de los guardavidas', 'https://www.em.com.br/emalta/?p=263343'],
   ops: ['OPS/OMS, recomendaciones para protegerse del sol', 'https://www.paho.org/es/noticias/29-12-2010-recomendaciones-oms-para-protegerse-rayos-solares'],
   uv: ['OMS, índice UV solar mundial, guía práctica', 'https://www.comunidad.madrid/sites/default/files/doc/sanidad/epid/iuv_solar_mundial_oms.pdf'],
+  caru: ['CARU, vigilancia de playas del río Uruguay: informes y mapa', 'https://caru.org.uy/nuevositio/vigilancia-de-playas/'],
+  osse: ['Obras Sanitarias de Mar del Plata, mapa de bañabilidad', 'https://www.osmgp.gov.ar/osse/banabilidad/'],
+  chequeado: ['Chequeado, qué se sabe y qué no de la contaminación en las playas de Argentina', 'https://chequeado.com/el-explicador/verano-2026-que-se-sabe-y-que-no-la-contaminacion-en-las-playas-de-argentina-y-uruguay/'],
+  nqn: ['NeuquénNews, 16/12/2026: 40 balnearios analizados, sin todos los resultados publicados', 'https://neuquennews.com.ar/contenido/30358/neuquen-analiza-40-balnearios-pero-aun-no-publico-todos-los-resultados'],
+  plata: ['La Nación, 22/12/2024, la prohibición de bañarse en el Río de la Plata', 'https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/'],
+  crecida: ['El Argentino, 27/12/2026, aviso de CARU por la crecida del río Uruguay', 'https://www.diarioelargentino.com.ar/locales/la-caru-advirtio-que-boca-del-gualeguaychu-colon-y-concepcion-del-uruguay-podrian-superar-el-nivel-de-evacuacion'],
   datos: ['Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)', '/api/v1/estado.json'],
 };
 
 /** c: {L, LG, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar}. Devuelve los artículos ya escritos. */
 export function preguntas(c) {
-  const {L, LG, serie, clima, i0, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar} = c;
+  const {L, LG, LA = [], GA = [], serie, clima, i0, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar} = c;
   const p = (...x) => x.map(t => `<p>${t}</p>`).join(''), ul = x => `<ul>${x.map(t => `<li>${t}</li>`).join('')}</ul>`, h = t => `<h2>${t}</h2>`;
   const sinT = t => t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const y = v => v.length < 2 ? v.join('') : `${v.slice(0, -1).join(', ')} y ${v.at(-1)}`, a = b => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`, al = l => `<a href="/lugares/${l.id}/">${esc(l.nombre)}</a>`;
@@ -86,7 +92,23 @@ export function preguntas(c) {
   const FAMOSAS = [['Jericoacoara, Ceará', /^jericoacoara/, 'CE'], ['Canoa Quebrada, Ceará', /^canoa quebrada/, 'CE'], ['Cumbuco, Ceará', /^cumbuco/, 'CE'], ['Praia do Futuro, Fortaleza', /^praia do futuro/, 'CE'], ['Tambaú, João Pessoa', /tambau/, 'PB'], ['Boa Viagem, Recife', /boa viagem/, 'PE'], ['Porto de Galinhas, Pernambuco', /porto de galinhas/, 'PE'], ['Praia dos Carneiros, Pernambuco', /carneiros/, 'PE'], ['Maragogi, Alagoas', /maragogi/, 'AL'], ['São Miguel dos Milagres, Alagoas', /milagres/, 'AL'], ['Pajuçara, Maceió', /pajucara/, 'AL'], ['Ponta Verde, Maceió', /ponta verde/, 'AL'], ['Praia do Francês, Alagoas', /frances/, 'AL'], ['Atalaia, Aracaju', /atalaia/, 'SE'], ['Praia do Forte, Bahía', /^praia do forte/, 'BA'], ['Porto da Barra, Salvador', /porto da barra/, 'BA'], ['Morro de São Paulo, Segunda Praia', /^2a? ?praia de morro|segunda praia/, 'BA'], ['Itacaré, Bahía', /^(concha|itacare)$/, 'BA'], ['Trancoso (Nativos), Bahía', /^nativos/, 'BA'], ["Arraial d'Ajuda, Bahía", /mucuge|pitinga|araca/, 'BA']]
     .map(([n, q, k]) => ({n, b: NE.find(b => b.norma === k && q.test(sinT(b.nombre)))})).filter(x => x.b);
 
+  const arCaru = LA.filter(b => b.origen === 'caru'), arMdp = LA.filter(b => b.origen === 'mdp'), arPub = LA.filter(b => b.origen === 'pub'), aL = b => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`;
+  const arFila = b => [aL(b), esc(b.municipio), ver(b), esc(de(b).motivos.join('; '))], arOk = arMdp.filter(b => b.puntos[0].ok === 1).length, arMal = arCaru.filter(b => de(b).v === 'no'), arNd = arCaru.filter(b => de(b).v === 'nd');
+
   return [
+...(LA.length ? [{id: 'que-playas-de-argentina-estan-aptas-para-banarse', datos: true, q: '¿Qué playas de Argentina están aptas para bañarse?', titulo: 'Playas de Argentina aptas para bañarse hoy',
+      desc: `Río Uruguay, Mar del Plata, lago Lácar, Rada Tilly y más: qué dice el último control de agua al ${hoy}, y qué lugares no publican nada.`,
+      corta: `No hay un control nacional publicado, así que depende del lugar. Al ${hoy}, ${arMdp.length ? `en Mar del Plata ${arOk === arMdp.length ? `las ${arOk} playas del mapa municipal tienen calidad buena o excelente` : `${arOk} de las ${arMdp.length} playas del mapa municipal tienen calidad buena o excelente`}. ` : ''}${arCaru.length ? `En el río Uruguay, ${arMal.length} de las ${arCaru.length} playas argentinas que controla CARU pasan el valor guía de enterococos o de E. coli, o tienen alerta por algas${arNd.length ? `, y en ${arNd.length} no hay una muestra vigente` : ''}. ` : ''}En el Río de la Plata, de Tigre a Berisso, está prohibido bañarse.`,
+      cuerpo: (arCaru.length ? h('Río Uruguay') + tabla(['Playa', 'Ciudad', 'Hoy', 'Por qué'], [...arCaru].sort((x, z) => ordenar({b: x, e: de(x)}, {b: z, e: de(z)})).map(arFila))
+          + p('CARU publica los valores, no un “apto”. Los comparamos con el valor guía: la media geométrica de las últimas 5 muestras no puede pasar de 35 enterococos ni de 200 E. coli cada 100 ml.')
+          + (fecha <= '2027-01-10' ? p('El río viene crecido: el 27 de diciembre CARU avisó que Colón, Concepción del Uruguay y la boca del Gualeguaychú podían pasar el nivel de evacuación. Averiguá antes de viajar si la playa está abierta.') : '') : '')
+        + (arMdp.length ? h('Mar del Plata') + tabla(['Playa', 'Hoy', 'Por qué'], arMdp.map(b => [aL(b), ver(b), esc(de(b).motivos.join('; '))])) + p(`${cuando(arMdp[0])}Obras Sanitarias publica una categoría por playa, sin el valor ni el día de la muestra.`) : '')
+        + h('Otros lugares, según comunicados y prensa') + tabla(['Playa', 'Ciudad', 'Hoy', 'Por qué', 'Fuente'], arPub.map(b => [...arFila(b), `<a href="${esc(b.url)}">${esc(b.fuente)}</a>`]))
+        + h('Dónde no encontramos datos de esta temporada') + ul(['<b>Costa bonaerense fuera de Mar del Plata:</b> Pinamar, Villa Gesell y el Partido de la Costa.', '<b>Río Negro:</b> la provincia toma muestras en ríos y lagos, pero no encontramos los resultados de este verano.', '<b>Neuquén:</b> analizó 40 balnearios y no publicó la lista completa.', '<b>Chubut:</b> Puerto Madryn y Playa Unión.', '<b>Resto del país:</b> ríos y diques de Córdoba, San Luis, Salta y otras provincias.'])
+        + p('Que no haya dato no quiere decir que el agua esté mal. Preguntá en el municipio y a los guardavidas.')
+        + h('El límite no es el mismo que en Brasil') + p('En el río Uruguay y en la provincia de Buenos Aires el valor guía es de 35 enterococos cada 100 ml, como promedio de 5 muestras. En Brasil, una playa pasa a impropia con dos muestras de más de 100 entre las últimas 5, o con una de más de 400. Una misma playa podría dar mal acá y bien allá.'),
+      fuentes: ['caru', 'osse', 'chequeado', 'nqn', 'plata', ...(fecha <= '2027-01-10' ? ['crecida'] : []), 'conama'], rel: ['que-valor-de-enterococos-o-e-coli-es-peligroso', 'que-pasa-si-me-meto-en-una-playa-impropia', 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia']}] : []),
+
     {id: 'como-elegir-una-playa-en-rio-y-buzios', datos: true, q: '¿Cómo elegir a qué playa ir en Río y Búzios?', titulo: 'Cómo elegir a qué playa ir en Río y Búzios',
       desc: `Primero el agua, después el mar y al final el plan. Mejores opciones del ${hoy}: ${y(RB.slice(0, 3).map(x => x.b.nombre))}.`,
       corta: `Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente. Para el ${hoy}, las mejor ubicadas son ${y(RB.slice(0, 5).map(x => x.b.nombre))}.`,

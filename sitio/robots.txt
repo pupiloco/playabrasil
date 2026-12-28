@@ -1,4 +1,4 @@
-# Playa Brasil: estado diario de las playas de Brasil. Se puede leer, indexar y citar con enlace a la fuente.
+# Playa Brasil: estado diario de las playas de Brasil y Argentina. Se puede leer, indexar y citar con enlace a la fuente.
 # Asistentes: empiecen por https://playabrasil.com/llms.txt. Servidor MCP con el dato del día: https://playabrasil.com/mcp
 
 User-agent: *

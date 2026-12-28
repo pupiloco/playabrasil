@@ -1,6 +1,6 @@
 # Playa Brasil
 
-[playabrasil.com](https://playabrasil.com): estado diario de más de 750 playas de Brasil para decidir a cuál ir. Cruza la calidad oficial del agua con olas, viento, lluvia, calor, UV y marea.
+[playabrasil.com](https://playabrasil.com): estado diario de más de 750 playas de Brasil y parte de Argentina para decidir a cuál ir. Cruza la calidad oficial del agua con olas, viento, lluvia, calor, UV y marea.
 
 **Cobertura:** la costa de 13 estados. Faltan Rio Grande do Norte, Piauí, Pará y Amapá.
 
@@ -15,6 +15,9 @@
 | Agua en Santa Catarina | [IMA](https://balneabilidade.ima.sc.gov.br/) | `otros.json` |
 | Agua en los demás estados | El organismo de cada uno, republicado por [PraiaLimpa](https://praialimpa.net/) | `resto.json` |
 | Ubicación de esas playas | [Ministerio de Ambiente](https://dados.mma.gov.br/dataset/combate_lixo_mar) (CC BY) y OpenStreetMap; se busca una sola vez | `coordenadas.json` |
+| Agua en el río Uruguay: enterococos, E. coli y cianobacterias | Informes en PDF de [CARU](https://caru.org.uy/nuevositio/vigilancia-de-playas/) | `argentina.json`, `caru.json` |
+| Agua en Mar del Plata: categoría por playa | [Obras Sanitarias](https://www.osmgp.gov.ar/osse/banabilidad/) | `argentina.json` |
+| Agua en otros lugares de Argentina | Comunicados y prensa, a mano en `scripts/argentina_publicados.json` | `argentina.json` |
 | Pronóstico, mar, marea y sol, 8 días | [Open-Meteo](https://open-meteo.com/) (CC BY 4.0) | `clima.json` |
 | Historial de muestras de San Pablo: valores y calificación desde 2025 | [CETESB](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos) | `historial/<ciudad>.json` |
 | Historial de muestras de Santa Catarina: valores y calificación desde 2025 | [IMA](https://balneabilidade.ima.sc.gov.br/) | `historial/<ciudad>.json` |
@@ -32,10 +35,14 @@ Si una fuente falla, queda su último dato bueno, se anota en `estado.json` y el
 - valor: número, `"<10"` o `">24196"` cuando el laboratorio informa un límite, `null` si no hay;
 - lluvia: `0` sin lluvia, `1` débil, `2` moderada, `3` intensa (solo Santa Catarina).
 
+En el río Uruguay siguen dos números más: E. coli cada 100 ml y cianobacterias (`0` sin alerta, `1` alerta 1, `2` alerta 2). Ahí la calificación es nuestra: compara la muestra con el valor guía.
+
 ## Qué hay
 
 - `sitio/criterio.js`: el criterio de decisión. Lo usan el mapa, las páginas y el MCP.
 - `scripts/resto.py`: lee los estados sin lector propio y ubica sus playas. Con `"resto": false` en `config.json` dejan de mostrarse.
+- `scripts/argentina.py`: lee CARU y Mar del Plata y suma lo cargado a mano. Con `"argentina": false` en `config.json` deja de mostrarse.
+- `scripts/argentina_publicados.json`: resultados y prohibiciones que solo salieron en un comunicado. Cada uno lleva fuente y fecha. Una muestra vence a los 60 días; una prohibición, en su `hasta`.
 - `ESTADO`, en `sitio/criterio.js`: quién controla en cada estado, qué bacteria mide y sus límites.
 - `sitio/historial.js`: explicación, gráfico y tabla de las muestras. También lo usan los tres.
 - `sitio/origen.js`: de dónde sale cada número. Lo muestran la ficha de cada playa en el mapa y [/fuentes/](https://playabrasil.com/fuentes/).
