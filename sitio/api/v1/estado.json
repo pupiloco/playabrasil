@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T02:25:51-03:00",
+ "actualizado": "2026-12-28T02:47:37-03:00",
  "licencia": "Citar INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo (CC BY 4.0)",
  "documentacion": "https://playabrasil.com/conectar/",
  "playas": [
@@ -25,7 +25,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/arpoador/"
   },
   {
@@ -49,7 +49,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/diabo/"
   },
   {
@@ -73,7 +73,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/leme/"
   },
   {
@@ -97,7 +97,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/vermelha/"
   },
   {
@@ -121,7 +121,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/copacabana/"
   },
   {
@@ -145,7 +145,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/vidigal/"
   },
   {
@@ -169,7 +169,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/ipanema/"
   },
   {
@@ -193,7 +193,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/leblon/"
   },
   {
@@ -217,7 +217,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/saoconrado/"
   },
   {
@@ -241,7 +241,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/pepino/"
   },
   {
@@ -265,7 +265,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/urca/"
   },
   {
@@ -289,7 +289,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/botafogo/"
   },
   {
@@ -313,7 +313,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/flamengo/"
   },
   {
@@ -337,7 +337,7 @@
    "sensacion_c": 36.5,
    "lluvia_prob_pct": 48,
    "rafagas_kmh": 36.4,
-   "uv": 7.5,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/gloria/"
   },
   {
@@ -361,7 +361,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/prainha/"
   },
   {
@@ -385,7 +385,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/recreio/"
   },
   {
@@ -409,7 +409,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/reserva/"
   },
   {
@@ -433,7 +433,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/pontal/"
   },
   {
@@ -457,7 +457,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/grumari/"
   },
   {
@@ -482,7 +482,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/barra/"
   },
   {
@@ -506,7 +506,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/guaratiba/"
   },
   {
@@ -530,7 +530,7 @@
    "sensacion_c": 37.7,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 33.5,
-   "uv": 9.2,
+   "uv": 9.3,
    "url": "https://playabrasil.com/playas/joatinga/"
   },
   {
@@ -554,7 +554,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/ferradura/"
   },
   {
@@ -578,7 +578,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/geriba/"
   },
   {
@@ -602,7 +602,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/tucuns/"
   },
   {
@@ -626,7 +626,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/forno/"
   },
   {
@@ -650,7 +650,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/azeda/"
   },
   {
@@ -674,7 +674,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/joaofernandes/"
   },
   {
@@ -698,7 +698,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/tartaruga/"
   },
   {
@@ -722,7 +722,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/brava/"
   },
   {
@@ -746,7 +746,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/ossos/"
   },
   {
@@ -770,7 +770,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/manguinhos/"
   },
   {
@@ -794,7 +794,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/rasa/"
   },
   {
@@ -818,7 +818,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/canto/"
   },
   {
@@ -842,7 +842,7 @@
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 51,
    "rafagas_kmh": 37.4,
-   "uv": 8.2,
+   "uv": 7.3,
    "url": "https://playabrasil.com/playas/armacao/"
   },
   {
@@ -866,7 +866,7 @@
    "sensacion_c": 36.1,
    "lluvia_prob_pct": 99,
    "rafagas_kmh": 28.8,
-   "uv": 8.3,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/bertioga/#sp-bertioga-boraceia"
   },
   {
@@ -890,7 +890,7 @@
    "sensacion_c": 36.1,
    "lluvia_prob_pct": 99,
    "rafagas_kmh": 28.8,
-   "uv": 8.3,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/bertioga/#sp-bertioga-enseada"
   },
   {
@@ -914,7 +914,7 @@
    "sensacion_c": 36.1,
    "lluvia_prob_pct": 99,
    "rafagas_kmh": 28.8,
-   "uv": 8.3,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/bertioga/#sp-bertioga-guaratuba"
   },
   {
@@ -938,7 +938,7 @@
    "sensacion_c": 36.1,
    "lluvia_prob_pct": 99,
    "rafagas_kmh": 28.8,
-   "uv": 8.3,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/bertioga/#sp-bertioga-sao-lourenco"
   },
   {
@@ -962,7 +962,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-aruan"
   },
   {
@@ -986,7 +986,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-capricornio"
   },
   {
@@ -1010,7 +1010,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-centro"
   },
   {
@@ -1034,7 +1034,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-cocanha"
   },
   {
@@ -1058,7 +1058,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-indaia"
   },
   {
@@ -1082,7 +1082,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-lagoa-azul"
   },
   {
@@ -1106,7 +1106,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-martim-de-sa"
   },
   {
@@ -1130,7 +1130,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-massaguacu"
   },
   {
@@ -1154,7 +1154,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-mococa"
   },
   {
@@ -1178,7 +1178,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-palmeiras"
   },
   {
@@ -1202,7 +1202,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-porto-novo"
   },
   {
@@ -1226,7 +1226,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-prainha"
   },
   {
@@ -1251,7 +1251,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 37.4,
-   "uv": 8.8,
+   "uv": 8.2,
    "url": "https://playabrasil.com/lugares/caraguatatuba/#sp-caraguatatuba-tabatinga"
   },
   {
@@ -1275,7 +1275,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 26.6,
-   "uv": 6.5,
+   "uv": 6.1,
    "url": "https://playabrasil.com/lugares/cubatao/#sp-cubatao-rio-pereque"
   },
   {
@@ -1493,7 +1493,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 45.4,
-   "uv": 1.8,
+   "uv": 4,
    "url": "https://playabrasil.com/lugares/iguape/#sp-iguape-jureia"
   },
   {
@@ -1517,7 +1517,7 @@
    "sensacion_c": 32.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 41,
-   "uv": 1.9,
+   "uv": 3,
    "url": "https://playabrasil.com/lugares/ilha-comprida/#sp-ilha-comprida-balneario-adriana"
   },
   {
@@ -1541,7 +1541,7 @@
    "sensacion_c": 32.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 41,
-   "uv": 1.9,
+   "uv": 3,
    "url": "https://playabrasil.com/lugares/ilha-comprida/#sp-ilha-comprida-centro"
   },
   {
@@ -1565,7 +1565,7 @@
    "sensacion_c": 32.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 41,
-   "uv": 1.9,
+   "uv": 3,
    "url": "https://playabrasil.com/lugares/ilha-comprida/#sp-ilha-comprida-pontal"
   },
   {
@@ -1589,7 +1589,7 @@
    "sensacion_c": 32.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 41,
-   "uv": 1.9,
+   "uv": 3,
    "url": "https://playabrasil.com/lugares/ilha-comprida/#sp-ilha-comprida-prainha-balsa"
   },
   {
@@ -1613,7 +1613,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-armacao"
   },
   {
@@ -1637,7 +1637,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-barreiros-norte"
   },
   {
@@ -1661,7 +1661,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-barreiros-sul"
   },
   {
@@ -1685,7 +1685,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-curral"
   },
   {
@@ -1709,7 +1709,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-engenho-d-agua"
   },
   {
@@ -1733,7 +1733,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-feiticeira"
   },
   {
@@ -1757,7 +1757,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-grande"
   },
   {
@@ -1781,7 +1781,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-ilha-das-cabras"
   },
   {
@@ -1805,7 +1805,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-itaguacu"
   },
   {
@@ -1829,7 +1829,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-itaquanduba"
   },
   {
@@ -1853,7 +1853,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-juliao"
   },
   {
@@ -1877,7 +1877,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-pereque"
   },
   {
@@ -1901,7 +1901,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-pinto"
   },
   {
@@ -1925,7 +1925,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-portinho"
   },
   {
@@ -1949,7 +1949,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-saco-da-capela"
   },
   {
@@ -1973,7 +1973,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-sino"
   },
   {
@@ -1997,7 +1997,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-siriuba"
   },
   {
@@ -2021,7 +2021,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-veloso"
   },
   {
@@ -2045,7 +2045,7 @@
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 94,
    "rafagas_kmh": 38.5,
-   "uv": 7.2,
+   "uv": 7,
    "url": "https://playabrasil.com/lugares/ilhabela/#sp-ilhabela-viana"
   },
   {
@@ -2069,7 +2069,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-balneario-gaivota"
   },
   {
@@ -2093,7 +2093,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-balneario-jd-regina"
   },
   {
@@ -2117,7 +2117,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-campos-eliseos"
   },
   {
@@ -2141,7 +2141,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-centro"
   },
   {
@@ -2165,7 +2165,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-estancia-balnearia"
   },
   {
@@ -2189,7 +2189,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-jardim-cibratel"
   },
   {
@@ -2213,7 +2213,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-jardim-sao-fernando"
   },
   {
@@ -2237,7 +2237,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-jardim-suarao"
   },
   {
@@ -2261,7 +2261,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-parque-balneario"
   },
   {
@@ -2285,7 +2285,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-praia-dos-pescadores"
   },
   {
@@ -2309,7 +2309,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-sonho"
   },
   {
@@ -2333,7 +2333,7 @@
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 40.7,
-   "uv": 8.3,
+   "uv": 8.1,
    "url": "https://playabrasil.com/lugares/itanhaem/#sp-itanhaem-suarao"
   },
   {
@@ -2357,7 +2357,7 @@
    "sensacion_c": 34.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.6,
-   "uv": 6.5,
+   "uv": 6,
    "url": "https://playabrasil.com/lugares/mongagua/#sp-mongagua-agenor-de-campos"
   },
   {
@@ -2381,7 +2381,7 @@
    "sensacion_c": 34.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.6,
-   "uv": 6.5,
+   "uv": 6,
    "url": "https://playabrasil.com/lugares/mongagua/#sp-mongagua-central"
   },
   {
@@ -2405,7 +2405,7 @@
    "sensacion_c": 34.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.6,
-   "uv": 6.5,
+   "uv": 6,
    "url": "https://playabrasil.com/lugares/mongagua/#sp-mongagua-florida-mirim"
   },
   {
@@ -2429,7 +2429,7 @@
    "sensacion_c": 34.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.6,
-   "uv": 6.5,
+   "uv": 6,
    "url": "https://playabrasil.com/lugares/mongagua/#sp-mongagua-itaoca"
   },
   {
@@ -2453,7 +2453,7 @@
    "sensacion_c": 34.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.6,
-   "uv": 6.5,
+   "uv": 6,
    "url": "https://playabrasil.com/lugares/mongagua/#sp-mongagua-santa-eugenia"
   },
   {
@@ -2477,7 +2477,7 @@
    "sensacion_c": 34.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.6,
-   "uv": 6.5,
+   "uv": 6,
    "url": "https://playabrasil.com/lugares/mongagua/#sp-mongagua-vera-cruz"
   },
   {
@@ -2501,7 +2501,7 @@
    "sensacion_c": 34.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.6,
-   "uv": 6.5,
+   "uv": 6,
    "url": "https://playabrasil.com/lugares/mongagua/#sp-mongagua-vila-sao-paulo"
   },
   {
@@ -2525,7 +2525,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
-   "uv": 7.9,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/peruibe/#sp-peruibe-baln-s-j-batista"
   },
   {
@@ -2549,7 +2549,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
-   "uv": 7.9,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/peruibe/#sp-peruibe-centro"
   },
   {
@@ -2573,7 +2573,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
-   "uv": 7.9,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/peruibe/#sp-peruibe-guarau"
   },
   {
@@ -2597,7 +2597,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
-   "uv": 7.9,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/peruibe/#sp-peruibe-icaraiba"
   },
   {
@@ -2621,7 +2621,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
-   "uv": 7.9,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/peruibe/#sp-peruibe-parque-turistico"
   },
   {
@@ -2645,7 +2645,7 @@
    "sensacion_c": 33.2,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
-   "uv": 7.9,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/peruibe/#sp-peruibe-prainha"
   },
   {
@@ -2669,7 +2669,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-aviacao"
   },
   {
@@ -2693,7 +2693,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-balneario-florida"
   },
   {
@@ -2717,7 +2717,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-boqueirao"
   },
   {
@@ -2741,7 +2741,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-canto-do-forte"
   },
   {
@@ -2765,7 +2765,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-guilhermina"
   },
   {
@@ -2789,7 +2789,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-jardim-solemar"
   },
   {
@@ -2813,7 +2813,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-maracana"
   },
   {
@@ -2837,7 +2837,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-ocian"
   },
   {
@@ -2861,7 +2861,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-real"
   },
   {
@@ -2885,7 +2885,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-vila-caicara"
   },
   {
@@ -2909,7 +2909,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-vila-mirim"
   },
   {
@@ -2933,7 +2933,7 @@
    "sensacion_c": 34.4,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 35.3,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/praia-grande/#sp-praia-grande-vila-tupi"
   },
   {
@@ -3125,7 +3125,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-arrastao"
   },
   {
@@ -3149,7 +3149,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-baleia"
   },
   {
@@ -3173,7 +3173,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-barequecaba"
   },
   {
@@ -3197,7 +3197,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-boicucanga"
   },
   {
@@ -3221,7 +3221,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-boraceia"
   },
   {
@@ -3245,7 +3245,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-camburi"
   },
   {
@@ -3269,7 +3269,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-camburizinho"
   },
   {
@@ -3293,7 +3293,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-cigarras"
   },
   {
@@ -3317,7 +3317,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-deserta"
   },
   {
@@ -3341,7 +3341,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-engenho"
   },
   {
@@ -3365,7 +3365,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-grande"
   },
   {
@@ -3389,7 +3389,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-guaeca"
   },
   {
@@ -3413,7 +3413,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-juquei"
   },
   {
@@ -3437,7 +3437,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-jureia-do-norte"
   },
   {
@@ -3461,7 +3461,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-maresias"
   },
   {
@@ -3485,7 +3485,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-pauba"
   },
   {
@@ -3509,7 +3509,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-pontal-da-cruz"
   },
   {
@@ -3533,7 +3533,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-porto-grande"
   },
   {
@@ -3557,7 +3557,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-prainha"
   },
   {
@@ -3581,7 +3581,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-preta"
   },
   {
@@ -3605,7 +3605,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-preta-do-norte"
   },
   {
@@ -3629,7 +3629,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-sai"
   },
   {
@@ -3653,7 +3653,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-santiago"
   },
   {
@@ -3677,7 +3677,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-sao-francisco"
   },
   {
@@ -3701,7 +3701,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-toque-toque-grande"
   },
   {
@@ -3725,7 +3725,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-toque-toque-pequeno"
   },
   {
@@ -3749,7 +3749,7 @@
    "sensacion_c": 35.7,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.8,
-   "uv": 6.7,
+   "uv": 6.5,
    "url": "https://playabrasil.com/lugares/sao-sebastiao/#sp-sao-sebastiao-una"
   },
   {
@@ -3917,7 +3917,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-domingas-dias"
   },
   {
@@ -3941,7 +3941,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-dura"
   },
   {
@@ -3965,7 +3965,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-enseada"
   },
   {
@@ -3989,7 +3989,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-felix"
   },
   {
@@ -4013,7 +4013,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-fortaleza"
   },
   {
@@ -4037,7 +4037,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-grande"
   },
   {
@@ -4061,7 +4061,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-iperoig"
   },
   {
@@ -4085,7 +4085,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-itagua"
   },
   {
@@ -4109,7 +4109,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-itamambuca"
   },
   {
@@ -4133,7 +4133,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-lagoa-prumirim"
   },
   {
@@ -4157,7 +4157,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-lagoinha"
   },
   {
@@ -4181,7 +4181,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-lazaro"
   },
   {
@@ -4205,7 +4205,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-maranduba"
   },
   {
@@ -4229,7 +4229,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-pereque-acu"
   },
   {
@@ -4253,7 +4253,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-pereque-mirim"
   },
   {
@@ -4277,7 +4277,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-picinguaba"
   },
   {
@@ -4301,7 +4301,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-praia-das-palmas-ilha-anchieta"
   },
   {
@@ -4325,7 +4325,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-praia-de-fora-ilha-anchieta"
   },
   {
@@ -4349,7 +4349,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-praia-do-presidio-ilha-anchieta"
   },
   {
@@ -4373,7 +4373,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-praia-do-prumirim"
   },
   {
@@ -4397,7 +4397,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-praia-do-sapateiro-ilha-anchieta"
   },
   {
@@ -4421,7 +4421,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-praia-do-sul-ilha-anchieta"
   },
   {
@@ -4445,7 +4445,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-prainha-do-engenho-ilha-anchieta"
   },
   {
@@ -4469,7 +4469,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-prainha-do-leste-ilha-anchieta"
   },
   {
@@ -4493,7 +4493,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-pulso"
   },
   {
@@ -4517,7 +4517,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-rio-itamambuca"
   },
   {
@@ -4541,7 +4541,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-santa-rita"
   },
   {
@@ -4565,7 +4565,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-sape"
   },
   {
@@ -4589,7 +4589,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-sununga"
   },
   {
@@ -4613,7 +4613,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-tenorio"
   },
   {
@@ -4637,7 +4637,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-toninhas"
   },
   {
@@ -4661,7 +4661,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-vermelha"
   },
   {
@@ -4685,7 +4685,7 @@
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 28.4,
-   "uv": 8.1,
+   "uv": 7.4,
    "url": "https://playabrasil.com/lugares/ubatuba/#sp-ubatuba-vermelha-do-norte"
   },
   {
@@ -4709,7 +4709,7 @@
    "sensacion_c": 27.9,
    "lluvia_prob_pct": 83,
    "rafagas_kmh": 54.7,
-   "uv": 8.8,
+   "uv": 9.1,
    "url": "https://playabrasil.com/lugares/ararangua/#sc-ararangua-praia-do-morro-dos-conventos"
   },
   {
@@ -4733,7 +4733,7 @@
    "sensacion_c": 27.4,
    "lluvia_prob_pct": 83,
    "rafagas_kmh": 56.5,
-   "uv": 8.1,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/balneario-arroio-do-silva/#sc-balneario-arroio-do-silva-praia-do-arroio-do-silva"
   },
   {
@@ -4757,7 +4757,7 @@
    "sensacion_c": 29.4,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 32,
-   "uv": 6.5,
+   "uv": 6.7,
    "url": "https://playabrasil.com/lugares/balneario-barra-do-sul/#sc-balneario-barra-do-sul-canal-do-linguado"
   },
   {
@@ -4781,7 +4781,7 @@
    "sensacion_c": 29.4,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 32,
-   "uv": 6.5,
+   "uv": 6.7,
    "url": "https://playabrasil.com/lugares/balneario-barra-do-sul/#sc-balneario-barra-do-sul-lagoa-boca-da-barra-na-foz-do-canal-do-linguado"
   },
   {
@@ -4805,7 +4805,7 @@
    "sensacion_c": 29.4,
    "lluvia_prob_pct": 63,
    "rafagas_kmh": 32,
-   "uv": 6.5,
+   "uv": 6.7,
    "url": "https://playabrasil.com/lugares/balneario-barra-do-sul/#sc-balneario-barra-do-sul-praia-da-barra-do-sul"
   },
   {
@@ -4829,7 +4829,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 35.6,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-central"
   },
   {
@@ -4853,7 +4853,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 35.6,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-das-laranjeiras"
   },
   {
@@ -4877,7 +4877,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 35.6,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-de-taquaras"
   },
   {
@@ -4901,7 +4901,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 35.6,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-do-estaleirinho"
   },
   {
@@ -4925,7 +4925,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 35.6,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-do-estaleiro"
   },
   {
@@ -4950,7 +4950,7 @@
    "sensacion_c": 28.2,
    "lluvia_prob_pct": 83,
    "rafagas_kmh": 54.7,
-   "uv": 8.2,
+   "uv": 8.4,
    "url": "https://playabrasil.com/lugares/balneario-gaivota/#sc-balneario-gaivota-praia-das-gaivotas"
   },
   {
@@ -4974,7 +4974,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 33.8,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/balneario-picarras/#sc-balneario-picarras-praia-de-picarras"
   },
   {
@@ -4998,7 +4998,7 @@
    "sensacion_c": 30.1,
    "lluvia_prob_pct": 80,
    "rafagas_kmh": 51.1,
-   "uv": 7.8,
+   "uv": 8.9,
    "url": "https://playabrasil.com/lugares/balneario-rincao/#sc-balneario-rincao-lagoa-do-faxinal"
   },
   {
@@ -5022,7 +5022,7 @@
    "sensacion_c": 30.1,
    "lluvia_prob_pct": 80,
    "rafagas_kmh": 51.1,
-   "uv": 7.8,
+   "uv": 8.9,
    "url": "https://playabrasil.com/lugares/balneario-rincao/#sc-balneario-rincao-lagoa-dos-esteves"
   },
   {
@@ -5046,7 +5046,7 @@
    "sensacion_c": 30.1,
    "lluvia_prob_pct": 80,
    "rafagas_kmh": 51.1,
-   "uv": 7.8,
+   "uv": 8.9,
    "url": "https://playabrasil.com/lugares/balneario-rincao/#sc-balneario-rincao-lagoa-dos-freitas"
   },
   {
@@ -5070,7 +5070,7 @@
    "sensacion_c": 30.1,
    "lluvia_prob_pct": 80,
    "rafagas_kmh": 51.1,
-   "uv": 7.8,
+   "uv": 8.9,
    "url": "https://playabrasil.com/lugares/balneario-rincao/#sc-balneario-rincao-praia-do-rincao"
   },
   {
@@ -5094,7 +5094,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 31.3,
-   "uv": 5.8,
+   "uv": 6.4,
    "url": "https://playabrasil.com/lugares/barra-velha/#sc-barra-velha-lagoa-de-barra-velha"
   },
   {
@@ -5118,7 +5118,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 31.3,
-   "uv": 5.8,
+   "uv": 6.4,
    "url": "https://playabrasil.com/lugares/barra-velha/#sc-barra-velha-praia-de-barra-velha"
   },
   {
@@ -5142,7 +5142,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 31.3,
-   "uv": 5.8,
+   "uv": 6.4,
    "url": "https://playabrasil.com/lugares/barra-velha/#sc-barra-velha-praia-do-cerro"
   },
   {
@@ -5166,7 +5166,7 @@
    "sensacion_c": 31.6,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 36.4,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/biguacu/#sc-biguacu-praia-de-sao-miguel"
   },
   {
@@ -5190,7 +5190,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-da-conceicao"
   },
   {
@@ -5214,7 +5214,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-de-bombas"
   },
   {
@@ -5238,7 +5238,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-de-bombinhas"
   },
   {
@@ -5262,7 +5262,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-de-morrinhos"
   },
   {
@@ -5286,7 +5286,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-de-quatro-ilhas"
   },
   {
@@ -5310,7 +5310,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-de-zimbros"
   },
   {
@@ -5334,7 +5334,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-do-canto-grande"
   },
   {
@@ -5358,7 +5358,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-do-canto-grande-mar-de-fora"
   },
   {
@@ -5382,7 +5382,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-do-mariscal"
   },
   {
@@ -5406,7 +5406,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 33,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/bombinhas/#sc-bombinhas-praia-do-retiro-dos-padres"
   },
   {
@@ -5430,7 +5430,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-beira-mar-norte"
   },
   {
@@ -5454,7 +5454,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-lagoa-da-conceicao"
   },
   {
@@ -5478,7 +5478,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-lagoa-do-peri"
   },
   {
@@ -5502,7 +5502,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-brava"
   },
   {
@@ -5526,7 +5526,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-armacao-do-pantano-do-sul"
   },
   {
@@ -5550,7 +5550,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-barra-da-lagoa"
   },
   {
@@ -5574,7 +5574,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-base-aerea"
   },
   {
@@ -5598,7 +5598,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-cachoeira-do-bom-jesus"
   },
   {
@@ -5622,7 +5622,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-caiacangacu"
   },
   {
@@ -5646,7 +5646,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-daniela"
   },
   {
@@ -5670,7 +5670,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-joaquina"
   },
   {
@@ -5694,7 +5694,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-lagoinha-do-norte"
   },
   {
@@ -5718,7 +5718,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-saudade"
   },
   {
@@ -5742,7 +5742,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-solidao"
   },
   {
@@ -5766,7 +5766,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-da-tapera"
   },
   {
@@ -5790,7 +5790,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-das-palmeiras"
   },
   {
@@ -5814,7 +5814,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-de-canajure"
   },
   {
@@ -5838,7 +5838,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-de-canasvieiras"
   },
   {
@@ -5862,7 +5862,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-de-jurere"
   },
   {
@@ -5886,7 +5886,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-de-jurere-internacional"
   },
   {
@@ -5910,7 +5910,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-de-ponta-das-canas"
   },
   {
@@ -5934,7 +5934,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-de-santo-antonio-de-lisboa"
   },
   {
@@ -5958,7 +5958,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-balneario"
   },
   {
@@ -5982,7 +5982,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-bom-abrigo"
   },
   {
@@ -6006,7 +6006,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-cachoeira-do-bom-jesus"
   },
   {
@@ -6030,7 +6030,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-cacupe"
   },
   {
@@ -6054,7 +6054,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-campeche"
   },
   {
@@ -6078,7 +6078,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-forte"
   },
   {
@@ -6102,7 +6102,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-itaguacu"
   },
   {
@@ -6126,7 +6126,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-jardim-atlantico"
   },
   {
@@ -6150,7 +6150,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-jose-mendes"
   },
   {
@@ -6174,7 +6174,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-matadouro"
   },
   {
@@ -6198,7 +6198,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-meio"
   },
   {
@@ -6222,7 +6222,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-mocambique"
   },
   {
@@ -6246,7 +6246,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-morro-das-pedras"
   },
   {
@@ -6270,7 +6270,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-pantano-do-sul"
   },
   {
@@ -6294,7 +6294,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-ribeirao-da-ilha"
   },
   {
@@ -6318,7 +6318,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-sambaqui"
   },
   {
@@ -6342,7 +6342,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-do-santinho"
   },
   {
@@ -6366,7 +6366,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-dos-ingleses"
   },
   {
@@ -6390,7 +6390,7 @@
    "sensacion_c": 30.6,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 41.4,
-   "uv": 9.1,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/florianopolis/#sc-florianopolis-praia-mole"
   },
   {
@@ -6414,7 +6414,7 @@
    "sensacion_c": 28.8,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 58.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/garopaba/#sc-garopaba-lagoa-da-ferrugem"
   },
   {
@@ -6438,7 +6438,7 @@
    "sensacion_c": 28.8,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 58.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/garopaba/#sc-garopaba-praia-da-vigia"
   },
   {
@@ -6462,7 +6462,7 @@
    "sensacion_c": 28.8,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 58.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/garopaba/#sc-garopaba-praia-de-garopaba"
   },
   {
@@ -6486,7 +6486,7 @@
    "sensacion_c": 28.8,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 58.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/garopaba/#sc-garopaba-praia-do-siriu"
   },
   {
@@ -6510,7 +6510,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-da-armacao-da-piedade"
   },
   {
@@ -6534,7 +6534,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-da-caieira-do-norte"
   },
   {
@@ -6558,7 +6558,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-da-camboa"
   },
   {
@@ -6582,7 +6582,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-da-costeira-da-armacao-baia-dos-golfinhos"
   },
   {
@@ -6606,7 +6606,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-da-fazenda-da-armacao"
   },
   {
@@ -6630,7 +6630,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-da-figueira"
   },
   {
@@ -6654,7 +6654,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-da-leca"
   },
   {
@@ -6678,7 +6678,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-das-cordas"
   },
   {
@@ -6702,7 +6702,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-de-calheiros"
   },
   {
@@ -6726,7 +6726,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-de-canto-de-ganchos"
   },
   {
@@ -6750,7 +6750,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-de-ganchos"
   },
   {
@@ -6774,7 +6774,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-de-ganchos-de-fora"
   },
   {
@@ -6798,7 +6798,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-de-ganchos-do-meio"
   },
   {
@@ -6822,7 +6822,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-de-palmas"
   },
   {
@@ -6846,7 +6846,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-do-antenor"
   },
   {
@@ -6870,7 +6870,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-do-antonio-correa"
   },
   {
@@ -6894,7 +6894,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-do-fayet"
   },
   {
@@ -6918,7 +6918,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-do-leco"
   },
   {
@@ -6942,7 +6942,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-do-magalhaes"
   },
   {
@@ -6966,7 +6966,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-do-passador"
   },
   {
@@ -6990,7 +6990,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-do-tingua"
   },
   {
@@ -7014,7 +7014,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-dos-currais"
   },
   {
@@ -7038,7 +7038,7 @@
    "sensacion_c": 30.2,
    "lluvia_prob_pct": 22,
    "rafagas_kmh": 38.5,
-   "uv": 7.3,
+   "uv": 7.2,
    "url": "https://playabrasil.com/lugares/governador-celso-ramos/#sc-governador-celso-ramos-praia-grande"
   },
   {
@@ -7062,7 +7062,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 42,
    "rafagas_kmh": 53.6,
-   "uv": 8.1,
+   "uv": 9.1,
    "url": "https://playabrasil.com/lugares/imbituba/#sc-imbituba-lagoa-de-ibiraquera"
   },
   {
@@ -7086,7 +7086,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 42,
    "rafagas_kmh": 53.6,
-   "uv": 8.1,
+   "uv": 9.1,
    "url": "https://playabrasil.com/lugares/imbituba/#sc-imbituba-praia-da-barra-de-ibiraquera"
   },
   {
@@ -7110,7 +7110,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 42,
    "rafagas_kmh": 53.6,
-   "uv": 8.1,
+   "uv": 9.1,
    "url": "https://playabrasil.com/lugares/imbituba/#sc-imbituba-praia-da-ribanceira"
   },
   {
@@ -7134,7 +7134,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 42,
    "rafagas_kmh": 53.6,
-   "uv": 8.1,
+   "uv": 9.1,
    "url": "https://playabrasil.com/lugares/imbituba/#sc-imbituba-praia-da-vila"
   },
   {
@@ -7158,7 +7158,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 42,
    "rafagas_kmh": 53.6,
-   "uv": 8.1,
+   "uv": 9.1,
    "url": "https://playabrasil.com/lugares/imbituba/#sc-imbituba-praia-do-porto"
   },
   {
@@ -7182,7 +7182,7 @@
    "sensacion_c": 28.7,
    "lluvia_prob_pct": 42,
    "rafagas_kmh": 53.6,
-   "uv": 8.1,
+   "uv": 9.1,
    "url": "https://playabrasil.com/lugares/imbituba/#sc-imbituba-praia-do-rosa"
   },
   {
@@ -7206,7 +7206,7 @@
    "sensacion_c": 29,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 34.6,
-   "uv": 6.8,
+   "uv": 6.3,
    "url": "https://playabrasil.com/lugares/itajai/#sc-itajai-praia-brava"
   },
   {
@@ -7230,7 +7230,7 @@
    "sensacion_c": 29,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 34.6,
-   "uv": 6.8,
+   "uv": 6.3,
    "url": "https://playabrasil.com/lugares/itajai/#sc-itajai-praia-de-cabecudas"
   },
   {
@@ -7254,7 +7254,7 @@
    "sensacion_c": 29,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 34.6,
-   "uv": 6.8,
+   "uv": 6.3,
    "url": "https://playabrasil.com/lugares/itajai/#sc-itajai-praia-do-atalaia"
   },
   {
@@ -7278,7 +7278,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/itapema/#sc-itapema-praia-da-ilhota"
   },
   {
@@ -7302,7 +7302,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 41,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/itapema/#sc-itapema-praia-de-itapema"
   },
   {
@@ -7326,7 +7326,7 @@
    "sensacion_c": 30.4,
    "lluvia_prob_pct": 86,
    "rafagas_kmh": 22.3,
-   "uv": 6.3,
+   "uv": 7.1,
    "url": "https://playabrasil.com/lugares/itapoa/#sc-itapoa-praia-de-itapoa"
   },
   {
@@ -7350,7 +7350,7 @@
    "sensacion_c": 30.4,
    "lluvia_prob_pct": 86,
    "rafagas_kmh": 22.3,
-   "uv": 6.3,
+   "uv": 7.1,
    "url": "https://playabrasil.com/lugares/itapoa/#sc-itapoa-praia-de-itapoa-no-rio"
   },
   {
@@ -7374,7 +7374,7 @@
    "sensacion_c": 30.4,
    "lluvia_prob_pct": 86,
    "rafagas_kmh": 22.3,
-   "uv": 6.3,
+   "uv": 7.1,
    "url": "https://playabrasil.com/lugares/itapoa/#sc-itapoa-praia-do-pontal-norte"
   },
   {
@@ -7398,7 +7398,7 @@
    "sensacion_c": 29.4,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 54.7,
-   "uv": 7.2,
+   "uv": 8,
    "url": "https://playabrasil.com/lugares/jaguaruna/#sc-jaguaruna-canal-do-camacho"
   },
   {
@@ -7422,7 +7422,7 @@
    "sensacion_c": 29.4,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 54.7,
-   "uv": 7.2,
+   "uv": 8,
    "url": "https://playabrasil.com/lugares/jaguaruna/#sc-jaguaruna-lagoa-do-arroio-corrente"
   },
   {
@@ -7446,7 +7446,7 @@
    "sensacion_c": 29.4,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 54.7,
-   "uv": 7.2,
+   "uv": 8,
    "url": "https://playabrasil.com/lugares/jaguaruna/#sc-jaguaruna-praia-do-arroio-corrente"
   },
   {
@@ -7470,7 +7470,7 @@
    "sensacion_c": 30.3,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 27,
-   "uv": 5,
+   "uv": 5.2,
    "url": "https://playabrasil.com/lugares/joinville/#sc-joinville-praia-do-vigorelli"
   },
   {
@@ -7662,7 +7662,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/navegantes/#sc-navegantes-praia-de-navegantes"
   },
   {
@@ -7686,7 +7686,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/navegantes/#sc-navegantes-praia-do-gravata"
   },
   {
@@ -7710,7 +7710,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 49.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/palhoca/#sc-palhoca-guarda-do-embau"
   },
   {
@@ -7734,7 +7734,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 49.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/palhoca/#sc-palhoca-praia-da-pinheira"
   },
   {
@@ -7758,7 +7758,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 49.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/palhoca/#sc-palhoca-praia-de-fora"
   },
   {
@@ -7782,7 +7782,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 49.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/palhoca/#sc-palhoca-praia-do-sonho"
   },
   {
@@ -7806,7 +7806,7 @@
    "sensacion_c": 27.3,
    "lluvia_prob_pct": 91,
    "rafagas_kmh": 47.5,
-   "uv": 8,
+   "uv": 7.7,
    "url": "https://playabrasil.com/lugares/passo-de-torres/#sc-passo-de-torres-praia-de-passo-de-torres"
   },
   {
@@ -7830,7 +7830,7 @@
    "sensacion_c": 29.8,
    "lluvia_prob_pct": 37,
    "rafagas_kmh": 49.7,
-   "uv": 6.5,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/paulo-lopes/#sc-paulo-lopes-praia-da-guarda-do-embau"
   },
   {
@@ -7854,7 +7854,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-bacia-da-vovo"
   },
   {
@@ -7878,7 +7878,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-praia-alegre"
   },
   {
@@ -7902,7 +7902,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-praia-da-armacao-do-itapocoroi"
   },
   {
@@ -7926,7 +7926,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-praia-da-fortaleza"
   },
   {
@@ -7950,7 +7950,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-praia-de-sao-miguel"
   },
   {
@@ -7974,7 +7974,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-praia-do-quilombo"
   },
   {
@@ -7998,7 +7998,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-praia-grande"
   },
   {
@@ -8022,7 +8022,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 57,
    "rafagas_kmh": 35.3,
-   "uv": 9.5,
+   "uv": 8.8,
    "url": "https://playabrasil.com/lugares/penha/#sc-penha-praia-vermelha"
   },
   {
@@ -8046,7 +8046,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 25,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/porto-belo/#sc-porto-belo-praia-de-pereque"
   },
   {
@@ -8070,7 +8070,7 @@
    "sensacion_c": 29.7,
    "lluvia_prob_pct": 25,
    "rafagas_kmh": 35.3,
-   "uv": 9.2,
+   "uv": 8.3,
    "url": "https://playabrasil.com/lugares/porto-belo/#sc-porto-belo-praia-de-porto-belo"
   },
   {
@@ -8094,7 +8094,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 33.8,
-   "uv": 6.3,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-francisco-do-sul/#sc-sao-francisco-do-sul-praia-da-enseada"
   },
   {
@@ -8118,7 +8118,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 33.8,
-   "uv": 6.3,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-francisco-do-sul/#sc-sao-francisco-do-sul-praia-da-figueira"
   },
   {
@@ -8142,7 +8142,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 33.8,
-   "uv": 6.3,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-francisco-do-sul/#sc-sao-francisco-do-sul-praia-de-itaguacu"
   },
   {
@@ -8166,7 +8166,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 33.8,
-   "uv": 6.3,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-francisco-do-sul/#sc-sao-francisco-do-sul-praia-de-ubatuba"
   },
   {
@@ -8190,7 +8190,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 33.8,
-   "uv": 6.3,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-francisco-do-sul/#sc-sao-francisco-do-sul-praia-do-capri"
   },
   {
@@ -8214,7 +8214,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 33.8,
-   "uv": 6.3,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-francisco-do-sul/#sc-sao-francisco-do-sul-praia-dos-ingleses"
   },
   {
@@ -8238,7 +8238,7 @@
    "sensacion_c": 29.1,
    "lluvia_prob_pct": 67,
    "rafagas_kmh": 33.8,
-   "uv": 6.3,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-francisco-do-sul/#sc-sao-francisco-do-sul-prainha"
   },
   {
@@ -8262,7 +8262,7 @@
    "sensacion_c": 32.3,
    "lluvia_prob_pct": 61,
    "rafagas_kmh": 39.6,
-   "uv": 7.2,
+   "uv": 7.5,
    "url": "https://playabrasil.com/lugares/sao-jose/#sc-sao-jose-praia-de-guararema"
   }
  ]
