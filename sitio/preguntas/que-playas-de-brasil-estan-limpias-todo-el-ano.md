@@ -27,7 +27,7 @@ Actualizado: 2026-12-28
 | [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | Balneário Camboriú | 32 | 617 | Con cuidado |
 | [Praia de Itapirubá](https://playabrasil.com/playas/laguna-praia-de-itapiruba/) | Laguna | 32 | 355 | Andá |
 | [Praia de Quatro Ilhas](https://playabrasil.com/playas/bombinhas-praia-de-quatro-ilhas/) | Bombinhas | 32 | 691 | Andá |
-| [Praia do Arroio Corrente](https://playabrasil.com/playas/jaguaruna-praia-do-arroio-corrente/) | Jaguaruna | 32 | 487 | Andá |
+| [Praia do Arroio Corrente](https://playabrasil.com/playas/jaguaruna-praia-do-arroio-corrente/) | Jaguaruna | 32 | 487 | Con cuidado |
 | [Praia do Atalaia](https://playabrasil.com/playas/itajai-praia-do-atalaia/) | Itajaí | 32 | 771 | Con cuidado |
 | [Praia do Cardoso](https://playabrasil.com/playas/laguna-praia-do-cardoso/) | Laguna | 32 | 399 | Andá |
 | [Praia do Cerro](https://playabrasil.com/playas/barra-velha-praia-do-cerro/) | Barra Velha | 32 | 145 | Con cuidado |
@@ -35,10 +35,10 @@ Actualizado: 2026-12-28
 | [Praia do Gi](https://playabrasil.com/playas/laguna-praia-do-gi/) | Laguna | 32 | 350 | Andá |
 | [Praia do Mariscal](https://playabrasil.com/playas/bombinhas-praia-do-mariscal/) | Bombinhas | 32 | 771 | Andá |
 | [Praia do Moçambique](https://playabrasil.com/playas/florianopolis-praia-do-mocambique/) | Florianópolis | 32 | 110 | Andá |
-| [Praia do Morro dos Conventos](https://playabrasil.com/playas/ararangua-praia-do-morro-dos-conventos/) | Araranguá | 32 | 500 | Andá |
+| [Praia do Morro dos Conventos](https://playabrasil.com/playas/ararangua-praia-do-morro-dos-conventos/) | Araranguá | 32 | 500 | Con cuidado |
 | [Praia Mole](https://playabrasil.com/playas/florianopolis-praia-mole/) | Florianópolis | 32 | 41 | Andá |
 | [Praia Vermelha](https://playabrasil.com/playas/penha-praia-vermelha/) | Penha | 32 | 629 | Con cuidado |
-| [Prainha](https://playabrasil.com/playas/sao-francisco-do-sul-prainha/) | São Francisco do Sul | 32 | 706 | Andá |
+| [Prainha](https://playabrasil.com/playas/sao-francisco-do-sul-prainha/) | São Francisco do Sul | 32 | 706 | Con cuidado |
 | [Praia da Ribanceira](https://playabrasil.com/playas/imbituba-praia-da-ribanceira/) | Imbituba | 31 | 504 | Andá |
 | [Praia das Cordas](https://playabrasil.com/playas/governador-celso-ramos-praia-das-cordas/) | Governador Celso Ramos | 31 | 169 | Andá |
 | [Praia do Magalhães](https://playabrasil.com/playas/governador-celso-ramos-praia-do-magalhaes/) | Governador Celso Ramos | 31 | 265 | Andá |

@@ -2,7 +2,7 @@
 
 > Estado diario de 344 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-28. Actualizado 2026-12-28T09:30:29-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T10:34:02-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasiada bacteria fecal. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
@@ -15,7 +15,7 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasia
 - [¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?](https://playabrasil.com/preguntas/bombinhas-itapema-porto-belo-o-camboriu.md): Porto Belo.
 - [¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?](https://playabrasil.com/preguntas/ubatuba-ilhabela-sao-sebastiao-o-guaruja.md): São Sebastião.
 - [¿En qué mes está más limpia el agua en las playas de Brasil?](https://playabrasil.com/preguntas/en-que-mes-esta-mas-limpia-el-agua-en-brasil.md): En las playas de San Pablo, el mejor mes fue marzo: solo el 10% de las muestras pasó el límite.
-- [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 28/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Guarujá, 28 °C en Río de Janeiro, 27 °C en Florianópolis, 27 °C en Bombinhas, 24 °C en Búzios y 24 °C en Imbituba.
+- [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 28/12/2026, el modelo marca 31 °C en Ubatuba, 29 °C en Guarujá, 27 °C en Florianópolis, 27 °C en Bombinhas, 27 °C en Río de Janeiro, 25 °C en Búzios y 24 °C en Imbituba.
 - [¿Cómo saber si el mar está peligroso para nadar?](https://playabrasil.com/preguntas/como-saber-si-el-mar-esta-peligroso-para-nadar.md): Mirá la bandera del puesto de guardavidas y preguntá dónde bañarte.
 - [¿A qué hora conviene ir a la playa en Brasil?](https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil.md): Antes de las 10:00 o después de las 14:00.
 - [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 90 de las 344 playas que sigue Playa Brasil en Río, Búzios, San Pablo y Santa Catarina tienen agua impropia en todos sus puntos de control.

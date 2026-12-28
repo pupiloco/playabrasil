@@ -1,8 +1,8 @@
 # Recreio, Río de Janeiro: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T09:30:29-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T10:34:02-03:00)
 - Motivo: agua apta y con buen historial
-- Puntaje: 88 de 100
+- Puntaje: 89 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
 
 ## Puntos de muestreo
@@ -12,14 +12,14 @@
 ## Próximos días
 | Día | Veredicto | Olas | Agua | Sensación | Lluvia | Ráfagas |
 |---|---|---|---|---|---|---|
-| 2026-12-28 | Andá | 0,8 m | 28,7 °C | 38 °C | 73% | 32 km/h S |
-| 2026-12-29 | Andá | 1,1 m | 28,5 °C | 44 °C | 0% | 28 km/h E |
-| 2026-12-30 | Andá | 1,2 m | 28,4 °C | 45 °C | 0% | 29 km/h E |
-| 2026-12-31 | Andá | 1,2 m | 28,2 °C | 45 °C | 0% | 37 km/h O |
-| 2027-01-01 | Andá | 0,9 m | 28,1 °C | 41 °C | 27% | 37 km/h S |
-| 2027-01-02 | Andá | 1,2 m | 28,7 °C | 40 °C | 41% | 40 km/h SE |
-| 2027-01-03 | Con cuidado | 1,7 m | 28,8 °C | 36 °C | 37% | 37 km/h SE |
-| 2027-01-04 | Con cuidado | 2,1 m | 27,5 °C | 35 °C | 53% | 38 km/h E |
+| 2026-12-28 | Andá | 0,8 m | 27,3 °C | 38 °C | 73% | 32 km/h S |
+| 2026-12-29 | Andá | 1,1 m | 27,8 °C | 44 °C | 0% | 27 km/h E |
+| 2026-12-30 | Andá | 1,2 m | 28,1 °C | 44 °C | 0% | 29 km/h E |
+| 2026-12-31 | Andá | 1,2 m | 28,1 °C | 45 °C | 0% | 32 km/h NO |
+| 2027-01-01 | Andá | 0,9 m | 27,8 °C | 40 °C | 27% | 37 km/h SO |
+| 2027-01-02 | Andá | 1,2 m | 28,2 °C | 39 °C | 41% | 35 km/h SE |
+| 2027-01-03 | Con cuidado | 1,7 m | 27,4 °C | 36 °C | 37% | 37 km/h SE |
+| 2027-01-04 | Con cuidado | 2,1 m | 26,1 °C | 35 °C | 53% | 38 km/h E |
 
 ## Controles anteriores
 - 2026-11-02: 100% de los puntos aptos

@@ -1,6 +1,6 @@
 # Playas de Bertioga, 2026-12-28
 
-Actualizado 2026-12-28T09:30:29-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-28T10:34:02-03:00. Última muestra de agua: 2026-12-20.
 
 ## Bertioga (SP)
 
