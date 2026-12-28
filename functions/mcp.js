@@ -42,7 +42,8 @@ const objeto = (b, e, fecha) => ({id: b.id, playa: b.nombre, municipio: b.munici
   agua: {fecha_muestra: b.fecha, fuente: b.fuente, puntos_aptos: e.aptos, puntos_medidos: e.medidos},
   olas_m: e.ola == null ? null : +e.ola.toFixed(1), periodo_olas_s: e.periodo, mar: EXPOSICION[b.exposicion], temperatura_agua_c: e.agua,
   clima: e.dia && {maxima_c: e.dia.tmax, sensacion_c: e.dia.sensacion, lluvia_prob_pct: e.dia.lluvia_prob, lluvia_mm: e.dia.lluvia_mm, uv: e.dia.uv, rafagas_kmh: e.dia.rafagas, viento_desde: cardinal(e.dia.viento_dir)}, url: BASE + ruta(b)});
-const renglon = (b, e) => `${b.nombre} (${b.municipio}, ${b.uf}): ${VEREDICTO[e.v]}${e.puntaje != null ? `, ${e.puntaje}/100` : ''}. ${e.motivos.join('; ')}. Olas ${num(e.ola)} m, agua ${num(e.agua)} °C. Muestra del ${corta(b.fecha)}.`;
+const mayus = s => s && s[0].toUpperCase() + s.slice(1);
+const renglon = (b, e) => `${b.nombre} (${b.municipio}, ${b.uf}): ${VEREDICTO[e.v]}${e.puntaje != null ? `, ${e.puntaje}/100` : ''}. ${mayus(e.motivos.join('; '))}. Olas ${num(e.ola)} m, agua ${num(e.agua)} °C. Muestra del ${corta(b.fecha)}.`;
 
 const HACER = {
   estado_playa(D, a) {
