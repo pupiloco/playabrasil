@@ -4,7 +4,21 @@
 
 Día 2026-12-28. Actualizado 2026-12-28T02:25:51-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
-Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasiada bacteria fecal. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial.
+Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasiada bacteria fecal. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
+
+## Preguntas frecuentes
+- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 90 de las 344 playas que sigue Playa Brasil en Río, Búzios, San Pablo y Santa Catarina tienen agua impropia en todos sus puntos de control.
+- [¿Se puede nadar en Copacabana, Ipanema y Leblon?](https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon.md): Depende de la semana y del tramo.
+- [¿Qué significa que una playa sea “imprópria” en Brasil?](https://playabrasil.com/preguntas/que-significa-praia-impropria.md): “Imprópria para banho” significa que el agua tiene más bacterias de origen fecal que las permitidas para bañarse, según la norma nacional CONAMA 274 de 2000.
+- [¿Qué pasa si me meto en una playa impropia?](https://playabrasil.com/preguntas/que-pasa-si-me-meto-en-una-playa-impropia.md): Aumenta el riesgo de enfermarte, pero no es seguro que pase.
+- [¿Cuánto hay que esperar para meterse al mar después de la lluvia?](https://playabrasil.com/preguntas/cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia.md): Al menos 24 horas después de una lluvia intensa, aunque la playa figure apta.
+- [¿Río o Búzios: dónde está más limpia el agua?](https://playabrasil.com/preguntas/rio-o-buzios-donde-esta-mas-limpia-el-agua.md): En Búzios, por el último control.
+- [¿Qué ciudades de Brasil tienen las playas más limpias?](https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia.md): De las 33 ciudades de Río, San Pablo y Santa Catarina con al menos 4 puntos de control vigentes, 8 tienen todos los puntos aptos al 28/12/2026: Búzios, Bertioga, Imbituba, Santos, Laguna, Itapoá, Itajaí y Navegantes.
+- [¿Se puede nadar en Balneário Camboriú?](https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu.md): En la Praia Central, solo en algunos tramos.
+- [¿Qué playas de Río y Búzios son tranquilas para ir con chicos?](https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios.md): Las más reparadas del oleaje son Azeda, Ferradura, Forno, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río.
+- [¿Cómo saber si una playa de Brasil está apta para bañarse?](https://playabrasil.com/preguntas/como-saber-si-una-playa-de-brasil-esta-apta.md): Mirá el boletín de balneabilidad del organismo ambiental del estado: INEA en Río, CETESB en San Pablo, IMA en Santa Catarina e INEMA en Bahía.
+- [¿Se puede tomar agua de la canilla en Río y Búzios?](https://playabrasil.com/preguntas/se-puede-tomar-agua-de-la-canilla-en-rio-y-buzios.md): El agua de red sale tratada y controlada en las dos ciudades, pero para un viaje corto conviene tomarla embotellada o filtrada.
+- [¿Qué se puede comer en la playa en Río sin enfermarse?](https://playabrasil.com/preguntas/que-se-puede-comer-en-la-playa-en-rio.md): Conviene lo envasado de fábrica (bebidas cerradas, helados, açaí industrial, galletitas) y lo cocido en el momento en un quiosco.
 
 ## Datos
 - [Servidor MCP](https://playabrasil.com/mcp): Streamable HTTP, sin autenticación. Herramientas: estado_playa, mejores_playas, cobertura

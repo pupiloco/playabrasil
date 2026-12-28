@@ -77,7 +77,7 @@ function lista() {
   $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? REGION[zona]}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
   <div class="aviso">Agua medida: ${f.join(', ')}.</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
   <div class="fil"><label><input type="checkbox" id="fa" ${apta ? 'checked' : ''}>Solo para meterse</label><label><input type="checkbox" id="fc" ${calma ? 'checked' : ''}>Mar calmo</label></div>
-  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/conectar/">Conectar a tu IA</a></p>`;
+  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/conectar/">Conectar a tu IA</a></p>`;
   $('#bu').oninput = e => { texto = e.target.value; filas(); }; $('#fa').onchange = e => { apta = e.target.checked; filas(); }; $('#fc').onchange = e => { calma = e.target.checked; filas(); };
   $('#in').onclick = () => { info = true; render(); }; filas();
 }

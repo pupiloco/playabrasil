@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {BASE, VEREDICTO, REGION, ZONA, EXPOSICION, armar, evaluar, ordenar, lugares, hoyBrasil, corta, num, cardinal, ruta} from '../sitio/criterio.js';
+import {preguntas, PUBLICADO, REVISADO} from './preguntas.mjs';
 
 const S = new URL('../sitio/', import.meta.url), leer = f => JSON.parse(fs.readFileSync(new URL(`datos/${f}.json`, S), 'utf8'));
 const CFG = JSON.parse(fs.readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
@@ -23,21 +24,40 @@ poner('api/v1/estado.json', JSON.stringify({fecha, actualizado: estado.corrida, 
 
 // ---- plantilla ----
 const meta = CFG.google_site_verification ? `<meta name="google-site-verification" content="${esc(CFG.google_site_verification)}">` : '';
-const pagina = ({url, titulo, desc, h1, cuerpo, md, ld = [], migas = []}) => {
+const pagina = ({url, titulo, desc, h1, cuerpo, md, ld = [], migas = [], mod, tipo = 'website'}) => {
+  if (titulo.length > 65 || desc.length > 165) console.warn(`Largo: ${url} título ${titulo.length}, descripción ${desc.length}`);
   const bc = {'@type': 'BreadcrumbList', itemListElement: [['Playa Brasil', '/'], ...migas].map(([n, u], i) => ({'@type': 'ListItem', position: i + 1, name: n, item: BASE + u}))};
   poner(`.${url}index.html`, `<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>${esc(titulo)}</title><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${BASE}${url}">${md ? `<link rel="alternate" type="text/markdown" href="${BASE}${md}">` : ''}
-<meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${url}"><meta property="og:image" content="${BASE}/og.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Playa Brasil"><meta name="twitter:card" content="summary_large_image">${meta}
+<meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${url}"><meta property="og:image" content="${BASE}/og.png"><meta property="og:type" content="${tipo}"><meta property="og:locale" content="es_AR"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"><meta property="og:site_name" content="Playa Brasil"><meta name="twitter:card" content="summary_large_image">${meta}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/pagina.css">
 <script type="application/ld+json">${JSON.stringify({'@context': 'https://schema.org', '@graph': [...ld, bc]}).replace(/</g, '\\u003c')}</script></head><body>
-<header><div class="w"><a class="marca" href="/">Playa Brasil</a><nav><a href="/">Mapa</a><a href="/playas/">Playas</a><a href="/metodo/">Método</a><a href="/conectar/">Para IA</a></nav></div></header>
+<header><div class="w"><a class="marca" href="/">Playa Brasil</a><nav><a href="/">Mapa</a><a href="/playas/">Playas</a><a href="/preguntas/">Preguntas</a><a href="/metodo/">Método</a><a href="/conectar/">Para IA</a></nav></div></header>
 <main class="w"><nav class="migas" aria-label="Ruta"><a href="/">Inicio</a>${migas.slice(0, -1).map(([n, u]) => ` / <a href="${u}">${esc(n)}</a>`).join('')}</nav><h1>${esc(h1)}</h1>
 ${cuerpo}</main>
 <footer><div class="w"><p>Datos de agua: INEA vía <a href="https://praialimpa.net/rio-de-janeiro/">PraiaLimpa</a>, <a href="https://cetesb.sp.gov.br/praias/">CETESB</a> e <a href="https://balneabilidade.ima.sc.gov.br/">IMA</a>. Clima y mar: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Actualizado el ${larga(estado.corrida.slice(0, 10))} a las ${hora}, hora de Brasil.</p><p>El veredicto es un criterio propio, no un índice oficial. Ante la duda, mandan el organismo ambiental de cada estado y los guardavidas.</p></div></footer></body></html>
-`); URLS.push(url); };
-const URLS = ['/'], pl = (n, a, b) => `${n} ${n === 1 ? a : b}`, cuenta = l => { const n = l.playas.filter(b => de(b).v === 'no').length; return `${pl(l.playas.length, 'playa', 'playas')}, ${n ? pl(n, 'impropia', 'impropias') : 'ninguna impropia'}`; };
+`); URLS.push(url); MOD.set(url, mod ?? estado.corrida.slice(0, 10)); };
+const MOD = new Map([['/', estado.corrida.slice(0, 10)]]), URLS = ['/'], pl = (n, a, b) => `${n} ${n === 1 ? a : b}`, cuenta = l => { const n = l.playas.filter(b => de(b).v === 'no').length; return `${pl(l.playas.length, 'playa', 'playas')}, ${n ? pl(n, 'impropia', 'impropias') : 'ninguna impropia'}`; };
 const celda = e => `<td class="${e.v}"><b>${VEREDICTO[e.v]}</b></td>`;
+
+// ---- preguntas ----
+const Q = preguntas({L, LG, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar}), qPor = new Map(Q.map(x => [x.id, x])), uq = x => `/preguntas/${x.id}/`, plano = t => t.replace(/<[^>]+>/g, '');
+const lista = ids => { const v = ids.map(k => qPor.get(k)).filter(Boolean); return `<h2>Preguntas frecuentes</h2><ul class="lk">${v.map(x => `<li><a href="${uq(x)}">${esc(x.q)}</a></li>`).join('')}</ul>`; };
+const aMd = t => t.replace(/<h2>(.*?)<\/h2>/g, '\n\n## $1\n').replace(/<thead><tr>(.*?)<\/tr><\/thead>/g, (_, f) => { const k = [...f.matchAll(/<th>(.*?)<\/th>/g)].map(m => m[1]); return `\n| ${k.join(' | ')} |\n|${'---|'.repeat(k.length)}`; })
+  .replace(/<tr>(.*?)<\/tr>/g, (_, f) => `\n| ${[...f.matchAll(/<t[hd][^>]*>(.*?)<\/t[hd]>/g)].map(m => m[1]).join(' | ')} |`).replace(/<li[^>]*>(?:<i><\/i>)?(.*?)<\/li>/g, (_, f) => `\n- ${f.replace(/<b>(apto|impropio|sin muestra)<\/b>$/, ': $1')}`)
+  .replace(/<a href="([^"]+)">(.*?)<\/a>/g, (_, u, x) => `[${x}](${u[0] === '/' ? BASE + u : u})`).replace(/<\/p>/g, '\n\n').replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\n{3,}/g, '\n\n').trim();
+const ORG = {'@type': 'Organization', name: 'Playa Brasil', url: BASE + '/'};
+for (const x of Q) {
+  const url = uq(x), mod = x.datos ? estado.corrida.slice(0, 10) : REVISADO, f = x.fuentes.map(([n, u]) => [n, u[0] === '/' ? BASE + u : u]), cita = `Playa Brasil, “${x.q}”, ${BASE}${url}, actualizado el ${larga(mod)}.`;
+  poner(`preguntas/${x.id}.md`, `# ${x.q}\n\n${plano(x.corta)}\n\n${x.datos ? 'Actualizado' : 'Revisado'}: ${mod}\n\n${aMd(x.cuerpo)}\n\n## Fuentes\n${f.map(([n, u]) => `- [${n}](${u})`).join('\n')}\n\nPara citar: ${cita}\n`);
+  pagina({url, mod, tipo: 'article', md: `/preguntas/${x.id}.md`, titulo: x.titulo, desc: x.desc, h1: x.q, migas: [['Preguntas', '/preguntas/'], [x.q, url]],
+    ld: [{'@type': 'Article', headline: x.q, description: x.desc, inLanguage: 'es-AR', datePublished: PUBLICADO, dateModified: mod, author: ORG, publisher: ORG, mainEntityOfPage: BASE + url, image: BASE + '/og.png', citation: f.map(z => z[1])}, {'@type': 'FAQPage', mainEntity: [{'@type': 'Question', name: x.q, acceptedAnswer: {'@type': 'Answer', text: plano(x.corta)}}]}],
+    cuerpo: `<p class="corta">${esc(x.corta)}</p><p class="nota">${x.datos ? 'Datos actualizados el' : 'Revisado el'} ${larga(mod)}.</p>\n${x.cuerpo}\n<h2>Fuentes</h2><ul>${x.fuentes.map(([n, u]) => `<li><a href="${u}">${esc(n)}</a></li>`).join('')}</ul><p class="nota">Para citar: ${esc(cita)}</p>\n${lista(x.rel).replace('Preguntas frecuentes', 'Seguí leyendo')}`});
+}
+pagina({url: '/preguntas/', titulo: 'Playas de Brasil: preguntas frecuentes sobre el agua', h1: 'Preguntas sobre las playas de Brasil', migas: [['Preguntas', '/preguntas/']], desc: 'Playas contaminadas, qué significa imprópria, cuánto esperar tras la lluvia, Río o Búzios, chicos, agua y comida. Respuestas con fuentes oficiales.',
+  ld: [{'@type': 'ItemList', itemListElement: Q.map((x, i) => ({'@type': 'ListItem', position: i + 1, name: x.q, url: BASE + uq(x)}))}],
+  cuerpo: `<p>Respuestas cortas, con fuentes oficiales y los datos del día.</p>${Q.map(x => `<h2 class="q"><a href="${uq(x)}">${esc(x.q)}</a></h2><p>${esc(x.corta.split(/(?<=\.) /).slice(0, 2).join(' '))}</p>`).join('')}`});
 
 // ---- playas de Río y Búzios ----
 const km = (a, b) => { const r = Math.PI / 180, x = (b[1] - a[1]) * Math.cos((a[0] + b[0]) / 2 * r), y = b[0] - a[0]; return Math.hypot(x, y) * 111.2; };
@@ -65,7 +85,7 @@ for (const b of L.filter(b => b.uf === 'RJ')) {
   const e = de(b), url = `/playas/${b.id}/`, l = LG.find(x => x.playas.includes(b)), cerca = l.playas.filter(x => x !== b && ['si', 'ojo'].includes(de(x).v)).map(x => ({b: x, e: de(x), d: km(b.puntos[0].ll, x.puntos[0].ll)})).sort((x, y) => (x.e.v === 'ojo') - (y.e.v === 'ojo') || x.d - y.d).slice(0, 4);
   poner(`playas/${b.id}.md`, mdPlaya(b));
   pagina({url, md: `/playas/${b.id}.md`, titulo: `${b.nombre} hoy: ¿se puede nadar? Agua, olas y clima`, h1: `¿Se puede nadar hoy en ${b.nombre}?`, migas: [['Playas', '/playas/'], [l.nombre, urlLugar(l)], [b.nombre, url]],
-    desc: `${b.nombre}, ${tope(b)}: ${VEREDICTO[e.v].toLowerCase()}. ${e.motivos[0][0].toUpperCase() + e.motivos[0].slice(1)}. Olas, viento, lluvia y calor para los próximos 8 días.`,
+    desc: `${b.nombre}, ${tope(b)}: ${VEREDICTO[e.v].toLowerCase()}. ${e.motivos[0][0].toUpperCase() + e.motivos[0].slice(1)}. Pronóstico de 8 días.`,
     ld: [{'@type': 'Beach', name: b.nombre, url: BASE + url, geo: {'@type': 'GeoCoordinates', latitude: b.puntos[0].ll[0], longitude: b.puntos[0].ll[1]}, address: {'@type': 'PostalAddress', addressLocality: b.municipio, addressRegion: 'RJ', addressCountry: 'BR'}}],
     cuerpo: `<div class="ver ${e.v}"><b>${VEREDICTO[e.v]}</b><span>${esc(e.motivos.join('; '))}. ${dn(fecha)[0].toUpperCase() + dn(fecha).slice(1)} ${larga(fecha)}.</span></div>
 <p>${esc(b.texto)} ${esc(b.nota)}</p>
@@ -74,7 +94,8 @@ for (const b of L.filter(b => b.uf === 'RJ')) {
 <p>Controles anteriores: ${b.historial.filter(h => typeof h[1] === 'number').map(h => `${corta(h[0])}, ${Math.round(h[1] * 100)}% apto`).join('; ')}. ${b.verano != null ? `En el verano 2025/26 dio apta el ${num(b.verano)}% de las muestras.` : ''}</p>
 <h2>Próximos 8 días</h2><div class="scroll"><table><thead><tr><th>Día</th><th>Veredicto</th><th>Olas</th><th>Agua</th><th>Sensación</th><th>Lluvia</th><th>UV</th><th>Ráfagas</th></tr></thead><tbody>${D0.map((d, i) => { const x = E.get(b.id)[i], c = x.dia; return `<tr><th>${dn(d).slice(0, 3)} ${corta(d)}</th>${celda(x)}<td>${num(x.ola)} m</td><td>${num(x.agua, 0)} °C</td><td>${num(c?.sensacion, 0)} °C</td><td>${c?.lluvia_prob ?? 's/d'}%</td><td>${num(c?.uv, 0)}</td><td>${num(c?.rafagas, 0)} km/h ${cardinal(c?.viento_dir)}</td></tr>`; }).join('')}</tbody></table></div>
 <p class="nota">Tipo de playa: ${EXPOSICION[b.exposicion]}. El veredicto de los días siguientes usa la última muestra de agua: puede cambiar con el próximo boletín.${e.marea.length ? ` Marea de hoy: ${e.marea.map(m => `${m[1]} ${m[0]}`).join(', ')}.` : ''}</p>
-${cerca.length ? `<h2>Alternativas cerca</h2><ul class="lk">${cerca.map(x => `<li><a href="${ruta(x.b)}">${esc(x.b.nombre)}</a>, a ${num(x.d, x.d < 10 ? 1 : 0)} km: ${VEREDICTO[x.e.v].toLowerCase()}</li>`).join('')}</ul>` : ''}`});
+${cerca.length ? `<h2>Alternativas cerca</h2><ul class="lk">${cerca.map(x => `<li><a href="${ruta(x.b)}">${esc(x.b.nombre)}</a>, a ${num(x.d, x.d < 10 ? 1 : 0)} km: ${VEREDICTO[x.e.v].toLowerCase()}</li>`).join('')}</ul>` : ''}
+${lista([['copacabana', 'ipanema', 'leblon'].includes(b.id) ? 'se-puede-nadar-en-copacabana-ipanema-y-leblon' : b.exposicion === 'reparada' ? 'playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios' : 'rio-o-buzios-donde-esta-mas-limpia-el-agua', 'que-significa-praia-impropria', 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia'])}`});
 }
 
 // ---- lugares ----
@@ -83,11 +104,12 @@ for (const l of LG) {
   const t = l.playas.map(b => ({b, e: de(b)})).sort(ordenar), n = v => t.filter(x => x.e.v === v).length, url = urlLugar(l), ult = l.playas.reduce((m, b) => b.fecha > m ? b.fecha : m, ''), bien = t.filter(x => x.e.v === 'si').slice(0, 3).map(x => x.b.nombre), RJ = l.uf === 'RJ', c = t[0].e;
   poner(`lugares/${l.id}.md`, `# Playas de ${l.nombre}, ${fecha}\n\nActualizado ${estado.corrida}. Última muestra de agua: ${ult}.\n\n${mdLugar(l)}\nFuente: ${BASE}${url}\n`);
   pagina({url, md: `/lugares/${l.id}.md`, titulo: `Playas de ${l.nombre} aptas para bañarse hoy`, h1: `Playas de ${l.nombre}: cuáles están aptas hoy`, migas: [['Playas', '/playas/'], [l.nombre, url]],
-    desc: `${n('si')} de ${t.length} playas de ${l.nombre} para ir hoy${bien.length ? `: ${bien.join(', ')}` : ''}. ${n('no')} con agua impropia. Muestra del ${larga(ult)}.`,
+    desc: `${n('si')} de ${t.length} playas de ${l.nombre} para ir hoy${bien.length && bien.join().length < 55 ? `: ${bien.join(', ')}` : ''}. ${n('no')} con agua impropia. Muestra del ${larga(ult)}.`,
     cuerpo: `<p class="res"><b class="si">${n('si')} para ir</b><b class="ojo">${n('ojo')} con cuidado</b><b class="no">${n('no')} impropias</b>${n('nd') ? `<b class="nd">${n('nd')} sin dato</b>` : ''}</p>
 <p>${bien.length ? `Las mejores para hoy, ${dn(fecha)} ${larga(fecha)}: <b>${esc(bien.join(', '))}</b>. ` : ''}Última muestra de agua: ${larga(ult)} (${esc(l.playas[0].fuente)}).${c.dia ? ` Hoy: máxima de ${num(c.dia.tmax, 0)} °C, sensación de ${num(c.dia.sensacion, 0)} °C, ${c.dia.lluvia_prob}% de chance de lluvia y ráfagas de ${num(c.dia.rafagas, 0)} km/h.` : ''}</p>
 <div class="scroll"><table><thead><tr><th>Playa</th><th>Hoy</th><th>Puntos aptos</th><th>Olas</th><th>Por qué</th></tr></thead><tbody>${t.map(({b, e}) => `<tr id="${b.id}"><th>${RJ ? `<a href="${ruta(b)}">${esc(b.nombre)}</a>` : esc(b.nombre)}</th>${celda(e)}<td>${e.aptos} de ${e.medidos}</td><td>${num(e.ola)} m</td><td class="tx">${esc(e.motivos.join('; '))}</td></tr>`).join('')}</tbody></table></div>
-<p class="nota">“Impropia” significa demasiada bacteria fecal. Si llovió fuerte, esperá 24 horas aunque figure apta. <a href="/metodo/">Cómo se decide</a>.${RJ ? '' : ' Las olas son del mar abierto más cercano: en bahías y canales suelen ser menores.'}</p>`});
+<p class="nota">“Impropia” significa demasiada bacteria fecal. Si llovió fuerte, esperá 24 horas aunque figure apta. <a href="/metodo/">Cómo se decide</a>.${RJ ? '' : ' Las olas son del mar abierto más cercano: en bahías y canales suelen ser menores.'}</p>
+${lista([l.id === 'balneario-camboriu' ? 'se-puede-nadar-en-balneario-camboriu' : RJ ? 'rio-o-buzios-donde-esta-mas-limpia-el-agua' : 'que-ciudades-de-brasil-tienen-el-agua-mas-limpia', 'que-pasa-si-me-meto-en-una-playa-impropia', 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia'])}`});
 }
 
 // ---- índice, método y conexión ----
@@ -95,14 +117,14 @@ const tot = v => L.filter(b => de(b).v === v).length;
 pagina({url: '/playas/', titulo: 'Playas de Brasil: agua apta o impropia, ciudad por ciudad', h1: 'Playas de Brasil, ciudad por ciudad', migas: [['Playas', '/playas/']], desc: `Estado de ${L.length} playas en Río, Búzios, San Pablo y Santa Catarina: ${tot('no')} con agua impropia. Se actualiza todos los días.`,
   cuerpo: `<p>Seguimos ${L.length} playas en ${LG.length} ciudades. ${tot('no')} tienen agua impropia en todos sus puntos.</p>${['RJ', 'SP', 'SC'].map(uf => `<h2>${{RJ: 'Río de Janeiro', SP: 'San Pablo', SC: 'Santa Catarina'}[uf]}</h2><ul class="gr">${LG.filter(l => l.uf === uf).map(l => `<li><a href="${urlLugar(l)}">${esc(l.nombre)}</a><span>${cuenta(l)}</span></li>`).join('')}</ul>`).join('')}
 <h2>Río y Búzios, playa por playa</h2><ul class="gr">${L.filter(b => b.uf === 'RJ').map(b => `<li class="${de(b).v}"><a href="${ruta(b)}">${esc(b.nombre)}</a><span>${VEREDICTO[de(b).v]}</span></li>`).join('')}</ul>`});
-pagina({url: '/metodo/', titulo: 'Qué significa agua impropia y cómo decidimos', h1: 'Qué significa “impropia” y cómo decidimos', migas: [['Método', '/metodo/']], desc: 'Qué mide la balneabilidad en Brasil, cuándo una playa es impropia, cómo se calcula el puntaje y qué comer en la playa.',
+pagina({url: '/metodo/', mod: REVISADO, titulo: 'Qué significa agua impropia y cómo decidimos', h1: 'Qué significa “impropia” y cómo decidimos', migas: [['Método', '/metodo/']], desc: 'Qué mide la balneabilidad en Brasil, cuándo una playa es impropia, cómo se calcula el puntaje y qué comer en la playa.',
   cuerpo: `<h2>Impropia</h2><p>Es la clasificación oficial de Brasil para el agua con demasiada bacteria fecal como para bañarse (norma CONAMA 274/2000). En Río, el INEA declara impropio un punto si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de 400 enterococos cada 100 ml;</li><li>al menos 2 de las últimas 5 dieron más de 100.</li></ul><p>Por eso una playa puede figurar impropia aunque la última muestra haya dado bien. San Pablo y Santa Catarina clasifican con sus propios controles, bajo la misma norma.</p>
 <h2>Veredicto</h2><ul><li><b>Andá:</b> todos los puntos aptos y ninguna alerta.</li><li><b>Con cuidado:</b> algún punto impropio, historial cambiante, mal verano anterior, lluvia de 5 mm o más ese día o el anterior, olas de más de 1,5 m o una muestra de más de 3 semanas.</li><li><b>No te metas al agua:</b> ningún punto apto en el último control.</li><li><b>Sin dato:</b> no hay muestra de los últimos 60 días.</li></ul>
 <h2>Puntaje</h2><p class="for">Puntaje = Último control × 35 + Historial de controles × 15 + Verano pasado × 10 + Mar × 20 + Clima × 20</p><ul><li><b>Último control:</b> parte de los puntos aptos, de 0 a 1.</li><li><b>Historial de controles:</b> promedio de los últimos 6, de 0 a 1.</li><li><b>Verano pasado:</b> parte de las muestras aptas en 2025/26, de 0 a 1. Solo existe para Río y Búzios; en el resto, esos 10 puntos pasan al historial.</li><li><b>Mar:</b> 1 con olas de hasta 0,6 m y 0 desde 2 m.</li><li><b>Clima:</b> 1 menos descuentos por lluvia probable, sensación de más de 36 °C y ráfagas.</li></ul><p>En palabras: 60 de los 100 puntos dependen del agua y 40 del día. Es un criterio propio, no un índice oficial.</p>
-<h2>Comida y agua en la playa</h2><ul><li>En las playas de Río está <a href="https://www.legisweb.com.br/legislacao/?id=404254">prohibido vender</a> camarón, queijo coalho, churrasquinho y mariscos de forma ambulante, y cocinar o cortar fruta en la arena.</li><li>Mejor: bebidas cerradas, helado y açaí industrial, fruta envasada.</li><li>Agua embotellada o filtrada: la de red sale tratada, pero <a href="https://planrio.com/tap-water-rio">cañerías y tanques viejos la afectan</a>.</li></ul>
+<h2>Comida y agua en la playa</h2><ul><li><a href="/preguntas/que-se-puede-comer-en-la-playa-en-rio/">Qué comer en la playa en Río</a> y qué evitar.</li><li><a href="/preguntas/se-puede-tomar-agua-de-la-canilla-en-rio-y-buzios/">Agua de la canilla</a>: mejor embotellada o filtrada.</li></ul>
 <h2>Reglas para meterse</h2><ul><li>Si llovió fuerte, esperá 24 horas aunque la playa figure apta.</li><li>Nunca cerca de canales, ríos o desagües.</li><li>Emergencias en Brasil: SAMU 192, bomberos y guardavidas 193.</li></ul>`});
 const herr = [['estado_playa', 'Estado de una playa, con puntos de muestreo, historial, mar, clima y marea.', '¿Cómo está Ipanema hoy?'], ['mejores_playas', 'Ranking de una ciudad, zona o estado para un día, y cuáles evitar.', '¿A qué playa voy mañana en Florianópolis?'], ['cobertura', 'Ciudades cubiertas y fecha de los datos.', '¿Tenés datos de Ubatuba?']];
-pagina({url: '/conectar/', titulo: 'Conectá Playa Brasil a tu asistente de IA (MCP y API)', h1: 'Preguntale a tu asistente por las playas', migas: [['Para IA', '/conectar/']], desc: 'Servidor MCP gratis y sin registro para que Claude, ChatGPT y otros asistentes consulten el estado de las playas de Brasil. También API JSON y Markdown.',
+pagina({url: '/conectar/', mod: REVISADO, titulo: 'Conectá Playa Brasil a tu asistente de IA (MCP y API)', h1: 'Preguntale a tu asistente por las playas', migas: [['Para IA', '/conectar/']], desc: 'Servidor MCP gratis y sin registro para que Claude, ChatGPT y otros asistentes consulten el estado de las playas de Brasil. También API JSON y Markdown.',
   cuerpo: `<p>Playa Brasil tiene un servidor MCP público, gratis y sin registro. Con él, un asistente puede contestar con el dato del día en vez de adivinar.</p><p class="for">${BASE}/mcp</p>
 <h2>En Claude</h2><ol><li>Abrí la configuración de conectores y elegí agregar un conector personalizado.</li><li>Poné de nombre Playa Brasil y pegá la dirección de arriba. No hace falta clave.</li><li>Preguntá: “¿A qué playa de Búzios conviene ir mañana?”</li></ol>
 <h2>En Claude Code</h2><pre>claude mcp add --transport http playabrasil ${BASE}/mcp</pre>
@@ -119,7 +141,10 @@ poner('llms.txt', `# Playa Brasil
 
 ${cab}
 
-Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasiada bacteria fecal. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial.
+Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasiada bacteria fecal. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
+
+## Preguntas frecuentes
+${Q.map(x => `- [${x.q}](${BASE}/preguntas/${x.id}.md): ${plano(x.corta).split(/(?<=\.) /)[0]}`).join('\n')}
 
 ## Datos
 - [Servidor MCP](${BASE}/mcp): Streamable HTTP, sin autenticación. Herramientas: ${herr.map(h => h[0]).join(', ')}
@@ -136,14 +161,27 @@ ${L.filter(b => b.uf === 'RJ').map(b => `- [${b.nombre}](${BASE}/playas/${b.id}.
 - [Método](${BASE}/metodo/): qué significa impropia y cómo se calcula el puntaje
 - [Cómo conectar](${BASE}/conectar/): MCP y API
 `);
-poner('llms-full.txt', `# Playa Brasil: estado de las playas\n\n${cab}\n\nFormato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestra de agua.\n\n${LG.map(mdLugar).join('\n')}`);
+poner('llms-full.txt', `# Playa Brasil: estado de las playas\n\n${cab}\n\nFormato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestra de agua.\n\n${LG.map(mdLugar).join('\n')}\n# Preguntas frecuentes\n\n${Q.map(x => `## ${x.q}\n\n${plano(x.corta)}\n\nFuente: ${BASE}${uq(x)}\n`).join('\n')}`);
 
 // ---- portada, sitemap y buscadores ----
 const top = L.map(b => ({b, e: de(b)})).filter(x => x.b.uf === 'RJ').sort(ordenar), html = fs.readFileSync(new URL('index.html', S), 'utf8');
-const fijo = `<h2>Mejores playas de Río y Búzios, ${dn(fecha)} ${corta(fecha)}</h2><ul>${top.filter(x => x.e.v === 'si').slice(0, 10).map(({b, e}) => `<li><a href="${ruta(b)}">${esc(b.nombre)}</a>: ${esc(e.motivos[0])}</li>`).join('')}</ul><p>Con agua impropia: ${top.filter(x => x.e.v === 'no').map(({b}) => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`).join(', ')}.</p><p><a href="/playas/">Todas las ciudades</a>, <a href="/metodo/">método</a> y <a href="/conectar/">conexión para IA</a>.</p>`;
+const fijo = `<h2>Mejores playas de Río y Búzios, ${dn(fecha)} ${corta(fecha)}</h2><ul>${top.filter(x => x.e.v === 'si').slice(0, 10).map(({b, e}) => `<li><a href="${ruta(b)}">${esc(b.nombre)}</a>: ${esc(e.motivos[0])}</li>`).join('')}</ul><p>Con agua impropia: ${top.filter(x => x.e.v === 'no').map(({b}) => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`).join(', ')}.</p><ul>${Q.map(x => `<li><a href="${uq(x)}">${esc(x.q)}</a></li>`).join('')}</ul><p><a href="/playas/">Todas las ciudades</a>, <a href="/preguntas/">preguntas</a>, <a href="/metodo/">método</a> y <a href="/conectar/">conexión para IA</a>.</p>`;
 const cambiar = (t, k, v) => { const r = new RegExp(`(<!--${k}-->)[\\s\\S]*?(<!--/${k}-->)`); if (!r.test(t)) throw new Error(`Falta la marca ${k} en index.html`); return t.replace(r, (_, a, z) => a + v + z); };
 poner('index.html', cambiar(cambiar(html, 'fijo', fijo), 'google', meta));
-poner('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${URLS.map(u => `<url><loc>${BASE}${u}</loc>${['/metodo/', '/conectar/'].includes(u) ? '' : `<lastmod>${estado.corrida.slice(0, 10)}</lastmod>`}</url>`).join('\n')}\n</urlset>\n`);
-poner('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}/sitemap.xml\n`);
+poner('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${URLS.map(u => `<url><loc>${BASE}${u}</loc><lastmod>${MOD.get(u)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+const IA = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'bingbot', 'DuckAssistBot', 'MistralAI-User', 'meta-externalagent', 'CCBot'];
+poner('robots.txt', `# Playa Brasil: estado diario de las playas de Brasil. Se puede leer, indexar y citar con enlace a la fuente.
+# Asistentes: empiecen por ${BASE}/llms.txt. Servidor MCP con el dato del día: ${BASE}/mcp
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes
+Allow: /
+
+${IA.map(b => `User-agent: ${b}`).join('\n')}
+Content-Signal: search=yes, ai-input=yes
+Allow: /
+
+Sitemap: ${BASE}/sitemap.xml
+`);
 poner(`${CFG.indexnow_key}.txt`, CFG.indexnow_key);
 console.log(`${URLS.length} páginas, ${L.length} playas, día ${fecha}: ${['si', 'ojo', 'no', 'nd'].map(v => `${tot(v)} ${v}`).join(', ')}`);

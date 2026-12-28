@@ -24,7 +24,8 @@ Si una fuente falla, queda su último dato bueno, se anota en `estado.json` y el
 - `sitio/criterio.js`: el criterio de decisión. Lo usan el mapa, las páginas y el MCP.
 - `sitio/index.html`, `app.js`: el mapa.
 - `functions/mcp.js`: servidor MCP en `/mcp`, sin dependencias, de solo lectura. Habla la revisión 2026-07-28 y las anteriores.
-- `scripts/generar.mjs`: arma lo que no se edita a mano: `sitio/playas`, `sitio/lugares`, `sitio/metodo`, `sitio/conectar`, `sitio/api`, `llms.txt`, `llms-full.txt` y `sitemap.xml`.
+- `scripts/preguntas.mjs`: los artículos de `/preguntas/`. Los números salen de los datos; lo sanitario y normativo se revisa a mano (`REVISADO`).
+- `scripts/generar.mjs`: arma lo que no se edita a mano: `sitio/preguntas`, `sitio/playas`, `sitio/lugares`, `sitio/metodo`, `sitio/conectar`, `sitio/api`, `llms.txt`, `llms-full.txt`, `robots.txt` y `sitemap.xml`.
 - `scripts/indexnow.py`: avisa los cambios a Bing y otros buscadores.
 - `config.json`: clave de IndexNow y, si hiciera falta, etiqueta de Search Console.
 - `sitio/googleca304cddd5c00475.html` y `functions/googleca304cddd5c00475.html.js`: verificación de Search Console. No borrarlos.
