@@ -1,6 +1,6 @@
 # Playas de Jaguaruna, 2026-12-28
 
-Actualizado 2026-12-28T15:12:40-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T15:18:10-03:00. Última muestra de agua: 2026-12-21.
 
 ## Jaguaruna (SC)
 
