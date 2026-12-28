@@ -1,0 +1,15 @@
+{
+ "uf": "PB",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pb-rio-tinto-barra-de-mamanguape": {
+  "22e9de41": {"n": "Rua Pôr do Sol", "m": [["2026-12-22",1]]}
+ },
+ "pb-rio-tinto-praia-de-campina": {
+  "709b32dc": {"n": "PB-008", "m": [["2026-12-22",1]]}
+ },
+ "pb-rio-tinto-praia-de-oiteiro": {
+  "709b32dc": {"n": "PB-008", "m": [["2026-12-22",1]]}
+ }
+}}

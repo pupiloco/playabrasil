@@ -1,0 +1,30 @@
+{
+ "uf": "MA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ma-sao-luis-calhau": {
+  "1d094518": {"n": "Em frente à descida da Rua Altamira, próximo à Pousada Vela Mar", "m": [["2026-12-22",1]]},
+  "93deaf7a": {"n": "Em frente à descida da Avenida Copacabana e à Pousada Suíça", "m": [["2026-12-22",1]]},
+  "d0da3ecf": {"n": "Em frente à Estação Elevatória de Esgoto 2.2 da CAEMA e ao Círculo Militar", "m": [["2026-12-22",1]]}
+ },
+ "ma-sao-luis-olho-dagua": {
+  "2f6f95c2": {"n": "Em frente à casa com pirâmides no teto, antes da falésia", "m": [["2026-12-22",1]]},
+  "5dd368d7": {"n": "Em frente à descida da Rua São Geraldo", "m": [["2026-12-22",1]]},
+  "f9adbfe0": {"n": "À direita da Elevatória Iemanjá II", "m": [["2026-12-22",1]]}
+ },
+ "ma-sao-luis-ponta-dareia": {
+  "48494e94": {"n": "Em frente ao Centro de Atendimento ao Banhista na Praça do Sol", "m": [["2026-12-22",1]]},
+  "48b2be14": {"n": "Ao lado do Espigão Ponta d’Areia", "m": [["2026-12-22",1]]},
+  "c5490e18": {"n": "Em frente à rampa de acesso à praia, lado direito do Praia Mar Hotel", "m": [["2026-12-22",1]]}
+ },
+ "ma-sao-luis-ponta-do-farol": {
+  "ca6ffa9d": {"n": "Em frente ao Farol e Forte de São Marcos", "m": [["2026-12-22",1]]}
+ },
+ "ma-sao-luis-sao-marcos": {
+  "34bab278": {"n": "Em frente à banca de jornal da praça de alimentação da Litorânea", "m": [["2026-12-22",0]]},
+  "9bd776e8": {"n": "Em frente ao posto guarda-vidas dos Bombeiros", "m": [["2026-12-22",1]]},
+  "f2a1172a": {"n": "Em frente ao prédio verde com o heliporto", "m": [["2026-12-22",0]]},
+  "fca92156": {"n": "Em frente à Praça do Pescador, próximo à Barraca do Chef", "m": [["2026-12-22",1]]}
+ }
+}}

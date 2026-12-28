@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T10:55:04-03:00",
+ "actualizado": "2026-12-28T11:56:08-03:00",
  "licencia": "Citar INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo (CC BY 4.0)",
  "documentacion": "https://playabrasil.com/conectar/",
  "playas": [
@@ -541,7 +541,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -559,7 +559,7 @@
    "olas_m": 0.8,
    "agua_c": 27.9,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/prainha/"
@@ -575,7 +575,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -598,7 +598,7 @@
    "olas_m": 0.8,
    "agua_c": 27.3,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/recreio/"
@@ -614,7 +614,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -637,7 +637,7 @@
    "olas_m": 0.8,
    "agua_c": 27.3,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/reserva/"
@@ -653,7 +653,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -676,7 +676,7 @@
    "olas_m": 0.8,
    "agua_c": 27.3,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pontal/"
@@ -692,7 +692,7 @@
    "motivos": [
     "agua apta en 1 de sus 2 puntos"
    ],
-   "puntaje": 69,
+   "puntaje": 68,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -715,7 +715,7 @@
    "olas_m": 0.8,
    "agua_c": 27.9,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/grumari/"
@@ -732,7 +732,7 @@
     "agua apta en 2 de sus 4 puntos",
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 60,
+   "puntaje": 59,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -765,7 +765,7 @@
    "olas_m": 0.8,
    "agua_c": 27.3,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/barra/"
@@ -799,7 +799,7 @@
    "olas_m": 0.6,
    "agua_c": 27.9,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/guaratiba/"
@@ -833,7 +833,7 @@
    "olas_m": 0.8,
    "agua_c": 27.3,
    "sensacion_c": 38.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 32.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/joatinga/"
@@ -849,7 +849,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -867,7 +867,7 @@
    "olas_m": 0.3,
    "agua_c": 24.8,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/ferradura/"
@@ -901,7 +901,7 @@
    "olas_m": 0.8,
    "agua_c": 24.8,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/geriba/"
@@ -935,7 +935,7 @@
    "olas_m": 0.8,
    "agua_c": 24.8,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/tucuns/"
@@ -951,7 +951,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -969,7 +969,7 @@
    "olas_m": 0.3,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/forno/"
@@ -985,7 +985,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1003,7 +1003,7 @@
    "olas_m": 0.3,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/azeda/"
@@ -1019,7 +1019,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1037,7 +1037,7 @@
    "olas_m": 0.6,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/joaofernandes/"
@@ -1053,7 +1053,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1071,7 +1071,7 @@
    "olas_m": 0.3,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/tartaruga/"
@@ -1105,7 +1105,7 @@
    "olas_m": 0.8,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/brava/"
@@ -1121,7 +1121,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1139,7 +1139,7 @@
    "olas_m": 0.3,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/ossos/"
@@ -1155,7 +1155,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1173,7 +1173,7 @@
    "olas_m": 0.6,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/manguinhos/"
@@ -1212,7 +1212,7 @@
    "olas_m": 0.6,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/rasa/"
@@ -1246,7 +1246,7 @@
    "olas_m": 0.3,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/canto/"
@@ -1262,7 +1262,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1280,7 +1280,7 @@
    "olas_m": 0.3,
    "agua_c": 24.5,
    "sensacion_c": 39.1,
-   "lluvia_prob_pct": 80,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 37.8,
    "uv": 7.5,
    "url": "https://playabrasil.com/playas/armacao/"
@@ -2288,7 +2288,7 @@
    "olas_m": 1,
    "agua_c": 29,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 40,
    "uv": 4.8,
    "url": "https://playabrasil.com/playas/ilha-comprida-balneario-adriana/"
@@ -2322,7 +2322,7 @@
    "olas_m": 1,
    "agua_c": 29,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 40,
    "uv": 4.8,
    "url": "https://playabrasil.com/playas/ilha-comprida-centro/"
@@ -2356,7 +2356,7 @@
    "olas_m": 1,
    "agua_c": 29,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 40,
    "uv": 4.8,
    "url": "https://playabrasil.com/playas/ilha-comprida-pontal/"
@@ -2390,7 +2390,7 @@
    "olas_m": 1,
    "agua_c": 29,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 40,
    "uv": 4.8,
    "url": "https://playabrasil.com/playas/ilha-comprida-prainha-balsa/"
@@ -2424,7 +2424,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-armacao/"
@@ -2458,7 +2458,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-barreiros-norte/"
@@ -2492,7 +2492,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-barreiros-sul/"
@@ -2526,7 +2526,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-curral/"
@@ -2560,7 +2560,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-engenho-d-agua/"
@@ -2594,7 +2594,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-feiticeira/"
@@ -2628,7 +2628,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-grande/"
@@ -2644,7 +2644,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 81,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-20",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2662,7 +2662,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-ilha-das-cabras/"
@@ -2678,7 +2678,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-20",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2696,7 +2696,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-itaguacu/"
@@ -2730,7 +2730,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-itaquanduba/"
@@ -2746,7 +2746,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 83,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-20",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2764,7 +2764,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-juliao/"
@@ -2798,7 +2798,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-pereque/"
@@ -2832,7 +2832,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-pinto/"
@@ -2848,7 +2848,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-20",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2866,7 +2866,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-portinho/"
@@ -2900,7 +2900,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-saco-da-capela/"
@@ -2916,7 +2916,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-20",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2934,7 +2934,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-sino/"
@@ -2968,7 +2968,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-siriuba/"
@@ -3002,7 +3002,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-veloso/"
@@ -3018,7 +3018,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-20",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -3036,7 +3036,7 @@
    "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 37.1,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 38.5,
    "uv": 7,
    "url": "https://playabrasil.com/playas/ilhabela-viana/"
@@ -6841,7 +6841,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 78,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -6859,7 +6859,7 @@
    "olas_m": 1.5,
    "agua_c": 25.2,
    "sensacion_c": 27.8,
-   "lluvia_prob_pct": 89,
+   "lluvia_prob_pct": 96,
    "rafagas_kmh": 55.1,
    "uv": 8.4,
    "url": "https://playabrasil.com/playas/ararangua-praia-do-morro-dos-conventos/"
@@ -6877,7 +6877,7 @@
     "lluvia: esperá 24 horas",
     "mar fuerte para nadar"
    ],
-   "puntaje": 65,
+   "puntaje": 64,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 5,
@@ -6920,7 +6920,7 @@
    "olas_m": 1.6,
    "agua_c": 25.3,
    "sensacion_c": 27.7,
-   "lluvia_prob_pct": 89,
+   "lluvia_prob_pct": 96,
    "rafagas_kmh": 55.1,
    "uv": 8.2,
    "url": "https://playabrasil.com/playas/balneario-arroio-do-silva-praia-do-arroio-do-silva/"
@@ -6954,7 +6954,7 @@
    "olas_m": 1,
    "agua_c": 28,
    "sensacion_c": 29.3,
-   "lluvia_prob_pct": 81,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 36.7,
    "uv": 6.2,
    "url": "https://playabrasil.com/playas/balneario-barra-do-sul-canal-do-linguado/"
@@ -6971,7 +6971,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -6989,7 +6989,7 @@
    "olas_m": 1,
    "agua_c": 28,
    "sensacion_c": 29.3,
-   "lluvia_prob_pct": 81,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 36.7,
    "uv": 6.2,
    "url": "https://playabrasil.com/playas/balneario-barra-do-sul-lagoa-boca-da-barra-na-foz-do-canal-do-linguado/"
@@ -7005,7 +7005,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7023,7 +7023,7 @@
    "olas_m": 1,
    "agua_c": 28,
    "sensacion_c": 29.3,
-   "lluvia_prob_pct": 81,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 36.7,
    "uv": 6.2,
    "url": "https://playabrasil.com/playas/balneario-barra-do-sul-praia-da-barra-do-sul/"
@@ -7104,7 +7104,7 @@
    "olas_m": 1,
    "agua_c": 27.4,
    "sensacion_c": 28.4,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 37.4,
    "uv": 7,
    "url": "https://playabrasil.com/playas/balneario-camboriu-praia-central/"
@@ -7138,7 +7138,7 @@
    "olas_m": 1,
    "agua_c": 27.4,
    "sensacion_c": 28.4,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 37.4,
    "uv": 7,
    "url": "https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/"
@@ -7172,7 +7172,7 @@
    "olas_m": 1,
    "agua_c": 27.4,
    "sensacion_c": 28.4,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 37.4,
    "uv": 7,
    "url": "https://playabrasil.com/playas/balneario-camboriu-praia-de-taquaras/"
@@ -7206,7 +7206,7 @@
    "olas_m": 1,
    "agua_c": 27.4,
    "sensacion_c": 28.4,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 37.4,
    "uv": 7,
    "url": "https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleirinho/"
@@ -7240,7 +7240,7 @@
    "olas_m": 1,
    "agua_c": 27.4,
    "sensacion_c": 28.4,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 37.4,
    "uv": 7,
    "url": "https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleiro/"
@@ -7305,7 +7305,7 @@
    "olas_m": 1.5,
    "agua_c": 25,
    "sensacion_c": 27.6,
-   "lluvia_prob_pct": 89,
+   "lluvia_prob_pct": 96,
    "rafagas_kmh": 44.6,
    "uv": 8.3,
    "url": "https://playabrasil.com/playas/balneario-gaivota-praia-das-gaivotas/"
@@ -7344,7 +7344,7 @@
    "olas_m": 0.9,
    "agua_c": 27.6,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 31.7,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/balneario-picarras-praia-de-picarras/"
@@ -7360,7 +7360,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 80,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7378,7 +7378,7 @@
    "olas_m": 1.4,
    "agua_c": 25.1,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 51.1,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/balneario-rincao-lagoa-do-faxinal/"
@@ -7394,7 +7394,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 77,
+   "puntaje": 75,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7412,7 +7412,7 @@
    "olas_m": 1.4,
    "agua_c": 25.1,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 51.1,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/balneario-rincao-lagoa-dos-esteves/"
@@ -7429,7 +7429,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 74,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7447,7 +7447,7 @@
    "olas_m": 1.4,
    "agua_c": 25.1,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 51.1,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/balneario-rincao-lagoa-dos-freitas/"
@@ -7465,7 +7465,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 64,
+   "puntaje": 62,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 4,
@@ -7503,7 +7503,7 @@
    "olas_m": 1.4,
    "agua_c": 25.1,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 51.1,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/balneario-rincao-praia-do-rincao/"
@@ -7537,7 +7537,7 @@
    "olas_m": 1,
    "agua_c": 27.7,
    "sensacion_c": 29.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 29.9,
    "uv": 5.5,
    "url": "https://playabrasil.com/playas/barra-velha-lagoa-de-barra-velha/"
@@ -7584,7 +7584,7 @@
    "olas_m": 1,
    "agua_c": 27.7,
    "sensacion_c": 29.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 29.9,
    "uv": 5.5,
    "url": "https://playabrasil.com/playas/barra-velha-praia-de-barra-velha/"
@@ -7618,7 +7618,7 @@
    "olas_m": 1,
    "agua_c": 27.7,
    "sensacion_c": 29.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 29.9,
    "uv": 5.5,
    "url": "https://playabrasil.com/playas/barra-velha-praia-do-cerro/"
@@ -7686,7 +7686,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-da-conceicao/"
@@ -7703,7 +7703,7 @@
     "agua apta en 2 de sus 3 puntos",
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 70,
+   "puntaje": 71,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -7731,7 +7731,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-de-bombas/"
@@ -7776,7 +7776,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-de-bombinhas/"
@@ -7810,7 +7810,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-de-morrinhos/"
@@ -7844,7 +7844,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-de-quatro-ilhas/"
@@ -7885,7 +7885,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-de-zimbros/"
@@ -7901,7 +7901,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7919,7 +7919,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-do-canto-grande/"
@@ -7963,7 +7963,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-do-canto-grande-mar-de-fora/"
@@ -7997,7 +7997,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-do-mariscal/"
@@ -8031,7 +8031,7 @@
    "olas_m": 0.9,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 65,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bombinhas-praia-do-retiro-dos-padres/"
@@ -10637,7 +10637,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -10655,7 +10655,7 @@
    "olas_m": 1.2,
    "agua_c": 24.2,
    "sensacion_c": 28.9,
-   "lluvia_prob_pct": 69,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 51.5,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/imbituba-lagoa-de-ibiraquera/"
@@ -10671,7 +10671,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 84,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -10689,7 +10689,7 @@
    "olas_m": 1.2,
    "agua_c": 24.2,
    "sensacion_c": 28.9,
-   "lluvia_prob_pct": 69,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 51.5,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/imbituba-praia-da-barra-de-ibiraquera/"
@@ -10705,7 +10705,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 84,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -10723,7 +10723,7 @@
    "olas_m": 1.2,
    "agua_c": 24.2,
    "sensacion_c": 28.9,
-   "lluvia_prob_pct": 69,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 51.5,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/imbituba-praia-da-ribanceira/"
@@ -10739,7 +10739,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 84,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -10762,7 +10762,7 @@
    "olas_m": 1.2,
    "agua_c": 24.2,
    "sensacion_c": 28.9,
-   "lluvia_prob_pct": 69,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 51.5,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/imbituba-praia-da-vila/"
@@ -10778,7 +10778,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 84,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -10801,7 +10801,7 @@
    "olas_m": 1.2,
    "agua_c": 24.2,
    "sensacion_c": 28.9,
-   "lluvia_prob_pct": 69,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 51.5,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/imbituba-praia-do-porto/"
@@ -10817,7 +10817,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 84,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -10835,7 +10835,7 @@
    "olas_m": 1.2,
    "agua_c": 24.2,
    "sensacion_c": 28.9,
-   "lluvia_prob_pct": 69,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 51.5,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/imbituba-praia-do-rosa/"
@@ -10851,7 +10851,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 3,
@@ -10879,7 +10879,7 @@
    "olas_m": 1.1,
    "agua_c": 27.4,
    "sensacion_c": 28.7,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 36,
    "uv": 5.8,
    "url": "https://playabrasil.com/playas/itajai-praia-brava/"
@@ -10895,7 +10895,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -10913,7 +10913,7 @@
    "olas_m": 1.1,
    "agua_c": 27.4,
    "sensacion_c": 28.7,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 36,
    "uv": 5.8,
    "url": "https://playabrasil.com/playas/itajai-praia-de-cabecudas/"
@@ -10929,7 +10929,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -10947,7 +10947,7 @@
    "olas_m": 1.1,
    "agua_c": 27.4,
    "sensacion_c": 28.7,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 36,
    "uv": 5.8,
    "url": "https://playabrasil.com/playas/itajai-praia-do-atalaia/"
@@ -10981,7 +10981,7 @@
    "olas_m": 1,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/itapema-praia-da-ilhota/"
@@ -10997,7 +10997,7 @@
    "motivos": [
     "agua apta en 5 de sus 8 puntos"
    ],
-   "puntaje": 66,
+   "puntaje": 67,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 5,
@@ -11050,7 +11050,7 @@
    "olas_m": 1,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 79,
+   "lluvia_prob_pct": 74,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/itapema-praia-de-itapema/"
@@ -11066,7 +11066,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 4,
@@ -11099,7 +11099,7 @@
    "olas_m": 0.5,
    "agua_c": 29.2,
    "sensacion_c": 30.1,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 33.1,
    "uv": 6.7,
    "url": "https://playabrasil.com/playas/itapoa-praia-de-itapoa/"
@@ -11117,7 +11117,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 76,
+   "puntaje": 75,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11135,7 +11135,7 @@
    "olas_m": 0.5,
    "agua_c": 29.2,
    "sensacion_c": 30.1,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 33.1,
    "uv": 6.7,
    "url": "https://playabrasil.com/playas/itapoa-praia-de-itapoa-no-rio/"
@@ -11152,7 +11152,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11170,7 +11170,7 @@
    "olas_m": 0.5,
    "agua_c": 29.2,
    "sensacion_c": 30.1,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 33.1,
    "uv": 6.7,
    "url": "https://playabrasil.com/playas/itapoa-praia-do-pontal-norte/"
@@ -11186,7 +11186,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 81,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11204,7 +11204,7 @@
    "olas_m": 1.5,
    "agua_c": 24.5,
    "sensacion_c": 29.8,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 50.8,
    "uv": 9,
    "url": "https://playabrasil.com/playas/jaguaruna-canal-do-camacho/"
@@ -11220,7 +11220,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 81,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11238,7 +11238,7 @@
    "olas_m": 1.5,
    "agua_c": 24.5,
    "sensacion_c": 29.8,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 50.8,
    "uv": 9,
    "url": "https://playabrasil.com/playas/jaguaruna-lagoa-do-arroio-corrente/"
@@ -11254,7 +11254,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 81,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11272,7 +11272,7 @@
    "olas_m": 1.5,
    "agua_c": 24.5,
    "sensacion_c": 29.8,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 50.8,
    "uv": 9,
    "url": "https://playabrasil.com/playas/jaguaruna-praia-do-arroio-corrente/"
@@ -11289,7 +11289,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11307,7 +11307,7 @@
    "olas_m": 0.6,
    "agua_c": 29.2,
    "sensacion_c": 31.6,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 30.6,
    "uv": 4.8,
    "url": "https://playabrasil.com/playas/joinville-praia-do-vigorelli/"
@@ -11323,7 +11323,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 67,
+   "puntaje": 64,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11341,7 +11341,7 @@
    "olas_m": 1.3,
    "agua_c": 24.4,
    "sensacion_c": 29.1,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 60.5,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/laguna-lagoa-de-cabecuda/"
@@ -11357,7 +11357,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 83,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11375,7 +11375,7 @@
    "olas_m": 1.3,
    "agua_c": 24.4,
    "sensacion_c": 29.1,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 60.5,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/laguna-praia-da-tereza/"
@@ -11391,7 +11391,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 83,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11409,7 +11409,7 @@
    "olas_m": 1.3,
    "agua_c": 24.4,
    "sensacion_c": 29.1,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 60.5,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/laguna-praia-de-itapiruba/"
@@ -11425,7 +11425,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 83,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11443,7 +11443,7 @@
    "olas_m": 1.3,
    "agua_c": 24.4,
    "sensacion_c": 29.1,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 60.5,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/laguna-praia-do-cardoso/"
@@ -11459,7 +11459,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 83,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11477,7 +11477,7 @@
    "olas_m": 1.3,
    "agua_c": 24.4,
    "sensacion_c": 29.1,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 60.5,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/laguna-praia-do-gi/"
@@ -11493,7 +11493,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 83,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11511,7 +11511,7 @@
    "olas_m": 1.3,
    "agua_c": 24.4,
    "sensacion_c": 29.1,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 60.5,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/laguna-praia-do-mar-grosso/"
@@ -11527,7 +11527,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 80,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11545,7 +11545,7 @@
    "olas_m": 1.3,
    "agua_c": 24.4,
    "sensacion_c": 29.1,
-   "lluvia_prob_pct": 58,
+   "lluvia_prob_pct": 91,
    "rafagas_kmh": 60.5,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/laguna-prainha-do-farol/"
@@ -11584,7 +11584,7 @@
    "olas_m": 1,
    "agua_c": 27.5,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/navegantes-praia-de-navegantes/"
@@ -11623,7 +11623,7 @@
    "olas_m": 1,
    "agua_c": 27.5,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/navegantes-praia-do-gravata/"
@@ -11812,7 +11812,7 @@
    "olas_m": 1.2,
    "agua_c": 24.8,
    "sensacion_c": 27.6,
-   "lluvia_prob_pct": 96,
+   "lluvia_prob_pct": 98,
    "rafagas_kmh": 42.8,
    "uv": 8,
    "url": "https://playabrasil.com/playas/passo-de-torres-praia-de-passo-de-torres/"
@@ -11880,7 +11880,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-bacia-da-vovo/"
@@ -11919,7 +11919,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-praia-alegre/"
@@ -11958,7 +11958,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-praia-da-armacao-do-itapocoroi/"
@@ -11992,7 +11992,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-praia-da-fortaleza/"
@@ -12028,7 +12028,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-praia-de-sao-miguel/"
@@ -12067,7 +12067,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-praia-do-quilombo/"
@@ -12101,7 +12101,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-praia-grande/"
@@ -12135,7 +12135,7 @@
    "olas_m": 0.9,
    "agua_c": 27.3,
    "sensacion_c": 28.3,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 36.4,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/penha-praia-vermelha/"
@@ -12179,7 +12179,7 @@
    "olas_m": 0.8,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 62,
+   "lluvia_prob_pct": 63,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/porto-belo-praia-de-pereque/"
@@ -12223,7 +12223,7 @@
    "olas_m": 0.8,
    "agua_c": 27.1,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 62,
+   "lluvia_prob_pct": 63,
    "rafagas_kmh": 35.6,
    "uv": 7,
    "url": "https://playabrasil.com/playas/porto-belo-praia-de-porto-belo/"
@@ -12241,7 +12241,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 79,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 3,
@@ -12269,7 +12269,7 @@
    "olas_m": 0.8,
    "agua_c": 28.5,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.2,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/sao-francisco-do-sul-praia-da-enseada/"
@@ -12303,7 +12303,7 @@
    "olas_m": 0.8,
    "agua_c": 28.5,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.2,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/sao-francisco-do-sul-praia-da-figueira/"
@@ -12319,7 +12319,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12337,7 +12337,7 @@
    "olas_m": 0.8,
    "agua_c": 28.5,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.2,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/sao-francisco-do-sul-praia-de-itaguacu/"
@@ -12353,7 +12353,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12371,7 +12371,7 @@
    "olas_m": 0.8,
    "agua_c": 28.5,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.2,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/sao-francisco-do-sul-praia-de-ubatuba/"
@@ -12387,7 +12387,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12405,7 +12405,7 @@
    "olas_m": 0.8,
    "agua_c": 28.5,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.2,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/sao-francisco-do-sul-praia-do-capri/"
@@ -12439,7 +12439,7 @@
    "olas_m": 0.8,
    "agua_c": 28.5,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.2,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/sao-francisco-do-sul-praia-dos-ingleses/"
@@ -12455,7 +12455,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12473,7 +12473,7 @@
    "olas_m": 0.8,
    "agua_c": 28.5,
    "sensacion_c": 29,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 39.2,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/sao-francisco-do-sul-prainha/"

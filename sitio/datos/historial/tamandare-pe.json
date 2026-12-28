@@ -1,0 +1,13 @@
+{
+ "uf": "PE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pe-tamandare-praia-de-tamandare": {
+  "802b69b0": {"n": "Em frente ao Hotel Marinas de Tamandaré", "m": [["2026-12-23",1]]},
+  "d23c2011": {"n": "Em frente à Rua Nilo Gouveia Filho, em frente à estátua", "m": [["2026-12-23",1]]}
+ },
+ "pe-tamandare-praia-dos-carneiros": {
+  "2ddb4ed5": {"n": "Em frente ao Condomínio Pontal dos Carneiros", "m": [["2026-12-23",1]]}
+ }
+}}

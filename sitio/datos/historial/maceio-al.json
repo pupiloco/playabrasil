@@ -1,0 +1,23 @@
+{
+ "uf": "AL",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "al-maceio-praia-de-cruz-das-almas": {
+  "6e14dbe0": {"n": "Av. Eustáquio Gomes, frente ao Condomínio Solaris", "m": [["2026-12-14",1]]},
+  "d0df376f": {"n": "Av. Eustáquio Gomes, frente ao Leroy Merlin", "m": [["2026-12-14",1]]},
+  "e7ae4442": {"n": "Av. Brigadeiro Eduardo Gomes, frente ao RITZ Residence", "m": [["2026-12-14",0]]}
+ },
+ "al-maceio-praia-de-garca-torta": {
+  "5a906b1e": {"n": "Frente à Rua principal, perpendicular à Rua São Pedro", "m": [["2026-12-14",1]]}
+ },
+ "al-maceio-praia-de-ipioca": {
+  "e5584f4a": {"n": "Rua Hilda de Melo Aciole, Frente à Rua de principal acesso e ao lado do Residence Water Front", "m": [["2026-12-14",1]]}
+ },
+ "al-maceio-praia-de-jacarecica": {
+  "9f9729b7": {"n": "Rua Herry V. Vieira de Paula, Frente à Rua\"A”", "m": [["2026-12-14",1]]}
+ },
+ "al-maceio-praia-de-ponta-verde": {
+  "de79a7e3": {"n": "Av. Álvaro Otacílio, entre as Ruas General. Dr. João Saleiro Pitão e Dr.Rubens Canuto", "m": [["2026-12-14",1]]}
+ }
+}}

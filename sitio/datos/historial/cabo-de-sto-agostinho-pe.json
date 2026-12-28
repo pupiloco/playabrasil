@@ -1,0 +1,12 @@
+{
+ "uf": "PE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pe-cabo-de-sto-agostinho-praia-de-enseada-dos-corais": {
+  "5fa88142": {"n": "Em frente ao Canal do Boto", "m": [["2026-12-23",1]]}
+ },
+ "pe-cabo-de-sto-agostinho-praia-de-gaibu": {
+  "5c66ea51": {"n": "Em frente à Avenida Laura Cavalcanti (Centro de Turismo)", "m": [["2026-12-23",1]]}
+ }
+}}

@@ -1,0 +1,21 @@
+{
+ "uf": "PB",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pb-pitimbu-barra-do-abiai": {
+  "bd04835f": {"n": "Rio Abiaí", "m": [["2026-12-22",1]]}
+ },
+ "pb-pitimbu-coqueiros": {
+  "a4590a95": {"n": "Rua da Praia", "m": [["2026-12-22",1]]}
+ },
+ "pb-pitimbu-guarita": {
+  "c9b0f188": {"n": "Avenida Beira Mar", "m": [["2026-12-22",1]]}
+ },
+ "pb-pitimbu-pitimbu": {
+  "e3b29e2d": {"n": "Rua da Paz", "m": [["2026-12-22",1]]}
+ },
+ "pb-pitimbu-praia-bela": {
+  "997f3055": {"n": "Avenida Oceano Atlântico", "m": [["2026-12-22",1]]}
+ }
+}}

@@ -1,0 +1,12 @@
+{
+ "uf": "MA",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ma-raposa-mangue-seco": {
+  "31b62fc0": {"n": "Em frente à Biblioteca do Caranguejo, próximo às barracas da Val e do Sr. Pedro", "m": [["2026-12-22",1]]}
+ },
+ "ma-raposa-olho-de-porco": {
+  "60d0fa00": {"n": "Última barraca antes da foz do igarapé do Mangue Seco/Olho de Porco", "m": [["2026-12-22",1]]}
+ }
+}}

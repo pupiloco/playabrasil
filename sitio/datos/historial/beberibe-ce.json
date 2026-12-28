@@ -1,0 +1,12 @@
+{
+ "uf": "CE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ce-beberibe-canto-verde": {
+  "da39a3ee": {"n": "Canto Verde", "m": [["2026-11-24",1]]}
+ },
+ "ce-beberibe-praia-das-fontes": {
+  "da39a3ee": {"n": "Praia das Fontes", "m": [["2026-11-24",1]]}
+ }
+}}

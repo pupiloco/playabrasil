@@ -1,6 +1,6 @@
 # Leme, Río de Janeiro: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T10:55:04-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T11:56:08-03:00)
 - Motivo: agua apta y con buen historial
 - Puntaje: 95 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
@@ -15,8 +15,8 @@
 | 2026-12-29 | Andá | 0,7 m | 27,8 °C | 40 °C | 0% | 38 km/h E |
 | 2026-12-30 | Andá | 0,7 m | 28,2 °C | 43 °C | 0% | 41 km/h E |
 | 2026-12-31 | Andá | 0,7 m | 28,1 °C | 44 °C | 0% | 33 km/h NE |
-| 2027-01-01 | Andá | 0,5 m | 27,4 °C | 38 °C | 6% | 43 km/h SO |
-| 2027-01-02 | Andá | 0,7 m | 28,0 °C | 38 °C | 24% | 44 km/h SE |
+| 2027-01-01 | Andá | 0,5 m | 27,4 °C | 38 °C | 10% | 43 km/h SO |
+| 2027-01-02 | Andá | 0,7 m | 28,0 °C | 38 °C | 33% | 44 km/h SE |
 | 2027-01-03 | Andá | 1,0 m | 27,7 °C | 35 °C | 41% | 52 km/h E |
 | 2027-01-04 | Andá | 1,2 m | 26,7 °C | 34 °C | 49% | 49 km/h E |
 

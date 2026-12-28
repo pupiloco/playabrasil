@@ -1,0 +1,40 @@
+{
+ "uf": "PB",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pb-joao-pessoa-bessa": {
+  "53b296d5": {"n": "Rua Severino Nicolau de Melo", "m": [["2026-12-22",1]]},
+  "981cbfc2": {"n": "Bessa I – Avenida Arthur Monteiro de Paiva", "m": [["2026-12-22",1]]},
+  "ad17185f": {"n": "Bessa II – Rua Antônio Batista de Araújo", "m": [["2026-12-22",1]]}
+ },
+ "pb-joao-pessoa-cabo-branco": {
+  "1ae1f8d7": {"n": "Avenida Cabo Branco (norte)", "m": [["2026-12-22",1]]},
+  "722d5935": {"n": "Rua Áurea", "m": [["2026-12-22",1]]},
+  "bddcd22a": {"n": "Avenida Cabo Branco (sul)", "m": [["2026-12-22",1]]},
+  "d7a16160": {"n": "Avenida Monsenhor Odilon Coutinho", "m": [["2026-12-22",1]]}
+ },
+ "pb-joao-pessoa-jacarape": {
+  "16c04688": {"n": "Rua Manoel Cândido Soares", "m": [["2026-12-22",1]]}
+ },
+ "pb-joao-pessoa-manaira": {
+  "1a11f13a": {"n": "Avenida Senador Ruy Carneiro", "m": [["2026-12-22",1]]},
+  "378e7b7b": {"n": "Rua Geraldo Costa", "m": [["2026-12-22",1]]},
+  "82b6e587": {"n": "Avenida Manoel Moraes", "m": [["2026-12-22",1]]},
+  "8605e169": {"n": "Avenida João Maurício", "m": [["2026-12-22",1]]}
+ },
+ "pb-joao-pessoa-penha": {
+  "6635ec7d": {"n": "Avenida Praia dos Pescadores", "m": [["2026-12-22",0]]},
+  "f3488afb": {"n": "Rua Vereador Mário Torres de Andrade", "m": [["2026-12-22",1]]}
+ },
+ "pb-joao-pessoa-seixas": {
+  "2661f1ac": {"n": "Rua dos Pescadores", "m": [["2026-12-22",1]]},
+  "b06913d5": {"n": "Rua das Jangadas", "m": [["2026-12-22",1]]}
+ },
+ "pb-joao-pessoa-sol": {
+  "776ce0a5": {"n": "Rua Francisca Edite Fernandes Moreira", "m": [["2026-12-22",0]]}
+ },
+ "pb-joao-pessoa-tambau": {
+  "e4e4a23c": {"n": "Rua José Augusto Trindade", "m": [["2026-12-22",1]]}
+ }
+}}

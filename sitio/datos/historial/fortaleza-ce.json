@@ -1,0 +1,46 @@
+{
+ "uf": "CE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ce-fortaleza-praia-da-abreulandia": {
+  "2471ab31": {"n": "Na altura da rua Teófilo Ramos.", "m": [["2026-12-23",1]]}
+ },
+ "ce-fortaleza-praia-da-leste-oeste": {
+  "4b9b290e": {"n": "Próximo à Igreja de Santa Edwiges.", "m": [["2026-12-23",0]]}
+ },
+ "ce-fortaleza-praia-da-sabiaguaba": {
+  "3aa789e7": {"n": "Na altura da rua Sabiaguaba.", "m": [["2026-12-23",1]]}
+ },
+ "ce-fortaleza-praia-de-iracema": {
+  "512f47ec": {"n": "Praia dos Crush. Na altura do Centro Cultural Belchior", "m": [["2026-12-23",1]]},
+  "744b6814": {"n": "Na altura da av. Almirante Tamandaré. Próximo à Ponte Metálica.", "m": [["2026-12-23",1]]},
+  "aa89f80c": {"n": "Na altura da Estátua de Iracema Guardiã. No Aterrinho.", "m": [["2026-12-23",1]]}
+ },
+ "ce-fortaleza-praia-do-futuro": {
+  "375e4c75": {"n": "Na altura da rua Clóvis Mota. Em frente ao Clube dos Oficiais da Polícia e Bombeiro Militares.", "m": [["2026-12-23",1]]},
+  "381af097": {"n": "Na altura da Areninha Praia do Futuro I.", "m": [["2026-12-23",1]]},
+  "4e1c2eb8": {"n": "Na altura da rua Gerôncio Brígido Neto. Próximo ao Posto Guarda-vidas 01.", "m": [["2026-12-23",1]]},
+  "6ba7fa68": {"n": "Na altura da Capela de Santa Terezinha. Próximo ao Posto Guarda-vidas 09.", "m": [["2026-12-23",1]]},
+  "6c349fad": {"n": "Na altura da rua Francisco Montenegro. Próximo ao Posto Guarda-vidas 06.", "m": [["2026-12-23",1]]},
+  "70a579be": {"n": "Na altura da rua Embratel. Próximo ao Posto Guarda-vidas 08.", "m": [["2026-12-23",1]]},
+  "81191142": {"n": "Na altura da av. Carlos Jereissati.", "m": [["2026-12-23",1]]},
+  "a1ea3a1a": {"n": "Praia do Caça e Pesca. Na altura da rua Germiniano Jurema.", "m": [["2026-12-23",1]]},
+  "b78063b3": {"n": "Na altura da rua Ismael Pordeus.", "m": [["2026-12-23",1]]},
+  "bbe0fe4e": {"n": "Na altura da rua Antônio Atualpa Rodrigues.", "m": [["2026-12-23",1]]}
+ },
+ "ce-fortaleza-praia-do-meireles": {
+  "307377e3": {"n": "Na altura da rua José Vilar. Próximo ao Posto Guarda-vidas 06.", "m": [["2026-12-23",1]]},
+  "bdb85190": {"n": "Na altura da av. Rui Barbosa. No Aterro.", "m": [["2026-12-23",1]]},
+  "f9abebcd": {"n": "Na altura da av. Desembargador Moreira. Próximo à Feirinha da Beira Mar.", "m": [["2026-12-23",1]]}
+ },
+ "ce-fortaleza-praia-do-mucuripe": {
+  "024438bb": {"n": "Na altura do Jardim Japonês e da Arena Beira Mar.", "m": [["2026-12-23",1]]},
+  "61f11ee2": {"n": "Ao lado do Mercado dos Peixes do Mucuripe.", "m": [["2026-12-23",0]]},
+  "623df6e9": {"n": "Na altura da Estátua Iracema do Mucuripe.", "m": [["2026-12-23",0]]},
+  "bc8b4a39": {"n": "Porto dos Botes. Na altura da rua Interna.", "m": [["2026-12-23",0]]}
+ },
+ "ce-fortaleza-praia-do-titanzinho": {
+  "9028105e": {"n": "Praia do Titanzinho.", "m": [["2026-12-23",1]]}
+ }
+}}

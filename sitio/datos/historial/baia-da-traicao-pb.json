@@ -1,0 +1,15 @@
+{
+ "uf": "PB",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pb-baia-da-traicao-acajutibiro": {
+  "69b62d5f": {"n": "Rua da Prainha", "m": [["2026-12-22",1]]}
+ },
+ "pb-baia-da-traicao-baia-da-traicao": {
+  "9a7cf49b": {"n": "Final da Rua Osvaldo Trigueiro", "m": [["2026-12-22",1]]}
+ },
+ "pb-baia-da-traicao-praia-do-forte": {
+  "cf94b987": {"n": "Rua Matias Freire", "m": [["2026-12-22",1]]}
+ }
+}}

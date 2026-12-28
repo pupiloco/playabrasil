@@ -1,0 +1,13 @@
+{
+ "uf": "PE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pe-recife-praia-de-boa-viagem": {
+  "9e1353b3": {"n": "Em frente à Avenida Boa Viagem Nº 6958 – Posto 15", "m": [["2026-12-23",1]]},
+  "d3f7cb7c": {"n": "Em frente à Avenida Boa Viagem Nº 2840 – Posto 8 (Padaria Boa Viagem)", "m": [["2026-12-23",1]]}
+ },
+ "pe-recife-praia-do-pina": {
+  "4d6632ab": {"n": "Em frente à Rua Com. Morais com Eng. Antônio de Góes (Cassino Americano)", "m": [["2026-12-23",0]]}
+ }
+}}

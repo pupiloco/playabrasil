@@ -1,0 +1,15 @@
+{
+ "uf": "CE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "ce-caucaia-cumbuco": {
+  "da39a3ee": {"n": "Cumbuco", "m": [["2026-11-24",1]]}
+ },
+ "ce-caucaia-icarai": {
+  "da39a3ee": {"n": "Icaraí", "m": [["2026-11-24",1]]}
+ },
+ "ce-caucaia-tabuba": {
+  "da39a3ee": {"n": "Tabuba", "m": [["2026-11-24",1]]}
+ }
+}}

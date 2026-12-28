@@ -1,0 +1,13 @@
+{
+ "uf": "PE",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pe-jaboatao-dos-guararapes-praia-de-candeias": {
+  "04af952e": {"n": "Em frente à Av. Bernardo V. de Melo Nº 6476 – Restaurante Candelária", "m": [["2026-12-23",1]]},
+  "ab05347d": {"n": "Em frente à Av. Bernardo V. de Melo Nº 5422 (Conj. Residencial Candeias II)", "m": [["2026-12-23",0]]}
+ },
+ "pe-jaboatao-dos-guararapes-praia-de-piedade": {
+  "767cffac": {"n": "Em frente à Avenida Beira Mar Nº 606 (Hospital da Aeronáutica)", "m": [["2026-12-23",1]]}
+ }
+}}

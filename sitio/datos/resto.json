@@ -1,0 +1,2938 @@
+{
+ "MA": {
+  "fecha": "2026-12-22",
+  "playas": [
+   {
+    "id": "ma-raposa-mangue-seco",
+    "nombre": "Mangue Seco",
+    "municipio": "Raposa",
+    "puntos": [
+     {
+      "id": "31b62fc0",
+      "nombre": "Em frente à Biblioteca do Caranguejo, próximo às barracas da Val e do Sr. Pedro",
+      "ll": [
+       -2.45222,
+       -44.16107
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ma-raposa-olho-de-porco",
+    "nombre": "Olho de Porco",
+    "municipio": "Raposa",
+    "puntos": [
+     {
+      "id": "60d0fa00",
+      "nombre": "Última barraca antes da foz do igarapé do Mangue Seco/Olho de Porco",
+      "ll": [
+       -2.45947,
+       -44.17342
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ma-sao-jose-de-ribamar-praia-do-meio",
+    "nombre": "Praia do Meio",
+    "municipio": "São José de Ribamar",
+    "puntos": [
+     {
+      "id": "389afbe7",
+      "nombre": "Próximo ao Kacthus Bar e Restaurante",
+      "ll": [
+       -2.47043,
+       -44.2081
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "01d69af8",
+      "nombre": "Próximo ao Bar e Restaurante Capiau 2",
+      "ll": [
+       -2.47043,
+       -44.2081
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ma-sao-luis-calhau",
+    "nombre": "Calhau",
+    "municipio": "São Luís",
+    "puntos": [
+     {
+      "id": "d0da3ecf",
+      "nombre": "Em frente à Estação Elevatória de Esgoto 2.2 da CAEMA e ao Círculo Militar",
+      "ll": [
+       -2.48301,
+       -44.25395
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "1d094518",
+      "nombre": "Em frente à descida da Rua Altamira, próximo à Pousada Vela Mar",
+      "ll": [
+       -2.48301,
+       -44.25395
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "93deaf7a",
+      "nombre": "Em frente à descida da Avenida Copacabana e à Pousada Suíça",
+      "ll": [
+       -2.48301,
+       -44.25395
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ma-sao-luis-olho-dagua",
+    "nombre": "Olho d’Água",
+    "municipio": "São Luís",
+    "puntos": [
+     {
+      "id": "5dd368d7",
+      "nombre": "Em frente à descida da Rua São Geraldo",
+      "ll": [
+       -2.47879,
+       -44.22747
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "f9adbfe0",
+      "nombre": "À direita da Elevatória Iemanjá II",
+      "ll": [
+       -2.47879,
+       -44.22747
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "2f6f95c2",
+      "nombre": "Em frente à casa com pirâmides no teto, antes da falésia",
+      "ll": [
+       -2.47879,
+       -44.22747
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ma-sao-luis-ponta-dareia",
+    "nombre": "Ponta d’Areia",
+    "municipio": "São Luís",
+    "puntos": [
+     {
+      "id": "48b2be14",
+      "nombre": "Ao lado do Espigão Ponta d’Areia",
+      "ll": [
+       -2.49691,
+       -44.30866
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "c5490e18",
+      "nombre": "Em frente à rampa de acesso à praia, lado direito do Praia Mar Hotel",
+      "ll": [
+       -2.49691,
+       -44.30866
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "48494e94",
+      "nombre": "Em frente ao Centro de Atendimento ao Banhista na Praça do Sol",
+      "ll": [
+       -2.49691,
+       -44.30866
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ma-sao-luis-ponta-do-farol",
+    "nombre": "Ponta do Farol",
+    "municipio": "São Luís",
+    "puntos": [
+     {
+      "id": "ca6ffa9d",
+      "nombre": "Em frente ao Farol e Forte de São Marcos",
+      "ll": [
+       -2.48799,
+       -44.28018
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ma-sao-luis-sao-marcos",
+    "nombre": "São Marcos",
+    "municipio": "São Luís",
+    "puntos": [
+     {
+      "id": "fca92156",
+      "nombre": "Em frente à Praça do Pescador, próximo à Barraca do Chef",
+      "ll": [
+       -2.48799,
+       -44.28018
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "9bd776e8",
+      "nombre": "Em frente ao posto guarda-vidas dos Bombeiros",
+      "ll": [
+       -2.48799,
+       -44.28018
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "f2a1172a",
+      "nombre": "Em frente ao prédio verde com o heliporto",
+      "ll": [
+       -2.48799,
+       -44.28018
+      ],
+      "ok": 0,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "34bab278",
+      "nombre": "Em frente à banca de jornal da praça de alimentação da Litorânea",
+      "ll": [
+       -2.48799,
+       -44.28018
+      ],
+      "ok": 0,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      0.5
+     ]
+    ]
+   }
+  ]
+ },
+ "CE": {
+  "fecha": "2026-12-23",
+  "playas": [
+   {
+    "id": "ce-acarau-arpoeiras",
+    "nombre": "Arpoeiras",
+    "municipio": "Acaraú",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Arpoeiras",
+      "ll": [
+       -2.83135,
+       -40.08784
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aquiraz-barro-preto",
+    "nombre": "Barro Preto",
+    "municipio": "Aquiraz",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Barro Preto",
+      "ll": [
+       -3.94665,
+       -38.27803
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aquiraz-batoque",
+    "nombre": "Batoque",
+    "municipio": "Aquiraz",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Batoque",
+      "ll": [
+       -4.00262,
+       -38.23512
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aquiraz-iguape",
+    "nombre": "Iguape",
+    "municipio": "Aquiraz",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Iguape",
+      "ll": [
+       -3.94105,
+       -38.29372
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aquiraz-porto-das-dunas",
+    "nombre": "Porto das Dunas",
+    "municipio": "Aquiraz",
+    "puntos": [
+     {
+      "id": "7981e4fd",
+      "nombre": "Ponto 33",
+      "ll": [
+       -3.84883,
+       -38.39328
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     },
+     {
+      "id": "cbe005d8",
+      "nombre": "Na altura da rua Antonio Alencar.",
+      "ll": [
+       -3.84883,
+       -38.39328
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aquiraz-prainha",
+    "nombre": "Prainha",
+    "municipio": "Aquiraz",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Prainha",
+      "ll": [
+       -3.90234,
+       -38.3462
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aquiraz-presidio",
+    "nombre": "Presídio",
+    "municipio": "Aquiraz",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Presídio",
+      "ll": [
+       -3.93217,
+       -38.31014
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aracati-canoa-quebrada",
+    "nombre": "Canoa Quebrada",
+    "municipio": "Aracati",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Canoa Quebrada",
+      "ll": [
+       -4.52447,
+       -37.70574
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aracati-majorlandia",
+    "nombre": "Majorlândia",
+    "municipio": "Aracati",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Majorlândia",
+      "ll": [
+       -4.55259,
+       -37.6738
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-aracati-quixaba",
+    "nombre": "Quixaba",
+    "municipio": "Aracati",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Quixaba",
+      "ll": [
+       -4.56989,
+       -37.65976
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-barroquinha-bitupita",
+    "nombre": "Bitupitá",
+    "municipio": "Barroquinha",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Bitupitá",
+      "ll": [
+       -2.90045,
+       -41.28365
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-beberibe-canto-verde",
+    "nombre": "Canto Verde",
+    "municipio": "Beberibe",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Canto Verde",
+      "ll": [
+       -4.31905,
+       -37.93043
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-beberibe-praia-das-fontes",
+    "nombre": "Praia das Fontes",
+    "municipio": "Beberibe",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Praia das Fontes",
+      "ll": [
+       -4.18162,
+       -38.08131
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-camocim-camocim",
+    "nombre": "Camocim",
+    "municipio": "Camocim",
+    "puntos": [
+     {
+      "id": "7ed7dae1",
+      "nombre": "Próximo a travessia das balsas.",
+      "ll": [
+       -2.88305,
+       -40.96798
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-cascavel-barra-nova",
+    "nombre": "Barra Nova",
+    "municipio": "Cascavel",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Barra Nova",
+      "ll": [
+       -4.10058,
+       -38.15388
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-caucaia-cumbuco",
+    "nombre": "Cumbuco",
+    "municipio": "Caucaia",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Cumbuco",
+      "ll": [
+       -3.61355,
+       -38.75452
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-caucaia-icarai",
+    "nombre": "Icaraí",
+    "municipio": "Caucaia",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Icaraí",
+      "ll": [
+       -3.66949,
+       -38.67095
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-caucaia-tabuba",
+    "nombre": "Tabuba",
+    "municipio": "Caucaia",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Tabuba",
+      "ll": [
+       -3.64633,
+       -38.69424
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-cruz-praia-do-prea",
+    "nombre": "Praia do Preá",
+    "municipio": "Cruz",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Praia do Preá",
+      "ll": [
+       -2.81329,
+       -40.37889
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-da-abreulandia",
+    "nombre": "Praia da Abreulândia",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "2471ab31",
+      "nombre": "Na altura da rua Teófilo Ramos.",
+      "ll": [
+       -3.82134,
+       -38.40432
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-da-leste-oeste",
+    "nombre": "Praia da Leste Oeste",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "4b9b290e",
+      "nombre": "Próximo à Igreja de Santa Edwiges.",
+      "ll": [
+       -3.71536,
+       -38.54145
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-da-sabiaguaba",
+    "nombre": "Praia da Sabiaguaba",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "3aa789e7",
+      "nombre": "Na altura da rua Sabiaguaba.",
+      "ll": [
+       -3.82134,
+       -38.40432
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-de-iracema",
+    "nombre": "Praia de Iracema",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "aa89f80c",
+      "nombre": "Na altura da Estátua de Iracema Guardiã. No Aterrinho.",
+      "ll": [
+       -3.72056,
+       -38.50848
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "744b6814",
+      "nombre": "Na altura da av. Almirante Tamandaré. Próximo à Ponte Metálica.",
+      "ll": [
+       -3.72056,
+       -38.50848
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "512f47ec",
+      "nombre": "Praia dos Crush. Na altura do Centro Cultural Belchior",
+      "ll": [
+       -3.72056,
+       -38.50848
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-do-futuro",
+    "nombre": "Praia do Futuro",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "a1ea3a1a",
+      "nombre": "Praia do Caça e Pesca. Na altura da rua Germiniano Jurema.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "6ba7fa68",
+      "nombre": "Na altura da Capela de Santa Terezinha. Próximo ao Posto Guarda-vidas 09.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "70a579be",
+      "nombre": "Na altura da rua Embratel. Próximo ao Posto Guarda-vidas 08.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "6c349fad",
+      "nombre": "Na altura da rua Francisco Montenegro. Próximo ao Posto Guarda-vidas 06.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "bbe0fe4e",
+      "nombre": "Na altura da rua Antônio Atualpa Rodrigues.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "81191142",
+      "nombre": "Na altura da av. Carlos Jereissati.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "4e1c2eb8",
+      "nombre": "Na altura da rua Gerôncio Brígido Neto. Próximo ao Posto Guarda-vidas 01.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "375e4c75",
+      "nombre": "Na altura da rua Clóvis Mota. Em frente ao Clube dos Oficiais da Polícia e Bombeiro Militares.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "381af097",
+      "nombre": "Na altura da Areninha Praia do Futuro I.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "b78063b3",
+      "nombre": "Na altura da rua Ismael Pordeus.",
+      "ll": [
+       -3.73123,
+       -38.4564
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-do-meireles",
+    "nombre": "Praia do Meireles",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "f9abebcd",
+      "nombre": "Na altura da av. Desembargador Moreira. Próximo à Feirinha da Beira Mar.",
+      "ll": [
+       -3.72347,
+       -38.50178
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "307377e3",
+      "nombre": "Na altura da rua José Vilar. Próximo ao Posto Guarda-vidas 06.",
+      "ll": [
+       -3.72347,
+       -38.50178
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "bdb85190",
+      "nombre": "Na altura da av. Rui Barbosa. No Aterro.",
+      "ll": [
+       -3.72347,
+       -38.50178
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-do-mucuripe",
+    "nombre": "Praia do Mucuripe",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "bc8b4a39",
+      "nombre": "Porto dos Botes. Na altura da rua Interna.",
+      "ll": [
+       -3.72415,
+       -38.49033
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "61f11ee2",
+      "nombre": "Ao lado do Mercado dos Peixes do Mucuripe.",
+      "ll": [
+       -3.72415,
+       -38.49033
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "623df6e9",
+      "nombre": "Na altura da Estátua Iracema do Mucuripe.",
+      "ll": [
+       -3.72415,
+       -38.49033
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "024438bb",
+      "nombre": "Na altura do Jardim Japonês e da Arena Beira Mar.",
+      "ll": [
+       -3.72415,
+       -38.49033
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      0.25
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortaleza-praia-do-titanzinho",
+    "nombre": "Praia do Titanzinho",
+    "municipio": "Fortaleza",
+    "puntos": [
+     {
+      "id": "9028105e",
+      "nombre": "Praia do Titanzinho.",
+      "ll": [
+       -3.70843,
+       -38.46776
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-fortim-pontal-de-maceio",
+    "nombre": "Pontal de Maceió",
+    "municipio": "Fortim",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Pontal de Maceió",
+      "ll": [
+       -4.39965,
+       -37.78646
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-icapui-redonda",
+    "nombre": "Redonda",
+    "municipio": "Icapuí",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Redonda",
+      "ll": [
+       -4.63935,
+       -37.48584
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-itapipoca-baleia",
+    "nombre": "Baleia",
+    "municipio": "Itapipoca",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Baleia",
+      "ll": [
+       -3.14639,
+       -39.45003
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-jijoca-de-jericoacoara-jericoacoara",
+    "nombre": "Jericoacoara",
+    "municipio": "Jijoca de Jericoacoara",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Jericoacoara",
+      "ll": [
+       -2.79655,
+       -40.5187
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-paracuru-paracuru",
+    "nombre": "Paracuru",
+    "municipio": "Paracuru",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Paracuru",
+      "ll": [
+       -3.4105,
+       -39.05581
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-paraipaba-lagoinha",
+    "nombre": "Lagoinha",
+    "municipio": "Paraipaba",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Lagoinha",
+      "ll": [
+       -3.33951,
+       -39.14927
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-sao-goncalo-do-amarante-pecem",
+    "nombre": "Pecém",
+    "municipio": "São Gonçalo do Amarante",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Pecém",
+      "ll": [
+       -3.54207,
+       -38.84998
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-sao-goncalo-do-amarante-taiba",
+    "nombre": "Taíba",
+    "municipio": "São Gonçalo do Amarante",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Taíba",
+      "ll": [
+       -3.50731,
+       -38.90305
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "ce-trairi-mundau",
+    "nombre": "Mundaú",
+    "municipio": "Trairi",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Mundaú",
+      "ll": [
+       -3.17934,
+       -39.37343
+      ],
+      "ok": 1,
+      "fecha": "2026-11-24"
+     }
+    ],
+    "historial": [
+     [
+      "2026-11-24",
+      1.0
+     ]
+    ]
+   }
+  ]
+ },
+ "PB": {
+  "fecha": "2026-12-22",
+  "playas": [
+   {
+    "id": "pb-baia-da-traicao-acajutibiro",
+    "nombre": "Acajutibiró",
+    "municipio": "Baía da Traição",
+    "puntos": [
+     {
+      "id": "69b62d5f",
+      "nombre": "Rua da Prainha",
+      "ll": [
+       -6.70484,
+       -34.93356
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-baia-da-traicao-baia-da-traicao",
+    "nombre": "Baía da Traição",
+    "municipio": "Baía da Traição",
+    "puntos": [
+     {
+      "id": "9a7cf49b",
+      "nombre": "Final da Rua Osvaldo Trigueiro",
+      "ll": [
+       -6.62797,
+       -34.96299
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-baia-da-traicao-praia-do-forte",
+    "nombre": "Praia do Forte",
+    "municipio": "Baía da Traição",
+    "puntos": [
+     {
+      "id": "cf94b987",
+      "nombre": "Rua Matias Freire",
+      "ll": [
+       -6.67821,
+       -34.94864
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-areia-dourada",
+    "nombre": "Areia Dourada",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "b57265e7",
+      "nombre": "Rua Zilda Pessoa Barredo",
+      "ll": [
+       -6.99139,
+       -34.82706
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-camboinha",
+    "nombre": "Camboinha",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "8782f98f",
+      "nombre": "Rua Maria Fernandes Viana",
+      "ll": [
+       -7.00681,
+       -34.82598
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-formosa",
+    "nombre": "Formosa",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "b991a1c3",
+      "nombre": "Rua Juarez Távora",
+      "ll": [
+       -6.97914,
+       -34.82778
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-intermares",
+    "nombre": "Intermares",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "f10e81dc",
+      "nombre": "Avenida Mar Vermelho",
+      "ll": [
+       -7.04664,
+       -34.84129
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-miramar",
+    "nombre": "Miramar",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "81eb449e",
+      "nombre": "Rua da Onda",
+      "ll": [
+       -6.96535,
+       -34.83359
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-poco",
+    "nombre": "Poço",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "f89571be",
+      "nombre": "Rua Santa Cavalcante",
+      "ll": [
+       -7.02022,
+       -34.8294
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-ponta-de-campina",
+    "nombre": "Ponta de Campina",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "7d96ba42",
+      "nombre": "Rua Henrique Siqueira",
+      "ll": [
+       -7.0317,
+       -34.83026
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-cabedelo-ponta-de-mato",
+    "nombre": "Ponta de Mato",
+    "municipio": "Cabedelo",
+    "puntos": [
+     {
+      "id": "997f3055",
+      "nombre": "Avenida Oceano Atlântico",
+      "ll": [
+       -6.96973,
+       -34.82867
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-conde-amor",
+    "nombre": "Amor",
+    "municipio": "Conde",
+    "puntos": [
+     {
+      "id": "fa7f01fd",
+      "nombre": "Acesso à Praia do Amor",
+      "ll": [
+       -7.26741,
+       -34.80394
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-conde-barra-do-grau",
+    "nombre": "Barra do Graú",
+    "municipio": "Conde",
+    "puntos": [
+     {
+      "id": "4d3bc328",
+      "nombre": "Avenida Rio Paraíba",
+      "ll": [
+       -7.38398,
+       -34.80262
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-conde-carapibus",
+    "nombre": "Carapibus",
+    "municipio": "Conde",
+    "puntos": [
+     {
+      "id": "c9b0f188",
+      "nombre": "Avenida Beira Mar",
+      "ll": [
+       -7.29941,
+       -34.79914
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-conde-jacuma",
+    "nombre": "Jacumã",
+    "municipio": "Conde",
+    "puntos": [
+     {
+      "id": "293baf83",
+      "nombre": "Rua Dez de Janeiro Balneário",
+      "ll": [
+       -7.28391,
+       -34.79971
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-conde-tabatinga",
+    "nombre": "Tabatinga",
+    "municipio": "Conde",
+    "puntos": [
+     {
+      "id": "a40ba3a0",
+      "nombre": "Avenida Tabatinga I",
+      "ll": [
+       -7.32517,
+       -34.79817
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-conde-tambaba",
+    "nombre": "Tambaba",
+    "municipio": "Conde",
+    "puntos": [
+     {
+      "id": "eaccf896",
+      "nombre": "Pedra do Coqueiro de Tambaba",
+      "ll": [
+       -7.36511,
+       -34.7982
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-bessa",
+    "nombre": "Bessa",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "981cbfc2",
+      "nombre": "Bessa I – Avenida Arthur Monteiro de Paiva",
+      "ll": [
+       -7.07665,
+       -34.82974
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "53b296d5",
+      "nombre": "Rua Severino Nicolau de Melo",
+      "ll": [
+       -7.07665,
+       -34.82974
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "ad17185f",
+      "nombre": "Bessa II – Rua Antônio Batista de Araújo",
+      "ll": [
+       -7.07665,
+       -34.82974
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-cabo-branco",
+    "nombre": "Cabo Branco",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "d7a16160",
+      "nombre": "Avenida Monsenhor Odilon Coutinho",
+      "ll": [
+       -7.13292,
+       -34.82069
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "1ae1f8d7",
+      "nombre": "Avenida Cabo Branco (norte)",
+      "ll": [
+       -7.13292,
+       -34.82069
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "722d5935",
+      "nombre": "Rua Áurea",
+      "ll": [
+       -7.13292,
+       -34.82069
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "bddcd22a",
+      "nombre": "Avenida Cabo Branco (sul)",
+      "ll": [
+       -7.13292,
+       -34.82069
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-jacarape",
+    "nombre": "Jacarapé",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "16c04688",
+      "nombre": "Rua Manoel Cândido Soares",
+      "ll": [
+       -7.19134,
+       -34.79482
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-manaira",
+    "nombre": "Manaíra",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "8605e169",
+      "nombre": "Avenida João Maurício",
+      "ll": [
+       -7.10431,
+       -34.82932
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "82b6e587",
+      "nombre": "Avenida Manoel Moraes",
+      "ll": [
+       -7.10431,
+       -34.82932
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "378e7b7b",
+      "nombre": "Rua Geraldo Costa",
+      "ll": [
+       -7.10431,
+       -34.82932
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "1a11f13a",
+      "nombre": "Avenida Senador Ruy Carneiro",
+      "ll": [
+       -7.10431,
+       -34.82932
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-penha",
+    "nombre": "Penha",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "f3488afb",
+      "nombre": "Rua Vereador Mário Torres de Andrade",
+      "ll": [
+       -7.16899,
+       -34.79587
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "6635ec7d",
+      "nombre": "Avenida Praia dos Pescadores",
+      "ll": [
+       -7.16899,
+       -34.79587
+      ],
+      "ok": 0,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      0.5
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-seixas",
+    "nombre": "Seixas",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "2661f1ac",
+      "nombre": "Rua dos Pescadores",
+      "ll": [
+       -7.15402,
+       -34.79352
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     },
+     {
+      "id": "b06913d5",
+      "nombre": "Rua das Jangadas",
+      "ll": [
+       -7.15402,
+       -34.79352
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-sol",
+    "nombre": "Sol",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "776ce0a5",
+      "nombre": "Rua Francisca Edite Fernandes Moreira",
+      "ll": [
+       -7.22112,
+       -34.80433
+      ],
+      "ok": 0,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-joao-pessoa-tambau",
+    "nombre": "Tambaú",
+    "municipio": "João Pessoa",
+    "puntos": [
+     {
+      "id": "e4e4a23c",
+      "nombre": "Rua José Augusto Trindade",
+      "ll": [
+       -7.11534,
+       -34.82229
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-lucena-bonsucesso",
+    "nombre": "Bonsucesso",
+    "municipio": "Lucena",
+    "puntos": [
+     {
+      "id": "d37e1e9c",
+      "nombre": "Rua Mariano de Souza Falcão",
+      "ll": [
+       -6.87391,
+       -34.89497
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-lucena-costinha",
+    "nombre": "Costinha",
+    "municipio": "Lucena",
+    "puntos": [
+     {
+      "id": "b5770ffa",
+      "nombre": "Rua Santo Antônio",
+      "ll": [
+       -6.96454,
+       -34.85525
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-lucena-fagundes",
+    "nombre": "Fagundes",
+    "municipio": "Lucena",
+    "puntos": [
+     {
+      "id": "ca5fc88c",
+      "nombre": "Rua Gilberto da São Patrício",
+      "ll": [
+       -6.94432,
+       -34.86456
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-lucena-gameleira",
+    "nombre": "Gameleira",
+    "municipio": "Lucena",
+    "puntos": [
+     {
+      "id": "7951e153",
+      "nombre": "Rua Porfírio Guedes Lucena",
+      "ll": [
+       -6.92434,
+       -34.86471
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-lucena-lucena",
+    "nombre": "Lucena",
+    "municipio": "Lucena",
+    "puntos": [
+     {
+      "id": "677fd143",
+      "nombre": "Rua Otávio M. Falcão",
+      "ll": [
+       -6.89678,
+       -34.87139
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-lucena-ponta-de-lucena",
+    "nombre": "Ponta de Lucena",
+    "municipio": "Lucena",
+    "puntos": [
+     {
+      "id": "5b29651a",
+      "nombre": "Rua Eugênio de Souza Falcão",
+      "ll": [
+       -6.90953,
+       -34.858
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-mataraca-baleia",
+    "nombre": "Baleia",
+    "municipio": "Mataraca",
+    "puntos": [
+     {
+      "id": "4c10c6a1",
+      "nombre": "Rua Valfredo Medeiros",
+      "ll": [
+       -6.59377,
+       -34.96623
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-mataraca-barra-de-camaratuba",
+    "nombre": "Barra de Camaratuba",
+    "municipio": "Mataraca",
+    "puntos": [
+     {
+      "id": "627c65b1",
+      "nombre": "Foz do Rio Camaratuba",
+      "ll": [
+       -6.55222,
+       -34.96637
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-mataraca-pavuna",
+    "nombre": "Pavuna",
+    "municipio": "Mataraca",
+    "puntos": [
+     {
+      "id": "74e5aa18",
+      "nombre": "Lagoa da Pavuna",
+      "ll": [
+       -6.55222,
+       -34.96637
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-pitimbu-barra-do-abiai",
+    "nombre": "Barra do Abiaí",
+    "municipio": "Pitimbu",
+    "puntos": [
+     {
+      "id": "bd04835f",
+      "nombre": "Rio Abiaí",
+      "ll": [
+       -7.44271,
+       -34.81044
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-pitimbu-coqueiros",
+    "nombre": "Coqueiros",
+    "municipio": "Pitimbu",
+    "puntos": [
+     {
+      "id": "a4590a95",
+      "nombre": "Rua da Praia",
+      "ll": [
+       -7.52211,
+       -34.8157
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-pitimbu-guarita",
+    "nombre": "Guarita",
+    "municipio": "Pitimbu",
+    "puntos": [
+     {
+      "id": "c9b0f188",
+      "nombre": "Avenida Beira Mar",
+      "ll": [
+       -7.48162,
+       -34.81172
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-pitimbu-pitimbu",
+    "nombre": "Pitimbu",
+    "municipio": "Pitimbu",
+    "puntos": [
+     {
+      "id": "e3b29e2d",
+      "nombre": "Rua da Paz",
+      "ll": [
+       -7.47425,
+       -34.80647
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-pitimbu-praia-bela",
+    "nombre": "Praia Bela",
+    "municipio": "Pitimbu",
+    "puntos": [
+     {
+      "id": "997f3055",
+      "nombre": "Avenida Oceano Atlântico",
+      "ll": [
+       -7.40274,
+       -34.80499
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-rio-tinto-barra-de-mamanguape",
+    "nombre": "Barra de Mamanguape",
+    "municipio": "Rio Tinto",
+    "puntos": [
+     {
+      "id": "22e9de41",
+      "nombre": "Rua Pôr do Sol",
+      "ll": [
+       -6.77902,
+       -34.91771
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-rio-tinto-praia-de-campina",
+    "nombre": "Praia de Campina",
+    "municipio": "Rio Tinto",
+    "puntos": [
+     {
+      "id": "709b32dc",
+      "nombre": "PB-008",
+      "ll": [
+       -6.80984,
+       -34.91399
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pb-rio-tinto-praia-de-oiteiro",
+    "nombre": "Praia de Oiteiro",
+    "municipio": "Rio Tinto",
+    "puntos": [
+     {
+      "id": "709b32dc",
+      "nombre": "PB-008",
+      "ll": [
+       -6.84699,
+       -34.90613
+      ],
+      "ok": 1,
+      "fecha": "2026-12-22"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-22",
+      1.0
+     ]
+    ]
+   }
+  ]
+ },
+ "PE": {
+  "fecha": "2026-12-23",
+  "playas": [
+   {
+    "id": "pe-cabo-de-sto-agostinho-praia-de-enseada-dos-corais",
+    "nombre": "Praia de Enseada dos Corais",
+    "municipio": "Cabo de Sto Agostinho",
+    "puntos": [
+     {
+      "id": "5fa88142",
+      "nombre": "Em frente ao Canal do Boto",
+      "ll": [
+       -8.33089,
+       -34.9508
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-cabo-de-sto-agostinho-praia-de-gaibu",
+    "nombre": "Praia de Gaibú",
+    "municipio": "Cabo de Sto Agostinho",
+    "puntos": [
+     {
+      "id": "5c66ea51",
+      "nombre": "Em frente à Avenida Laura Cavalcanti (Centro de Turismo)",
+      "ll": [
+       -8.34473,
+       -34.94425
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-ipojuca-praia-de-porto-de-galinhas",
+    "nombre": "Praia de Porto de Galinhas",
+    "municipio": "Ipojuca",
+    "puntos": [
+     {
+      "id": "ce94ed3c",
+      "nombre": "Em frente à R. Esperança, Escola Manuel L. C. Uchoa",
+      "ll": [
+       -8.50079,
+       -35.00303
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-itamaraca-praia-de-jaguaribe",
+    "nombre": "Praia de Jaguaribe",
+    "municipio": "Itamaracá",
+    "puntos": [
+     {
+      "id": "fca92b66",
+      "nombre": "Em frente à Rua Santina de Barros",
+      "ll": [
+       -7.73101,
+       -34.82578
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-jaboatao-dos-guararapes-praia-de-candeias",
+    "nombre": "Praia de Candeias",
+    "municipio": "Jaboatão dos Guararapes",
+    "puntos": [
+     {
+      "id": "ab05347d",
+      "nombre": "Em frente à Av. Bernardo V. de Melo Nº 5422 (Conj. Residencial Candeias II)",
+      "ll": [
+       -8.20383,
+       -34.91653
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "04af952e",
+      "nombre": "Em frente à Av. Bernardo V. de Melo Nº 6476 – Restaurante Candelária",
+      "ll": [
+       -8.20383,
+       -34.91653
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      0.5
+     ]
+    ]
+   },
+   {
+    "id": "pe-jaboatao-dos-guararapes-praia-de-piedade",
+    "nombre": "Praia de Piedade",
+    "municipio": "Jaboatão dos Guararapes",
+    "puntos": [
+     {
+      "id": "767cffac",
+      "nombre": "Em frente à Avenida Beira Mar Nº 606 (Hospital da Aeronáutica)",
+      "ll": [
+       -8.17343,
+       -34.91539
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-olinda-praia-de-rio-doce",
+    "nombre": "Praia de Rio Doce",
+    "municipio": "Olinda",
+    "puntos": [
+     {
+      "id": "a528e29b",
+      "nombre": "Em frente à Rua Paulo N. Queiroz, próximo à foz do Rio Doce",
+      "ll": [
+       -7.97324,
+       -34.83254
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-olinda-praia-dos-milagres",
+    "nombre": "Praia dos Milagres",
+    "municipio": "Olinda",
+    "puntos": [
+     {
+      "id": "0265d5f9",
+      "nombre": "Em frente à Praça dos Milagres",
+      "ll": [
+       -8.02205,
+       -34.85149
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-recife-praia-de-boa-viagem",
+    "nombre": "Praia de Boa Viagem",
+    "municipio": "Recife",
+    "puntos": [
+     {
+      "id": "d3f7cb7c",
+      "nombre": "Em frente à Avenida Boa Viagem Nº 2840 – Posto 8 (Padaria Boa Viagem)",
+      "ll": [
+       -8.12757,
+       -34.89766
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "9e1353b3",
+      "nombre": "Em frente à Avenida Boa Viagem Nº 6958 – Posto 15",
+      "ll": [
+       -8.12757,
+       -34.89766
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-recife-praia-do-pina",
+    "nombre": "Praia do Pina",
+    "municipio": "Recife",
+    "puntos": [
+     {
+      "id": "4d6632ab",
+      "nombre": "Em frente à Rua Com. Morais com Eng. Antônio de Góes (Cassino Americano)",
+      "ll": [
+       -8.09454,
+       -34.88174
+      ],
+      "ok": 0,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-tamandare-praia-de-tamandare",
+    "nombre": "Praia de Tamandaré",
+    "municipio": "Tamandaré",
+    "puntos": [
+     {
+      "id": "802b69b0",
+      "nombre": "Em frente ao Hotel Marinas de Tamandaré",
+      "ll": [
+       -8.69722,
+       -35.08857
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     },
+     {
+      "id": "d23c2011",
+      "nombre": "Em frente à Rua Nilo Gouveia Filho, em frente à estátua",
+      "ll": [
+       -8.69722,
+       -35.08857
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "pe-tamandare-praia-dos-carneiros",
+    "nombre": "Praia dos Carneiros",
+    "municipio": "Tamandaré",
+    "puntos": [
+     {
+      "id": "2ddb4ed5",
+      "nombre": "Em frente ao Condomínio Pontal dos Carneiros",
+      "ll": [
+       -8.70618,
+       -35.07985
+      ],
+      "ok": 1,
+      "fecha": "2026-12-23"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-23",
+      1.0
+     ]
+    ]
+   }
+  ]
+ },
+ "AL": {
+  "fecha": "2026-12-14",
+  "playas": [
+   {
+    "id": "al-barra-de-sao-miguel-praia-da-barra-de-sao-miguel",
+    "nombre": "Praia da Barra de São Miguel",
+    "municipio": "Barra de São Miguel",
+    "puntos": [
+     {
+      "id": "339ada9e",
+      "nombre": "Frente à Rua Edson Frazão",
+      "ll": [
+       -9.8416,
+       -35.89381
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "al-maceio-praia-de-cruz-das-almas",
+    "nombre": "Praia de Cruz das Almas",
+    "municipio": "Maceió",
+    "puntos": [
+     {
+      "id": "e7ae4442",
+      "nombre": "Av. Brigadeiro Eduardo Gomes, frente ao RITZ Residence",
+      "ll": [
+       -9.62889,
+       -35.69495
+      ],
+      "ok": 0,
+      "fecha": "2026-12-14"
+     },
+     {
+      "id": "6e14dbe0",
+      "nombre": "Av. Eustáquio Gomes, frente ao Condomínio Solaris",
+      "ll": [
+       -9.62889,
+       -35.69495
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     },
+     {
+      "id": "d0df376f",
+      "nombre": "Av. Eustáquio Gomes, frente ao Leroy Merlin",
+      "ll": [
+       -9.62889,
+       -35.69495
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      0.67
+     ]
+    ]
+   },
+   {
+    "id": "al-maceio-praia-de-garca-torta",
+    "nombre": "Praia de Garça Torta",
+    "municipio": "Maceió",
+    "puntos": [
+     {
+      "id": "5a906b1e",
+      "nombre": "Frente à Rua principal, perpendicular à Rua São Pedro",
+      "ll": [
+       -9.57964,
+       -35.65677
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "al-maceio-praia-de-ipioca",
+    "nombre": "Praia de Ipioca",
+    "municipio": "Maceió",
+    "puntos": [
+     {
+      "id": "e5584f4a",
+      "nombre": "Rua Hilda de Melo Aciole, Frente à Rua de principal acesso e ao lado do Residence Water Front",
+      "ll": [
+       -9.53168,
+       -35.60543
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "al-maceio-praia-de-jacarecica",
+    "nombre": "Praia de Jacarecica",
+    "municipio": "Maceió",
+    "puntos": [
+     {
+      "id": "9f9729b7",
+      "nombre": "Rua Herry V. Vieira de Paula, Frente à Rua\"A”",
+      "ll": [
+       -9.62889,
+       -35.69495
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "al-maceio-praia-de-ponta-verde",
+    "nombre": "Praia de Ponta Verde",
+    "municipio": "Maceió",
+    "puntos": [
+     {
+      "id": "de79a7e3",
+      "nombre": "Av. Álvaro Otacílio, entre as Ruas General. Dr. João Saleiro Pitão e Dr.Rubens Canuto",
+      "ll": [
+       -9.66031,
+       -35.69711
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "al-marechal-deodoro-praia-do-frances",
+    "nombre": "Praia do Francês",
+    "municipio": "Marechal Deodoro",
+    "puntos": [
+     {
+      "id": "9484e7f2",
+      "nombre": "Vila dos Pescadores, Frente à Nareia Beach Bar",
+      "ll": [
+       -9.77062,
+       -35.83997
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     },
+     {
+      "id": "31ab5df1",
+      "nombre": "Av Verdes Mares, prox. à Rua Massunim",
+      "ll": [
+       -9.77062,
+       -35.83997
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     },
+     {
+      "id": "ab72eb94",
+      "nombre": "Av. Verdes Mares, Frente ao Restaurante e Petiscaria da Lara",
+      "ll": [
+       -9.77062,
+       -35.83997
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "al-marechal-deodoro-praia-do-saco",
+    "nombre": "Praia do Saco",
+    "municipio": "Marechal Deodoro",
+    "puntos": [
+     {
+      "id": "8c233058",
+      "nombre": "Frente à Rua Principal, frente à Barraca da Helena",
+      "ll": [
+       -9.73541,
+       -35.81811
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "al-roteiro-praia-do-gunga",
+    "nombre": "Praia do Gunga",
+    "municipio": "Roteiro",
+    "puntos": [
+     {
+      "id": "f40be276",
+      "nombre": "±200m da Foz da Lagoa do Roteiro",
+      "ll": [
+       -9.86092,
+       -35.90474
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     },
+     {
+      "id": "3fd96bc0",
+      "nombre": "Est. da Lagoa do Roteiro, ±200m da Foz",
+      "ll": [
+       -9.86092,
+       -35.90474
+      ],
+      "ok": 1,
+      "fecha": "2026-12-14"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-14",
+      1.0
+     ]
+    ]
+   }
+  ]
+ }
+}

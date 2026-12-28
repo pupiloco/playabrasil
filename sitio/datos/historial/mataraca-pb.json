@@ -1,0 +1,15 @@
+{
+ "uf": "PB",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pb-mataraca-baleia": {
+  "4c10c6a1": {"n": "Rua Valfredo Medeiros", "m": [["2026-12-22",1]]}
+ },
+ "pb-mataraca-barra-de-camaratuba": {
+  "627c65b1": {"n": "Foz do Rio Camaratuba", "m": [["2026-12-22",1]]}
+ },
+ "pb-mataraca-pavuna": {
+  "74e5aa18": {"n": "Lagoa da Pavuna", "m": [["2026-12-22",1]]}
+ }
+}}

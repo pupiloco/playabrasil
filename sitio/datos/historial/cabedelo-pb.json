@@ -1,0 +1,30 @@
+{
+ "uf": "PB",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "pb-cabedelo-areia-dourada": {
+  "b57265e7": {"n": "Rua Zilda Pessoa Barredo", "m": [["2026-12-22",1]]}
+ },
+ "pb-cabedelo-camboinha": {
+  "8782f98f": {"n": "Rua Maria Fernandes Viana", "m": [["2026-12-22",1]]}
+ },
+ "pb-cabedelo-formosa": {
+  "b991a1c3": {"n": "Rua Juarez Távora", "m": [["2026-12-22",1]]}
+ },
+ "pb-cabedelo-intermares": {
+  "f10e81dc": {"n": "Avenida Mar Vermelho", "m": [["2026-12-22",1]]}
+ },
+ "pb-cabedelo-miramar": {
+  "81eb449e": {"n": "Rua da Onda", "m": [["2026-12-22",1]]}
+ },
+ "pb-cabedelo-poco": {
+  "f89571be": {"n": "Rua Santa Cavalcante", "m": [["2026-12-22",1]]}
+ },
+ "pb-cabedelo-ponta-de-campina": {
+  "7d96ba42": {"n": "Rua Henrique Siqueira", "m": [["2026-12-22",1]]}
+ },
+ "pb-cabedelo-ponta-de-mato": {
+  "997f3055": {"n": "Avenida Oceano Atlântico", "m": [["2026-12-22",1]]}
+ }
+}}

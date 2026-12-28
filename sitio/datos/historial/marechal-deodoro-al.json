@@ -1,0 +1,14 @@
+{
+ "uf": "AL",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "al-marechal-deodoro-praia-do-frances": {
+  "31ab5df1": {"n": "Av Verdes Mares, prox. à Rua Massunim", "m": [["2026-12-14",1]]},
+  "9484e7f2": {"n": "Vila dos Pescadores, Frente à Nareia Beach Bar", "m": [["2026-12-14",1]]},
+  "ab72eb94": {"n": "Av. Verdes Mares, Frente ao Restaurante e Petiscaria da Lara", "m": [["2026-12-14",1]]}
+ },
+ "al-marechal-deodoro-praia-do-saco": {
+  "8c233058": {"n": "Frente à Rua Principal, frente à Barraca da Helena", "m": [["2026-12-14",1]]}
+ }
+}}

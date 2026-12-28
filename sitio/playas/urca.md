@@ -1,6 +1,6 @@
 # Urca, Río de Janeiro: No te metas al agua
 
-- Día: 2026-12-28 (actualizado 2026-12-28T10:55:04-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T11:56:08-03:00)
 - Motivo: impropia por enterococos en su único punto, según el control del 21/12
 - Puntaje: no aplica
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
@@ -15,8 +15,8 @@
 | 2026-12-29 | No te metas al agua | 0,5 m | 28,2 °C | 40 °C | 0% | 38 km/h E |
 | 2026-12-30 | No te metas al agua | 0,5 m | 28,7 °C | 43 °C | 0% | 41 km/h E |
 | 2026-12-31 | No te metas al agua | 0,5 m | 28,3 °C | 44 °C | 0% | 33 km/h NE |
-| 2027-01-01 | No te metas al agua | 0,4 m | 28,2 °C | 38 °C | 6% | 43 km/h SO |
-| 2027-01-02 | No te metas al agua | 0,6 m | 28,4 °C | 38 °C | 24% | 44 km/h SE |
+| 2027-01-01 | No te metas al agua | 0,4 m | 28,2 °C | 38 °C | 10% | 43 km/h SO |
+| 2027-01-02 | No te metas al agua | 0,6 m | 28,4 °C | 38 °C | 33% | 44 km/h SE |
 | 2027-01-03 | No te metas al agua | 0,8 m | 28,4 °C | 35 °C | 41% | 52 km/h E |
 | 2027-01-04 | No te metas al agua | 1,1 m | 27,5 °C | 34 °C | 49% | 49 km/h E |
 
