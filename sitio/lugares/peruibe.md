@@ -1,6 +1,6 @@
 # Playas de Peruíbe, 2026-12-28
 
-Actualizado 2026-12-28T15:38:23-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-28T15:44:11-03:00. Última muestra de agua: 2026-12-20.
 
 ## Peruíbe (SP)
 

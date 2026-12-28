@@ -29,6 +29,236 @@
  ],
  "ultimo": "2026-12-21",
  "marcas": {
+  "bue-chapadmalal-chapadmalal": [
+   -38.19934,
+   -57.6757,
+   "costa de OpenStreetMap"
+  ],
+  "bue-coronel-dorrego-marisol": [
+   -38.93238,
+   -60.53266,
+   "costa de OpenStreetMap"
+  ],
+  "bue-coronel-rosales-pehuen-co": [
+   -39.00451,
+   -61.55382,
+   "costa de OpenStreetMap"
+  ],
+  "bue-general-alvarado-centinela-del-mar": [
+   -38.43909,
+   -58.2194,
+   "costa de OpenStreetMap"
+  ],
+  "bue-general-alvarado-mar-del-sud": [
+   -38.34859,
+   -57.98958,
+   "costa de OpenStreetMap"
+  ],
+  "bue-general-alvarado-miramar": [
+   -38.2755,
+   -57.83174,
+   "costa de OpenStreetMap"
+  ],
+  "bue-loberia-arenas-verdes": [
+   -38.54958,
+   -58.55828,
+   "costa de OpenStreetMap"
+  ],
+  "bue-mar-chiquita-mar-chiquita": [
+   -37.74926,
+   -57.42207,
+   "costa de OpenStreetMap"
+  ],
+  "bue-mar-chiquita-mar-de-cobo": [
+   -37.77506,
+   -57.44711,
+   "costa de OpenStreetMap"
+  ],
+  "bue-mar-chiquita-santa-clara-del-mar": [
+   -37.83829,
+   -57.49802,
+   "costa de OpenStreetMap"
+  ],
+  "bue-monte-hermoso-monte-hermoso": [
+   -38.98914,
+   -61.30484,
+   "costa de OpenStreetMap"
+  ],
+  "bue-monte-hermoso-sauce-grande": [
+   -38.99638,
+   -61.21144,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-costa-bonita": [
+   -38.56335,
+   -58.62827,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-el-cano": [
+   -38.58996,
+   -58.74323,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-necochea": [
+   -38.5851,
+   -58.72774,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-quequen": [
+   -38.58178,
+   -58.71059,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-aguas-verdes": [
+   -36.63685,
+   -56.6822,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-azul": [
+   -36.67042,
+   -56.67795,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-chica": [
+   -36.50826,
+   -56.6904,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-del-este": [
+   -36.61094,
+   -56.68479,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-esmeralda": [
+   -37.02616,
+   -56.78388,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-la-lucila-del-mar": [
+   -36.65839,
+   -56.67929,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-las-toninas": [
+   -36.48734,
+   -56.6918,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-mar-de-ajo": [
+   -36.72098,
+   -56.67346,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-mar-del-tuyu": [
+   -36.5814,
+   -56.68668,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-nueva-atlantis": [
+   -36.76344,
+   -56.67429,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-punta-medanos": [
+   -36.87987,
+   -56.66643,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-san-bernardo": [
+   -36.68605,
+   -56.67646,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-san-clemente-del-tuyu": [
+   -36.35539,
+   -56.71562,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-santa-teresita": [
+   -36.54282,
+   -56.68794,
+   "costa de OpenStreetMap"
+  ],
+  "bue-patagones-bahia-san-blas": [
+   -40.55356,
+   -62.22845,
+   "costa de OpenStreetMap"
+  ],
+  "bue-patagones-los-pocitos": [
+   -40.43243,
+   -62.42331,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-carilo": [
+   -37.16598,
+   -56.8914,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-ostende": [
+   -37.13229,
+   -56.86718,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-pinamar": [
+   -37.11218,
+   -56.84978,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-valeria-del-mar": [
+   -37.14597,
+   -56.87623,
+   "costa de OpenStreetMap"
+  ],
+  "bue-punta-indio-punta-del-indio": [
+   -35.27263,
+   -57.22659,
+   "costa de OpenStreetMap"
+  ],
+  "bue-san-cayetano-balneario-san-cayetano": [
+   -38.75513,
+   -59.43085,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-claromeco": [
+   -38.86081,
+   -60.06702,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-dunamar": [
+   -38.86261,
+   -60.08561,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-orense": [
+   -38.80944,
+   -59.7343,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-reta": [
+   -38.90402,
+   -60.34347,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-las-gaviotas": [
+   -37.33895,
+   -57.0234,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-mar-azul": [
+   -37.34663,
+   -57.02825,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-mar-de-las-pampas": [
+   -37.3287,
+   -57.01732,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-villa-gesell": [
+   -37.25765,
+   -56.96405,
+   "costa de OpenStreetMap"
+  ],
   "cor-monte-caseros-monte-caseros": [
    -30.25478,
    -57.62205,
@@ -103,236 +333,6 @@
    -32.18991,
    -58.16071,
    "Balneario San José"
-  ],
-  "bue-punta-indio-punta-del-indio": [
-   -35.27263,
-   -57.22659,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-san-clemente-del-tuyu": [
-   -36.35539,
-   -56.71562,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-las-toninas": [
-   -36.48734,
-   -56.6918,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-costa-chica": [
-   -36.50826,
-   -56.6904,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-santa-teresita": [
-   -36.54282,
-   -56.68794,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-mar-del-tuyu": [
-   -36.5814,
-   -56.68668,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-costa-del-este": [
-   -36.61094,
-   -56.68479,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-aguas-verdes": [
-   -36.63685,
-   -56.6822,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-la-lucila-del-mar": [
-   -36.65839,
-   -56.67929,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-costa-azul": [
-   -36.67042,
-   -56.67795,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-san-bernardo": [
-   -36.68605,
-   -56.67646,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-mar-de-ajo": [
-   -36.72098,
-   -56.67346,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-nueva-atlantis": [
-   -36.76344,
-   -56.67429,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-punta-medanos": [
-   -36.87987,
-   -56.66643,
-   "costa de OpenStreetMap"
-  ],
-  "bue-partido-de-la-costa-costa-esmeralda": [
-   -37.02616,
-   -56.78388,
-   "costa de OpenStreetMap"
-  ],
-  "bue-pinamar-pinamar": [
-   -37.11218,
-   -56.84978,
-   "costa de OpenStreetMap"
-  ],
-  "bue-pinamar-ostende": [
-   -37.13229,
-   -56.86718,
-   "costa de OpenStreetMap"
-  ],
-  "bue-pinamar-valeria-del-mar": [
-   -37.14597,
-   -56.87623,
-   "costa de OpenStreetMap"
-  ],
-  "bue-pinamar-carilo": [
-   -37.16598,
-   -56.8914,
-   "costa de OpenStreetMap"
-  ],
-  "bue-villa-gesell-villa-gesell": [
-   -37.25765,
-   -56.96405,
-   "costa de OpenStreetMap"
-  ],
-  "bue-villa-gesell-mar-de-las-pampas": [
-   -37.3287,
-   -57.01732,
-   "costa de OpenStreetMap"
-  ],
-  "bue-villa-gesell-las-gaviotas": [
-   -37.33895,
-   -57.0234,
-   "costa de OpenStreetMap"
-  ],
-  "bue-villa-gesell-mar-azul": [
-   -37.34663,
-   -57.02825,
-   "costa de OpenStreetMap"
-  ],
-  "bue-mar-chiquita-mar-chiquita": [
-   -37.74926,
-   -57.42207,
-   "costa de OpenStreetMap"
-  ],
-  "bue-mar-chiquita-mar-de-cobo": [
-   -37.77506,
-   -57.44711,
-   "costa de OpenStreetMap"
-  ],
-  "bue-mar-chiquita-santa-clara-del-mar": [
-   -37.83829,
-   -57.49802,
-   "costa de OpenStreetMap"
-  ],
-  "bue-chapadmalal-chapadmalal": [
-   -38.19934,
-   -57.6757,
-   "costa de OpenStreetMap"
-  ],
-  "bue-general-alvarado-miramar": [
-   -38.2755,
-   -57.83174,
-   "costa de OpenStreetMap"
-  ],
-  "bue-general-alvarado-mar-del-sud": [
-   -38.34859,
-   -57.98958,
-   "costa de OpenStreetMap"
-  ],
-  "bue-general-alvarado-centinela-del-mar": [
-   -38.43909,
-   -58.2194,
-   "costa de OpenStreetMap"
-  ],
-  "bue-loberia-arenas-verdes": [
-   -38.54958,
-   -58.55828,
-   "costa de OpenStreetMap"
-  ],
-  "bue-necochea-costa-bonita": [
-   -38.56335,
-   -58.62827,
-   "costa de OpenStreetMap"
-  ],
-  "bue-necochea-quequen": [
-   -38.58178,
-   -58.71059,
-   "costa de OpenStreetMap"
-  ],
-  "bue-necochea-necochea": [
-   -38.5851,
-   -58.72774,
-   "costa de OpenStreetMap"
-  ],
-  "bue-necochea-el-cano": [
-   -38.58996,
-   -58.74323,
-   "costa de OpenStreetMap"
-  ],
-  "bue-san-cayetano-balneario-san-cayetano": [
-   -38.75513,
-   -59.43085,
-   "costa de OpenStreetMap"
-  ],
-  "bue-tres-arroyos-orense": [
-   -38.80944,
-   -59.7343,
-   "costa de OpenStreetMap"
-  ],
-  "bue-tres-arroyos-claromeco": [
-   -38.86081,
-   -60.06702,
-   "costa de OpenStreetMap"
-  ],
-  "bue-tres-arroyos-dunamar": [
-   -38.86261,
-   -60.08561,
-   "costa de OpenStreetMap"
-  ],
-  "bue-tres-arroyos-reta": [
-   -38.90402,
-   -60.34347,
-   "costa de OpenStreetMap"
-  ],
-  "bue-coronel-dorrego-marisol": [
-   -38.93238,
-   -60.53266,
-   "costa de OpenStreetMap"
-  ],
-  "bue-monte-hermoso-sauce-grande": [
-   -38.99638,
-   -61.21144,
-   "costa de OpenStreetMap"
-  ],
-  "bue-monte-hermoso-monte-hermoso": [
-   -38.98914,
-   -61.30484,
-   "costa de OpenStreetMap"
-  ],
-  "bue-coronel-rosales-pehuen-co": [
-   -39.00451,
-   -61.55382,
-   "costa de OpenStreetMap"
-  ],
-  "bue-patagones-bahia-san-blas": [
-   -40.55356,
-   -62.22845,
-   "costa de OpenStreetMap"
-  ],
-  "bue-patagones-los-pocitos": [
-   -40.43243,
-   -62.42331,
-   "costa de OpenStreetMap"
   ]
  },
  "ciano": {
