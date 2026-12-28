@@ -1,6 +1,6 @@
 # ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 75 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 27 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 19 más. Las peores son Salinas da Margarida (0%), São Vicente (0%) y Mongaguá (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
+De las 82 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
 Actualizado: 2026-12-28
 
@@ -29,12 +29,15 @@ Actualizado: 2026-12-28
 | [Barra dos Coqueiros](https://playabrasil.com/lugares/barra-dos-coqueiros-se/) | 100% | 5 de 5 | SE |
 | [Cairu](https://playabrasil.com/lugares/cairu-ba/) | 100% | 5 de 5 | BA |
 | [Saquarema](https://playabrasil.com/lugares/saquarema-rj/) | 100% | 5 de 5 | RJ |
+| [Torres](https://playabrasil.com/lugares/torres-rs/) | 100% | 5 de 5 | RS |
 | [Navegantes](https://playabrasil.com/lugares/navegantes/) | 100% | 4 de 4 | SC |
 | [São José de Ribamar](https://playabrasil.com/lugares/sao-jose-de-ribamar-ma/) | 100% | 4 de 4 | MA |
 | [Beberibe](https://playabrasil.com/lugares/beberibe-ce/) | 100% | 4 de 4 | CE |
 | [Coruripe](https://playabrasil.com/lugares/coruripe-al/) | 100% | 4 de 4 | AL |
 | [Marechal Deodoro](https://playabrasil.com/lugares/marechal-deodoro-al/) | 100% | 4 de 4 | AL |
 | [Maricá](https://playabrasil.com/lugares/marica-rj/) | 100% | 4 de 4 | RJ |
+| [Cidreira](https://playabrasil.com/lugares/cidreira-rs/) | 100% | 4 de 4 | RS |
+| [Tramandaí](https://playabrasil.com/lugares/tramandai-rs/) | 100% | 4 de 4 | RS |
 | [Ilhabela](https://playabrasil.com/lugares/ilhabela/) | 95% | 18 de 19 | SP |
 | [Serra](https://playabrasil.com/lugares/serra-es/) | 92% | 22 de 24 | ES |
 | [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 91% | 32 de 35 | SP |
@@ -67,6 +70,7 @@ Actualizado: 2026-12-28
 | [Barra Velha](https://playabrasil.com/lugares/barra-velha/) | 60% | 3 de 5 | SC |
 | [Itapema](https://playabrasil.com/lugares/itapema/) | 56% | 5 de 9 | SC |
 | [Penha](https://playabrasil.com/lugares/penha/) | 55% | 6 de 11 | SC |
+| [Angra dos Reis](https://playabrasil.com/lugares/angra-dos-reis-rj/) | 54% | 7 de 13 | RJ |
 | [Caraguatatuba](https://playabrasil.com/lugares/caraguatatuba/) | 50% | 7 de 14 | SP |
 | [Jaboatão dos Guararapes](https://playabrasil.com/lugares/jaboatao-dos-guararapes-pe/) | 50% | 2 de 4 | PE |
 | [Olinda](https://playabrasil.com/lugares/olinda-pe/) | 50% | 2 de 4 | PE |
@@ -76,12 +80,15 @@ Actualizado: 2026-12-28
 | [Arraial do Cabo](https://playabrasil.com/lugares/arraial-do-cabo-rj/) | 43% | 3 de 7 | RJ |
 | [Salvador](https://playabrasil.com/lugares/salvador-ba/) | 37% | 14 de 38 | BA |
 | [Macaé](https://playabrasil.com/lugares/macae-rj/) | 36% | 4 de 11 | RJ |
+| [Mangaratiba](https://playabrasil.com/lugares/mangaratiba-rj/) | 35% | 6 de 17 | RJ |
 | [Niterói](https://playabrasil.com/lugares/niteroi-rj/) | 34% | 10 de 29 | RJ |
 | [Itanhaém](https://playabrasil.com/lugares/itanhaem/) | 33% | 4 de 12 | SP |
 | [Peruíbe](https://playabrasil.com/lugares/peruibe/) | 33% | 2 de 6 | SP |
+| [São João da Barra](https://playabrasil.com/lugares/sao-joao-da-barra-rj/) | 29% | 2 de 7 | RJ |
 | [Praia Grande](https://playabrasil.com/lugares/praia-grande/) | 8% | 1 de 12 | SP |
 | [Mongaguá](https://playabrasil.com/lugares/mongagua/) | 0% | 0 de 7 | SP |
 | [São Vicente](https://playabrasil.com/lugares/sao-vicente/) | 0% | 0 de 6 | SP |
+| [São Francisco de Itabapoana](https://playabrasil.com/lugares/sao-francisco-de-itabapoana-rj/) | 0% | 0 de 5 | RJ |
 | [Salinas da Margarida](https://playabrasil.com/lugares/salinas-da-margarida-ba/) | 0% | 0 de 4 | BA |
 
 ## Cómo leerlo

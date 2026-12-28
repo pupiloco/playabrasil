@@ -1,0 +1,12 @@
+{
+ "uf": "RS",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rs-cidreira-cidreira": {
+  "45368dea": {"n": "Concha Acústica", "m": [["2026-12-21",1]]},
+  "7847a64d": {"n": "Rua Calábria", "m": [["2026-12-21",1]]},
+  "7ac6c36a": {"n": "Rua Tesourinha", "m": [["2026-12-21",1]]},
+  "fe2c2f31": {"n": "Rua Canário", "m": [["2026-12-21",1]]}
+ }
+}}

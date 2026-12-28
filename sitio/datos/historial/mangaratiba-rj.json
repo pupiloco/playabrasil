@@ -1,0 +1,37 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-mangaratiba-conceicao-de-jacarei": {
+  "1b86a437": {"n": "Em frente à Rua Wanderley do Nascimento Simões", "m": [["2026-12-07",1]]},
+  "238ce540": {"n": "100m à esquerda do Costão Rochoso ou 50m à direita da foz do canal", "m": [["2026-12-07",0]]},
+  "9760a5e7": {"n": "Em frente à Igreja de Santo Antônio", "m": [["2026-12-07",1]]}
+ },
+ "rj-mangaratiba-grande": {
+  "8618949d": {"n": "Em frente ao campo de futebol", "m": [["2026-12-09",1]]},
+  "c00f0e70": {"n": "Canto direito da praia ou em frente à primeira entrada para a praia", "m": [["2026-12-09",1]]}
+ },
+ "rj-mangaratiba-ibicui": {
+  "4ddd6ad2": {"n": "Em frente à Rua Paulo de Frontin", "m": [["2026-12-09",0]]},
+  "808e299d": {"n": "Em frente ao n° 400, ao lado da pedra", "m": [["2026-12-09",0]]}
+ },
+ "rj-mangaratiba-itacuruca": {
+  "1a3ec6a1": {"n": "Em frente ao quiosque", "m": [["2026-12-09",1]]},
+  "788a5205": {"n": "Em frente ao n° 233", "m": [["2026-12-09",0]]},
+  "dccbc642": {"n": "Em frente à Capitania dos Portos ou ao lado esquerdo do píer", "m": [["2026-12-09",0]]}
+ },
+ "rj-mangaratiba-mangaratiba": {
+  "c977ce97": {"n": "Em frente ao Coreto da Praça Roberto Simões", "m": [["2026-12-09",0]]}
+ },
+ "rj-mangaratiba-muriqui": {
+  "00d68612": {"n": "Canto esquerdo da praia", "m": [["2026-12-09",0]]},
+  "337d441f": {"n": "Ao lado do Iate Clube de Muriqui", "m": [["2026-12-09",1]]},
+  "c8f59b23": {"n": "Em frente à Rua Espírito Santo", "m": [["2026-12-09",0]]},
+  "fccec586": {"n": "Em frente à Rua 5 de julho", "m": [["2026-12-09",0]]}
+ },
+ "rj-mangaratiba-saco": {
+  "5a820f63": {"n": "Em frente ao CIEP Brizolão Cândido Jorge Capixaba", "m": [["2026-12-09",0]]},
+  "a8b32664": {"n": "Em frente à Rua São João Marcos com a Rua Rio de Janeiro", "m": [["2026-12-09",0]]}
+ }
+}}

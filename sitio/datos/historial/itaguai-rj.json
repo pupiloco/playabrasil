@@ -1,0 +1,11 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-itaguai-coroa-grande": {
+  "015447f2": {"n": "Em frente ao n° 2061; do lado direito do canal", "m": [["2026-12-09",0]]},
+  "4792afbb": {"n": "Em frente à Rua Santa Tereza ou ao lado direito do píer", "m": [["2026-12-09",0]]},
+  "5a1cac2c": {"n": "Em frente ao n° 1065; do lado esquerdo do canal", "m": [["2026-12-09",0]]}
+ }
+}}

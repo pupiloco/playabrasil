@@ -1,8 +1,8 @@
 # Playa Brasil
 
-> Estado diario de 771 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
+> Estado diario de 817 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-28. Actualizado 2026-12-28T12:05:52-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T12:19:37-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
@@ -18,14 +18,14 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 28/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Porto de Galinhas, 30 °C en Fortaleza, 29 °C en Guarujá, 29 °C en Salvador, 27 °C en Florianópolis, 27 °C en Bombinhas, 27 °C en Río de Janeiro, 25 °C en Búzios y 24 °C en Imbituba.
 - [¿Cómo saber si el mar está peligroso para nadar?](https://playabrasil.com/preguntas/como-saber-si-el-mar-esta-peligroso-para-nadar.md): Mirá la bandera del puesto de guardavidas y preguntá dónde bañarte.
 - [¿A qué hora conviene ir a la playa en Brasil?](https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil.md): Antes de las 10:00 o después de las 14:00.
-- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 176 de las 771 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control.
+- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 192 de las 817 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control.
 - [¿Se puede nadar en Copacabana, Ipanema y Leblon?](https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon.md): Depende de la semana y del tramo.
 - [¿Qué significa que una playa sea “imprópria” en Brasil?](https://playabrasil.com/preguntas/que-significa-praia-impropria.md): “Imprópria para banho” significa que el agua tiene más enterococos o E.
 - [¿Qué pasa si me meto en una playa impropia?](https://playabrasil.com/preguntas/que-pasa-si-me-meto-en-una-playa-impropia.md): Aumenta el riesgo de enfermarte, pero no es seguro que pase.
 - [¿Cuánto hay que esperar para meterse al mar después de la lluvia?](https://playabrasil.com/preguntas/cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia.md): Al menos 24 horas después de una lluvia intensa, aunque la playa figure apta.
 - [¿Río o Búzios: dónde está más limpia el agua?](https://playabrasil.com/preguntas/rio-o-buzios-donde-esta-mas-limpia-el-agua.md): En Búzios, por el último control.
 - [¿Qué playas del nordeste de Brasil están aptas para nadar?](https://playabrasil.com/preguntas/que-playas-del-nordeste-de-brasil-estan-aptas.md): La mayoría.
-- [¿Qué ciudades de Brasil tienen las playas más limpias?](https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia.md): De las 75 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 27 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 19 más.
+- [¿Qué ciudades de Brasil tienen las playas más limpias?](https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia.md): De las 82 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más.
 - [¿Se puede nadar en Balneário Camboriú?](https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu.md): En la Praia Central, solo en algunos tramos.
 - [¿Qué playas de Río y Búzios son tranquilas para ir con chicos?](https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios.md): Las más reparadas del oleaje son Azeda, Ferradura, Forno, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río.
 - [¿Cómo saber si una playa de Brasil está apta para bañarse?](https://playabrasil.com/preguntas/como-saber-si-una-playa-de-brasil-esta-apta.md): Mirá el boletín de balneabilidad del organismo ambiental del estado: INEA en Río, CETESB en San Pablo, IMA en Santa Catarina e INEMA en Bahía.
@@ -116,7 +116,7 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Mataraca, PB](https://playabrasil.com/lugares/mataraca-pb.md): 3 playas, ninguna impropia hoy
 - [Pitimbu, PB](https://playabrasil.com/lugares/pitimbu-pb.md): 5 playas, ninguna impropia hoy
 - [Rio Tinto, PB](https://playabrasil.com/lugares/rio-tinto-pb.md): 3 playas, ninguna impropia hoy
-- [Cabo de Sto Agostinho, PE](https://playabrasil.com/lugares/cabo-de-sto-agostinho-pe.md): 2 playas, ninguna impropia hoy
+- [Cabo de Santo Agostinho, PE](https://playabrasil.com/lugares/cabo-de-santo-agostinho-pe.md): 2 playas, ninguna impropia hoy
 - [Ipojuca, PE](https://playabrasil.com/lugares/ipojuca-pe.md): 2 playas, ninguna impropia hoy
 - [Itamaracá, PE](https://playabrasil.com/lugares/itamaraca-pe.md): 3 playas, ninguna impropia hoy
 - [Jaboatão dos Guararapes, PE](https://playabrasil.com/lugares/jaboatao-dos-guararapes-pe.md): 3 playas, 1 impropia hoy
@@ -178,25 +178,37 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Serra, ES](https://playabrasil.com/lugares/serra-es.md): 11 playas, 1 impropia hoy
 - [Vila Velha, ES](https://playabrasil.com/lugares/vila-velha-es.md): 11 playas, 3 impropias hoy
 - [Vitória, ES](https://playabrasil.com/lugares/vitoria-es.md): 11 playas, 2 impropias hoy
+- [Angra dos Reis, RJ](https://playabrasil.com/lugares/angra-dos-reis-rj.md): 12 playas, 6 impropias hoy
 - [Araruama, RJ](https://playabrasil.com/lugares/araruama-rj.md): 12 playas, 4 impropias hoy
 - [Arraial do Cabo, RJ](https://playabrasil.com/lugares/arraial-do-cabo-rj.md): 6 playas, 3 impropias hoy
 - [Cabo Frio, RJ](https://playabrasil.com/lugares/cabo-frio-rj.md): 7 playas, 2 impropias hoy
-- [Conceição de Jacareí, RJ](https://playabrasil.com/lugares/conceicao-de-jacarei-rj.md): 1 playa, ninguna impropia hoy
+- [Itaguaí, RJ](https://playabrasil.com/lugares/itaguai-rj.md): 1 playa, 1 impropia hoy
 - [Macaé, RJ](https://playabrasil.com/lugares/macae-rj.md): 9 playas, 6 impropias hoy
+- [Mangaratiba, RJ](https://playabrasil.com/lugares/mangaratiba-rj.md): 7 playas, 3 impropias hoy
 - [Maricá, RJ](https://playabrasil.com/lugares/marica-rj.md): 3 playas, ninguna impropia hoy
 - [Niterói, RJ](https://playabrasil.com/lugares/niteroi-rj.md): 14 playas, 9 impropias hoy
 - [Paraty, RJ](https://playabrasil.com/lugares/paraty-rj.md): 6 playas, 2 impropias hoy
 - [Rio das Ostras, RJ](https://playabrasil.com/lugares/rio-das-ostras-rj.md): 8 playas, 2 impropias hoy
+- [São Francisco de Itabapoana, RJ](https://playabrasil.com/lugares/sao-francisco-de-itabapoana-rj.md): 5 playas, 5 impropias hoy
+- [São João da Barra, RJ](https://playabrasil.com/lugares/sao-joao-da-barra-rj.md): 3 playas, 1 impropia hoy
 - [Saquarema, RJ](https://playabrasil.com/lugares/saquarema-rj.md): 4 playas, ninguna impropia hoy
 - [Guaratuba, PR](https://playabrasil.com/lugares/guaratuba-pr.md): 6 playas, ninguna impropia hoy
 - [Matinhos, PR](https://playabrasil.com/lugares/matinhos-pr.md): 11 playas, ninguna impropia hoy
 - [Paranaguá, PR](https://playabrasil.com/lugares/paranagua-pr.md): 5 playas, ninguna impropia hoy
 - [Pontal do Paraná, PR](https://playabrasil.com/lugares/pontal-do-parana-pr.md): 7 playas, ninguna impropia hoy
 - [Arroio do Sal, RS](https://playabrasil.com/lugares/arroio-do-sal-rs.md): 1 playa, ninguna impropia hoy
+- [Balneário Pinhal, RS](https://playabrasil.com/lugares/balneario-pinhal-rs.md): 1 playa, ninguna impropia hoy
+- [Capão da Canoa, RS](https://playabrasil.com/lugares/capao-da-canoa-rs.md): 3 playas, ninguna impropia hoy
+- [Cidreira, RS](https://playabrasil.com/lugares/cidreira-rs.md): 1 playa, ninguna impropia hoy
+- [Imbé, RS](https://playabrasil.com/lugares/imbe-rs.md): 2 playas, ninguna impropia hoy
 - [Mostardas, RS](https://playabrasil.com/lugares/mostardas-rs.md): 2 playas, ninguna impropia hoy
-- [Santa Vitória do Palmar, RS](https://playabrasil.com/lugares/santa-vitoria-do-palmar-rs.md): 1 playa, ninguna impropia hoy
+- [Osório, RS](https://playabrasil.com/lugares/osorio-rs.md): 1 playa, ninguna impropia hoy
+- [Rio Grande, RS](https://playabrasil.com/lugares/rio-grande-rs.md): 1 playa, ninguna impropia hoy
+- [Santa Vitória do Palmar, RS](https://playabrasil.com/lugares/santa-vitoria-do-palmar-rs.md): 2 playas, ninguna impropia hoy
 - [Tavares, RS](https://playabrasil.com/lugares/tavares-rs.md): 1 playa, ninguna impropia hoy
-- [Torres, RS](https://playabrasil.com/lugares/torres-rs.md): 1 playa, ninguna impropia hoy
+- [Torres, RS](https://playabrasil.com/lugares/torres-rs.md): 5 playas, ninguna impropia hoy
+- [Tramandaí, RS](https://playabrasil.com/lugares/tramandai-rs.md): 3 playas, ninguna impropia hoy
+- [Xangri-lá, RS](https://playabrasil.com/lugares/xangri-la-rs.md): 2 playas, ninguna impropia hoy
 
 ## Playas de Río y Búzios
 - [Arpoador](https://playabrasil.com/playas/arpoador.md): Andá

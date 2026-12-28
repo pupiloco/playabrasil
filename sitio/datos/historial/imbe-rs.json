@@ -1,0 +1,12 @@
+{
+ "uf": "RS",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rs-imbe-mariluz": {
+  "0c96ea90": {"n": "Av. Mariluz", "m": [["2026-12-21",1]]}
+ },
+ "rs-imbe-santa-terezinha": {
+  "c9ef7117": {"n": "Rua Farroupilha", "m": [["2026-12-21",1]]}
+ }
+}}

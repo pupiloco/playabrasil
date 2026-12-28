@@ -3,7 +3,19 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "rs-torres-praia-da-cal": {
+  "1400d957": {"n": "Av. Independência", "m": [["2026-12-21",1]]}
+ },
  "rs-torres-praia-dos-molhes": {
   "da39a3ee": {"n": "Praia dos Molhes", "m": [["2026-12-21",1]]}
+ },
+ "rs-torres-praia-grande": {
+  "fd90ada6": {"n": "Praça Claudino Nunes Pereira", "m": [["2026-12-21",1]]}
+ },
+ "rs-torres-praia-itapeva-sul": {
+  "445deea0": {"n": "Rua Padre Réus", "m": [["2026-12-21",1]]}
+ },
+ "rs-torres-prainha": {
+  "82a08d38": {"n": "Rua Joaquim Porto", "m": [["2026-12-21",1]]}
  }
 }}

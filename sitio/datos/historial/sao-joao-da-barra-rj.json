@@ -1,0 +1,19 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-sao-joao-da-barra-atafona": {
+  "51c38c63": {"n": "Em frente ao Espaço da Ciência", "m": [["2026-12-15",0]]},
+  "a560965f": {"n": "Em frente a caixa d'água da CEDAE", "m": [["2026-12-15",0]]},
+  "c7d10f77": {"n": "Em frente ao nº 560", "m": [["2026-12-15",1]]}
+ },
+ "rj-sao-joao-da-barra-chapeu-do-sol": {
+  "2b233e13": {"n": "Em frente ao Sítio Chapéu do Sol da Vovó", "m": [["2026-12-15",0]]}
+ },
+ "rj-sao-joao-da-barra-grussai": {
+  "c8be3ed1": {"n": "Em frente a Rua da ponte da Lagoa de Grussaí", "m": [["2026-12-15",0]]},
+  "d8391f1f": {"n": "Em frente a Rua do Sesc", "m": [["2026-12-15",1]]},
+  "fc4c2ff1": {"n": "Em frente à Lagoa de Grussaí", "m": [["2026-12-15",0]]}
+ }
+}}

@@ -2468,9 +2468,9 @@
   "fecha": "2026-12-23",
   "playas": [
    {
-    "id": "pe-cabo-de-sto-agostinho-praia-de-enseada-dos-corais",
+    "id": "pe-cabo-de-santo-agostinho-praia-de-enseada-dos-corais",
     "nombre": "Praia de Enseada dos Corais",
-    "municipio": "Cabo de Sto Agostinho",
+    "municipio": "Cabo de Santo Agostinho",
     "puntos": [
      {
       "id": "5fa88142",
@@ -2491,9 +2491,9 @@
     ]
    },
    {
-    "id": "pe-cabo-de-sto-agostinho-praia-de-gaibu",
+    "id": "pe-cabo-de-santo-agostinho-praia-de-gaibu",
     "nombre": "Praia de Gaibú",
-    "municipio": "Cabo de Sto Agostinho",
+    "municipio": "Cabo de Santo Agostinho",
     "puntos": [
      {
       "id": "5c66ea51",
@@ -7022,8 +7022,8 @@
     ]
    },
    {
-    "id": "ba-vera-cruz-barra-grande-bts",
-    "nombre": "Barra Grande BTS",
+    "id": "ba-vera-cruz-barra-grande",
+    "nombre": "Barra Grande",
     "municipio": "Vera Cruz",
     "puntos": [
      {
@@ -7183,8 +7183,8 @@
     ]
    },
    {
-    "id": "ba-vera-cruz-penha-bts",
-    "nombre": "Penha BTS",
+    "id": "ba-vera-cruz-penha",
+    "nombre": "Penha",
     "municipio": "Vera Cruz",
     "puntos": [
      {
@@ -8474,6 +8474,292 @@
   "fecha": "2026-12-21",
   "playas": [
    {
+    "id": "rj-angra-dos-reis-bonfim",
+    "nombre": "Bonfim",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "a391b045",
+      "nombre": "Próximo ao Pier",
+      "ll": [
+       -23.02085,
+       -44.33274
+      ],
+      "ok": 0,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-brava",
+    "nombre": "Brava",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "2d91c18a",
+      "nombre": "Vila Residencial - Centro da Praia",
+      "ll": [
+       -23.13952,
+       -44.14058
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-costeirinha",
+    "nombre": "Costeirinha",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "60b82ee1",
+      "nombre": "Em frente à Placa de ínicio do Colégio naval",
+      "ll": [
+       -23.01482,
+       -44.32187
+      ],
+      "ok": 0,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-frade",
+    "nombre": "Frade",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "247bc7e8",
+      "nombre": "Em frente à Escola reunidas Dias Lima",
+      "ll": [
+       -22.9648,
+       -44.4356
+      ],
+      "ok": 0,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-garatucaia",
+    "nombre": "Garatucaia",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "30046996",
+      "nombre": "Centro da Praia",
+      "ll": [
+       -23.03524,
+       -44.17493
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-itinga",
+    "nombre": "Itinga",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "30046996",
+      "nombre": "Centro da praia",
+      "ll": [
+       -22.95278,
+       -44.38649
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-jacuecanga",
+    "nombre": "Jacuecanga",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "e0b590e8",
+      "nombre": "Próximo ao final da praia",
+      "ll": [
+       -22.99779,
+       -44.24378
+      ],
+      "ok": 0,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-laboratorio",
+    "nombre": "Laboratório",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "30046996",
+      "nombre": "Centro da Praia",
+      "ll": [
+       -23.00984,
+       -44.44492
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-mambucaba",
+    "nombre": "Mambucaba",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "0a68df33",
+      "nombre": "Em frente à Igreja N.S.Rosário",
+      "ll": [
+       -23.025,
+       -44.5175
+      ],
+      "ok": 0,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-praia-grande",
+    "nombre": "Praia Grande",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "0a8944a3",
+      "nombre": "Em frente à Casa da Praia Grande entre Cais e o Iate Clube",
+      "ll": [
+       -23.044,
+       -44.3728
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     },
+     {
+      "id": "7e2b1c51",
+      "nombre": "Próximo à Pousada Comando Geral.",
+      "ll": [
+       -23.044,
+       -44.3728
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-retiro",
+    "nombre": "Retiro",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "30046996",
+      "nombre": "Centro da praia",
+      "ll": [
+       -22.99409,
+       -44.32636
+      ],
+      "ok": 0,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-angra-dos-reis-vermelha",
+    "nombre": "Vermelha",
+    "municipio": "Angra dos Reis",
+    "puntos": [
+     {
+      "id": "ce345a44",
+      "nombre": "Lado direito da praia",
+      "ll": [
+       -23.02459,
+       -44.49855
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "rj-araruama-amores",
     "nombre": "Amores",
     "municipio": "Araruama",
@@ -9169,45 +9455,45 @@
     ]
    },
    {
-    "id": "rj-conceicao-de-jacarei-conceicao-de-jacarei",
-    "nombre": "Conceição de Jacareí",
-    "municipio": "Conceição de Jacareí",
+    "id": "rj-itaguai-coroa-grande",
+    "nombre": "Coroa Grande",
+    "municipio": "Itaguaí",
     "puntos": [
      {
-      "id": "1b86a437",
-      "nombre": "Em frente à Rua Wanderley do Nascimento Simões",
+      "id": "4792afbb",
+      "nombre": "Em frente à Rua Santa Tereza ou ao lado direito do píer",
       "ll": [
-       -23.03268,
-       -44.1629
-      ],
-      "ok": 1,
-      "fecha": "2026-12-07"
-     },
-     {
-      "id": "9760a5e7",
-      "nombre": "Em frente à Igreja de Santo Antônio",
-      "ll": [
-       -23.03268,
-       -44.1629
-      ],
-      "ok": 1,
-      "fecha": "2026-12-07"
-     },
-     {
-      "id": "238ce540",
-      "nombre": "100m à esquerda do Costão Rochoso ou 50m à direita da foz do canal",
-      "ll": [
-       -23.03268,
-       -44.1629
+       -22.90583,
+       -43.87169
       ],
       "ok": 0,
-      "fecha": "2026-12-07"
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "5a1cac2c",
+      "nombre": "Em frente ao n° 1065; do lado esquerdo do canal",
+      "ll": [
+       -22.90339,
+       -43.86378
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "015447f2",
+      "nombre": "Em frente ao n° 2061; do lado direito do canal",
+      "ll": [
+       -22.90233,
+       -43.85414
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
      }
     ],
     "historial": [
      [
-      "2026-12-07",
-      0.67
+      "2026-12-09",
+      0.0
      ]
     ]
    },
@@ -9435,6 +9721,267 @@
      [
       "2026-12-08",
       1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-mangaratiba-conceicao-de-jacarei",
+    "nombre": "Conceição de Jacareí",
+    "municipio": "Mangaratiba",
+    "puntos": [
+     {
+      "id": "1b86a437",
+      "nombre": "Em frente à Rua Wanderley do Nascimento Simões",
+      "ll": [
+       -23.03268,
+       -44.1629
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     },
+     {
+      "id": "9760a5e7",
+      "nombre": "Em frente à Igreja de Santo Antônio",
+      "ll": [
+       -23.03268,
+       -44.1629
+      ],
+      "ok": 1,
+      "fecha": "2026-12-07"
+     },
+     {
+      "id": "238ce540",
+      "nombre": "100m à esquerda do Costão Rochoso ou 50m à direita da foz do canal",
+      "ll": [
+       -23.03268,
+       -44.1629
+      ],
+      "ok": 0,
+      "fecha": "2026-12-07"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-07",
+      0.67
+     ]
+    ]
+   },
+   {
+    "id": "rj-mangaratiba-grande",
+    "nombre": "Grande",
+    "municipio": "Mangaratiba",
+    "puntos": [
+     {
+      "id": "c00f0e70",
+      "nombre": "Canto direito da praia ou em frente à primeira entrada para a praia",
+      "ll": [
+       -22.9315,
+       -43.97575
+      ],
+      "ok": 1,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "8618949d",
+      "nombre": "Em frente ao campo de futebol",
+      "ll": [
+       -22.93222,
+       -43.97036
+      ],
+      "ok": 1,
+      "fecha": "2026-12-09"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-09",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-mangaratiba-ibicui",
+    "nombre": "Ibicuí",
+    "municipio": "Mangaratiba",
+    "puntos": [
+     {
+      "id": "4ddd6ad2",
+      "nombre": "Em frente à Rua Paulo de Frontin",
+      "ll": [
+       -22.96217,
+       -44.02531
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "808e299d",
+      "nombre": "Em frente ao n° 400, ao lado da pedra",
+      "ll": [
+       -22.96272,
+       -44.02717
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-09",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-mangaratiba-itacuruca",
+    "nombre": "Itacuruça",
+    "municipio": "Mangaratiba",
+    "puntos": [
+     {
+      "id": "788a5205",
+      "nombre": "Em frente ao n° 233",
+      "ll": [
+       -22.93031,
+       -43.91553
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "1a3ec6a1",
+      "nombre": "Em frente ao quiosque",
+      "ll": [
+       -22.93067,
+       -43.91325
+      ],
+      "ok": 1,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "dccbc642",
+      "nombre": "Em frente à Capitania dos Portos ou ao lado esquerdo do píer",
+      "ll": [
+       -22.93081,
+       -43.91025
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-09",
+      0.33
+     ]
+    ]
+   },
+   {
+    "id": "rj-mangaratiba-mangaratiba",
+    "nombre": "Mangaratiba",
+    "municipio": "Mangaratiba",
+    "puntos": [
+     {
+      "id": "c977ce97",
+      "nombre": "Em frente ao Coreto da Praça Roberto Simões",
+      "ll": [
+       -22.96163,
+       -44.04195
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-09",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-mangaratiba-muriqui",
+    "nombre": "Muriqui",
+    "municipio": "Mangaratiba",
+    "puntos": [
+     {
+      "id": "337d441f",
+      "nombre": "Ao lado do Iate Clube de Muriqui",
+      "ll": [
+       -22.92661,
+       -43.95069
+      ],
+      "ok": 1,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "00d68612",
+      "nombre": "Canto esquerdo da praia",
+      "ll": [
+       -22.92742,
+       -43.94878
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "c8f59b23",
+      "nombre": "Em frente à Rua Espírito Santo",
+      "ll": [
+       -22.92797,
+       -43.94517
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "fccec586",
+      "nombre": "Em frente à Rua 5 de julho",
+      "ll": [
+       -22.92964,
+       -43.94178
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-09",
+      0.25
+     ]
+    ]
+   },
+   {
+    "id": "rj-mangaratiba-saco",
+    "nombre": "Saco",
+    "municipio": "Mangaratiba",
+    "puntos": [
+     {
+      "id": "a8b32664",
+      "nombre": "Em frente à Rua São João Marcos com a Rua Rio de Janeiro",
+      "ll": [
+       -22.94153,
+       -44.04789
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     },
+     {
+      "id": "5a820f63",
+      "nombre": "Em frente ao CIEP Brizolão Cândido Jorge Capixaba",
+      "ll": [
+       -22.94567,
+       -44.04281
+      ],
+      "ok": 0,
+      "fecha": "2026-12-09"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-09",
+      0.0
      ]
     ]
    },
@@ -10338,6 +10885,230 @@
      [
       "2026-12-08",
       1.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-francisco-de-itabapoana-gargau",
+    "nombre": "Gargaú",
+    "municipio": "São Francisco de Itabapoana",
+    "puntos": [
+     {
+      "id": "2fdd5df6",
+      "nombre": "Em frente a terceira torre de transmissão",
+      "ll": [
+       -21.56156,
+       -41.06009
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-francisco-de-itabapoana-guaxindiba",
+    "nombre": "Guaxindiba",
+    "municipio": "São Francisco de Itabapoana",
+    "puntos": [
+     {
+      "id": "f3c343e7",
+      "nombre": "Em frente ao Bar Tubarão",
+      "ll": [
+       -21.47925,
+       -41.05772
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-francisco-de-itabapoana-manguinhos",
+    "nombre": "Manguinhos",
+    "municipio": "São Francisco de Itabapoana",
+    "puntos": [
+     {
+      "id": "30046996",
+      "nombre": "Centro da Praia",
+      "ll": [
+       -21.45296,
+       -41.03674
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-francisco-de-itabapoana-sossego",
+    "nombre": "Sossego",
+    "municipio": "São Francisco de Itabapoana",
+    "puntos": [
+     {
+      "id": "7885bb67",
+      "nombre": "Em frente à Rua Principal",
+      "ll": [
+       -21.49248,
+       -41.06648
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-francisco-de-itabapoana-tropical",
+    "nombre": "Tropical",
+    "municipio": "São Francisco de Itabapoana",
+    "puntos": [
+     {
+      "id": "a7a9c5d4",
+      "nombre": "Em frente a Associação Óticas Precisão",
+      "ll": [
+       -21.53691,
+       -41.07106
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-joao-da-barra-atafona",
+    "nombre": "Atafona",
+    "municipio": "São João da Barra",
+    "puntos": [
+     {
+      "id": "c7d10f77",
+      "nombre": "Em frente ao nº 560",
+      "ll": [
+       -21.65373,
+       -41.01764
+      ],
+      "ok": 1,
+      "fecha": "2026-12-15"
+     },
+     {
+      "id": "51c38c63",
+      "nombre": "Em frente ao Espaço da Ciência",
+      "ll": [
+       -21.65373,
+       -41.01764
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     },
+     {
+      "id": "a560965f",
+      "nombre": "Em frente a caixa d'água da CEDAE",
+      "ll": [
+       -21.65373,
+       -41.01764
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.33
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-joao-da-barra-chapeu-do-sol",
+    "nombre": "Chapéu do Sol",
+    "municipio": "São João da Barra",
+    "puntos": [
+     {
+      "id": "2b233e13",
+      "nombre": "Em frente ao Sítio Chapéu do Sol da Vovó",
+      "ll": [
+       -21.66081,
+       -41.02256
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.0
+     ]
+    ]
+   },
+   {
+    "id": "rj-sao-joao-da-barra-grussai",
+    "nombre": "Grussaí",
+    "municipio": "São João da Barra",
+    "puntos": [
+     {
+      "id": "c8be3ed1",
+      "nombre": "Em frente a Rua da ponte da Lagoa de Grussaí",
+      "ll": [
+       -21.68801,
+       -41.02315
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     },
+     {
+      "id": "fc4c2ff1",
+      "nombre": "Em frente à Lagoa de Grussaí",
+      "ll": [
+       -21.68801,
+       -41.02315
+      ],
+      "ok": 0,
+      "fecha": "2026-12-15"
+     },
+     {
+      "id": "d8391f1f",
+      "nombre": "Em frente a Rua do Sesc",
+      "ll": [
+       -21.68801,
+       -41.02315
+      ],
+      "ok": 1,
+      "fecha": "2026-12-15"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-15",
+      0.33
      ]
     ]
    },
@@ -11294,6 +12065,197 @@
     ]
    },
    {
+    "id": "rs-balneario-pinhal-magisterio",
+    "nombre": "Magistério",
+    "municipio": "Balneário Pinhal",
+    "puntos": [
+     {
+      "id": "36d151d2",
+      "nombre": "Rua General Câmara",
+      "ll": [
+       -30.28591,
+       -50.24497
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-capao-da-canoa-capao-novo",
+    "nombre": "Capão Novo",
+    "municipio": "Capão da Canoa",
+    "puntos": [
+     {
+      "id": "376a7cea",
+      "nombre": "Rua do Beija-Flor",
+      "ll": [
+       -29.68702,
+       -49.97655
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-capao-da-canoa-parque-nautico",
+    "nombre": "Parque Náutico",
+    "municipio": "Capão da Canoa",
+    "puntos": [
+     {
+      "id": "f496407d",
+      "nombre": "Lagoa dos Quadros",
+      "ll": [
+       -29.75505,
+       -50.04887
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-capao-da-canoa-praia-araca",
+    "nombre": "Praia Araçá",
+    "municipio": "Capão da Canoa",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Praia Araçá",
+      "ll": [
+       -29.73709,
+       -49.99974
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-cidreira-cidreira",
+    "nombre": "Cidreira",
+    "municipio": "Cidreira",
+    "puntos": [
+     {
+      "id": "7847a64d",
+      "nombre": "Rua Calábria",
+      "ll": [
+       -30.16734,
+       -50.19827
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "45368dea",
+      "nombre": "Concha Acústica",
+      "ll": [
+       -30.16734,
+       -50.19827
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "fe2c2f31",
+      "nombre": "Rua Canário",
+      "ll": [
+       -30.16734,
+       -50.19827
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "7ac6c36a",
+      "nombre": "Rua Tesourinha",
+      "ll": [
+       -30.16734,
+       -50.19827
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-imbe-mariluz",
+    "nombre": "Mariluz",
+    "municipio": "Imbé",
+    "puntos": [
+     {
+      "id": "0c96ea90",
+      "nombre": "Av. Mariluz",
+      "ll": [
+       -29.92856,
+       -50.09697
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-imbe-santa-terezinha",
+    "nombre": "Santa Terezinha",
+    "municipio": "Imbé",
+    "puntos": [
+     {
+      "id": "c9ef7117",
+      "nombre": "Rua Farroupilha",
+      "ll": [
+       -29.90057,
+       -50.08378
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "rs-mostardas-balneario-mostardense",
     "nombre": "Balneário Mostardense",
     "municipio": "Mostardas",
@@ -11327,6 +12289,75 @@
       "ll": [
        -30.5383,
        -50.423
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-osorio-atlantida-sul",
+    "nombre": "Atlântida Sul",
+    "municipio": "Osório",
+    "puntos": [
+     {
+      "id": "ab834034",
+      "nombre": "Av. Saquarema",
+      "ll": [
+       -29.8743,
+       -50.07146
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-rio-grande-praia-da-capilha",
+    "nombre": "Praia da Capilha",
+    "municipio": "Rio Grande",
+    "puntos": [
+     {
+      "id": "a65e2e91",
+      "nombre": "Lagoa Mirim",
+      "ll": [
+       -32.48828,
+       -52.59018
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-santa-vitoria-do-palmar-barra-do-chui",
+    "nombre": "Barra do Chuí",
+    "municipio": "Santa Vitória do Palmar",
+    "puntos": [
+     {
+      "id": "da39a3ee",
+      "nombre": "Barra do Chuí",
+      "ll": [
+       -33.73717,
+       -53.36286
       ],
       "ok": 1,
       "fecha": "2026-12-21"
@@ -11386,6 +12417,29 @@
     ]
    },
    {
+    "id": "rs-torres-praia-da-cal",
+    "nombre": "Praia da Cal",
+    "municipio": "Torres",
+    "puntos": [
+     {
+      "id": "1400d957",
+      "nombre": "Av. Independência",
+      "ll": [
+       -29.3497,
+       -49.73059
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
     "id": "rs-torres-praia-dos-molhes",
     "nombre": "Praia dos Molhes",
     "municipio": "Torres",
@@ -11396,6 +12450,200 @@
       "ll": [
        -29.32756,
        -49.71377
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-torres-praia-grande",
+    "nombre": "Praia Grande",
+    "municipio": "Torres",
+    "puntos": [
+     {
+      "id": "fd90ada6",
+      "nombre": "Praça Claudino Nunes Pereira",
+      "ll": [
+       -29.33524,
+       -49.71998
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-torres-praia-itapeva-sul",
+    "nombre": "Praia Itapeva Sul",
+    "municipio": "Torres",
+    "puntos": [
+     {
+      "id": "445deea0",
+      "nombre": "Rua Padre Réus",
+      "ll": [
+       -29.39698,
+       -49.76785
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-torres-prainha",
+    "nombre": "Prainha",
+    "municipio": "Torres",
+    "puntos": [
+     {
+      "id": "82a08d38",
+      "nombre": "Rua Joaquim Porto",
+      "ll": [
+       -29.34364,
+       -49.72624
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-tramandai-jardim-atlantico",
+    "nombre": "Jardim Atlântico",
+    "municipio": "Tramandaí",
+    "puntos": [
+     {
+      "id": "9e79cbf6",
+      "nombre": "Rua das Alamandas",
+      "ll": [
+       -30.06393,
+       -50.1576
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-tramandai-nova-tramandai",
+    "nombre": "Nova Tramandaí",
+    "municipio": "Tramandaí",
+    "puntos": [
+     {
+      "id": "8504c5e6",
+      "nombre": "Av. Curitiba",
+      "ll": [
+       -30.057,
+       -50.1702
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-tramandai-tramandai",
+    "nombre": "Tramandaí",
+    "municipio": "Tramandaí",
+    "puntos": [
+     {
+      "id": "fa09ef81",
+      "nombre": "Plataforma",
+      "ll": [
+       -29.99091,
+       -50.12576
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     },
+     {
+      "id": "76e83459",
+      "nombre": "Av. da Igreja",
+      "ll": [
+       -29.99091,
+       -50.12576
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-xangri-la-atlantida",
+    "nombre": "Atlântida",
+    "municipio": "Xangri-lá",
+    "puntos": [
+     {
+      "id": "882f285c",
+      "nombre": "SABA",
+      "ll": [
+       -29.79307,
+       -50.02938
+      ],
+      "ok": 1,
+      "fecha": "2026-12-21"
+     }
+    ],
+    "historial": [
+     [
+      "2026-12-21",
+      1.0
+     ]
+    ]
+   },
+   {
+    "id": "rs-xangri-la-rainha-do-mar",
+    "nombre": "Rainha do Mar",
+    "municipio": "Xangri-lá",
+    "puntos": [
+     {
+      "id": "292e7995",
+      "nombre": "Colônia de Férias Banrisul",
+      "ll": [
+       -29.85384,
+       -50.06153
       ],
       "ok": 1,
       "fecha": "2026-12-21"

@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T12:05:52-03:00",
+ "actualizado": "2026-12-28T12:19:37-03:00",
  "licencia": "Citar INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo (CC BY 4.0)",
  "documentacion": "https://playabrasil.com/conectar/",
  "playas": [
@@ -15763,9 +15763,9 @@
    "url": "https://playabrasil.com/playas/pb-rio-tinto-praia-de-oiteiro/"
   },
   {
-   "id": "pe-cabo-de-sto-agostinho-praia-de-enseada-dos-corais",
+   "id": "pe-cabo-de-santo-agostinho-praia-de-enseada-dos-corais",
    "playa": "Praia de Enseada dos Corais",
-   "municipio": "Cabo de Sto Agostinho",
+   "municipio": "Cabo de Santo Agostinho",
    "estado": "PE",
    "lat": -8.31204,
    "lon": -34.94638,
@@ -15783,7 +15783,7 @@
    "ultima_muestra": [
     {
      "punto": "Em frente ao Canal do Boto",
-     "fecha": null,
+     "fecha": "2026-12-23",
      "valor": null
     }
    ],
@@ -15794,12 +15794,12 @@
    "lluvia_prob_pct": 29,
    "rafagas_kmh": 38.9,
    "uv": 9.1,
-   "url": "https://playabrasil.com/playas/pe-cabo-de-sto-agostinho-praia-de-enseada-dos-corais/"
+   "url": "https://playabrasil.com/playas/pe-cabo-de-santo-agostinho-praia-de-enseada-dos-corais/"
   },
   {
-   "id": "pe-cabo-de-sto-agostinho-praia-de-gaibu",
+   "id": "pe-cabo-de-santo-agostinho-praia-de-gaibu",
    "playa": "Praia de Gaibú",
-   "municipio": "Cabo de Sto Agostinho",
+   "municipio": "Cabo de Santo Agostinho",
    "estado": "PE",
    "lat": -8.34166,
    "lon": -34.94916,
@@ -15817,7 +15817,7 @@
    "ultima_muestra": [
     {
      "punto": "Em frente à Avenida Laura Cavalcanti (Centro de Turismo)",
-     "fecha": null,
+     "fecha": "2026-12-23",
      "valor": null
     }
    ],
@@ -15828,7 +15828,7 @@
    "lluvia_prob_pct": 29,
    "rafagas_kmh": 38.9,
    "uv": 9.1,
-   "url": "https://playabrasil.com/playas/pe-cabo-de-sto-agostinho-praia-de-gaibu/"
+   "url": "https://playabrasil.com/playas/pe-cabo-de-santo-agostinho-praia-de-gaibu/"
   },
   {
    "id": "pe-ipojuca-praia-de-ponta-de-serrambi",
@@ -22150,8 +22150,8 @@
    "url": "https://playabrasil.com/playas/ba-vera-cruz-barra-do-pote/"
   },
   {
-   "id": "ba-vera-cruz-barra-grande-bts",
-   "playa": "Barra Grande BTS",
+   "id": "ba-vera-cruz-barra-grande",
+   "playa": "Barra Grande",
    "municipio": "Vera Cruz",
    "estado": "BA",
    "lat": -13.04086,
@@ -22181,7 +22181,7 @@
    "lluvia_prob_pct": 31,
    "rafagas_kmh": 50,
    "uv": 9,
-   "url": "https://playabrasil.com/playas/ba-vera-cruz-barra-grande-bts/"
+   "url": "https://playabrasil.com/playas/ba-vera-cruz-barra-grande/"
   },
   {
    "id": "ba-vera-cruz-berlinque",
@@ -22388,8 +22388,8 @@
    "url": "https://playabrasil.com/playas/ba-vera-cruz-mar-grande/"
   },
   {
-   "id": "ba-vera-cruz-penha-bts",
-   "playa": "Penha BTS",
+   "id": "ba-vera-cruz-penha",
+   "playa": "Penha",
    "municipio": "Vera Cruz",
    "estado": "BA",
    "lat": -12.98956,
@@ -22419,7 +22419,7 @@
    "lluvia_prob_pct": 31,
    "rafagas_kmh": 50,
    "uv": 9,
-   "url": "https://playabrasil.com/playas/ba-vera-cruz-penha-bts/"
+   "url": "https://playabrasil.com/playas/ba-vera-cruz-penha/"
   },
   {
    "id": "es-aracruz-barra-do-riacho",
@@ -23981,6 +23981,419 @@
    "url": "https://playabrasil.com/playas/es-vitoria-praia-do-sua-enseada-do-sua/"
   },
   {
+   "id": "rj-angra-dos-reis-bonfim",
+   "playa": "Bonfim",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.02085,
+   "lon": -44.33274,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 7/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Próximo ao Pier",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-bonfim/"
+  },
+  {
+   "id": "rj-angra-dos-reis-brava",
+   "playa": "Brava",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.13952,
+   "lon": -44.14058,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 91,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Vila Residencial - Centro da Praia",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-brava/"
+  },
+  {
+   "id": "rj-angra-dos-reis-costeirinha",
+   "playa": "Costeirinha",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.01482,
+   "lon": -44.32187,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 7/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Placa de ínicio do Colégio naval",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-costeirinha/"
+  },
+  {
+   "id": "rj-angra-dos-reis-frade",
+   "playa": "Frade",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -22.9648,
+   "lon": -44.4356,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 7/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Escola reunidas Dias Lima",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-frade/"
+  },
+  {
+   "id": "rj-angra-dos-reis-garatucaia",
+   "playa": "Garatucaia",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.03524,
+   "lon": -44.17493,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 91,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Centro da Praia",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-garatucaia/"
+  },
+  {
+   "id": "rj-angra-dos-reis-itinga",
+   "playa": "Itinga",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -22.95278,
+   "lon": -44.38649,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 91,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Centro da praia",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-itinga/"
+  },
+  {
+   "id": "rj-angra-dos-reis-jacuecanga",
+   "playa": "Jacuecanga",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -22.99779,
+   "lon": -44.24378,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 7/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Próximo ao final da praia",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-jacuecanga/"
+  },
+  {
+   "id": "rj-angra-dos-reis-laboratorio",
+   "playa": "Laboratório",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.00984,
+   "lon": -44.44492,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 91,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Centro da Praia",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-laboratorio/"
+  },
+  {
+   "id": "rj-angra-dos-reis-mambucaba",
+   "playa": "Mambucaba",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.025,
+   "lon": -44.5175,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 7/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Igreja N.S.Rosário",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-mambucaba/"
+  },
+  {
+   "id": "rj-angra-dos-reis-praia-grande",
+   "playa": "Praia Grande",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.044,
+   "lon": -44.3728,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 91,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 2,
+   "puntos_medidos": 2,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Casa da Praia Grande entre Cais e o Iate Clube",
+     "fecha": "2026-12-07",
+     "valor": null
+    },
+    {
+     "punto": "Próximo à Pousada Comando Geral.",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-praia-grande/"
+  },
+  {
+   "id": "rj-angra-dos-reis-retiro",
+   "playa": "Retiro",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -22.99409,
+   "lon": -44.32636,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 7/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Centro da praia",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-retiro/"
+  },
+  {
+   "id": "rj-angra-dos-reis-vermelha",
+   "playa": "Vermelha",
+   "municipio": "Angra dos Reis",
+   "estado": "RJ",
+   "lat": -23.02459,
+   "lon": -44.49855,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 91,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Lado direito da praia",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 30.3,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 33.8,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rj-angra-dos-reis-vermelha/"
+  },
+  {
    "id": "rj-araruama-amores",
    "playa": "Amores",
    "municipio": "Araruama",
@@ -24891,49 +25304,48 @@
    "url": "https://playabrasil.com/playas/rj-cabo-frio-siqueira/"
   },
   {
-   "id": "rj-conceicao-de-jacarei-conceicao-de-jacarei",
-   "playa": "Conceição de Jacareí",
-   "municipio": "Conceição de Jacareí",
+   "id": "rj-itaguai-coroa-grande",
+   "playa": "Coroa Grande",
+   "municipio": "Itaguaí",
    "estado": "RJ",
-   "lat": -23.03268,
-   "lon": -44.1629,
-   "veredicto": "con_cuidado",
+   "lat": -22.90583,
+   "lon": -43.87169,
+   "veredicto": "no_apta",
    "motivos": [
-    "agua apta en 2 de sus 3 puntos",
-    "lluvia: esperá 24 horas"
+    "impropia por coliformes o enterococos en sus 3 puntos, según el control del 9/12"
    ],
-   "puntaje": 71,
-   "fecha_muestra": "2026-12-07",
+   "puntaje": null,
+   "fecha_muestra": "2026-12-09",
    "fuente_agua": "INEA, vía PraiaLimpa",
-   "puntos_aptos": 2,
+   "puntos_aptos": 0,
    "puntos_medidos": 3,
    "muestras_12_meses": null,
    "sobre_el_limite_12_meses": null,
    "ultima_muestra": [
     {
-     "punto": "Em frente à Rua Wanderley do Nascimento Simões",
-     "fecha": null,
+     "punto": "Em frente à Rua Santa Tereza ou ao lado direito do píer",
+     "fecha": "2026-12-09",
      "valor": null
     },
     {
-     "punto": "Em frente à Igreja de Santo Antônio",
-     "fecha": null,
+     "punto": "Em frente ao n° 1065; do lado esquerdo do canal",
+     "fecha": "2026-12-09",
      "valor": null
     },
     {
-     "punto": "100m à esquerda do Costão Rochoso ou 50m à direita da foz do canal",
-     "fecha": null,
+     "punto": "Em frente ao n° 2061; do lado direito do canal",
+     "fecha": "2026-12-09",
      "valor": null
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
    "olas_m": 0.6,
-   "agua_c": 30,
-   "sensacion_c": 37.8,
-   "lluvia_prob_pct": 100,
-   "rafagas_kmh": 24.5,
-   "uv": 7.8,
-   "url": "https://playabrasil.com/playas/rj-conceicao-de-jacarei-conceicao-de-jacarei/"
+   "agua_c": 29.3,
+   "sensacion_c": 38.2,
+   "lluvia_prob_pct": 61,
+   "rafagas_kmh": 34.2,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/rj-itaguai-coroa-grande/"
   },
   {
    "id": "rj-macae-aeroporto",
@@ -25250,6 +25662,294 @@
    "rafagas_kmh": 34.2,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/rj-macae-pecado/"
+  },
+  {
+   "id": "rj-mangaratiba-conceicao-de-jacarei",
+   "playa": "Conceição de Jacareí",
+   "municipio": "Mangaratiba",
+   "estado": "RJ",
+   "lat": -23.03268,
+   "lon": -44.1629,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "agua apta en 2 de sus 3 puntos"
+   ],
+   "puntaje": 73,
+   "fecha_muestra": "2026-12-07",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 2,
+   "puntos_medidos": 3,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Rua Wanderley do Nascimento Simões",
+     "fecha": "2026-12-07",
+     "valor": null
+    },
+    {
+     "punto": "Em frente à Igreja de Santo Antônio",
+     "fecha": "2026-12-07",
+     "valor": null
+    },
+    {
+     "punto": "100m à esquerda do Costão Rochoso ou 50m à direita da foz do canal",
+     "fecha": "2026-12-07",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 29.3,
+   "sensacion_c": 38.6,
+   "lluvia_prob_pct": 57,
+   "rafagas_kmh": 31.3,
+   "uv": 7.5,
+   "url": "https://playabrasil.com/playas/rj-mangaratiba-conceicao-de-jacarei/"
+  },
+  {
+   "id": "rj-mangaratiba-grande",
+   "playa": "Grande",
+   "municipio": "Mangaratiba",
+   "estado": "RJ",
+   "lat": -22.9315,
+   "lon": -43.97575,
+   "veredicto": "apta",
+   "motivos": [
+    "agua apta en el último control"
+   ],
+   "puntaje": 93,
+   "fecha_muestra": "2026-12-09",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 2,
+   "puntos_medidos": 2,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Canto direito da praia ou em frente à primeira entrada para a praia",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Em frente ao campo de futebol",
+     "fecha": "2026-12-09",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 29.3,
+   "sensacion_c": 38.6,
+   "lluvia_prob_pct": 57,
+   "rafagas_kmh": 31.3,
+   "uv": 7.5,
+   "url": "https://playabrasil.com/playas/rj-mangaratiba-grande/"
+  },
+  {
+   "id": "rj-mangaratiba-ibicui",
+   "playa": "Ibicuí",
+   "municipio": "Mangaratiba",
+   "estado": "RJ",
+   "lat": -22.96217,
+   "lon": -44.02531,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en sus 2 puntos, según el control del 9/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-09",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 2,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Rua Paulo de Frontin",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Em frente ao n° 400, ao lado da pedra",
+     "fecha": "2026-12-09",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 29.3,
+   "sensacion_c": 38.6,
+   "lluvia_prob_pct": 57,
+   "rafagas_kmh": 31.3,
+   "uv": 7.5,
+   "url": "https://playabrasil.com/playas/rj-mangaratiba-ibicui/"
+  },
+  {
+   "id": "rj-mangaratiba-itacuruca",
+   "playa": "Itacuruça",
+   "municipio": "Mangaratiba",
+   "estado": "RJ",
+   "lat": -22.93031,
+   "lon": -43.91553,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "agua apta en 1 de sus 3 puntos"
+   ],
+   "puntaje": 53,
+   "fecha_muestra": "2026-12-09",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 3,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente ao n° 233",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Em frente ao quiosque",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Em frente à Capitania dos Portos ou ao lado esquerdo do píer",
+     "fecha": "2026-12-09",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 29.3,
+   "sensacion_c": 38.6,
+   "lluvia_prob_pct": 57,
+   "rafagas_kmh": 31.3,
+   "uv": 7.5,
+   "url": "https://playabrasil.com/playas/rj-mangaratiba-itacuruca/"
+  },
+  {
+   "id": "rj-mangaratiba-mangaratiba",
+   "playa": "Mangaratiba",
+   "municipio": "Mangaratiba",
+   "estado": "RJ",
+   "lat": -22.96163,
+   "lon": -44.04195,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 9/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-09",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente ao Coreto da Praça Roberto Simões",
+     "fecha": "2026-12-09",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 29.3,
+   "sensacion_c": 38.6,
+   "lluvia_prob_pct": 57,
+   "rafagas_kmh": 31.3,
+   "uv": 7.5,
+   "url": "https://playabrasil.com/playas/rj-mangaratiba-mangaratiba/"
+  },
+  {
+   "id": "rj-mangaratiba-muriqui",
+   "playa": "Muriqui",
+   "municipio": "Mangaratiba",
+   "estado": "RJ",
+   "lat": -22.92661,
+   "lon": -43.95069,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "agua apta en 1 de sus 4 puntos"
+   ],
+   "puntaje": 48,
+   "fecha_muestra": "2026-12-09",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 4,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Ao lado do Iate Clube de Muriqui",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Canto esquerdo da praia",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Em frente à Rua Espírito Santo",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Em frente à Rua 5 de julho",
+     "fecha": "2026-12-09",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 29.3,
+   "sensacion_c": 38.6,
+   "lluvia_prob_pct": 57,
+   "rafagas_kmh": 31.3,
+   "uv": 7.5,
+   "url": "https://playabrasil.com/playas/rj-mangaratiba-muriqui/"
+  },
+  {
+   "id": "rj-mangaratiba-saco",
+   "playa": "Saco",
+   "municipio": "Mangaratiba",
+   "estado": "RJ",
+   "lat": -22.94153,
+   "lon": -44.04789,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en sus 2 puntos, según el control del 9/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-09",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 2,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Rua São João Marcos com a Rua Rio de Janeiro",
+     "fecha": "2026-12-09",
+     "valor": null
+    },
+    {
+     "punto": "Em frente ao CIEP Brizolão Cândido Jorge Capixaba",
+     "fecha": "2026-12-09",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 0.5,
+   "agua_c": 29.3,
+   "sensacion_c": 38.6,
+   "lluvia_prob_pct": 57,
+   "rafagas_kmh": 31.3,
+   "uv": 7.5,
+   "url": "https://playabrasil.com/playas/rj-mangaratiba-saco/"
   },
   {
    "id": "rj-marica-itaipuacu",
@@ -26403,6 +27103,298 @@
    "rafagas_kmh": 34.6,
    "uv": 8,
    "url": "https://playabrasil.com/playas/rj-rio-das-ostras-tartarugas/"
+  },
+  {
+   "id": "rj-sao-francisco-de-itabapoana-gargau",
+   "playa": "Gargaú",
+   "municipio": "São Francisco de Itabapoana",
+   "estado": "RJ",
+   "lat": -21.56156,
+   "lon": -41.06009,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 15/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente a terceira torre de transmissão",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 28.1,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 10,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/rj-sao-francisco-de-itabapoana-gargau/"
+  },
+  {
+   "id": "rj-sao-francisco-de-itabapoana-guaxindiba",
+   "playa": "Guaxindiba",
+   "municipio": "São Francisco de Itabapoana",
+   "estado": "RJ",
+   "lat": -21.47925,
+   "lon": -41.05772,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 15/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente ao Bar Tubarão",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 28.1,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 10,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/rj-sao-francisco-de-itabapoana-guaxindiba/"
+  },
+  {
+   "id": "rj-sao-francisco-de-itabapoana-manguinhos",
+   "playa": "Manguinhos",
+   "municipio": "São Francisco de Itabapoana",
+   "estado": "RJ",
+   "lat": -21.45296,
+   "lon": -41.03674,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 15/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Centro da Praia",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 28.1,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 10,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/rj-sao-francisco-de-itabapoana-manguinhos/"
+  },
+  {
+   "id": "rj-sao-francisco-de-itabapoana-sossego",
+   "playa": "Sossego",
+   "municipio": "São Francisco de Itabapoana",
+   "estado": "RJ",
+   "lat": -21.49248,
+   "lon": -41.06648,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 15/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente à Rua Principal",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 28.1,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 10,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/rj-sao-francisco-de-itabapoana-sossego/"
+  },
+  {
+   "id": "rj-sao-francisco-de-itabapoana-tropical",
+   "playa": "Tropical",
+   "municipio": "São Francisco de Itabapoana",
+   "estado": "RJ",
+   "lat": -21.53691,
+   "lon": -41.07106,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 15/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente a Associação Óticas Precisão",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 28.1,
+   "sensacion_c": 37.4,
+   "lluvia_prob_pct": 10,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/rj-sao-francisco-de-itabapoana-tropical/"
+  },
+  {
+   "id": "rj-sao-joao-da-barra-atafona",
+   "playa": "Atafona",
+   "municipio": "São João da Barra",
+   "estado": "RJ",
+   "lat": -21.65373,
+   "lon": -41.01764,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "agua apta en 1 de sus 3 puntos"
+   ],
+   "puntaje": 50,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 3,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente ao nº 560",
+     "fecha": "2026-12-15",
+     "valor": null
+    },
+    {
+     "punto": "Em frente ao Espaço da Ciência",
+     "fecha": "2026-12-15",
+     "valor": null
+    },
+    {
+     "punto": "Em frente a caixa d'água da CEDAE",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.1,
+   "agua_c": 28.1,
+   "sensacion_c": 36.6,
+   "lluvia_prob_pct": 31,
+   "rafagas_kmh": 37.8,
+   "uv": 9.4,
+   "url": "https://playabrasil.com/playas/rj-sao-joao-da-barra-atafona/"
+  },
+  {
+   "id": "rj-sao-joao-da-barra-chapeu-do-sol",
+   "playa": "Chapéu do Sol",
+   "municipio": "São João da Barra",
+   "estado": "RJ",
+   "lat": -21.66081,
+   "lon": -41.02256,
+   "veredicto": "no_apta",
+   "motivos": [
+    "impropia por coliformes o enterococos en su único punto, según el control del 15/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente ao Sítio Chapéu do Sol da Vovó",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.1,
+   "agua_c": 28.1,
+   "sensacion_c": 36.6,
+   "lluvia_prob_pct": 31,
+   "rafagas_kmh": 37.8,
+   "uv": 9.4,
+   "url": "https://playabrasil.com/playas/rj-sao-joao-da-barra-chapeu-do-sol/"
+  },
+  {
+   "id": "rj-sao-joao-da-barra-grussai",
+   "playa": "Grussaí",
+   "municipio": "São João da Barra",
+   "estado": "RJ",
+   "lat": -21.68801,
+   "lon": -41.02315,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "agua apta en 1 de sus 3 puntos"
+   ],
+   "puntaje": 50,
+   "fecha_muestra": "2026-12-15",
+   "fuente_agua": "INEA, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 3,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Em frente a Rua da ponte da Lagoa de Grussaí",
+     "fecha": "2026-12-15",
+     "valor": null
+    },
+    {
+     "punto": "Em frente à Lagoa de Grussaí",
+     "fecha": "2026-12-15",
+     "valor": null
+    },
+    {
+     "punto": "Em frente a Rua do Sesc",
+     "fecha": "2026-12-15",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "coliformes o enterococos cada 100 ml",
+   "olas_m": 1.1,
+   "agua_c": 28.1,
+   "sensacion_c": 36.6,
+   "lluvia_prob_pct": 31,
+   "rafagas_kmh": 37.8,
+   "uv": 9.4,
+   "url": "https://playabrasil.com/playas/rj-sao-joao-da-barra-grussai/"
   },
   {
    "id": "rj-saquarema-boqueirao",
@@ -27641,6 +28633,265 @@
    "url": "https://playabrasil.com/playas/rs-arroio-do-sal-praia-rondinha/"
   },
   {
+   "id": "rs-balneario-pinhal-magisterio",
+   "playa": "Magistério",
+   "municipio": "Balneário Pinhal",
+   "estado": "RS",
+   "lat": -30.28591,
+   "lon": -50.24497,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 77,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Rua General Câmara",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.5,
+   "agua_c": 23.8,
+   "sensacion_c": 25.2,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 58,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rs-balneario-pinhal-magisterio/"
+  },
+  {
+   "id": "rs-capao-da-canoa-capao-novo",
+   "playa": "Capão Novo",
+   "municipio": "Capão da Canoa",
+   "estado": "RS",
+   "lat": -29.68702,
+   "lon": -49.97655,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 78,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Rua do Beija-Flor",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.6,
+   "agua_c": 23.9,
+   "sensacion_c": 26.2,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 49.3,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/rs-capao-da-canoa-capao-novo/"
+  },
+  {
+   "id": "rs-capao-da-canoa-parque-nautico",
+   "playa": "Parque Náutico",
+   "municipio": "Capão da Canoa",
+   "estado": "RS",
+   "lat": -29.75505,
+   "lon": -50.04887,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 78,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Lagoa dos Quadros",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.6,
+   "agua_c": 23.9,
+   "sensacion_c": 26.2,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 49.3,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/rs-capao-da-canoa-parque-nautico/"
+  },
+  {
+   "id": "rs-capao-da-canoa-praia-araca",
+   "playa": "Praia Araçá",
+   "municipio": "Capão da Canoa",
+   "estado": "RS",
+   "lat": -29.73709,
+   "lon": -49.99974,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 78,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Praia Araçá",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.6,
+   "agua_c": 23.9,
+   "sensacion_c": 26.2,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 49.3,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/rs-capao-da-canoa-praia-araca/"
+  },
+  {
+   "id": "rs-cidreira-cidreira",
+   "playa": "Cidreira",
+   "municipio": "Cidreira",
+   "estado": "RS",
+   "lat": -30.16734,
+   "lon": -50.19827,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 77,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 4,
+   "puntos_medidos": 4,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Rua Calábria",
+     "fecha": "2026-12-21",
+     "valor": null
+    },
+    {
+     "punto": "Concha Acústica",
+     "fecha": "2026-12-21",
+     "valor": null
+    },
+    {
+     "punto": "Rua Canário",
+     "fecha": "2026-12-21",
+     "valor": null
+    },
+    {
+     "punto": "Rua Tesourinha",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.5,
+   "agua_c": 23.5,
+   "sensacion_c": 25.5,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 54.7,
+   "uv": 8.3,
+   "url": "https://playabrasil.com/playas/rs-cidreira-cidreira/"
+  },
+  {
+   "id": "rs-imbe-mariluz",
+   "playa": "Mariluz",
+   "municipio": "Imbé",
+   "estado": "RS",
+   "lat": -29.92856,
+   "lon": -50.09697,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 75,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Av. Mariluz",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.6,
+   "agua_c": 23.5,
+   "sensacion_c": 25.9,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 54,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/rs-imbe-mariluz/"
+  },
+  {
+   "id": "rs-imbe-santa-terezinha",
+   "playa": "Santa Terezinha",
+   "municipio": "Imbé",
+   "estado": "RS",
+   "lat": -29.90057,
+   "lon": -50.08378,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 75,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Rua Farroupilha",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.6,
+   "agua_c": 23.5,
+   "sensacion_c": 25.9,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 54,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/rs-imbe-santa-terezinha/"
+  },
+  {
    "id": "rs-mostardas-balneario-mostardense",
    "playa": "Balneário Mostardense",
    "municipio": "Mostardas",
@@ -27711,6 +28962,109 @@
    "url": "https://playabrasil.com/playas/rs-mostardas-praia-do-bacopari/"
   },
   {
+   "id": "rs-osorio-atlantida-sul",
+   "playa": "Atlântida Sul",
+   "municipio": "Osório",
+   "estado": "RS",
+   "lat": -29.8743,
+   "lon": -50.07146,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 75,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Av. Saquarema",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.6,
+   "agua_c": 23.5,
+   "sensacion_c": 25.9,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 54,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/rs-osorio-atlantida-sul/"
+  },
+  {
+   "id": "rs-rio-grande-praia-da-capilha",
+   "playa": "Praia da Capilha",
+   "municipio": "Rio Grande",
+   "estado": "RS",
+   "lat": -32.48828,
+   "lon": -52.59018,
+   "veredicto": "apta",
+   "motivos": [
+    "agua apta en el último control"
+   ],
+   "puntaje": 86,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Lagoa Mirim",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": null,
+   "agua_c": 24.7,
+   "sensacion_c": 27.7,
+   "lluvia_prob_pct": 45,
+   "rafagas_kmh": 42.5,
+   "uv": 6,
+   "url": "https://playabrasil.com/playas/rs-rio-grande-praia-da-capilha/"
+  },
+  {
+   "id": "rs-santa-vitoria-do-palmar-barra-do-chui",
+   "playa": "Barra do Chuí",
+   "municipio": "Santa Vitória do Palmar",
+   "estado": "RS",
+   "lat": -33.73717,
+   "lon": -53.36286,
+   "veredicto": "apta",
+   "motivos": [
+    "agua apta en el último control"
+   ],
+   "puntaje": 93,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Barra do Chuí",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 24,
+   "sensacion_c": 23.6,
+   "lluvia_prob_pct": 16,
+   "rafagas_kmh": 43.2,
+   "uv": 7.8,
+   "url": "https://playabrasil.com/playas/rs-santa-vitoria-do-palmar-barra-do-chui/"
+  },
+  {
    "id": "rs-santa-vitoria-do-palmar-praia-do-hermenegildo",
    "playa": "Praia do Hermenegildo",
    "municipio": "Santa Vitória do Palmar",
@@ -27779,6 +29133,40 @@
    "url": "https://playabrasil.com/playas/rs-tavares-tavares/"
   },
   {
+   "id": "rs-torres-praia-da-cal",
+   "playa": "Praia da Cal",
+   "municipio": "Torres",
+   "estado": "RS",
+   "lat": -29.3497,
+   "lon": -49.73059,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 84,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Av. Independência",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 24.8,
+   "sensacion_c": 27.6,
+   "lluvia_prob_pct": 98,
+   "rafagas_kmh": 42.8,
+   "uv": 8,
+   "url": "https://playabrasil.com/playas/rs-torres-praia-da-cal/"
+  },
+  {
    "id": "rs-torres-praia-dos-molhes",
    "playa": "Praia dos Molhes",
    "municipio": "Torres",
@@ -27811,6 +29199,285 @@
    "rafagas_kmh": 42.8,
    "uv": 8,
    "url": "https://playabrasil.com/playas/rs-torres-praia-dos-molhes/"
+  },
+  {
+   "id": "rs-torres-praia-grande",
+   "playa": "Praia Grande",
+   "municipio": "Torres",
+   "estado": "RS",
+   "lat": -29.33524,
+   "lon": -49.71998,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 84,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Praça Claudino Nunes Pereira",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 24.8,
+   "sensacion_c": 27.6,
+   "lluvia_prob_pct": 98,
+   "rafagas_kmh": 42.8,
+   "uv": 8,
+   "url": "https://playabrasil.com/playas/rs-torres-praia-grande/"
+  },
+  {
+   "id": "rs-torres-praia-itapeva-sul",
+   "playa": "Praia Itapeva Sul",
+   "municipio": "Torres",
+   "estado": "RS",
+   "lat": -29.39698,
+   "lon": -49.76785,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 84,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Rua Padre Réus",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 24.8,
+   "sensacion_c": 27.6,
+   "lluvia_prob_pct": 98,
+   "rafagas_kmh": 42.8,
+   "uv": 8,
+   "url": "https://playabrasil.com/playas/rs-torres-praia-itapeva-sul/"
+  },
+  {
+   "id": "rs-torres-prainha",
+   "playa": "Prainha",
+   "municipio": "Torres",
+   "estado": "RS",
+   "lat": -29.34364,
+   "lon": -49.72624,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 84,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Rua Joaquim Porto",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.2,
+   "agua_c": 24.8,
+   "sensacion_c": 27.6,
+   "lluvia_prob_pct": 98,
+   "rafagas_kmh": 42.8,
+   "uv": 8,
+   "url": "https://playabrasil.com/playas/rs-torres-prainha/"
+  },
+  {
+   "id": "rs-tramandai-jardim-atlantico",
+   "playa": "Jardim Atlântico",
+   "municipio": "Tramandaí",
+   "estado": "RS",
+   "lat": -30.06393,
+   "lon": -50.1576,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 77,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Rua das Alamandas",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.5,
+   "agua_c": 24,
+   "sensacion_c": 25.1,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 60.5,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/rs-tramandai-jardim-atlantico/"
+  },
+  {
+   "id": "rs-tramandai-nova-tramandai",
+   "playa": "Nova Tramandaí",
+   "municipio": "Tramandaí",
+   "estado": "RS",
+   "lat": -30.057,
+   "lon": -50.1702,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 77,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Av. Curitiba",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.5,
+   "agua_c": 24,
+   "sensacion_c": 25.1,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 60.5,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/rs-tramandai-nova-tramandai/"
+  },
+  {
+   "id": "rs-tramandai-tramandai",
+   "playa": "Tramandaí",
+   "municipio": "Tramandaí",
+   "estado": "RS",
+   "lat": -29.99091,
+   "lon": -50.12576,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas"
+   ],
+   "puntaje": 77,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 2,
+   "puntos_medidos": 2,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Plataforma",
+     "fecha": "2026-12-21",
+     "valor": null
+    },
+    {
+     "punto": "Av. da Igreja",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.5,
+   "agua_c": 24,
+   "sensacion_c": 25.1,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 60.5,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/rs-tramandai-tramandai/"
+  },
+  {
+   "id": "rs-xangri-la-atlantida",
+   "playa": "Atlântida",
+   "municipio": "Xangri-lá",
+   "estado": "RS",
+   "lat": -29.79307,
+   "lon": -50.02938,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 73,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "SABA",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.8,
+   "agua_c": 23.9,
+   "sensacion_c": 26.1,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 52.9,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/rs-xangri-la-atlantida/"
+  },
+  {
+   "id": "rs-xangri-la-rainha-do-mar",
+   "playa": "Rainha do Mar",
+   "municipio": "Xangri-lá",
+   "estado": "RS",
+   "lat": -29.85384,
+   "lon": -50.06153,
+   "veredicto": "con_cuidado",
+   "motivos": [
+    "lluvia: esperá 24 horas",
+    "mar fuerte para nadar"
+   ],
+   "puntaje": 73,
+   "fecha_muestra": "2026-12-21",
+   "fuente_agua": "FEPAM, vía PraiaLimpa",
+   "puntos_aptos": 1,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Colônia de Férias Banrisul",
+     "fecha": "2026-12-21",
+     "valor": null
+    }
+   ],
+   "unidad_valor": "E. coli cada 100 ml",
+   "olas_m": 1.8,
+   "agua_c": 23.9,
+   "sensacion_c": 26.1,
+   "lluvia_prob_pct": 100,
+   "rafagas_kmh": 52.9,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/rs-xangri-la-rainha-do-mar/"
   }
  ]
 }

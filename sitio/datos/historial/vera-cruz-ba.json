@@ -15,6 +15,9 @@
  "ba-vera-cruz-barra-do-pote": {
   "e9b86b1c": {"n": "Em frente à Barraca Veleiro", "m": [["2026-12-25",1]]}
  },
+ "ba-vera-cruz-barra-grande": {
+  "933e6fb8": {"n": "Ao lado do Cais de Barra Grande.", "m": [["2026-12-25",1]]}
+ },
  "ba-vera-cruz-barra-grande-bts": {
   "933e6fb8": {"n": "Ao lado do Cais de Barra Grande.", "m": [["2026-12-25",1]]}
  },
@@ -35,6 +38,9 @@
  },
  "ba-vera-cruz-mar-grande": {
   "8f1ad873": {"n": "Em frente à Praça principal, ao lado do Banco do Brasil.", "m": [["2026-12-25",0]]}
+ },
+ "ba-vera-cruz-penha": {
+  "a60692cc": {"n": "Em frente ao Restaurante Farol da Penha.", "m": [["2026-12-25",1]]}
  },
  "ba-vera-cruz-penha-bts": {
   "a60692cc": {"n": "Em frente ao Restaurante Farol da Penha.", "m": [["2026-12-25",1]]}

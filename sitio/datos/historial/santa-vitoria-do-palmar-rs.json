@@ -3,6 +3,9 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "rs-santa-vitoria-do-palmar-barra-do-chui": {
+  "da39a3ee": {"n": "Barra do Chuí", "m": [["2026-12-21",1]]}
+ },
  "rs-santa-vitoria-do-palmar-praia-do-hermenegildo": {
   "da39a3ee": {"n": "Praia do Hermenegildo", "m": [["2026-12-21",1]]}
  }

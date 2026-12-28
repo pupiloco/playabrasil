@@ -1,0 +1,43 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-angra-dos-reis-bonfim": {
+  "a391b045": {"n": "Próximo ao Pier", "m": [["2026-12-07",0]]}
+ },
+ "rj-angra-dos-reis-brava": {
+  "2d91c18a": {"n": "Vila Residencial - Centro da Praia", "m": [["2026-12-07",1]]}
+ },
+ "rj-angra-dos-reis-costeirinha": {
+  "60b82ee1": {"n": "Em frente à Placa de ínicio do Colégio naval", "m": [["2026-12-07",0]]}
+ },
+ "rj-angra-dos-reis-frade": {
+  "247bc7e8": {"n": "Em frente à Escola reunidas Dias Lima", "m": [["2026-12-07",0]]}
+ },
+ "rj-angra-dos-reis-garatucaia": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-12-07",1]]}
+ },
+ "rj-angra-dos-reis-itinga": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-07",1]]}
+ },
+ "rj-angra-dos-reis-jacuecanga": {
+  "e0b590e8": {"n": "Próximo ao final da praia", "m": [["2026-12-07",0]]}
+ },
+ "rj-angra-dos-reis-laboratorio": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-12-07",1]]}
+ },
+ "rj-angra-dos-reis-mambucaba": {
+  "0a68df33": {"n": "Em frente à Igreja N.S.Rosário", "m": [["2026-12-07",0]]}
+ },
+ "rj-angra-dos-reis-praia-grande": {
+  "0a8944a3": {"n": "Em frente à Casa da Praia Grande entre Cais e o Iate Clube", "m": [["2026-12-07",1]]},
+  "7e2b1c51": {"n": "Próximo à Pousada Comando Geral.", "m": [["2026-12-07",1]]}
+ },
+ "rj-angra-dos-reis-retiro": {
+  "30046996": {"n": "Centro da praia", "m": [["2026-12-07",0]]}
+ },
+ "rj-angra-dos-reis-vermelha": {
+  "ce345a44": {"n": "Lado direito da praia", "m": [["2026-12-07",1]]}
+ }
+}}

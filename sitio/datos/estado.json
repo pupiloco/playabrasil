@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-28T12:05:52-03:00",
+ "corrida": "2026-12-28T12:19:37-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
@@ -9,7 +9,7 @@
   "clima": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "158 zonas, del 2026-12-28 al 2027-01-04"
+   "detalle": "170 zonas, del 2026-12-28 al 2027-01-04"
   },
   "valores": {
    "ok": false,
@@ -29,12 +29,12 @@
   "historial": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "34903 muestras guardadas, 33997 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +426)"
+   "detalle": "34970 muestras guardadas, 33997 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +72)"
   },
   "resto": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "427 playas en 11 estados; 150 sin ubicar. Con problemas: Quedan playas sin ubicar para la próxima corrida"
+   "detalle": "473 playas en 11 estados; 84 sin ubicar"
   }
  }
 }

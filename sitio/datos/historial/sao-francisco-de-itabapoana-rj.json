@@ -1,0 +1,21 @@
+{
+ "uf": "RI",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rj-sao-francisco-de-itabapoana-gargau": {
+  "2fdd5df6": {"n": "Em frente a terceira torre de transmissão", "m": [["2026-12-15",0]]}
+ },
+ "rj-sao-francisco-de-itabapoana-guaxindiba": {
+  "f3c343e7": {"n": "Em frente ao Bar Tubarão", "m": [["2026-12-15",0]]}
+ },
+ "rj-sao-francisco-de-itabapoana-manguinhos": {
+  "30046996": {"n": "Centro da Praia", "m": [["2026-12-15",0]]}
+ },
+ "rj-sao-francisco-de-itabapoana-sossego": {
+  "7885bb67": {"n": "Em frente à Rua Principal", "m": [["2026-12-15",0]]}
+ },
+ "rj-sao-francisco-de-itabapoana-tropical": {
+  "a7a9c5d4": {"n": "Em frente a Associação Óticas Precisão", "m": [["2026-12-15",0]]}
+ }
+}}

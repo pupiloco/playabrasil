@@ -1,6 +1,6 @@
 # Playa Brasil: estado de las playas
 
-Día 2026-12-28. Actualizado 2026-12-28T12:05:52-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T12:19:37-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
 Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestra de agua.
 
@@ -666,7 +666,7 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Praia de Campina: Andá (92/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-22.
 - Praia de Oiteiro: Andá (92/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-22.
 
-## Cabo de Sto Agostinho (PE)
+## Cabo de Santo Agostinho (PE)
 
 - Praia de Enseada dos Corais: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-23.
 - Praia de Gaibú: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-23.
@@ -1018,11 +1018,11 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Aratuba: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 - Barra de Tairú: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 - Barra do Pote: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
-- Barra Grande BTS: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Barra Grande: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 - Berlinque: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 - Conceição: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 - Coroa: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
-- Penha BTS: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Penha: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 - Barra do Gil: No te metas al agua. impropia por E. coli en su único punto, según el control del 25/12. Olas 0,7 m. Muestra 2026-12-25.
 - Cacha Prego: No te metas al agua. impropia por E. coli en su único punto, según el control del 25/12. Olas 0,7 m. Muestra 2026-12-25.
 - Gameleira: No te metas al agua. impropia por E. coli en su único punto, según el control del 25/12. Olas 0,7 m. Muestra 2026-12-25.
@@ -1084,6 +1084,21 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Praia do Canal de Camburi (Santa Luíza): No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
 - Praia do Suá (Enseada do Suá): No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 21/12. Olas 0,7 m. Muestra 2026-12-21.
 
+## Angra dos Reis (RJ)
+
+- Brava: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-07.
+- Garatucaia: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-07.
+- Itinga: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-07.
+- Laboratório: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-07.
+- Praia Grande: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-07.
+- Vermelha: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-07.
+- Bonfim: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,5 m. Muestra 2026-12-07.
+- Costeirinha: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,5 m. Muestra 2026-12-07.
+- Frade: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,5 m. Muestra 2026-12-07.
+- Jacuecanga: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,5 m. Muestra 2026-12-07.
+- Mambucaba: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,5 m. Muestra 2026-12-07.
+- Retiro: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,5 m. Muestra 2026-12-07.
+
 ## Araruama (RJ)
 
 - Amores: Andá (92/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-09.
@@ -1118,9 +1133,9 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Palmeiras: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 9/12. Olas 0,7 m. Muestra 2026-12-09.
 - Siqueira: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 9/12. Olas 0,7 m. Muestra 2026-12-09.
 
-## Conceição de Jacareí (RJ)
+## Itaguaí (RJ)
 
-- Conceição de Jacareí: Con cuidado (71/100). agua apta en 2 de sus 3 puntos; lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-07.
+- Coroa Grande: No te metas al agua. impropia por coliformes o enterococos en sus 3 puntos, según el control del 9/12. Olas 0,6 m. Muestra 2026-12-09.
 
 ## Macaé (RJ)
 
@@ -1133,6 +1148,16 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Forte: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 8/12. Olas 0,6 m. Muestra 2026-12-08.
 - Imbetiba: No te metas al agua. impropia por coliformes o enterococos en sus 2 puntos, según el control del 8/12. Olas 0,6 m. Muestra 2026-12-08.
 - Lagomar: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 8/12. Olas 0,6 m. Muestra 2026-12-08.
+
+## Mangaratiba (RJ)
+
+- Grande: Andá (93/100). agua apta en el último control. Olas 0,5 m. Muestra 2026-12-09.
+- Conceição de Jacareí: Con cuidado (73/100). agua apta en 2 de sus 3 puntos. Olas 0,5 m. Muestra 2026-12-07.
+- Itacuruça: Con cuidado (53/100). agua apta en 1 de sus 3 puntos. Olas 0,5 m. Muestra 2026-12-09.
+- Muriqui: Con cuidado (48/100). agua apta en 1 de sus 4 puntos. Olas 0,5 m. Muestra 2026-12-09.
+- Ibicuí: No te metas al agua. impropia por coliformes o enterococos en sus 2 puntos, según el control del 9/12. Olas 0,5 m. Muestra 2026-12-09.
+- Mangaratiba: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 9/12. Olas 0,5 m. Muestra 2026-12-09.
+- Saco: No te metas al agua. impropia por coliformes o enterococos en sus 2 puntos, según el control del 9/12. Olas 0,5 m. Muestra 2026-12-09.
 
 ## Maricá (RJ)
 
@@ -1176,6 +1201,20 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Tartarugas: Andá (90/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-08.
 - Cemitério: No te metas al agua. impropia por coliformes o enterococos en sus 2 puntos, según el control del 8/12. Olas 0,7 m. Muestra 2026-12-08.
 - Centro: No te metas al agua. impropia por coliformes o enterococos en sus 2 puntos, según el control del 8/12. Olas 0,7 m. Muestra 2026-12-08.
+
+## São Francisco de Itabapoana (RJ)
+
+- Gargaú: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 15/12. Olas 1,2 m. Muestra 2026-12-15.
+- Guaxindiba: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 15/12. Olas 1,2 m. Muestra 2026-12-15.
+- Manguinhos: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 15/12. Olas 1,2 m. Muestra 2026-12-15.
+- Sossego: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 15/12. Olas 1,2 m. Muestra 2026-12-15.
+- Tropical: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 15/12. Olas 1,2 m. Muestra 2026-12-15.
+
+## São João da Barra (RJ)
+
+- Atafona: Con cuidado (50/100). agua apta en 1 de sus 3 puntos. Olas 1,1 m. Muestra 2026-12-15.
+- Grussaí: Con cuidado (50/100). agua apta en 1 de sus 3 puntos. Olas 1,1 m. Muestra 2026-12-15.
+- Chapéu do Sol: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 15/12. Olas 1,1 m. Muestra 2026-12-15.
 
 ## Saquarema (RJ)
 
@@ -1229,13 +1268,41 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 - Praia Rondinha: Con cuidado (80/100). lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
 
+## Balneário Pinhal (RS)
+
+- Magistério: Con cuidado (77/100). lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
+
+## Capão da Canoa (RS)
+
+- Capão Novo: Con cuidado (78/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-21.
+- Parque Náutico: Con cuidado (78/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-21.
+- Praia Araçá: Con cuidado (78/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-21.
+
+## Cidreira (RS)
+
+- Cidreira: Con cuidado (77/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,5 m. Muestra 2026-12-21.
+
+## Imbé (RS)
+
+- Mariluz: Con cuidado (75/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-21.
+- Santa Terezinha: Con cuidado (75/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-21.
+
 ## Mostardas (RS)
 
 - Balneário Mostardense: Con cuidado (77/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-21.
 - Praia do Bacoparí: Con cuidado (77/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-21.
 
+## Osório (RS)
+
+- Atlântida Sul: Con cuidado (75/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-21.
+
+## Rio Grande (RS)
+
+- Praia da Capilha: Andá (86/100). agua apta en el último control. Olas s/d m. Muestra 2026-12-21.
+
 ## Santa Vitória do Palmar (RS)
 
+- Barra do Chuí: Andá (93/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
 - Praia do Hermenegildo: Andá (93/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
 
 ## Tavares (RS)
@@ -1244,7 +1311,22 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 
 ## Torres (RS)
 
+- Praia da Cal: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 - Praia dos Molhes: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Praia Grande: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Praia Itapeva Sul: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Prainha: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+
+## Tramandaí (RS)
+
+- Jardim Atlântico: Con cuidado (77/100). lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
+- Nova Tramandaí: Con cuidado (77/100). lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
+- Tramandaí: Con cuidado (77/100). lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
+
+## Xangri-lá (RS)
+
+- Atlântida: Con cuidado (73/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,8 m. Muestra 2026-12-21.
+- Rainha do Mar: Con cuidado (73/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,8 m. Muestra 2026-12-21.
 
 # Preguntas frecuentes
 
@@ -1316,7 +1398,7 @@ Fuente: https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-b
 
 ## ¿Qué playas de Brasil están contaminadas hoy?
 
-Al 28/12/2026, 176 de las 771 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control. En la ciudad de Río son 9: Ipanema, Leblon, São Conrado, Pepino, Urca, Botafogo, Flamengo, Glória y Barra de Guaratiba. En Búzios, ninguna. Cambia con cada boletín, en general una vez por semana.
+Al 28/12/2026, 192 de las 817 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control. En la ciudad de Río son 9: Ipanema, Leblon, São Conrado, Pepino, Urca, Botafogo, Flamengo, Glória y Barra de Guaratiba. En Búzios, ninguna. Cambia con cada boletín, en general una vez por semana.
 
 Fuente: https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas/
 
@@ -1358,7 +1440,7 @@ Fuente: https://playabrasil.com/preguntas/que-playas-del-nordeste-de-brasil-esta
 
 ## ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 75 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 27 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 19 más. Las peores son Salinas da Margarida (0%), São Vicente (0%) y Mongaguá (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
+De las 82 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
 Fuente: https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia/
 

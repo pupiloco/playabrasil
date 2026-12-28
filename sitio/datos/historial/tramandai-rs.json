@@ -1,0 +1,16 @@
+{
+ "uf": "RS",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rs-tramandai-jardim-atlantico": {
+  "9e79cbf6": {"n": "Rua das Alamandas", "m": [["2026-12-21",1]]}
+ },
+ "rs-tramandai-nova-tramandai": {
+  "8504c5e6": {"n": "Av. Curitiba", "m": [["2026-12-21",1]]}
+ },
+ "rs-tramandai-tramandai": {
+  "76e83459": {"n": "Av. da Igreja", "m": [["2026-12-21",1]]},
+  "fa09ef81": {"n": "Plataforma", "m": [["2026-12-21",1]]}
+ }
+}}

@@ -1,0 +1,15 @@
+{
+ "uf": "RS",
+ "unidad": null,
+ "limites": null,
+ "playas": {
+ "rs-capao-da-canoa-capao-novo": {
+  "376a7cea": {"n": "Rua do Beija-Flor", "m": [["2026-12-21",1]]}
+ },
+ "rs-capao-da-canoa-parque-nautico": {
+  "f496407d": {"n": "Lagoa dos Quadros", "m": [["2026-12-21",1]]}
+ },
+ "rs-capao-da-canoa-praia-araca": {
+  "da39a3ee": {"n": "Praia Araçá", "m": [["2026-12-21",1]]}
+ }
+}}

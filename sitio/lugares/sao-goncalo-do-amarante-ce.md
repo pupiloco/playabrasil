@@ -1,6 +1,6 @@
 # Playas de São Gonçalo do Amarante, 2026-12-28
 
-Actualizado 2026-12-28T12:05:52-03:00. Última muestra de agua: 2026-11-24.
+Actualizado 2026-12-28T12:19:37-03:00. Última muestra de agua: 2026-11-24.
 
 ## São Gonçalo do Amarante (CE)
 
