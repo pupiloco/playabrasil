@@ -1,6 +1,7 @@
 // Arma lo que leen los buscadores, los LLMs y el MCP a partir de sitio/datos: API, páginas, Markdown, llms.txt y sitemap.
 import fs from 'node:fs';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 import {BASE, VEREDICTO, REGION, ZONA, EXPOSICION, armar, evaluar, ordenar, lugares, hoyBrasil, corta, num, cardinal, ruta, lugarId} from '../sitio/criterio.js';
 import {anual, textoAnual, porque, grafico, tabla, LIMITES, BACTERIA, NOTA, crudo, mil} from '../sitio/historial.js';
 import {TIPO, agua as oAgua, dia as oDia, decision} from '../sitio/origen.js';
@@ -10,6 +11,11 @@ const S = new URL('../sitio/', import.meta.url), leer = f => JSON.parse(fs.readF
 const CFG = JSON.parse(fs.readFileSync(new URL('../config.json', import.meta.url), 'utf8'));
 const poner = (f, t) => { const u = new URL(f, S); fs.mkdirSync(path.dirname(u.pathname), {recursive: true}); fs.writeFileSync(u, t); };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+
+// Versión de estilos y scripts en su dirección: sin esto, quien ya entró ve archivos viejos hasta 4 horas (caché de Cloudflare)
+const sinV = t => t.replace(/(\.(?:js|css))\?v=\w+/g, '$1'), RECURSOS = ['app.js', 'criterio.js', 'historial.js', 'origen.js', 'estilo.css', 'pagina.css'], texto = f => sinV(fs.readFileSync(new URL(f, S), 'utf8'));
+const V = createHash('sha256').update(RECURSOS.map(texto).join('\n')).digest('hex').slice(0, 8), conV = t => sinV(t).replace(/(["'](?:\.?\/)(?:app|criterio|historial|origen|estilo|pagina)\.(?:js|css))(?=["'])/g, `$1?v=${V}`);
+for (const f of ['app.js', 'origen.js']) poner(f, conV(texto(f)));
 
 const clima = leer('clima'), estado = leer('estado'), L = armar({playas: leer('playas'), boletines: leer('boletines'), otros: leer('otros')});
 // Historial: cada playa lleva las últimas 5 muestras de cada punto y las cuentas del último año
@@ -39,7 +45,7 @@ const pagina = ({url, titulo, desc, h1, cuerpo, md, ld = [], migas = [], mod, ti
 <html lang="es"><head><meta charset="utf-8"><title>${esc(titulo)}</title><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${BASE}${url}">${md ? `<link rel="alternate" type="text/markdown" href="${BASE}${md}">` : ''}
 <meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${url}"><meta property="og:image" content="${BASE}/og.png"><meta property="og:type" content="${tipo}"><meta property="og:locale" content="es_AR"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"><meta property="og:site_name" content="Playa Brasil"><meta name="twitter:card" content="summary_large_image">${meta}
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0a4a5e"><link rel="stylesheet" href="/pagina.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0a4a5e"><link rel="stylesheet" href="/pagina.css?v=${V}">
 <script type="application/ld+json">${JSON.stringify({'@context': 'https://schema.org', '@graph': [...ld, bc]}).replace(/</g, '\\u003c')}</script></head><body>
 <header><div class="w"><a class="marca" href="/"><svg aria-hidden="true" viewBox="0 0 64 64"><path fill="#ffd23f" d="M32 3A29 29 0 0 0 3.300 36.200C10 30 17.500 31 25 36.600 34.500 43.500 46.500 43 60.900 34A29 29 0 0 0 32 3z"/><path fill="#38b6cf" d="M5.400 43.500A29 29 0 0 0 59.700 41C46 49.500 33.500 50 23.500 42.800 16.500 37.800 10.800 38 5.400 43.500z"/></svg>Playa Brasil</a><p class="autor">Hecho por <a href="https://www.linkedin.com/in/facundosolar/" target="_blank" rel="noopener">Facundo Solar</a> y <a href="https://www.linkedin.com/company/mantecafintech" target="_blank" rel="noopener">Manteca</a></p><nav><a href="/">Mapa</a><a href="/playas/">Playas</a><a href="/preguntas/">Preguntas</a><a href="/metodo/">Método</a><a href="/fuentes/">Fuentes</a><a href="/conectar/">IA</a></nav></div></header>
 <main class="w"><nav class="migas" aria-label="Ruta"><a href="/">Inicio</a>${migas.slice(0, -1).map(([n, u]) => ` / <a href="${u}">${esc(n)}</a>`).join('')}</nav><h1>${esc(h1)}</h1>
@@ -199,7 +205,7 @@ poner('llms-full.txt', `# Playa Brasil: estado de las playas\n\n${cab}\n\nFormat
 const top = L.map(b => ({b, e: de(b)})).filter(x => x.b.uf === 'RJ').sort(ordenar), html = fs.readFileSync(new URL('index.html', S), 'utf8');
 const fijo = `<h2>Mejores playas de Río y Búzios, ${dn(fecha)} ${corta(fecha)}</h2><ul>${top.filter(x => x.e.v === 'si').slice(0, 10).map(({b, e}) => `<li><a href="${ruta(b)}">${esc(b.nombre)}</a>: ${esc(e.motivos[0])}</li>`).join('')}</ul><p>Con agua impropia: ${top.filter(x => x.e.v === 'no').map(({b}) => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`).join(', ')}.</p><ul>${Q.map(x => `<li><a href="${uq(x)}">${esc(x.q)}</a></li>`).join('')}</ul><p><a href="/playas/">Todas las ciudades</a>, <a href="/preguntas/">preguntas</a>, <a href="/metodo/">método</a> y <a href="/conectar/">conexión para IA</a>.</p>`;
 const cambiar = (t, k, v) => { const r = new RegExp(`(<!--${k}-->)[\\s\\S]*?(<!--/${k}-->)`); if (!r.test(t)) throw new Error(`Falta la marca ${k} en index.html`); return t.replace(r, (_, a, z) => a + v + z); };
-poner('index.html', cambiar(cambiar(html, 'fijo', fijo), 'google', meta));
+poner('index.html', conV(cambiar(cambiar(html, 'fijo', fijo), 'google', meta)));
 poner('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${URLS.map(u => `<url><loc>${BASE}${u}</loc><lastmod>${MOD.get(u)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 const IA = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'bingbot', 'DuckAssistBot', 'MistralAI-User', 'meta-externalagent', 'CCBot'];
 poner('robots.txt', `# Playa Brasil: estado diario de las playas de Brasil. Se puede leer, indexar y citar con enlace a la fuente.
