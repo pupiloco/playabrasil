@@ -15,3 +15,4 @@ footer{margin-top:56px;background:var(--soft);padding:22px 0;font-size:15px;colo
 .marca{display:flex;align-items:center;gap:9px}.marca svg{width:34px;height:34px;flex:none}
 .gh{width:100%;max-width:560px;height:auto;display:block;margin:8px 0}.gh rect{fill:var(--c)}.gh line{stroke:var(--mut);stroke-dasharray:3 3}.gh text{fill:var(--mut);font:600 11px Barlow,system-ui,sans-serif}.th{max-width:560px}.th th{font-weight:600;color:var(--mut)}
 details{border-top:1px solid var(--line);padding:4px 0 10px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}summary::after{content:"+";margin-left:auto;font-size:22px}details[open] summary::after{content:"–"}
+header .autor{margin:0 auto 0 0;font-size:15px;line-height:1.3}header .autor a{font-weight:600;display:inline-block;padding:4px 0}@media(max-width:700px){header .autor{flex-basis:100%;order:2;padding-bottom:4px}header nav{order:3}}
