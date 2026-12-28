@@ -1,6 +1,6 @@
 // Historial de muestras: por qué una playa está como está, gráfico y tabla. Lo usan el mapa, las páginas y el MCP.
 // Muestra: [fecha, calificación (1 apto, 0 impropio, 0.5 parcial, null), valor cada 100 ml (número, "<10", ">24196" o null), lluvia 0-3, E. coli, algas 0-2]. Las dos últimas, solo en el río Uruguay.
-import {ESTADO, LUGAR, esAR} from './criterio.js?v=78aa3a99';
+import {ESTADO, LUGAR, esAR} from './criterio.js?v=ddcaf9db';
 export const LIMITES = Object.fromEntries(Object.entries(LUGAR).map(([k, e]) => [k, e.lim]));
 export const BACTERIA = Object.fromEntries(Object.entries(LUGAR).map(([k, e]) => [k, e.bac]));
 const LLUVIA = ['sin lluvia', 'débil', 'moderada', 'intensa'];
@@ -49,7 +49,7 @@ export function tabla(m, uf, n = 10) {
 }
 export const NOTA = {...Object.fromEntries(Object.entries(ESTADO).map(([k, e]) => [k, `Leemos la calificación en PraiaLimpa, que republica los boletines (${e.org}), sin el valor medido. Este historial empieza en diciembre de 2026 y crece con cada boletín.`])), RJ: 'Los boletines que leemos del INEA traen solo la calificación, sin el valor medido. Este historial empieza en noviembre de 2026 y crece con cada boletín.', SP: 'Enterococos cada 100 ml (CETESB). Desde enero de 2025; la calificación semanal, desde enero de 2026.', SC: 'E. coli cada 100 ml (IMA), desde enero de 2025. En temporada se mide por semana; el resto del año, menos.'};
 const NOTA_AR = {
-  caru: 'Enterococos y E. coli cada 100 ml, de los informes de CARU desde enero de 2026. Los valores guía son 35 y 200. CARU publica los números: la comparación con el valor guía es nuestra.',
+  caru: 'Enterococos y E. coli cada 100 ml, de los informes de CARU, desde 2025. Los valores guía son 35 y 200. CARU publica los números: la comparación con el valor guía es nuestra.',
   mdp: 'Obras Sanitarias publica una categoría por playa, sin el valor ni la fecha de la muestra: usamos el mes de su última actualización. Este historial empieza en diciembre de 2026.',
   pub: 'El dato salió en un comunicado o en la prensa, no en un boletín. Lo cargamos a mano, con su fuente.'};
 export const nota = b => esAR(b) ? NOTA_AR[b.origen] : NOTA[b.norma];

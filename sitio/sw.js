@@ -1,7 +1,7 @@
 // Generado: editar scripts/sw.js
 // Estilos, scripts y letras salen de lo guardado. Páginas y datos se piden siempre a la red, y lo guardado
 // se usa solo si no hay conexión o si tarda demasiado: el estado del agua cambia todos los días.
-const FIJO = 'fijo-f890eaf5', VIVO = 'vivo-1', ARCHIVOS = ["/app.js?v=78aa3a99","/criterio.js?v=78aa3a99","/historial.js?v=78aa3a99","/origen.js?v=78aa3a99","/pwa.js?v=78aa3a99","/pagina.css?v=78aa3a99","/vendor/leaflet-1.9.4.js","/letras/barlow-400.woff2","/letras/barlow-600.woff2","/letras/barlow-700.woff2","/letras/barlow-condensed-700.woff2","/favicon.svg"], INICIO = ['/', '/datos/mapa.json', '/datos/detalle.json', '/sin-conexion/'], TOPE = 120, ESPERA = 4000;
+const FIJO = 'fijo-685794e9', VIVO = 'vivo-1', ARCHIVOS = ["/app.js?v=ddcaf9db","/criterio.js?v=ddcaf9db","/historial.js?v=ddcaf9db","/origen.js?v=ddcaf9db","/pwa.js?v=ddcaf9db","/pagina.css?v=ddcaf9db","/vendor/leaflet-1.9.4.js","/letras/barlow-400.woff2","/letras/barlow-600.woff2","/letras/barlow-700.woff2","/letras/barlow-condensed-700.woff2","/favicon.svg"], INICIO = ['/', '/datos/mapa.json', '/datos/detalle.json', '/sin-conexion/'], TOPE = 120, ESPERA = 4000;
 
 self.addEventListener('install', e => e.waitUntil((async () => {
   await (await caches.open(FIJO)).addAll(ARCHIVOS);

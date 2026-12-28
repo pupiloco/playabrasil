@@ -182,7 +182,7 @@ def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
         estado["leidos"], estado["ultimo"] = sorted(ya), todos[-1][2]
         for (uf, mun, n), tandas in series.items():  # del más viejo al más nuevo, para que gane la última corrección
             k = hist.lugar(uf, mun); d = hist.abrir(dir_, k, uf)
-            for ms in tandas[::-1]: hist.agregar(d, playa_id(uf, mun, n), "caru", n, ms)
+            for ms in tandas[::-1]: hist.agregar(d, playa_id(uf, mun, n), "caru", n, ms, 2)  # a veces CARU corrige la fecha uno o dos días
             hist.guardar(dir_, k, d)
         marcas = FIJAS | estado.get("marcas", {})
         faltan_ll = [x for x in series if playa_id(*[x[0], x[1], x[2]]) not in marcas]

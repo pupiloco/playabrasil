@@ -32620,8 +32620,8 @@
    "fuente_url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
    "puntos_aptos": 0,
    "puntos_medidos": 1,
-   "muestras_12_meses": 24,
-   "sobre_el_limite_12_meses": 20,
+   "muestras_12_meses": 23,
+   "sobre_el_limite_12_meses": 19,
    "ultima_muestra": [
     {
      "punto": "Playa Baly",
@@ -32657,8 +32657,8 @@
    "fuente_url": "https://caru.org.uy/nuevositio/vigilancia-de-playas/",
    "puntos_aptos": 0,
    "puntos_medidos": 1,
-   "muestras_12_meses": 24,
-   "sobre_el_limite_12_meses": 19,
+   "muestras_12_meses": 23,
+   "sobre_el_limite_12_meses": 18,
    "ultima_muestra": [
     {
      "punto": "Playa Grande",
