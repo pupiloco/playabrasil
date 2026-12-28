@@ -1,6 +1,6 @@
 # Playas de Balneário Barra do Sul, 2026-12-28
 
-Actualizado 2026-12-28T02:12:40-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T02:19:26-03:00. Última muestra de agua: 2026-12-21.
 
 ## Balneário Barra do Sul (SC)
 

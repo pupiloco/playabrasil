@@ -1,6 +1,6 @@
 # Armação, Armação dos Búzios: Con cuidado
 
-- Día: 2026-12-28 (actualizado 2026-12-28T02:12:40-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T02:19:26-03:00)
 - Motivo: el verano pasado dio casi siempre impropia
 - Puntaje: 84 de 100
 - Última muestra de agua: 2026-12-16 (INEA, vía PraiaLimpa)
