@@ -8,11 +8,15 @@ queda anotado en estado.json y la página lo muestra.
   3. sc:        apta / impropia por punto en Santa Catarina (IMA)
   4. clima:     pronóstico, mar, marea y sol (Open-Meteo)
   5. valores:   enterococos por 100 ml en Río (archivo "Dados Brutos" del INEA)
+  6. historial: valor medido y calificación de cada muestra, por punto (ver historial.py)
 """
 import csv, html, io, json, os, re, sys, unicodedata, urllib.parse, urllib.request, zipfile
 from datetime import date, datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import historial
 
 DATOS = Path(__file__).resolve().parent.parent / "sitio" / "datos"
 BRT = timezone(timedelta(hours=-3))
@@ -103,17 +107,20 @@ def titulo(s):
 def slug(s): return norm(s).replace(" ", "-")
 
 
+def playa_id(uf, mun, pl): return f"{uf.lower()}-{slug(mun)}-{slug(pl)}"
+
+
 def agrupar(uf, puntos, previo):
-    """puntos: (municipio, playa, detalle, lat, lon, estado, fecha). Una playa junta todos sus puntos."""
+    """puntos: (municipio, playa, detalle, lat, lon, estado, fecha, id). Una playa junta todos sus puntos."""
     if len(puntos) < 100: raise ValueError(f"{uf}: llegaron solo {len(puntos)} puntos")
     ultima, playas = max(p[6] for p in puntos), {}
-    for mun, pl, det, la, lo, ok, f in puntos:
+    for mun, pl, det, la, lo, ok, f, pid in puntos:
         if not (mun and pl and -30 < la < -22 and -51 < lo < -44): raise ValueError(f"{uf}: punto incompleto ({mun}, {pl}, {la}, {lo})")
         vencida = (date.fromisoformat(ultima) - date.fromisoformat(f)).days > VENCE
-        k = f"{uf.lower()}-{slug(mun)}-{slug(pl)}"
+        k = playa_id(uf, mun, pl)
         b = playas.setdefault(k, dict(id=k, nombre=pl, municipio=mun, puntos=[]))
         if pl != b["nombre"] and not pl.isascii(): b["nombre"] = pl  # "Itagua" e "Itaguá": gana la que tiene tilde
-        b["puntos"].append(dict(nombre=det or pl, ll=[round(la, 5), round(lo, 5)], ok=None if vencida else ok, fecha=f))
+        b["puntos"].append(dict(id=pid, nombre=det or pl, ll=[round(la, 5), round(lo, 5)], ok=None if vencida else ok, fecha=f))
     if sum(x["ok"] is not None for b in playas.values() for x in b["puntos"]) < 100: raise ValueError(f"{uf}: casi no hay puntos con control vigente")
     if previo and ultima < previo["fecha"]: raise ValueError(f"{uf}: la fuente devolvió datos más viejos que los publicados")
     viejo = {b["id"]: b["historial"] for b in (previo or {}).get("playas", [])}
@@ -133,7 +140,7 @@ def leer_cetesb(j):
         nombre, det = (re.split(r"\s+-\s+|-(?!(?:toque|açu|mirim)\b)", titulo(a["praia"]), maxsplit=1, flags=re.I) + [""])[:2]
         if det.startswith("Ilha"): nombre, det = f"{nombre} ({det})", ""
         ok = {1: 1, 0: 0}.get(a["qualidade"])
-        out.append((titulo(a["municipio"]), nombre.strip(), det, g["y"], g["x"], ok, datetime.fromtimestamp(a["data_amostra_final"] / 1000, BRT).date().isoformat()))
+        out.append((titulo(a["municipio"]), nombre.strip(), det, g["y"], g["x"], ok, datetime.fromtimestamp(a["data_amostra_final"] / 1000, BRT).date().isoformat(), a["id_praia"]))
     return out
 
 
@@ -142,7 +149,7 @@ def leer_ima(j):
     for p in j:
         c = norm(p["CONDICAO"]); ok = 0 if c.startswith("impr") else 1 if c.startswith("pr") else None
         det = ", ".join(x for x in (str(p.get("PONTO_NOME") or "").strip(), str(p.get("LOCALIZACAO") or "").strip()) if x)
-        out.append((titulo(p["MUNICIPIO"]), titulo(p["BALNEARIO"]), det, float(p["LATITUDE"]), float(p["LONGITUDE"]), ok, str(p["ULTIMA_COLETA"])[:10]))
+        out.append((titulo(p["MUNICIPIO"]), titulo(p["BALNEARIO"]), det, float(p["LATITUDE"]), float(p["LONGITUDE"]), ok, str(p["ULTIMA_COLETA"])[:10], p["CODIGO"][:8]))
     return out
 
 
@@ -152,8 +159,33 @@ def estado_uf(uf, puntos):
     return f"{len(n)} puntos al {o[uf]['fecha']}: {n.count(1)} aptos, {n.count(0)} impropios, {n.count(None)} sin control vigente"
 
 
-def sp(): return estado_uf("SP", leer_cetesb(json.loads(bajar(CETESB))))
-def sc(): return estado_uf("SC", leer_ima(json.loads(bajar(IMA, cuerpo=b""))))
+CRUDO = {}  # lo que bajaron sp y sc, para no pedirlo dos veces
+def sp(): CRUDO["SP"] = json.loads(bajar(CETESB)); return estado_uf("SP", leer_cetesb(CRUDO["SP"]))
+def sc(): CRUDO["SC"] = json.loads(bajar(IMA, cuerpo=b"")); return estado_uf("SC", leer_ima(CRUDO["SC"]))
+
+
+# ---------- 6. historial ----------
+VERANO = ("2025-12-21", "2026-03-20")
+def guardar_historial():
+    d, partes, avisos = DATOS / "historial", [], []
+    partes.append(f"Río y Búzios +{historial.rio(d, leer('playas.json'), leer('boletines.json'), leer('valores.json'))}")
+    if "SP" in CRUDO:
+        pts = [dict(id=p[7], crudo=f["attributes"]["praia"], playa=playa_id("SP", p[0], p[1]), nombre=p[2] or p[1], municipio=p[0], fecha=p[6], ok=p[5]) for f, p in zip(CRUDO["SP"]["features"], leer_cetesb(CRUDO["SP"]))]
+        n, a = historial.san_pablo(d, pts, bajar); partes.append(f"San Pablo +{n}"); avisos += a
+    if "SC" in CRUDO:
+        n, a = historial.santa_catarina(d, CRUDO["SC"], lambda m, b: playa_id("SC", titulo(m), titulo(b)), bajar, titulo); partes.append(f"Santa Catarina +{n}"); avisos += a
+    # El historial por playa y el verano pasado salen de las muestras guardadas
+    o = leer("otros.json")
+    for uf, x in o.items():
+        for b in x["playas"]:
+            f = d / f"{historial.lugar(uf, b['municipio'])}.json"; pts = json.loads(f.read_text("utf-8"))["playas"].get(b["id"], {}) if f.exists() else {}
+            h = historial.por_playa(pts); v = [y for a, y in h if VERANO[0] <= a <= VERANO[1]]
+            if h: b["historial"] = h[-12:]
+            b["verano"] = round(sum(v) / len(v) * 100, 1) if len(v) >= 6 else None
+    escribir("otros.json", o)
+    for a in avisos[:12]: print(f"::notice title=historial::{a}")
+    tot = [m for f in d.glob("*.json") if f.name != "leidos.json" for b in json.loads(f.read_text("utf-8"))["playas"].values() for p in b.values() for m in p["m"]]
+    return f"{len(tot)} muestras guardadas, {sum(len(m) > 2 and m[2] is not None for m in tot)} con valor ({', '.join(partes)})" + (f". {len(avisos)} avisos" if avisos else "")
 
 
 # ---------- 4. clima ----------
@@ -302,7 +334,7 @@ def valores():
 
 def main():
     est, bien, hoy = leer("estado.json"), 0, datetime.now(BRT)
-    for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("clima", clima), ("valores", valores)):
+    for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("clima", clima), ("valores", valores), ("historial", guardar_historial)):
         try:
             d = f(); est["fuentes"][nombre] = dict(ok=True, ultimo_ok=hoy.date().isoformat(), detalle=d); bien += 1; print("OK   ", nombre, d)
         except Exception as e:
