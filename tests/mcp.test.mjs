@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import * as F from '../functions/mcp.js';
+import {hoyBrasil} from '../sitio/criterio.js';
+
+// Datos publicados, con el pronóstico corrido para que empiece hoy
+const D = JSON.parse(fs.readFileSync(new URL('../sitio/api/v1/datos.json', import.meta.url), 'utf8')), hoy = hoyBrasil();
+D.clima.dias = D.clima.dias.map((_, i) => new Date(Date.parse(hoy + 'T12:00Z') + i * 864e5).toISOString().slice(0, 10));
+const env = {ASSETS: {fetch: async () => new Response(JSON.stringify(D))}}, V = '2026-07-28', K = 'io.modelcontextprotocol/';
+const post = async (m, h = {}) => { const r = await F.onRequestPost({env, request: new Request('https://playabrasil.com/mcp', {method: 'POST', headers: {'Content-Type': 'application/json', ...h}, body: typeof m === 'string' ? m : JSON.stringify(m)})}); const t = await r.text(); return {s: r.status, b: t ? JSON.parse(t) : null}; };
+const usar = async (name, args) => (await post({jsonrpc: '2.0', id: 1, method: 'tools/call', params: {name, arguments: args}})).b.result;
+const nuevo = (method, params = {}, h = {}) => post({jsonrpc: '2.0', id: 1, method, params: {...params, _meta: {[K + 'protocolVersion']: V, [K + 'clientCapabilities']: {}}}}, {'MCP-Protocol-Version': V, 'Mcp-Method': method, ...(params.name && {'Mcp-Name': params.name}), ...h});
+
+test('protocolo anterior: initialize, notificación y lista', async () => {
+  const i = await post({jsonrpc: '2.0', id: 0, method: 'initialize', params: {protocolVersion: '2025-06-18', capabilities: {}, clientInfo: {name: 't', version: '1'}}});
+  assert.equal(i.b.result.protocolVersion, '2025-06-18'); assert.ok(i.b.result.instructions); assert.equal(i.b.result.resultType, undefined);
+  assert.deepEqual(await post({jsonrpc: '2.0', method: 'notifications/initialized'}), {s: 202, b: null});
+  assert.deepEqual((await post({jsonrpc: '2.0', id: 1, method: 'tools/list'})).b.result.tools.map(t => t.name), ['estado_playa', 'mejores_playas', 'cobertura']);
+});
+test('protocolo 2026-07-28: discover, cabeceras y errores', async () => {
+  const d = await nuevo('server/discover'); assert.equal(d.b.result.resultType, 'complete'); assert.ok(d.b.result.supportedVersions.includes(V));
+  assert.equal((await nuevo('tools/call', {name: 'cobertura', arguments: {}})).b.result.isError, undefined);
+  const mal = await nuevo('tools/call', {name: 'cobertura', arguments: {}}, {'Mcp-Name': 'otra'}); assert.deepEqual([mal.s, mal.b.error.code], [400, -32020]);
+  assert.equal((await nuevo('tools/list', {}, {'Mcp-Method': 'x'})).b.error.code, -32020);
+  const v = await post({jsonrpc: '2.0', id: 1, method: 'tools/list', params: {_meta: {[K + 'protocolVersion']: '2099-01-01'}}}, {'MCP-Protocol-Version': '2099-01-01'}); assert.deepEqual([v.s, v.b.error.code], [400, -32022]);
+  const n = await nuevo('resources/list'); assert.deepEqual([n.s, n.b.error.code], [404, -32601]);
+});
+test('entradas rotas no tiran el servidor', async () => {
+  for (const [m, c] of [['{', -32700], [[], -32600], [{jsonrpc: '2.0', id: 1}, -32600]]) assert.equal((await post(m)).b.error.code, c);
+  assert.equal((await post({jsonrpc: '2.0', id: 1, method: 'tools/call', params: {name: 'toString'}})).b.error.code, -32602);
+  for (const a of [{}, {playa: 5}, {playa: 'Copa', fecha: 'ayer'}, {playa: 'Ipanema', fecha: '2020-01-01'}, {playa: 'Marte'}, {playa: 'Enseada', lugar: 'Bahia'}]) assert.equal((await usar('estado_playa', a)).isError, true, JSON.stringify(a));
+});
+test('respuestas', async () => {
+  const i = await usar('estado_playa', {playa: 'praia de ipanema'}); assert.equal(i.structuredContent.playas.length, 1); assert.equal(i.structuredContent.playas[0].puntos.length, 3); assert.match(i.content[0].text, /Agua, muestra del \d{4}/);
+  const e = await usar('estado_playa', {playa: 'Enseada'}); assert.ok(e.structuredContent.coincidencias >= 3);
+  assert.equal((await usar('estado_playa', {playa: 'Enseada', lugar: 'Ubatuba'})).structuredContent.coincidencias, 1);
+  const f = await usar('estado_playa', {playa: 'Florianópolis'}); assert.match(f.content[0].text, /mejores_playas/);
+  const m = await usar('mejores_playas', {lugar: 'Búzios', fecha: 'mañana', limite: 3}); assert.equal(m.structuredContent.recomendadas.length, 3); assert.equal(m.structuredContent.fecha, D.clima.dias[1]); assert.ok(m.structuredContent.recomendadas.every(x => x.municipio === 'Armação dos Búzios' && x.puntaje != null));
+  const r = await usar('mejores_playas', {lugar: 'Rio de Janeiro', limite: 25}); assert.ok(r.structuredContent.recomendadas.every(x => x.veredicto !== 'no_apta')); assert.equal((await usar('mejores_playas', {lugar: 'Bahia'})).isError, true);
+  assert.equal((await usar('cobertura', {})).structuredContent.lugares.reduce((n, l) => n + l.playas, 0), D.playas.length);
+});
+test('GET explica o rechaza', () => {
+  const g = a => F.onRequest({request: new Request('https://playabrasil.com/mcp', {headers: {Accept: a}})});
+  assert.equal(g('text/html').status, 302); assert.equal(g('text/event-stream').status, 405);
+});

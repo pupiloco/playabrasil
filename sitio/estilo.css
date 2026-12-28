@@ -33,3 +33,4 @@ details{border-top:1px solid var(--line);padding:4px 0}summary{cursor:pointer;fo
 @media(prefers-color-scheme:dark){.leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.85) saturate(.6)}#map{background:#12323d}.mk em,.gt{color:#fff;text-shadow:0 0 3px #04212b,0 0 4px #04212b,0 0 5px #04212b}}
 @media(max-width:860px){html,body{height:auto}header{display:block;padding:10px 12px}h1{font-size:30px;margin-bottom:8px}main{display:block}#map{height:58vh;min-height:360px}.ctl{right:12px;top:8px;left:8px;gap:6px}.seg button{padding:0 9px;font-size:14px}#panel{border:0;overflow:visible}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+#bu{width:100%;min-height:44px;font:inherit;font-size:16px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit}.mas{padding:12px 0;color:var(--mut)}.pie a{margin-right:16px;display:inline-block;padding:8px 0}

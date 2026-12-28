@@ -55,8 +55,8 @@ class Clima(unittest.TestCase):
 
     def caso(self):
         ks = "temperature_2m_max apparent_temperature_max precipitation_sum precipitation_probability_max uv_index_max wind_gusts_10m_max wind_direction_10m_dominant".split()
-        met = [{"daily": {"time": self.dias, **{k: list(range(9)) for k in ks}}} for _ in a.CLIMA]
-        mar = [{"daily": {"wave_height_max": [1.0] * 8}, "hourly": {"time": [d + "T12:00" for d in self.dias[1:]], "sea_surface_temperature": [24.0] * 8}} for _ in a.MAR]
+        met = [{"daily": {"time": self.dias, "sunrise": [d + "T05:10" for d in self.dias], "sunset": [d + "T19:40" for d in self.dias], **{k: list(range(9)) for k in ks}}} for _ in a.CLIMA]
+        mar = [{"daily": {"wave_height_max": [1.0] * 8, "wave_period_max": [7.0] * 8, "wave_direction_dominant": [90] * 8}, "hourly": {"time": [d + "T12:00" for d in self.dias[1:]], "sea_surface_temperature": [24.0] * 8, "sea_level_height_msl": [0.0] * 8}} for _ in a.MAR]
         return met, mar
 
     def test_separa_ayer(self):
@@ -69,6 +69,44 @@ class Clima(unittest.TestCase):
         with self.assertRaises(ValueError): a.armar_clima(met, mar, "x")
 
 
+class Marea(unittest.TestCase):
+    def test_extremos(self):
+        h = [f"2026-12-28T{i:02}:00" for i in range(7)]
+        self.assertEqual(a.mareas(h, [0, .5, .2, -.3, -.3, .4, .1], ["2026-12-28"]), [[["01:00", "alta", .5], ["03:00", "baja", -.3], ["05:00", "alta", .4]]])
+
+    def test_ondulacion_minima_no_es_marea(self):
+        h = [f"2026-12-28T{i:02}:00" for i in range(7)]
+        self.assertEqual(a.mareas(h, [0, .5, .46, .48, .2, -.2, .1], ["2026-12-28"]), [[["01:00", "alta", .5], ["05:00", "baja", -.2]]])
+
+
+class Otros(unittest.TestCase):
+    ms = 1797735600000  # 20/12/2026
+
+    def cetesb(self, n=120, q=1, ms=None):
+        f = lambda i, p, q: dict(attributes=dict(id_praia=f"X{i}", municipio="SÃO SEBASTIÃO", praia=p, qualidade=q, data_amostra_final=ms or self.ms), geometry=dict(x=-45.5, y=-23.8))
+        return dict(features=[f(0, "MARESIAS - PRAÇA DO SURF", 1), f(1, "MARESIAS - TRAVESSA QUINZE", 0), f(2, "PRAIA DO SUL - ILHA ANCHIETA", q)] + [f(i, f"PRAIA {i}", q) for i in range(3, n)])
+
+    def test_cetesb_agrupa_puntos_de_una_playa(self):
+        d = {b["nombre"]: b for b in a.agrupar("SP", a.leer_cetesb(self.cetesb()), None)["playas"]}
+        self.assertEqual([p["ok"] for p in d["Maresias"]["puntos"]], [1, 0]); self.assertEqual(d["Maresias"]["historial"], [["2026-12-20", .5]])
+        self.assertEqual((d["Maresias"]["id"], d["Maresias"]["municipio"]), ("sp-sao-sebastiao-maresias", "São Sebastião")); self.assertIn("Praia do Sul (Ilha Anchieta)", d)
+
+    def test_historial_acumula_sin_duplicar(self):
+        uno = a.agrupar("SP", a.leer_cetesb(self.cetesb()), None); igual = a.agrupar("SP", a.leer_cetesb(self.cetesb()), uno)
+        self.assertEqual(uno, igual)
+        dos = a.agrupar("SP", a.leer_cetesb(self.cetesb(ms=self.ms + 7 * 864e5)), igual); self.assertEqual(len(dos["playas"][0]["historial"]), 2)
+        with self.assertRaises(ValueError): a.agrupar("SP", a.leer_cetesb(self.cetesb()), dos)
+
+    def test_respuesta_cortada(self):
+        with self.assertRaises(ValueError): a.agrupar("SP", a.leer_cetesb(self.cetesb(20)), None)
+
+    def test_ima(self):
+        f = lambda i, c, d: dict(CODIGO=str(i), MUNICIPIO="FLORIANÓPOLIS", BALNEARIO="PRAIA DO CAMPECHE" if i < 2 else f"PRAIA {i}", PONTO_NOME="Ponto 01", LOCALIZACAO="Rua X", LATITUDE="-27.68", LONGITUDE="-48.48", CONDICAO=c, ULTIMA_COLETA=d)
+        r = a.agrupar("SC", a.leer_ima([f(0, "PRÓPRIA", "2026-12-21 10:00:00"), f(1, "IMPRÓPRIA", "2026-12-21"), f(2, "PRÓPRIO", "2026-05-01")] + [f(i, "PRÓPRIA", "2026-12-21") for i in range(3, 120)]), None)
+        d = {b["nombre"]: b for b in r["playas"]}
+        self.assertEqual([p["ok"] for p in d["Praia do Campeche"]["puntos"]], [1, 0]); self.assertIsNone(d["Praia 2"]["puntos"][0]["ok"]); self.assertEqual(d["Praia 2"]["historial"], [])
+
+
 class Corrida(unittest.TestCase):
     def test_fuente_caida_conserva_datos(self):
         import tempfile, shutil
@@ -77,14 +115,14 @@ class Corrida(unittest.TestCase):
             shutil.copytree(orig, t, dirs_exist_ok=True); a.DATOS = Path(t)
             try:
                 antes = a.leer("boletines.json")
-                def b(u, e=60):
+                def b(u, e=60, cuerpo=None):
                     if "praialimpa" not in u: raise OSError("caída")
                     g = [x for x in PLAYAS if (x["zona"] == "buzios") == ("buzios" in u)]
                     return pagina(g, {x["id"]: [1] * len(x["puntos"]) for x in g}, "29/12/2026").encode()
                 a.bajar = b; cl = a.leer("clima.json"); self.assertEqual(a.main(), 0); self.assertEqual(a.main(), 0)
                 h = a.leer("boletines.json"); self.assertEqual(len(h["rio"]), len(antes["rio"]) + 1); self.assertEqual(h["rio"][-1]["playas"]["ipanema"], 1)
                 self.assertEqual(a.leer("clima.json"), cl); self.assertFalse(a.leer("estado.json")["fuentes"]["clima"]["ok"])
-                a.bajar = lambda *_: (_ for _ in ()).throw(OSError("todo caído")); self.assertEqual(a.main(), 1); self.assertEqual(a.leer("boletines.json"), h)
+                a.bajar = lambda *_, **__: (_ for _ in ()).throw(OSError("todo caído")); self.assertEqual(a.main(), 1); self.assertEqual(a.leer("boletines.json"), h)
             finally: a.DATOS, a.bajar = orig, bajar
 
 

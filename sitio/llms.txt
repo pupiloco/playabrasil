@@ -1,0 +1,100 @@
+# Playa Brasil
+
+> Estado diario de 344 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
+
+Día 2026-12-28. Actualizado 2026-12-28T01:50:29-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+
+Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasiada bacteria fecal. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial.
+
+## Datos
+- [Servidor MCP](https://playabrasil.com/mcp): Streamable HTTP, sin autenticación. Herramientas: estado_playa, mejores_playas, cobertura
+- [Estado de hoy, JSON](https://playabrasil.com/api/v1/estado.json): todas las playas
+- [Estado de hoy, texto](https://playabrasil.com/llms-full.txt): todas las playas, por ciudad
+
+## Ciudades
+- [Río de Janeiro, RJ](https://playabrasil.com/lugares/rio-de-janeiro.md): 22 playas, 9 impropias hoy
+- [Búzios, RJ](https://playabrasil.com/lugares/buzios.md): 13 playas, ninguna impropia hoy
+- [Bertioga, SP](https://playabrasil.com/lugares/bertioga.md): 4 playas, ninguna impropia hoy
+- [Caraguatatuba, SP](https://playabrasil.com/lugares/caraguatatuba.md): 13 playas, 6 impropias hoy
+- [Cubatão, SP](https://playabrasil.com/lugares/cubatao.md): 1 playa, ninguna impropia hoy
+- [Guarujá, SP](https://playabrasil.com/lugares/guaruja.md): 8 playas, 1 impropia hoy
+- [Iguape, SP](https://playabrasil.com/lugares/iguape.md): 1 playa, ninguna impropia hoy
+- [Ilha Comprida, SP](https://playabrasil.com/lugares/ilha-comprida.md): 4 playas, ninguna impropia hoy
+- [Ilhabela, SP](https://playabrasil.com/lugares/ilhabela.md): 19 playas, 1 impropia hoy
+- [Itanhaém, SP](https://playabrasil.com/lugares/itanhaem.md): 12 playas, 8 impropias hoy
+- [Mongaguá, SP](https://playabrasil.com/lugares/mongagua.md): 7 playas, 7 impropias hoy
+- [Peruíbe, SP](https://playabrasil.com/lugares/peruibe.md): 6 playas, 4 impropias hoy
+- [Praia Grande, SP](https://playabrasil.com/lugares/praia-grande.md): 12 playas, 11 impropias hoy
+- [Santos, SP](https://playabrasil.com/lugares/santos.md): 7 playas, ninguna impropia hoy
+- [São Sebastião, SP](https://playabrasil.com/lugares/sao-sebastiao.md): 27 playas, 4 impropias hoy
+- [São Vicente, SP](https://playabrasil.com/lugares/sao-vicente.md): 6 playas, 6 impropias hoy
+- [Ubatuba, SP](https://playabrasil.com/lugares/ubatuba.md): 33 playas, 2 impropias hoy
+- [Araranguá, SC](https://playabrasil.com/lugares/ararangua.md): 1 playa, ninguna impropia hoy
+- [Balneário Arroio do Silva, SC](https://playabrasil.com/lugares/balneario-arroio-do-silva.md): 1 playa, ninguna impropia hoy
+- [Balneário Barra do Sul, SC](https://playabrasil.com/lugares/balneario-barra-do-sul.md): 3 playas, 1 impropia hoy
+- [Balneário Camboriú, SC](https://playabrasil.com/lugares/balneario-camboriu.md): 5 playas, ninguna impropia hoy
+- [Balneário Gaivota, SC](https://playabrasil.com/lugares/balneario-gaivota.md): 1 playa, ninguna impropia hoy
+- [Balneário Piçarras, SC](https://playabrasil.com/lugares/balneario-picarras.md): 1 playa, ninguna impropia hoy
+- [Balneário Rincão, SC](https://playabrasil.com/lugares/balneario-rincao.md): 4 playas, ninguna impropia hoy
+- [Barra Velha, SC](https://playabrasil.com/lugares/barra-velha.md): 3 playas, 1 impropia hoy
+- [Biguaçu, SC](https://playabrasil.com/lugares/biguacu.md): 1 playa, 1 impropia hoy
+- [Bombinhas, SC](https://playabrasil.com/lugares/bombinhas.md): 10 playas, 1 impropia hoy
+- [Florianópolis, SC](https://playabrasil.com/lugares/florianopolis.md): 41 playas, 10 impropias hoy
+- [Garopaba, SC](https://playabrasil.com/lugares/garopaba.md): 4 playas, 1 impropia hoy
+- [Governador Celso Ramos, SC](https://playabrasil.com/lugares/governador-celso-ramos.md): 23 playas, 9 impropias hoy
+- [Imbituba, SC](https://playabrasil.com/lugares/imbituba.md): 6 playas, ninguna impropia hoy
+- [Itajaí, SC](https://playabrasil.com/lugares/itajai.md): 3 playas, ninguna impropia hoy
+- [Itapema, SC](https://playabrasil.com/lugares/itapema.md): 2 playas, 1 impropia hoy
+- [Itapoá, SC](https://playabrasil.com/lugares/itapoa.md): 3 playas, ninguna impropia hoy
+- [Jaguaruna, SC](https://playabrasil.com/lugares/jaguaruna.md): 3 playas, ninguna impropia hoy
+- [Joinville, SC](https://playabrasil.com/lugares/joinville.md): 1 playa, ninguna impropia hoy
+- [Laguna, SC](https://playabrasil.com/lugares/laguna.md): 7 playas, ninguna impropia hoy
+- [Navegantes, SC](https://playabrasil.com/lugares/navegantes.md): 2 playas, ninguna impropia hoy
+- [Palhoça, SC](https://playabrasil.com/lugares/palhoca.md): 4 playas, ninguna impropia hoy
+- [Passo de Torres, SC](https://playabrasil.com/lugares/passo-de-torres.md): 1 playa, ninguna impropia hoy
+- [Paulo Lopes, SC](https://playabrasil.com/lugares/paulo-lopes.md): 1 playa, ninguna impropia hoy
+- [Penha, SC](https://playabrasil.com/lugares/penha.md): 8 playas, 3 impropias hoy
+- [Porto Belo, SC](https://playabrasil.com/lugares/porto-belo.md): 2 playas, ninguna impropia hoy
+- [São Francisco do Sul, SC](https://playabrasil.com/lugares/sao-francisco-do-sul.md): 7 playas, 2 impropias hoy
+- [São José, SC](https://playabrasil.com/lugares/sao-jose.md): 1 playa, 1 impropia hoy
+
+## Playas de Río y Búzios
+- [Arpoador](https://playabrasil.com/playas/arpoador.md): Andá
+- [Diabo](https://playabrasil.com/playas/diabo.md): Andá
+- [Leme](https://playabrasil.com/playas/leme.md): Andá
+- [Vermelha](https://playabrasil.com/playas/vermelha.md): Andá
+- [Copacabana](https://playabrasil.com/playas/copacabana.md): Con cuidado
+- [Vidigal](https://playabrasil.com/playas/vidigal.md): Con cuidado
+- [Ipanema](https://playabrasil.com/playas/ipanema.md): No te metas al agua
+- [Leblon](https://playabrasil.com/playas/leblon.md): No te metas al agua
+- [São Conrado](https://playabrasil.com/playas/saoconrado.md): No te metas al agua
+- [Pepino](https://playabrasil.com/playas/pepino.md): No te metas al agua
+- [Urca](https://playabrasil.com/playas/urca.md): No te metas al agua
+- [Botafogo](https://playabrasil.com/playas/botafogo.md): No te metas al agua
+- [Flamengo](https://playabrasil.com/playas/flamengo.md): No te metas al agua
+- [Glória](https://playabrasil.com/playas/gloria.md): No te metas al agua
+- [Prainha](https://playabrasil.com/playas/prainha.md): Andá
+- [Recreio](https://playabrasil.com/playas/recreio.md): Andá
+- [Reserva](https://playabrasil.com/playas/reserva.md): Andá
+- [Pontal](https://playabrasil.com/playas/pontal.md): Con cuidado
+- [Grumari](https://playabrasil.com/playas/grumari.md): Con cuidado
+- [Barra da Tijuca](https://playabrasil.com/playas/barra.md): Con cuidado
+- [Barra de Guaratiba](https://playabrasil.com/playas/guaratiba.md): No te metas al agua
+- [Joatinga](https://playabrasil.com/playas/joatinga.md): Sin dato
+- [Ferradura](https://playabrasil.com/playas/ferradura.md): Andá
+- [Geribá](https://playabrasil.com/playas/geriba.md): Andá
+- [Tucuns](https://playabrasil.com/playas/tucuns.md): Andá
+- [Forno](https://playabrasil.com/playas/forno.md): Andá
+- [Azeda](https://playabrasil.com/playas/azeda.md): Andá
+- [João Fernandes](https://playabrasil.com/playas/joaofernandes.md): Andá
+- [Tartaruga](https://playabrasil.com/playas/tartaruga.md): Andá
+- [Brava](https://playabrasil.com/playas/brava.md): Andá
+- [Ossos](https://playabrasil.com/playas/ossos.md): Andá
+- [Manguinhos](https://playabrasil.com/playas/manguinhos.md): Andá
+- [Rasa](https://playabrasil.com/playas/rasa.md): Andá
+- [Canto](https://playabrasil.com/playas/canto.md): Andá
+- [Armação](https://playabrasil.com/playas/armacao.md): Con cuidado
+
+## Más
+- [Método](https://playabrasil.com/metodo/): qué significa impropia y cómo se calcula el puntaje
+- [Cómo conectar](https://playabrasil.com/conectar/): MCP y API

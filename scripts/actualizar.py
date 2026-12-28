@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Baja los datos del día y actualiza sitio/datos/*.json.
 
-Tres fuentes independientes: si una falla, se conserva su último dato bueno,
+Fuentes independientes: si una falla, se conserva su último dato bueno,
 queda anotado en estado.json y la página lo muestra.
-  1. boletines: apta / impropia por punto (INEA, republicado por PraiaLimpa)
-  2. clima:     pronóstico y mar (Open-Meteo)
-  3. valores:   enterococos por 100 ml (archivo "Dados Brutos" del INEA)
+  1. boletines: apta / impropia por punto en Río y Búzios (INEA, republicado por PraiaLimpa)
+  2. sp:        apta / impropia por punto en San Pablo (CETESB)
+  3. sc:        apta / impropia por punto en Santa Catarina (IMA)
+  4. clima:     pronóstico, mar, marea y sol (Open-Meteo)
+  5. valores:   enterococos por 100 ml en Río (archivo "Dados Brutos" del INEA)
 """
 import csv, html, io, json, os, re, sys, unicodedata, urllib.parse, urllib.request, zipfile
 from datetime import date, datetime, timedelta, timezone
@@ -25,6 +27,10 @@ CLIMA = {"sul": (-22.987, -43.205), "barra": (-23.015, -43.40), "buzios": (-22.7
 MAR = {"oeste": (-23.06, -43.55), "barra": (-23.03, -43.35), "sul": (-23.0, -43.205),
        "baia": (-22.95, -43.16), "buzS": (-22.78, -41.90), "buzE": (-22.735, -41.87)}
 DIAS = 8
+CETESB = ("https://services2.arcgis.com/BEvb0JJKmqoSCmHW/arcgis/rest/services/Praias_Litorâneas_visualização/FeatureServer/0/query?"
+          "where=1%3D1&outFields=id_praia,municipio,praia,qualidade,data_amostra_final&outSR=4326&orderByFields=ordem&f=json")
+IMA = "https://balneabilidade.ima.sc.gov.br/relatorio/mapa"
+VENCE = 60  # días: una muestra más vieja no cuenta como apta ni impropia
 
 
 def leer(n): return json.loads((DATOS / n).read_text("utf-8"))
@@ -34,10 +40,10 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-def bajar(url, espera=60):
+def bajar(url, espera=60, cuerpo=None):
     partes = urllib.parse.urlsplit(url)
     url = urllib.parse.urlunsplit(partes._replace(path=urllib.parse.quote(partes.path, safe="/%")))
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=espera) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, data=cuerpo, headers={"User-Agent": UA}), timeout=espera) as r:
         return r.read()
 
 
@@ -86,44 +92,131 @@ def boletines():
     return "Boletines del " + " y ".join(fechas) + (f". Sin cruzar: {'; '.join(faltan)}" if faltan else "")
 
 
-# ---------- 2. clima ----------
+# ---------- 2 y 3. San Pablo y Santa Catarina ----------
+MINUS = {"de", "da", "do", "dos", "das", "e"}
+def titulo(s):
+    t = " ".join(str(s or "").replace("´", "'").split()).lower()
+    t = re.sub(r"(?<![^\W\d_'’])[^\W\d_]+", lambda m: m[0] if m[0] in MINUS and m.start() else m[0][0].upper() + m[0][1:], t)
+    return re.sub(r"\b(Afpesp|Sesc)\b", lambda m: m[0].upper(), t)
+
+
+def slug(s): return norm(s).replace(" ", "-")
+
+
+def agrupar(uf, puntos, previo):
+    """puntos: (municipio, playa, detalle, lat, lon, estado, fecha). Una playa junta todos sus puntos."""
+    if len(puntos) < 100: raise ValueError(f"{uf}: llegaron solo {len(puntos)} puntos")
+    ultima, playas = max(p[6] for p in puntos), {}
+    for mun, pl, det, la, lo, ok, f in puntos:
+        if not (mun and pl and -30 < la < -22 and -51 < lo < -44): raise ValueError(f"{uf}: punto incompleto ({mun}, {pl}, {la}, {lo})")
+        vencida = (date.fromisoformat(ultima) - date.fromisoformat(f)).days > VENCE
+        k = f"{uf.lower()}-{slug(mun)}-{slug(pl)}"
+        b = playas.setdefault(k, dict(id=k, nombre=pl, municipio=mun, puntos=[]))
+        b["puntos"].append(dict(nombre=det or pl, ll=[round(la, 5), round(lo, 5)], ok=None if vencida else ok, fecha=f))
+    if sum(x["ok"] is not None for b in playas.values() for x in b["puntos"]) < 100: raise ValueError(f"{uf}: casi no hay puntos con control vigente")
+    if previo and ultima < previo["fecha"]: raise ValueError(f"{uf}: la fuente devolvió datos más viejos que los publicados")
+    viejo = {b["id"]: b["historial"] for b in (previo or {}).get("playas", [])}
+    for b in playas.values():
+        v = [x["ok"] for x in b["puntos"] if x["ok"] is not None]
+        f = max(x["fecha"] for x in b["puntos"])
+        h = [e for e in viejo.get(b["id"], []) if e[0] < f]
+        b["historial"] = (h + [[f, round(sum(v) / len(v), 2)]] if v else h)[-12:]
+    return dict(fecha=ultima, playas=sorted(playas.values(), key=lambda b: (slug(b["municipio"]), b["id"])))
+
+
+def leer_cetesb(j):
+    out = []
+    for f in j["features"]:
+        a, g = f["attributes"], f["geometry"]
+        nombre, _, det = titulo(a["praia"]).partition(" - ")
+        if det.startswith("Ilha"): nombre, det = f"{nombre} ({det})", ""
+        ok = {1: 1, 0: 0}.get(a["qualidade"])
+        out.append((titulo(a["municipio"]), nombre.strip(), det, g["y"], g["x"], ok, datetime.fromtimestamp(a["data_amostra_final"] / 1000, BRT).date().isoformat()))
+    return out
+
+
+def leer_ima(j):
+    out = []
+    for p in j:
+        c = norm(p["CONDICAO"]); ok = 0 if c.startswith("impr") else 1 if c.startswith("pr") else None
+        det = ", ".join(x for x in (str(p.get("PONTO_NOME") or "").strip(), str(p.get("LOCALIZACAO") or "").strip()) if x)
+        out.append((titulo(p["MUNICIPIO"]), titulo(p["BALNEARIO"]), det, float(p["LATITUDE"]), float(p["LONGITUDE"]), ok, str(p["ULTIMA_COLETA"])[:10]))
+    return out
+
+
+def estado_uf(uf, puntos):
+    o = leer("otros.json"); o[uf] = agrupar(uf, puntos, o.get(uf)); escribir("otros.json", o)
+    n = [x["ok"] for b in o[uf]["playas"] for x in b["puntos"]]
+    return f"{len(n)} puntos al {o[uf]['fecha']}: {n.count(1)} aptos, {n.count(0)} impropios, {n.count(None)} sin control vigente"
+
+
+def sp(): return estado_uf("SP", leer_cetesb(json.loads(bajar(CETESB))))
+def sc(): return estado_uf("SC", leer_ima(json.loads(bajar(IMA, cuerpo=b""))))
+
+
+# ---------- 4. clima ----------
+def zonas_otros():
+    """Un punto de pronóstico por municipio: el del medio de su costa."""
+    z = {}
+    for uf, d in leer("otros.json").items():
+        for b in d["playas"]: z.setdefault(f"{uf.lower()}-{slug(b['municipio'])}", []).extend(p["ll"] for p in b["puntos"])
+    return {k: tuple(sorted(v)[len(v) // 2]) for k, v in z.items()}
+
+
+def mareas(horas, nivel, dias):
+    """Pleamares y bajamares del nivel horario del modelo. Saltea ondulaciones de menos de 10 cm."""
+    ex = []
+    for i in range(1, len(nivel) - 1):
+        a, b, c = nivel[i - 1:i + 2]
+        if None in (a, b, c) or not (a < b >= c or a > b <= c): continue
+        t = "alta" if b > a else "baja"
+        if ex and ex[-1][1] == t:  # entre las dos hubo una ondulación salteada: queda la más extrema
+            if (b > ex[-1][2]) == (t == "alta"): ex[-1] = (horas[i], t, b)
+        elif not ex or abs(ex[-1][2] - b) >= .1: ex.append((horas[i], t, b))
+    return [[[h[11:16], t, round(v, 1)] for h, t, v in ex if h[:10] == d] for d in dias]
+
+
 def om(host, camino, puntos, **q):
     q |= {"latitude": ",".join(str(a) for a, _ in puntos), "longitude": ",".join(str(b) for _, b in puntos), "timezone": "America/Sao_Paulo"}
     r = json.loads(bajar(f"https://{host}/v1/{camino}?" + urllib.parse.urlencode(q, safe=",")))
     return r if isinstance(r, list) else [r]
 
 
-def armar_clima(met, mar, ahora):
+def armar_clima(met, mar, ahora, cz=CLIMA, cm=MAR):
     red = lambda l, n=1: [None if x is None else round(x, n) for x in l]
     out = {"actualizado": ahora, "dias": met[0]["daily"]["time"][1:], "zonas": {}, "mar": {}}
-    for z, r in zip(CLIMA, met, strict=True):
+    for z, r in zip(cz, met, strict=True):
         d = r["daily"]
         out["zonas"][z] = dict(tmax=red(d["temperature_2m_max"][1:]), sensacion=red(d["apparent_temperature_max"][1:]), lluvia_mm=red(d["precipitation_sum"][1:]),
             lluvia_prob=d["precipitation_probability_max"][1:], uv=red(d["uv_index_max"][1:]), rafagas=red(d["wind_gusts_10m_max"][1:]),
-            viento_dir=d["wind_direction_10m_dominant"][1:], lluvia_ayer=d["precipitation_sum"][0] or 0)
-    for z, r in zip(MAR, mar, strict=True):
+            viento_dir=d["wind_direction_10m_dominant"][1:], lluvia_ayer=d["precipitation_sum"][0] or 0,
+            sol=[[a[11:16], b[11:16]] for a, b in zip(d["sunrise"][1:], d["sunset"][1:])])
+    for z, r in zip(cm, mar, strict=True):
         agua = []
         for dia in out["dias"]:
             v = [t for h, t in zip(r["hourly"]["time"], r["hourly"]["sea_surface_temperature"]) if h.startswith(dia) and t is not None]
             agua.append(round(sum(v) / len(v), 1) if v else None)
-        out["mar"][z] = dict(olas=red(r["daily"]["wave_height_max"], 2), agua=agua)
+        out["mar"][z] = dict(olas=red(r["daily"]["wave_height_max"], 2), periodo=red(r["daily"]["wave_period_max"]), olas_dir=r["daily"]["wave_direction_dominant"],
+                             agua=agua, marea=mareas(r["hourly"]["time"], r["hourly"]["sea_level_height_msl"], out["dias"]))
     n = len(out["dias"])
     if n != DIAS or any(len(m["olas"]) != n for m in out["mar"].values()): raise ValueError("Open-Meteo: cantidad de días inesperada")
-    if any(x is None for z in out["zonas"].values() for k in ("tmax", "sensacion", "lluvia_mm", "lluvia_prob", "rafagas", "viento_dir") for x in z[k]) or any(x is None for m in out["mar"].values() for x in m["olas"]):
+    if any(x is None for z in out["zonas"].values() for k in ("tmax", "sensacion", "lluvia_mm", "lluvia_prob", "rafagas", "viento_dir") for x in z[k]) or any(x is None for z, m in out["mar"].items() if z in MAR for x in m["olas"]):
         raise ValueError("Open-Meteo: faltan valores")
     return out
 
 
 def clima():
-    met = om("api.open-meteo.com", "forecast", CLIMA.values(), past_days=1, forecast_days=DIAS,
-             daily="temperature_2m_max,apparent_temperature_max,precipitation_sum,precipitation_probability_max,uv_index_max,wind_gusts_10m_max,wind_direction_10m_dominant")
-    mar = om("marine-api.open-meteo.com", "marine", MAR.values(), forecast_days=DIAS, daily="wave_height_max", hourly="sea_surface_temperature")
-    d = armar_clima(met, mar, datetime.now(BRT).isoformat(timespec="seconds"))
-    escribir("clima.json", d)
-    return f"Pronóstico del {d['dias'][0]} al {d['dias'][-1]}"
+    extra = zonas_otros(); cz, cm = CLIMA | extra, MAR | extra
+    met = om("api.open-meteo.com", "forecast", cz.values(), past_days=1, forecast_days=DIAS,
+             daily="temperature_2m_max,apparent_temperature_max,precipitation_sum,precipitation_probability_max,uv_index_max,wind_gusts_10m_max,wind_direction_10m_dominant,sunrise,sunset")
+    mar = om("marine-api.open-meteo.com", "marine", cm.values(), forecast_days=DIAS, daily="wave_height_max,wave_period_max,wave_direction_dominant",
+             hourly="sea_surface_temperature,sea_level_height_msl")
+    d = armar_clima(met, mar, datetime.now(BRT).isoformat(timespec="seconds"), cz, cm)
+    (DATOS / "clima.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    return f"{len(cz)} zonas, del {d['dias'][0]} al {d['dias'][-1]}"
 
 
-# ---------- 3. valores ----------
+# ---------- 5. valores ----------
 def filas(nombre, crudo):
     """Devuelve listas de filas de un .xlsx, .csv o .zip que los contenga."""
     n = nombre.lower().split("?")[0]
@@ -207,7 +300,7 @@ def valores():
 
 def main():
     est, bien, hoy = leer("estado.json"), 0, datetime.now(BRT)
-    for nombre, f in (("boletines", boletines), ("clima", clima), ("valores", valores)):
+    for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("clima", clima), ("valores", valores)):
         try:
             d = f(); est["fuentes"][nombre] = dict(ok=True, ultimo_ok=hoy.date().isoformat(), detalle=d); bien += 1; print("OK   ", nombre, d)
         except Exception as e:

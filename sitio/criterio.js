@@ -1,0 +1,84 @@
+// Criterio de decisión. Lo usan la web, las páginas estáticas y el servidor MCP: un solo lugar para cambiarlo.
+export const BASE = 'https://playabrasil.com';
+export const VEREDICTO = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas al agua', nd: 'Sin dato'};
+export const ORDEN = {si: 0, ojo: 1, nd: 2, no: 3};
+export const REGION = {rio: 'Río de Janeiro', buzios: 'Búzios', SP: 'San Pablo', SC: 'Santa Catarina'};
+export const ZONA = {sul: 'Zona Sul de Río', barra: 'Barra y Grumari', buzios: 'Búzios'};
+const FACTOR = {abierta: 1, semi: .7, reparada: .4, bahia: 1, sin: 1};
+export const EXPOSICION = {abierta: 'mar abierto', semi: 'semiabierta', reparada: 'reparada', bahia: 'dentro de la bahía', sin: 'mar abierto cercano'};
+
+export const slug = s => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const hoyBrasil = (t = new Date()) => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Sao_Paulo'}).format(t);
+export const dias = (a, b) => Math.round((Date.parse(a + 'T12:00Z') - Date.parse(b + 'T12:00Z')) / 864e5);
+export const corta = s => `${+s.slice(8)}/${+s.slice(5, 7)}`;
+export const cardinal = g => g == null ? '' : ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'][Math.round(g / 45) % 8];
+export const num = (x, n = 1) => x == null ? 's/d' : x.toFixed(n).replace('.', ',');
+const entre = (x, a, b) => Math.min(b, Math.max(a, x)), frac = v => v.filter(x => x === 1).length / v.length;
+
+/** Junta las fuentes en una sola lista de playas con la misma forma. */
+export function armar({playas, boletines, otros, valores}) {
+  const a = playas.map(b => {
+    const reg = b.zona === 'buzios' ? 'buzios' : 'rio', H = boletines[reg], u = H.at(-1);
+    return {id: b.id, nombre: b.nombre, uf: 'RJ', region: reg, municipio: reg === 'rio' ? 'Rio de Janeiro' : 'Armação dos Búzios', zona: b.zona, clima: b.clima, mar: b.mar,
+      exposicion: b.exposicion, nordeste: !!b.nordeste, verano: b.verano_25_26 ?? null, texto: b.texto, nota: b.nota, fecha: u.fecha, fuente: 'INEA, vía PraiaLimpa',
+      puntos: b.puntos.map((p, i) => ({nombre: p.nombre, ll: p.ll, ok: u.puntos[b.id][i], valores: valores?.puntos?.[`${b.id}/${i}`]})),
+      historial: H.slice(-12).map(e => [e.fecha, e.playas[b.id] ?? null])};
+  });
+  for (const [uf, d] of Object.entries(otros)) for (const b of d.playas) {
+    const z = `${uf.toLowerCase()}-${slug(b.municipio)}`;
+    a.push({id: b.id, nombre: b.nombre, uf, region: uf, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: null, texto: '', nota: '',
+      fecha: b.puntos.reduce((m, p) => p.fecha > m ? p.fecha : m, ''), fuente: uf === 'SP' ? 'CETESB' : 'IMA', puntos: b.puntos, historial: b.historial});
+  }
+  return a;
+}
+
+/** Decide para una playa y un día del pronóstico (índice d). */
+export function evaluar(b, clima, d, hoy = hoyBrasil()) {
+  const c = clima.zonas[b.clima], M = clima.mar[b.mar], ok = b.puntos.map(p => p.ok), con = ok.filter(x => x != null), n = ok.length, si = ok.filter(x => x === 1).length, f = corta(b.fecha);
+  const h = b.historial.slice(-6).map(e => e[1]).filter(x => typeof x === 'number'), r = h.length ? h.reduce((x, y) => x + y, 0) / h.length : 0, u = con.length ? frac(con) : 0;
+  const ola = M?.olas?.[d] == null ? null : M.olas[d] * FACTOR[b.exposicion], raf = c?.rafagas[d], llueve = c ? Math.max(c.lluvia_mm[d], d ? c.lluvia_mm[d - 1] : c.lluvia_ayer) >= 5 : false;
+  const viento = !!(c && b.nordeste && raf >= 45 && c.viento_dir[d] <= 100), m = [];
+  let v = 'si';
+  if (!con.length) { v = 'nd'; m.push(`no hay una muestra vigente (la última es del ${f})`); }
+  else if (!si) { v = 'no'; m.push(`demasiada bacteria fecal en ${n > 1 ? `sus ${n} puntos` : 'su único punto'}, según el control del ${f}`); }
+  else {
+    if (u < 1) m.push(`agua apta en ${si} de sus ${n} puntos`);
+    if (h.length > 2 && r < .7) m.push('en los últimos boletines cambió seguido');
+    if (b.verano != null && b.verano < 60) m.push('el verano pasado dio casi siempre impropia');
+    if (llueve) m.push('lluvia: esperá 24 horas');
+    if (ola > 1.5) m.push('mar fuerte para nadar');
+    if (dias(hoy, b.fecha) > 21) m.push('la medición tiene más de 3 semanas');
+    if (m.length) v = 'ojo';
+    else m.push(viento ? 'agua apta, pero con mucho viento' : h.length > 2 ? 'agua apta y con buen historial' : 'agua apta en el último control');
+  }
+  // Donde no hay dato del verano pasado, sus 10 puntos pasan al historial
+  const agua = u * 35 + (b.verano == null ? r * 25 : r * 15 + b.verano / 10), mar = ola == null ? .5 : entre(1 - (ola - .6) / 1.4, 0, 1);
+  const cli = c ? entre(1 - c.lluvia_prob[d] / 250 - Math.max(0, c.sensacion[d] - 36) * .04 - (viento ? .35 : raf > 50 ? .1 : 0), 0, 1) : .5;
+  return {v, motivos: m, puntaje: v === 'si' || v === 'ojo' ? Math.round(agua + mar * 20 + cli * 20) : null, ola, viento, aptos: si, medidos: n,
+    dia: c && {tmax: c.tmax[d], sensacion: c.sensacion[d], lluvia_prob: c.lluvia_prob[d], lluvia_mm: c.lluvia_mm[d], uv: c.uv[d], rafagas: raf, viento_dir: c.viento_dir[d], sol: c.sol?.[d]},
+    agua: M?.agua?.[d] ?? null, periodo: M?.periodo?.[d] ?? null, marea: M?.marea?.[d] ?? []};
+}
+export const ordenar = (x, y) => ORDEN[x.e.v] - ORDEN[y.e.v] || (y.e.puntaje ?? 0) - (x.e.puntaje ?? 0) || x.b.nombre.localeCompare(y.b.nombre);
+
+/** Página de una playa: propia si es de Río o Búzios; la del municipio en el resto. */
+export const ruta = b => b.uf === 'RJ' ? `/playas/${b.id}/` : `/lugares/${slug(b.municipio)}/#${b.id}`;
+export const lugares = L => {
+  const m = new Map();
+  for (const b of L) { const k = b.region === 'rio' ? 'rio-de-janeiro' : b.region === 'buzios' ? 'buzios' : slug(b.municipio); if (!m.has(k)) m.set(k, {id: k, nombre: b.region === 'rio' ? 'Río de Janeiro' : b.region === 'buzios' ? 'Búzios' : b.municipio, uf: b.uf, playas: []}); m.get(k).playas.push(b); }
+  return [...m.values()];
+};
+
+/** Busca por texto, sin acentos ni «praia de». */
+const limpio = s => slug(s).replace(/^(praia|playa|praias|playas)-(d[aeo]s?-)?/, '');
+export function buscar(L, texto) {
+  const q = limpio(texto); if (!q) return [];
+  const p = b => { const n = limpio(b.nombre); return n === q ? 3 : n.startsWith(q) || q.startsWith(n + '-') ? 2 : n.includes(q) ? 1 : 0; };
+  const r = L.map(b => [p(b), b]).filter(x => x[0]), mx = Math.max(0, ...r.map(x => x[0]));
+  return r.filter(x => x[0] === mx).map(x => x[1]);
+}
+const ALIAS = {rj: 'rio', rio: 'rio', 'rio-de-janeiro': 'rio', 'armacao-dos-buzios': 'buzios', sp: 'SP', 'sao-paulo': 'SP', 'san-pablo': 'SP', sc: 'SC', 'santa-catarina': 'SC', santa: 'SC', floripa: 'florianopolis', camboriu: 'balneario-camboriu', 'balneario': 'balneario-camboriu', 'zona-sul': 'sul', 'zona-sul-de-rio': 'sul', barra: 'barra', 'barra-y-grumari': 'barra'};
+export function enLugar(L, texto) {
+  const s = slug(texto); if (!s || ['brasil', 'brazil', 'todo', 'todas'].includes(s)) return L;
+  const k = ALIAS[s] ?? s, t = L.filter(b => b.region === k || b.region === k.toUpperCase() || b.zona === k || slug(b.municipio) === k);
+  return t.length ? t : L.filter(b => k.length > 3 && slug(b.municipio).includes(k));
+}
