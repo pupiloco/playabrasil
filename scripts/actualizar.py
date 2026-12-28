@@ -8,7 +8,8 @@ queda anotado en estado.json y la página lo muestra.
   3. sc:        apta / impropia por punto en Santa Catarina (IMA)
   4. clima:     pronóstico, mar, marea y sol (Open-Meteo)
   5. valores:   enterococos por 100 ml en Río (archivo "Dados Brutos" del INEA)
-  6. historial: valor medido y calificación de cada muestra, por punto (ver historial.py)
+  6. resto:     apta / impropia por punto en los demás estados (PraiaLimpa, ver resto.py)
+  7. historial: valor medido y calificación de cada muestra, por punto (ver historial.py)
 """
 import csv, html, io, json, os, re, sys, unicodedata, urllib.parse, urllib.request, zipfile
 from datetime import date, datetime, timedelta, timezone
@@ -16,7 +17,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import historial
+import historial, resto
 
 DATOS = Path(__file__).resolve().parent.parent / "sitio" / "datos"
 BRT = timezone(timedelta(hours=-3))
@@ -110,18 +111,18 @@ def slug(s): return norm(s).replace(" ", "-")
 def playa_id(uf, mun, pl): return f"{uf.lower()}-{slug(mun)}-{slug(pl)}"
 
 
-def agrupar(uf, puntos, previo):
+def agrupar(uf, puntos, previo, minimo=100, caja=(-30, -22, -51, -44)):
     """puntos: (municipio, playa, detalle, lat, lon, estado, fecha, id). Una playa junta todos sus puntos."""
-    if len(puntos) < 100: raise ValueError(f"{uf}: llegaron solo {len(puntos)} puntos")
+    if len(puntos) < minimo: raise ValueError(f"{uf}: llegaron solo {len(puntos)} puntos")
     ultima, playas = max(p[6] for p in puntos), {}
     for mun, pl, det, la, lo, ok, f, pid in puntos:
-        if not (mun and pl and -30 < la < -22 and -51 < lo < -44): raise ValueError(f"{uf}: punto incompleto ({mun}, {pl}, {la}, {lo})")
+        if not (mun and pl and caja[0] <= la <= caja[1] and caja[2] <= lo <= caja[3]): raise ValueError(f"{uf}: punto incompleto ({mun}, {pl}, {la}, {lo})")
         vencida = (date.fromisoformat(ultima) - date.fromisoformat(f)).days > VENCE
-        k = playa_id(uf, mun, pl)
+        k = playa_id(resto.UF(uf), mun, pl)
         b = playas.setdefault(k, dict(id=k, nombre=pl, municipio=mun, puntos=[]))
         if pl != b["nombre"] and not pl.isascii(): b["nombre"] = pl  # "Itagua" e "Itaguá": gana la que tiene tilde
         b["puntos"].append(dict(id=pid, nombre=det or pl, ll=[round(la, 5), round(lo, 5)], ok=None if vencida else ok, fecha=f))
-    if sum(x["ok"] is not None for b in playas.values() for x in b["puntos"]) < 100: raise ValueError(f"{uf}: casi no hay puntos con control vigente")
+    if sum(x["ok"] is not None for b in playas.values() for x in b["puntos"]) < minimo: raise ValueError(f"{uf}: casi no hay puntos con control vigente")
     if previo and ultima < previo["fecha"]: raise ValueError(f"{uf}: la fuente devolvió datos más viejos que los publicados")
     viejo = {b["id"]: b["historial"] for b in (previo or {}).get("playas", [])}
     for b in playas.values():
@@ -164,7 +165,32 @@ def sp(): CRUDO["SP"] = json.loads(bajar(CETESB)); return estado_uf("SP", leer_c
 def sc(): CRUDO["SC"] = json.loads(bajar(IMA, cuerpo=b"")); return estado_uf("SC", leer_ima(CRUDO["SC"]))
 
 
-# ---------- 6. historial ----------
+# ---------- 6. los demás estados ----------
+def otros_estados():
+    """Cada estado es independiente: si uno falla, queda su último dato bueno."""
+    f = DATOS / "resto.json"; o = json.loads(f.read_text("utf-8")) if f.exists() else {}
+    g = DATOS / "coordenadas.json"; coord = json.loads(g.read_text("utf-8")) if g.exists() else {}
+    paginas, mal, sin = {}, [], []
+    for k, (camino, _, _) in resto.ESTADOS.items():
+        try: paginas[k] = resto.leer_pagina(bajar(f"{resto.PRAIALIMPA}{camino}/").decode("utf-8", "replace"), k)
+        except Exception as e: mal.append(f"{k}: {type(e).__name__}: {e}"[:160])
+    if not paginas: raise ValueError("; ".join(mal)[:400])
+    hoy = datetime.now(BRT).date()
+    # Lo que no se encontró se vuelve a buscar una vez por mes
+    coord = {k: v for k, v in coord.items() if v[0] is not None or (hoy - date.fromisoformat(v[2])).days < 30}
+    mal += resto.ubicar([(k, x) for k, xs in paginas.items() for x in xs], coord, bajar, hoy.isoformat())
+    g.write_text("{\n" + ",\n".join(f" {json.dumps(k, ensure_ascii=False)}: {json.dumps(v)}" for k, v in sorted(coord.items())) + "\n}\n", "utf-8")
+    for k, xs in paginas.items():
+        pts, s = resto.con_coordenadas(k, xs, coord); sin += s
+        try: o[k] = agrupar(k, pts, o.get(k), 3, resto.ESTADOS[k][2])
+        except Exception as e: mal.append(f"{k}: {e}"[:160])
+    escribir("resto.json", {k: o[k] for k in resto.ESTADOS if k in o})
+    for a in mal: print(f"::notice title=resto::{a}")
+    if sin: print(f"::notice title=resto::Sin ubicar ({len(sin)}): {'; '.join(sin)[:900]}")
+    return f"{sum(len(e['playas']) for e in o.values())} playas en {len(o)} estados; {len(sin)} sin ubicar" + (f". Con problemas: {'; '.join(mal)}"[:260] if mal else "")
+
+
+# ---------- 7. historial ----------
 VERANO = ("2025-12-21", "2026-03-20")
 def guardar_historial():
     d, partes, avisos = DATOS / "historial", [], []
@@ -174,6 +200,8 @@ def guardar_historial():
         n, a = historial.san_pablo(d, pts, bajar); partes.append(f"San Pablo +{n}"); avisos += a
     if "SC" in CRUDO:
         n, a = historial.santa_catarina(d, CRUDO["SC"], lambda m, b: playa_id("SC", titulo(m), titulo(b)), bajar, titulo); partes.append(f"Santa Catarina +{n}"); avisos += a
+    f = DATOS / "resto.json"
+    if f.exists(): partes.append(f"demás estados +{historial.resto(d, json.loads(f.read_text('utf-8')))}")
     # El historial por playa y el verano pasado salen de las muestras guardadas
     o = leer("otros.json")
     for uf, x in o.items():
@@ -192,7 +220,8 @@ def guardar_historial():
 def zonas_otros():
     """Un punto de pronóstico por municipio: el del medio de su costa."""
     z = {}
-    for uf, d in leer("otros.json").items():
+    f = DATOS / "resto.json"
+    for uf, d in (leer("otros.json") | (json.loads(f.read_text("utf-8")) if f.exists() else {})).items():
         for b in d["playas"]: z.setdefault(f"{uf.lower()}-{slug(b['municipio'])}", []).extend(p["ll"] for p in b["puntos"])
     return {k: tuple(sorted(v)[len(v) // 2]) for k, v in z.items()}
 
@@ -334,7 +363,7 @@ def valores():
 
 def main():
     est, bien, hoy = leer("estado.json"), 0, datetime.now(BRT)
-    for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("clima", clima), ("valores", valores), ("historial", guardar_historial)):
+    for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("resto", otros_estados), ("clima", clima), ("valores", valores), ("historial", guardar_historial)):
         try:
             d = f(); est["fuentes"][nombre] = dict(ok=True, ultimo_ok=hoy.date().isoformat(), detalle=d); bien += 1; print("OK   ", nombre, d)
         except Exception as e:

@@ -18,6 +18,7 @@ IMA_CSV = "https://balneabilidade.ima.sc.gov.br/relatorio/exportarCSV"
 DESDE = 2025
 UNIDAD = {"RJ": "NMP de enterococos por 100 ml", "SP": "UFC de enterococos por 100 ml", "SC": "NMP de E. coli por 100 ml"}
 LIMITES = {"RJ": [100, 400], "SP": [100, 400], "SC": [800, 2000]}
+PROPIOS = set(UNIDAD)  # estados con lector propio; de los demás solo hay calificación
 LLUVIA = {"ausente": 0, "fraca": 1, "moderada": 2, "intensa": 3}
 
 
@@ -27,12 +28,12 @@ def norm(s):
 
 
 # ---------- almacén ----------
-def lugar(uf, municipio, region=None): return {"rio": "rio-de-janeiro", "buzios": "buzios"}.get(region) or norm(municipio).replace(" ", "-")
+def lugar(uf, municipio, region=None): return {"rio": "rio-de-janeiro", "buzios": "buzios"}.get(region) or norm(municipio).replace(" ", "-") + ("" if uf in PROPIOS else "-rj" if uf == "RI" else f"-{uf.lower()}")
 
 
 def abrir(dir_, k, uf):
     f = dir_ / f"{k}.json"
-    return json.loads(f.read_text("utf-8")) if f.exists() else {"uf": uf, "unidad": UNIDAD[uf], "limites": LIMITES[uf], "playas": {}}
+    return json.loads(f.read_text("utf-8")) if f.exists() else {"uf": uf, "unidad": UNIDAD.get(uf), "limites": LIMITES.get(uf), "playas": {}}
 
 
 def guardar(dir_, k, d):
@@ -300,4 +301,12 @@ def rio(dir_, playas, boletines, valores):
                 ms += [[x["fecha"], None, f"{'<' if x.get('menor') else '>' if x.get('mayor') else ''}{x['valor']}" if x.get("menor") or x.get("mayor") else x["valor"]] for x in (valores.get("puntos") or {}).get(f"{b['id']}/{i}", [])]
                 filas.append((lugar("RJ", "", reg), b["id"], str(i), p["nombre"], ms))
         n += _lote(dir_, "RJ", filas)
+    return n
+
+
+def resto(dir_, estados):
+    """Los demás estados: la calificación de cada boletín, una por punto y fecha."""
+    n = 0
+    for uf, e in estados.items():
+        n += _lote(dir_, uf, [(lugar(uf, b["municipio"]), b["id"], p["id"], p["nombre"], [[p["fecha"], p["ok"]]]) for b in e["playas"] for p in b["puntos"] if p["ok"] is not None])
     return n
