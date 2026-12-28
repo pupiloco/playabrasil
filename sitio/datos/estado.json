@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-28T15:27:44-03:00",
+ "corrida": "2026-12-28T15:38:23-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
@@ -9,7 +9,7 @@
   "clima": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "194 zonas, del 2026-12-28 al 2027-01-04"
+   "detalle": "215 zonas, del 2026-12-28 al 2027-01-04"
   },
   "valores": {
    "ok": false,
@@ -39,7 +39,7 @@
   "argentina": {
    "ok": true,
    "ultimo_ok": "2026-12-28",
-   "detalle": "46 playas en 8 provincias; último informe de CARU, 2026-12-21"
+   "detalle": "102 playas en 8 provincias; último informe de CARU, 2026-12-21. 1 avisos"
   }
  }
 }

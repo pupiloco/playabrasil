@@ -1,6 +1,6 @@
 # Playas de Beberibe, 2026-12-28
 
-Actualizado 2026-12-28T15:27:44-03:00. Última muestra de agua: 2026-11-24.
+Actualizado 2026-12-28T15:38:23-03:00. Última muestra de agua: 2026-11-24.
 
 ## Beberibe (CE)
 

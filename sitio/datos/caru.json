@@ -103,6 +103,814 @@
    -32.18991,
    -58.16071,
    "Balneario San José"
+  ],
+  "bue-punta-indio-punta-del-indio": [
+   -35.27263,
+   -57.22659,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-san-clemente-del-tuyu": [
+   -36.35539,
+   -56.71562,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-las-toninas": [
+   -36.48734,
+   -56.6918,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-chica": [
+   -36.50826,
+   -56.6904,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-santa-teresita": [
+   -36.54282,
+   -56.68794,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-mar-del-tuyu": [
+   -36.5814,
+   -56.68668,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-del-este": [
+   -36.61094,
+   -56.68479,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-aguas-verdes": [
+   -36.63685,
+   -56.6822,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-la-lucila-del-mar": [
+   -36.65839,
+   -56.67929,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-azul": [
+   -36.67042,
+   -56.67795,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-san-bernardo": [
+   -36.68605,
+   -56.67646,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-mar-de-ajo": [
+   -36.72098,
+   -56.67346,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-nueva-atlantis": [
+   -36.76344,
+   -56.67429,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-punta-medanos": [
+   -36.87987,
+   -56.66643,
+   "costa de OpenStreetMap"
+  ],
+  "bue-partido-de-la-costa-costa-esmeralda": [
+   -37.02616,
+   -56.78388,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-pinamar": [
+   -37.11218,
+   -56.84978,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-ostende": [
+   -37.13229,
+   -56.86718,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-valeria-del-mar": [
+   -37.14597,
+   -56.87623,
+   "costa de OpenStreetMap"
+  ],
+  "bue-pinamar-carilo": [
+   -37.16598,
+   -56.8914,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-villa-gesell": [
+   -37.25765,
+   -56.96405,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-mar-de-las-pampas": [
+   -37.3287,
+   -57.01732,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-las-gaviotas": [
+   -37.33895,
+   -57.0234,
+   "costa de OpenStreetMap"
+  ],
+  "bue-villa-gesell-mar-azul": [
+   -37.34663,
+   -57.02825,
+   "costa de OpenStreetMap"
+  ],
+  "bue-mar-chiquita-mar-chiquita": [
+   -37.74926,
+   -57.42207,
+   "costa de OpenStreetMap"
+  ],
+  "bue-mar-chiquita-mar-de-cobo": [
+   -37.77506,
+   -57.44711,
+   "costa de OpenStreetMap"
+  ],
+  "bue-mar-chiquita-santa-clara-del-mar": [
+   -37.83829,
+   -57.49802,
+   "costa de OpenStreetMap"
+  ],
+  "bue-chapadmalal-chapadmalal": [
+   -38.19934,
+   -57.6757,
+   "costa de OpenStreetMap"
+  ],
+  "bue-general-alvarado-miramar": [
+   -38.2755,
+   -57.83174,
+   "costa de OpenStreetMap"
+  ],
+  "bue-general-alvarado-mar-del-sud": [
+   -38.34859,
+   -57.98958,
+   "costa de OpenStreetMap"
+  ],
+  "bue-general-alvarado-centinela-del-mar": [
+   -38.43909,
+   -58.2194,
+   "costa de OpenStreetMap"
+  ],
+  "bue-loberia-arenas-verdes": [
+   -38.54958,
+   -58.55828,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-costa-bonita": [
+   -38.56335,
+   -58.62827,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-quequen": [
+   -38.58178,
+   -58.71059,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-necochea": [
+   -38.5851,
+   -58.72774,
+   "costa de OpenStreetMap"
+  ],
+  "bue-necochea-el-cano": [
+   -38.58996,
+   -58.74323,
+   "costa de OpenStreetMap"
+  ],
+  "bue-san-cayetano-balneario-san-cayetano": [
+   -38.75513,
+   -59.43085,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-orense": [
+   -38.80944,
+   -59.7343,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-claromeco": [
+   -38.86081,
+   -60.06702,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-dunamar": [
+   -38.86261,
+   -60.08561,
+   "costa de OpenStreetMap"
+  ],
+  "bue-tres-arroyos-reta": [
+   -38.90402,
+   -60.34347,
+   "costa de OpenStreetMap"
+  ],
+  "bue-coronel-dorrego-marisol": [
+   -38.93238,
+   -60.53266,
+   "costa de OpenStreetMap"
+  ],
+  "bue-monte-hermoso-sauce-grande": [
+   -38.99638,
+   -61.21144,
+   "costa de OpenStreetMap"
+  ],
+  "bue-monte-hermoso-monte-hermoso": [
+   -38.98914,
+   -61.30484,
+   "costa de OpenStreetMap"
+  ],
+  "bue-coronel-rosales-pehuen-co": [
+   -39.00451,
+   -61.55382,
+   "costa de OpenStreetMap"
+  ],
+  "bue-patagones-bahia-san-blas": [
+   -40.55356,
+   -62.22845,
+   "costa de OpenStreetMap"
+  ],
+  "bue-patagones-los-pocitos": [
+   -40.43243,
+   -62.42331,
+   "costa de OpenStreetMap"
+  ]
+ },
+ "ciano": {
+  "alberti|rio salado puente la daga": [
+   null,
+   "2026-12-22",
+   -35.06947,
+   -60.24369
+  ],
+  "alberti|rio salado ruta 5": [
+   "verde",
+   "2026-12-22",
+   -35.06111,
+   -60.29208
+  ],
+  "alberti|puente achupallas": [
+   "naranja",
+   "2026-12-22",
+   -35.08875,
+   -60.11042
+  ],
+  "alem|laguna san bartolo": [
+   "verde",
+   "2026-12-22",
+   -34.45561,
+   -61.47736
+  ],
+  "avellaneda|reserva costanera sur": [
+   "verde",
+   "2026-12-22",
+   -34.66558,
+   -58.30355
+  ],
+  "avellaneda|laguna la saladita": [
+   null,
+   "2026-12-22",
+   -34.67242,
+   -58.34047
+  ],
+  "balcarce|laguna la brava": [
+   "amarillo",
+   "2026-12-22",
+   -37.86639,
+   -57.98267
+  ],
+  "benito juarez|laguna san antonio": [
+   "verde",
+   "2026-12-22",
+   -37.62992,
+   -59.87481
+  ],
+  "benito juarez|laguna el chifle": [
+   "verde",
+   "2026-12-22",
+   -37.40681,
+   -59.79925
+  ],
+  "berazategui|balneario de hudson": [
+   "verde",
+   "2026-12-22",
+   -34.7535,
+   -58.10778
+  ],
+  "berisso|balneario municipal": [
+   "verde",
+   "2026-12-22",
+   -34.91828,
+   -57.74064
+  ],
+  "berisso|palo blanco": [
+   "verde",
+   "2026-12-22",
+   -34.85542,
+   -57.83764
+  ],
+  "berisso|la balandra": [
+   "verde",
+   "2026-12-22",
+   -34.92864,
+   -57.71717
+  ],
+  "bragado|laguna de bragado": [
+   "verde",
+   "2026-12-22",
+   -35.08753,
+   -60.47053
+  ],
+  "carmen de areco|rio areco": [
+   null,
+   "2026-12-22",
+   -34.35203,
+   -59.81725
+  ],
+  "chacabuco|laguna de rocha": [
+   "naranja",
+   "2026-12-22",
+   -34.69306,
+   -60.68442
+  ],
+  "chascomus|laguna de chascomus muelle": [
+   "naranja",
+   "2026-12-22",
+   -35.58275,
+   -58.01798
+  ],
+  "chascomus|laguna de chascomus puerto aventura chas 2": [
+   "naranja",
+   "2026-12-22",
+   -35.58456,
+   -58.00383
+  ],
+  "chivilcoy|parque lagunario martija camping": [
+   null,
+   "2026-12-22",
+   -34.83736,
+   -60.10381
+  ],
+  "chivilcoy|zona de recreo": [
+   null,
+   "2026-12-22",
+   -35.12475,
+   -59.95569
+  ],
+  "colon|lago municipal de colon compuerta 1": [
+   null,
+   "2026-12-22",
+   -33.91306,
+   -61.10833
+  ],
+  "colon|lago municipal de colon compuerta 2": [
+   null,
+   "2026-12-22",
+   -33.92228,
+   -61.09675
+  ],
+  "coronel pringles|dique paso de las piedras": [
+   "verde",
+   "2026-12-22",
+   -38.35669,
+   -61.75639
+  ],
+  "daireaux|laguna de juancho": [
+   "amarillo",
+   "2026-12-22",
+   -36.70958,
+   -61.55108
+  ],
+  "ensenada|la pergola": [
+   "verde",
+   "2026-12-22",
+   -34.80592,
+   -57.98292
+  ],
+  "ensenada|parador 4": [
+   "verde",
+   "2026-12-22",
+   -34.82928,
+   -57.95008
+  ],
+  "ensenada|rio santiago": [
+   "verde",
+   "2026-12-22",
+   -34.83392,
+   -57.88028
+  ],
+  "ensenada|club regatas": [
+   "verde",
+   "2026-12-22",
+   -34.84044,
+   -57.91858
+  ],
+  "ensenada|delta canal santiago": [
+   "verde",
+   "2026-12-22",
+   -34.85181,
+   -57.89006
+  ],
+  "general belgrano|ruta 3 gral belgrano municipio general belgrano cuenca rio salado": [
+   null,
+   "2026-12-22",
+   -35.65019,
+   -58.84992
+  ],
+  "general belgrano|camping general belgrano": [
+   null,
+   "2026-12-22",
+   -35.74847,
+   -58.49661
+  ],
+  "general paz|laguna de ranchos": [
+   null,
+   "2026-12-22",
+   -35.50833,
+   -58.32583
+  ],
+  "general pueyrredon|laguna de los padres punto compuerta arroyo latapera": [
+   "naranja",
+   "2026-12-22",
+   -37.9345,
+   -57.72286
+  ],
+  "general pueyrredon|laguna de los padres cabecera de pista norte": [
+   "amarillo",
+   "2026-12-22",
+   -37.92914,
+   -57.73631
+  ],
+  "general pueyrredon|laguna de los padres centro de actividades nauticas": [
+   "verde",
+   "2026-12-22",
+   -37.94272,
+   -57.7265
+  ],
+  "general madariaga|laguna la larga": [
+   null,
+   "2026-12-22",
+   -36.9495,
+   -57.11042
+  ],
+  "general madariaga|laguna el carbon": [
+   "verde",
+   "2026-12-22",
+   -36.95056,
+   -57.07958
+  ],
+  "general madariaga|laguna los horcones": [
+   "verde",
+   "2026-12-22",
+   -37.06653,
+   -56.98733
+  ],
+  "general madariaga|laguna la salada grande": [
+   "naranja",
+   "2026-12-22",
+   -36.89111,
+   -56.96167
+  ],
+  "general pinto|laguna la salada": [
+   "naranja",
+   "2026-12-22",
+   -34.739,
+   -62.21136
+  ],
+  "guamini|laguna del monte": [
+   "verde",
+   "2026-12-22",
+   -37.02081,
+   -62.47672
+  ],
+  "guamini|laguna cochico": [
+   "verde",
+   "2026-12-22",
+   -36.94497,
+   -62.31456
+  ],
+  "junin|laguna de gomez espigon 1": [
+   "amarillo",
+   "2026-12-22",
+   -34.66033,
+   -61.02339
+  ],
+  "junin|laguna de gomez museo mumpa": [
+   "verde",
+   "2026-12-22",
+   -34.66342,
+   -61.01939
+  ],
+  "junin|laguna de gomez alquiler kayak": [
+   "amarillo",
+   "2026-12-22",
+   -34.65961,
+   -61.02758
+  ],
+  "la plata|lago del bosque": [
+   null,
+   "2026-12-22",
+   -34.91025,
+   -57.93803
+  ],
+  "la plata|lago rep de los ninos": [
+   null,
+   "2026-12-22",
+   -34.88236,
+   -58.01761
+  ],
+  "la plata|laguna parque saavedra": [
+   null,
+   "2026-12-22",
+   -34.93067,
+   -57.9415
+  ],
+  "laprida|laguna del paraiso": [
+   "verde",
+   "2026-12-22",
+   -37.56775,
+   -60.80097
+  ],
+  "las flores|laguna del difunto manuel": [
+   "verde",
+   "2026-12-22",
+   -36.00942,
+   -59.0755
+  ],
+  "lezama|laguna chis chis": [
+   "naranja",
+   "2026-12-22",
+   -35.75622,
+   -57.93822
+  ],
+  "lezama|laguna tablillas": [
+   "naranja",
+   "2026-12-22",
+   -35.80811,
+   -58.04642
+  ],
+  "lezama|laguna las barrancas": [
+   "naranja",
+   "2026-12-22",
+   -35.90711,
+   -58.04394
+  ],
+  "lobos|laguna de lobos": [
+   "naranja",
+   "2026-12-22",
+   -35.27561,
+   -59.12925
+  ],
+  "lujan|club nautico": [
+   null,
+   "2026-12-22",
+   -34.59389,
+   -59.19564
+  ],
+  "lujan|rn quinta cogordia": [
+   null,
+   "2026-12-22",
+   -34.5765,
+   -59.12878
+  ],
+  "magdalena|balneario magdalena": [
+   "verde",
+   "2026-12-22",
+   -35.03075,
+   -57.50556
+  ],
+  "magdalena|balneario atalaya": [
+   "verde",
+   "2026-12-22",
+   -35.01392,
+   -57.53406
+  ],
+  "mar chiquita|parque lago rampa": [
+   null,
+   "2026-12-22",
+   -37.765,
+   -57.44911
+  ],
+  "mar chiquita|parque lago cartel": [
+   null,
+   "2026-12-22",
+   -37.76497,
+   -57.45092
+  ],
+  "mercedes|parque municipal independencia": [
+   null,
+   "2026-12-22",
+   -34.63428,
+   -59.43739
+  ],
+  "mercedes|arroyo balta": [
+   null,
+   "2026-12-22",
+   -34.64556,
+   -59.30017
+  ],
+  "mercedes|laguna gliptodontes": [
+   null,
+   "2026-12-22",
+   -34.64444,
+   -59.30047
+  ],
+  "mercedes|laguna de las gallaretas": [
+   null,
+   "2026-12-22",
+   -34.64292,
+   -59.30156
+  ],
+  "monte hermoso|laguna sauce grande": [
+   "amarillo",
+   "2026-12-22",
+   -38.93433,
+   -61.38308
+  ],
+  "navarro|balneario": [
+   "verde",
+   "2026-12-22",
+   -35.01253,
+   -59.28575
+  ],
+  "9 de julio|laguna del parque gral san martin": [
+   "verde",
+   "2026-12-22",
+   -35.43919,
+   -60.87639
+  ],
+  "pehuajo|laguna la salada": [
+   "naranja",
+   "2026-12-22",
+   -35.77814,
+   -61.91039
+  ],
+  "pehuajo|laguna canadon": [
+   "naranja",
+   "2026-12-22",
+   -35.76694,
+   -61.85517
+  ],
+  "quilmes|pejerrey club": [
+   "verde",
+   "2026-12-22",
+   -34.70894,
+   -58.221
+  ],
+  "ramallo|bajada calle gomendio": [
+   "verde",
+   "2026-12-22",
+   -33.48,
+   -59.99492
+  ],
+  "rauch|lago del balneario": [
+   "verde",
+   "2026-12-22",
+   -36.76842,
+   -59.10386
+  ],
+  "rivadavia|laguna cuero de zorro": [
+   "verde",
+   "2026-12-22",
+   -35.75533,
+   -62.91278
+  ],
+  "roque perez|rio salado": [
+   null,
+   "2026-12-22",
+   -35.37483,
+   -59.32408
+  ],
+  "san antonio de areco|zona balneario": [
+   null,
+   "2026-12-22",
+   -34.24061,
+   -59.47644
+  ],
+  "san antonio de areco|club de pescadores areco": [
+   null,
+   "2026-12-22",
+   -34.24053,
+   -59.49925
+  ],
+  "san fernando|nueva esperanza": [
+   null,
+   "2026-12-22",
+   -34.10808,
+   -58.78319
+  ],
+  "san fernando|arroyo borches": [
+   null,
+   "2026-12-22",
+   -34.07492,
+   -58.44328
+  ],
+  "san fernando|parque nautico": [
+   null,
+   "2026-12-22",
+   -34.44253,
+   -58.53056
+  ],
+  "san isidro|espig12": [
+   "verde",
+   "2026-12-22",
+   -34.45028,
+   -58.50447
+  ],
+  "san isidro|pache2": [
+   null,
+   "2026-12-22",
+   -34.48436,
+   -58.47947
+  ],
+  "san miguel del monte|laguna de monte": [
+   "naranja",
+   "2026-12-22",
+   -35.46158,
+   -58.80547
+  ],
+  "tapalque|punta tello sitio 1": [
+   "verde",
+   "2026-12-22",
+   -36.37289,
+   -60.03189
+  ],
+  "tapalque|balneario sitio 2": [
+   "verde",
+   "2026-12-22",
+   -36.34842,
+   -60.03486
+  ],
+  "tigre|rsarc rio sarmiento entre arroyo reyes y curubica": [
+   null,
+   "2026-12-22",
+   -34.38572,
+   -58.57797
+  ],
+  "tigre|ra rio anquetera": [
+   null,
+   "2026-12-22",
+   -34.31831,
+   -58.58317
+  ],
+  "tigre|ca canal arias y rio parana": [
+   null,
+   "2026-12-22",
+   -34.27286,
+   -58.65497
+  ],
+  "tigre|rcara rio carapachay": [
+   null,
+   "2026-12-22",
+   -34.36161,
+   -58.62675
+  ],
+  "tigre|avv arroyo abravieja": [
+   null,
+   "2026-12-22",
+   -34.41122,
+   -58.55739
+  ],
+  "tigre|rsalp arroyo la perla y rio sarmiento": [
+   null,
+   "2026-12-22",
+   -34.38236,
+   -58.55883
+  ],
+  "tigre|d5 arroyo gelvez": [
+   null,
+   "2026-12-22",
+   -34.36869,
+   -58.59225
+  ],
+  "tornquist|dique paso de las piedras": [
+   "verde",
+   "2026-12-22",
+   -38.34856,
+   -61.73747
+  ],
+  "trenque lauquen|laguna hinojo": [
+   "naranja",
+   "2026-12-22",
+   -35.90644,
+   -62.47931
+  ],
+  "veinticinco de mayo|laguna las mulitas": [
+   "verde",
+   "2026-12-22",
+   -35.43764,
+   -60.15636
+  ],
+  "veinticinco de mayo|rio salado ruta 30": [
+   null,
+   "2026-12-22",
+   -35.22214,
+   -59.71792
+  ],
+  "vicente lopez|bajada de vergara": [
+   "verde",
+   "2026-12-22",
+   -34.51831,
+   -58.46972
   ]
  }
 }

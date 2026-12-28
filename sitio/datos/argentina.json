@@ -3,6 +3,448 @@
   "fecha": "2026-12-28",
   "playas": [
    {
+    "id": "bue-berazategui-balneario-de-hudson",
+    "nombre": "Balneario de Hudson",
+    "municipio": "Berazategui",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Balneario de Hudson",
+      "ll": [
+       -34.7535,
+       -58.10778
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-berisso-la-balandra",
+    "nombre": "La Balandra",
+    "municipio": "Berisso",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "texto": "El municipio la promociona como balneario habilitado.",
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "La Balandra",
+      "ll": [
+       -34.92864,
+       -57.71717
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-berisso-palo-blanco",
+    "nombre": "Palo Blanco",
+    "municipio": "Berisso",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "texto": "El municipio la promociona como balneario habilitado.",
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Palo Blanco",
+      "ll": [
+       -34.85542,
+       -57.83764
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-berisso-playa-municipal",
+    "nombre": "Playa Municipal",
+    "municipio": "Berisso",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "texto": "El municipio la promociona como balneario habilitado.",
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Playa Municipal",
+      "ll": [
+       -34.91828,
+       -57.74064
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-chapadmalal-chapadmalal",
+    "nombre": "Chapadmalal",
+    "municipio": "Chapadmalal",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Chapadmalal",
+      "ll": [
+       -38.19934,
+       -57.6757
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-coronel-dorrego-marisol",
+    "nombre": "Marisol",
+    "municipio": "Coronel Dorrego",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Marisol",
+      "ll": [
+       -38.93238,
+       -60.53266
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-coronel-rosales-pehuen-co",
+    "nombre": "Pehuen Có",
+    "municipio": "Coronel Rosales",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Pehuen Có",
+      "ll": [
+       -39.00451,
+       -61.55382
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-ensenada-punta-lara-la-pergola",
+    "nombre": "Punta Lara, La Pérgola",
+    "municipio": "Ensenada",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Punta Lara, La Pérgola",
+      "ll": [
+       -34.80592,
+       -57.98292
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-ensenada-punta-lara-parador-4",
+    "nombre": "Punta Lara, Parador 4",
+    "municipio": "Ensenada",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Punta Lara, Parador 4",
+      "ll": [
+       -34.82928,
+       -57.95008
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-general-alvarado-centinela-del-mar",
+    "nombre": "Centinela del Mar",
+    "municipio": "General Alvarado",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Centinela del Mar",
+      "ll": [
+       -38.43909,
+       -58.2194
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-general-alvarado-mar-del-sud",
+    "nombre": "Mar del Sud",
+    "municipio": "General Alvarado",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Mar del Sud",
+      "ll": [
+       -38.34859,
+       -57.98958
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-general-alvarado-miramar",
+    "nombre": "Miramar",
+    "municipio": "General Alvarado",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Región Mar del Plata",
+    "url": "https://regionmardelplata.com/noticias/intendente-de-general-alvarado-confirma-calidad-del-agua-tras-reunion-con-26380",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "Seis balnearios tienen Bandera Azul, un sello que pide agua de calidad excelente. En julio de 2026 el municipio informó que el agua de mar cumplía la norma, sin publicar los valores.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Miramar",
+      "ll": [
+       -38.2755,
+       -57.83174
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-loberia-arenas-verdes",
+    "nombre": "Arenas Verdes",
+    "municipio": "Lobería",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Arenas Verdes",
+      "ll": [
+       -38.54958,
+       -58.55828
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-magdalena-atalaya",
+    "nombre": "Atalaya",
+    "municipio": "Magdalena",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "Cianosemáforo de la Provincia de Buenos Aires",
+    "url": "https://www.gba.gob.ar/cianobacterias",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Atalaya",
+      "ll": [
+       -35.01392,
+       -57.53406
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-magdalena-balneario-magdalena",
+    "nombre": "Balneario Magdalena",
+    "municipio": "Magdalena",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "Cianosemáforo de la Provincia de Buenos Aires",
+    "url": "https://www.gba.gob.ar/cianobacterias",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Balneario Magdalena",
+      "ll": [
+       -35.03075,
+       -57.50556
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-mar-chiquita-mar-chiquita",
+    "nombre": "Mar Chiquita",
+    "municipio": "Mar Chiquita",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Mar Chiquita",
+      "ll": [
+       -37.74926,
+       -57.42207
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-mar-chiquita-mar-de-cobo",
+    "nombre": "Mar de Cobo",
+    "municipio": "Mar Chiquita",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Mar de Cobo",
+      "ll": [
+       -37.77506,
+       -57.44711
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-mar-chiquita-santa-clara-del-mar",
+    "nombre": "Santa Clara del Mar",
+    "municipio": "Mar Chiquita",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Santa Clara del Mar",
+      "ll": [
+       -37.83829,
+       -57.49802
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
     "id": "bue-mar-del-plata-balneario-alfonsina",
     "nombre": "Balneario Alfonsina",
     "municipio": "Mar del Plata",
@@ -561,29 +1003,952 @@
     "bien": "calidad «excelente» según el municipio, diciembre de 2026"
    },
    {
-    "id": "bue-vicente-lopez-costa-de-vicente-lopez",
-    "nombre": "Costa de Vicente López",
-    "municipio": "Vicente López",
-    "origen": "pub",
+    "id": "bue-monte-hermoso-monte-hermoso",
+    "nombre": "Monte Hermoso",
+    "municipio": "Monte Hermoso",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Monte Hermoso",
+      "ll": [
+       -38.98914,
+       -61.30484
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-monte-hermoso-sauce-grande",
+    "nombre": "Sauce Grande",
+    "municipio": "Monte Hermoso",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Sauce Grande",
+      "ll": [
+       -38.99638,
+       -61.21144
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-necochea-costa-bonita",
+    "nombre": "Costa Bonita",
+    "municipio": "Necochea",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Municipalidad de Necochea",
+    "url": "https://necochea.gov.ar/desde-el-martes-1-de-diciembre-se-amplia-el-operativo-de-guardavidas-en-las-playas-del-distrito/",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "Guardavidas todos los días de 11 a 17.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Costa Bonita",
+      "ll": [
+       -38.56335,
+       -58.62827
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-necochea-el-cano",
+    "nombre": "El Caño",
+    "municipio": "Necochea",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Ecos Diarios",
+    "url": "https://elecos.com.ar/senalizaron-sector-del-cano-para-que-la-gente-no-se-bane",
+    "alertas": [],
+    "porque": "en 2025 se señalizó como contaminada por un desagüe, y no encontramos un análisis posterior",
+    "historial": [],
+    "texto": "Ahí desemboca un desagüe pluvial. En febrero de 2025 el municipio puso carteles de no bañarse por agua contaminada.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "El Caño",
+      "ll": [
+       -38.58996,
+       -58.74323
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-necochea-necochea",
+    "nombre": "Necochea",
+    "municipio": "Necochea",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Municipalidad de Necochea",
+    "url": "https://necochea.gov.ar/desde-el-martes-1-de-diciembre-se-amplia-el-operativo-de-guardavidas-en-las-playas-del-distrito/",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "Guardavidas todos los días de 9 a 20.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Necochea",
+      "ll": [
+       -38.5851,
+       -58.72774
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-necochea-quequen",
+    "nombre": "Quequén",
+    "municipio": "Necochea",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Diario Necochea",
+    "url": "https://diarionecochea.com/2025/01/31/el-sistema-cloacal-de-necochea-estaria-colapsado-por-la-alta-demanda/",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "Según la prensa local, en 2025 las cloacas de la zona salían al mar sin tratamiento en Punta Carballido. Guardavidas todos los días de 9 a 20.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Quequén",
+      "ll": [
+       -38.58178,
+       -58.71059
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-aguas-verdes",
+    "nombre": "Aguas Verdes",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Aguas Verdes",
+      "ll": [
+       -36.63685,
+       -56.6822
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-costa-azul",
+    "nombre": "Costa Azul",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Costa Azul",
+      "ll": [
+       -36.67042,
+       -56.67795
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-costa-chica",
+    "nombre": "Costa Chica",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Costa Chica",
+      "ll": [
+       -36.50826,
+       -56.6904
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-costa-del-este",
+    "nombre": "Costa del Este",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Costa del Este",
+      "ll": [
+       -36.61094,
+       -56.68479
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-costa-esmeralda",
+    "nombre": "Costa Esmeralda",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Costa Esmeralda",
+      "ll": [
+       -37.02616,
+       -56.78388
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-la-lucila-del-mar",
+    "nombre": "La Lucila del Mar",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "La Lucila del Mar",
+      "ll": [
+       -36.65839,
+       -56.67929
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-las-toninas",
+    "nombre": "Las Toninas",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Las Toninas",
+      "ll": [
+       -36.48734,
+       -56.6918
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-mar-de-ajo",
+    "nombre": "Mar de Ajó",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Mar de Ajó",
+      "ll": [
+       -36.72098,
+       -56.67346
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-mar-del-tuyu",
+    "nombre": "Mar del Tuyú",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Mar del Tuyú",
+      "ll": [
+       -36.5814,
+       -56.68668
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-nueva-atlantis",
+    "nombre": "Nueva Atlantis",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Nueva Atlantis",
+      "ll": [
+       -36.76344,
+       -56.67429
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-punta-medanos",
+    "nombre": "Punta Médanos",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Punta Médanos",
+      "ll": [
+       -36.87987,
+       -56.66643
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-san-bernardo",
+    "nombre": "San Bernardo",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "San Bernardo",
+      "ll": [
+       -36.68605,
+       -56.67646
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-san-clemente-del-tuyu",
+    "nombre": "San Clemente del Tuyú",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "San Clemente del Tuyú",
+      "ll": [
+       -36.35539,
+       -56.71562
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-partido-de-la-costa-santa-teresita",
+    "nombre": "Santa Teresita",
+    "municipio": "Partido de la Costa",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Santa Teresita",
+      "ll": [
+       -36.54282,
+       -56.68794
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-patagones-bahia-san-blas",
+    "nombre": "Bahía San Blas",
+    "municipio": "Patagones",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Bahía San Blas",
+      "ll": [
+       -40.55356,
+       -62.22845
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-patagones-los-pocitos",
+    "nombre": "Los Pocitos",
+    "municipio": "Patagones",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Los Pocitos",
+      "ll": [
+       -40.43243,
+       -62.42331
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-pinamar-carilo",
+    "nombre": "Cariló",
+    "municipio": "Pinamar",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Bandera Azul Argentina",
+    "url": "https://banderaazul.org.ar/index.php/blue-flag-argentina/",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "Los balnearios Cozumel, Hemingway y Neruda tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Cariló",
+      "ll": [
+       -37.16598,
+       -56.8914
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-pinamar-ostende",
+    "nombre": "Ostende",
+    "municipio": "Pinamar",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Fundación Ecológica Pinamar",
+    "url": "https://www.fundacionecologicapinamar.org/post/sab%C3%ADas-que-pinamar-tiene-playas-con-est%C3%A1ndares-europeos-la-ciencia-detr%C3%A1s-de-la-bandera-azul",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Ostende",
+      "ll": [
+       -37.13229,
+       -56.86718
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-pinamar-pinamar",
+    "nombre": "Pinamar",
+    "municipio": "Pinamar",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Fundación Ecológica Pinamar",
+    "url": "https://www.fundacionecologicapinamar.org/post/sab%C3%ADas-que-pinamar-tiene-playas-con-est%C3%A1ndares-europeos-la-ciencia-detr%C3%A1s-de-la-bandera-azul",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Pinamar",
+      "ll": [
+       -37.11218,
+       -56.84978
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-pinamar-valeria-del-mar",
+    "nombre": "Valeria del Mar",
+    "municipio": "Pinamar",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Bandera Azul Argentina",
+    "url": "https://banderaazul.org.ar/index.php/blue-flag-argentina/",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "Los balnearios Hemingway y La Pérgola tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Valeria del Mar",
+      "ll": [
+       -37.14597,
+       -56.87623
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-punta-indio-punta-del-indio",
+    "nombre": "Punta del Indio",
+    "municipio": "Punta Indio",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "Cianosemáforo de la Provincia de Buenos Aires",
+    "url": "https://www.gba.gob.ar/cianobacterias",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Punta del Indio",
+      "ll": [
+       -35.27263,
+       -57.22659
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-quilmes-ribera-de-quilmes",
+    "nombre": "Ribera de Quilmes",
+    "municipio": "Quilmes",
+    "origen": "costa",
     "agua": "río",
     "fuente": "La Nación, sobre la prohibición vigente desde 1975",
     "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
     "alertas": [],
-    "porque": "está prohibido bañarse por la contaminación del Río de la Plata",
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
     "prohibido": 1,
     "puntos": [
      {
-      "id": "pub",
-      "nombre": "Costa de Vicente López",
+      "id": "costa",
+      "nombre": "Ribera de Quilmes",
       "ll": [
-       -34.516,
-       -58.469
+       -34.70894,
+       -58.221
       ],
       "ok": 0,
       "fecha": "2026-12-28"
      }
-    ],
-    "historial": []
+    ]
+   },
+   {
+    "id": "bue-san-cayetano-balneario-san-cayetano",
+    "nombre": "Balneario San Cayetano",
+    "municipio": "San Cayetano",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Balneario San Cayetano",
+      "ll": [
+       -38.75513,
+       -59.43085
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-san-isidro-costa-de-san-isidro",
+    "nombre": "Costa de San Isidro",
+    "municipio": "San Isidro",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Costa de San Isidro",
+      "ll": [
+       -34.45028,
+       -58.50447
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-tres-arroyos-claromeco",
+    "nombre": "Claromecó",
+    "municipio": "Tres Arroyos",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Claromecó",
+      "ll": [
+       -38.86081,
+       -60.06702
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-tres-arroyos-dunamar",
+    "nombre": "Dunamar",
+    "municipio": "Tres Arroyos",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Dunamar",
+      "ll": [
+       -38.86261,
+       -60.08561
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-tres-arroyos-orense",
+    "nombre": "Orense",
+    "municipio": "Tres Arroyos",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Orense",
+      "ll": [
+       -38.80944,
+       -59.7343
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-tres-arroyos-reta",
+    "nombre": "Reta",
+    "municipio": "Tres Arroyos",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Reta",
+      "ll": [
+       -38.90402,
+       -60.34347
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-vicente-lopez-costa-de-vicente-lopez",
+    "nombre": "Costa de Vicente López",
+    "municipio": "Vicente López",
+    "origen": "costa",
+    "agua": "río",
+    "fuente": "La Nación, sobre la prohibición vigente desde 1975",
+    "url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+    "alertas": [],
+    "porque": "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12",
+    "historial": [],
+    "prohibido": 1,
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Costa de Vicente López",
+      "ll": [
+       -34.51831,
+       -58.46972
+      ],
+      "ok": 0,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-villa-gesell-las-gaviotas",
+    "nombre": "Las Gaviotas",
+    "municipio": "Villa Gesell",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Las Gaviotas",
+      "ll": [
+       -37.33895,
+       -57.0234
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-villa-gesell-mar-azul",
+    "nombre": "Mar Azul",
+    "municipio": "Villa Gesell",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Mar Azul",
+      "ll": [
+       -37.34663,
+       -57.02825
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-villa-gesell-mar-de-las-pampas",
+    "nombre": "Mar de las Pampas",
+    "municipio": "Villa Gesell",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "",
+    "url": "",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Mar de las Pampas",
+      "ll": [
+       -37.3287,
+       -57.01732
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
+   },
+   {
+    "id": "bue-villa-gesell-villa-gesell",
+    "nombre": "Villa Gesell",
+    "municipio": "Villa Gesell",
+    "origen": "costa",
+    "agua": "mar",
+    "fuente": "Chequeado",
+    "url": "https://chequeado.com/el-explicador/verano-2026-que-se-sabe-y-que-no-la-contaminacion-en-las-playas-de-argentina-y-uruguay/",
+    "alertas": [],
+    "porque": "no encontramos un análisis de agua publicado",
+    "historial": [],
+    "texto": "La red cloacal del partido no descarga directo al mar.",
+    "puntos": [
+     {
+      "id": "costa",
+      "nombre": "Villa Gesell",
+      "ll": [
+       -37.25765,
+       -56.96405
+      ],
+      "ok": null,
+      "fecha": "2026-12-28"
+     }
+    ]
    }
   ]
  },

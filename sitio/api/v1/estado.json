@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T15:27:44-03:00",
+ "actualizado": "2026-12-28T15:38:23-03:00",
  "licencia": "Citar INEA vía PraiaLimpa, CETESB, IMA, CARU, Obras Sanitarias de Mar del Plata y Open-Meteo (CC BY 4.0)",
  "documentacion": "https://playabrasil.com/conectar/",
  "playas": [
@@ -31367,6 +31367,648 @@
    "url": "https://playabrasil.com/playas/rs-xangri-la-xangri-la/"
   },
   {
+   "id": "bue-berazategui-balneario-de-hudson",
+   "playa": "Balneario de Hudson",
+   "municipio": "Berazategui",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.7535,
+   "lon": -58.10778,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Balneario de Hudson",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 29.8,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 40.7,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-berazategui-balneario-de-hudson/"
+  },
+  {
+   "id": "bue-berisso-la-balandra",
+   "playa": "La Balandra",
+   "municipio": "Berisso",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.92864,
+   "lon": -57.71717,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "La Balandra",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 30.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 45,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-berisso-la-balandra/"
+  },
+  {
+   "id": "bue-berisso-palo-blanco",
+   "playa": "Palo Blanco",
+   "municipio": "Berisso",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.85542,
+   "lon": -57.83764,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Palo Blanco",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 30.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 45,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-berisso-palo-blanco/"
+  },
+  {
+   "id": "bue-berisso-playa-municipal",
+   "playa": "Playa Municipal",
+   "municipio": "Berisso",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.91828,
+   "lon": -57.74064,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Playa Municipal",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 30.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 45,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-berisso-playa-municipal/"
+  },
+  {
+   "id": "bue-chapadmalal-chapadmalal",
+   "playa": "Chapadmalal",
+   "municipio": "Chapadmalal",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.19934,
+   "lon": -57.6757,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Chapadmalal",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20.4,
+   "sensacion_c": 24.6,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 34.2,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-chapadmalal-chapadmalal/"
+  },
+  {
+   "id": "bue-coronel-dorrego-marisol",
+   "playa": "Marisol",
+   "municipio": "Coronel Dorrego",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.93238,
+   "lon": -60.53266,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Marisol",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 22.5,
+   "sensacion_c": 28.2,
+   "lluvia_prob_pct": 36,
+   "rafagas_kmh": 63,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-coronel-dorrego-marisol/"
+  },
+  {
+   "id": "bue-coronel-rosales-pehuen-co",
+   "playa": "Pehuen Có",
+   "municipio": "Coronel Rosales",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -39.00451,
+   "lon": -61.55382,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Pehuen Có",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 23.4,
+   "sensacion_c": 30.1,
+   "lluvia_prob_pct": 49,
+   "rafagas_kmh": 61.6,
+   "uv": 8.8,
+   "url": "https://playabrasil.com/playas/bue-coronel-rosales-pehuen-co/"
+  },
+  {
+   "id": "bue-ensenada-punta-lara-la-pergola",
+   "playa": "Punta Lara, La Pérgola",
+   "municipio": "Ensenada",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.80592,
+   "lon": -57.98292,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Punta Lara, La Pérgola",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 30.2,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 32.8,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-ensenada-punta-lara-la-pergola/"
+  },
+  {
+   "id": "bue-ensenada-punta-lara-parador-4",
+   "playa": "Punta Lara, Parador 4",
+   "municipio": "Ensenada",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.82928,
+   "lon": -57.95008,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Punta Lara, Parador 4",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 30.2,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 32.8,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-ensenada-punta-lara-parador-4/"
+  },
+  {
+   "id": "bue-general-alvarado-centinela-del-mar",
+   "playa": "Centinela del Mar",
+   "municipio": "General Alvarado",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.43909,
+   "lon": -58.2194,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Centinela del Mar",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20,
+   "sensacion_c": 27.5,
+   "lluvia_prob_pct": 3,
+   "rafagas_kmh": 46.4,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-general-alvarado-centinela-del-mar/"
+  },
+  {
+   "id": "bue-general-alvarado-mar-del-sud",
+   "playa": "Mar del Sud",
+   "municipio": "General Alvarado",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.34859,
+   "lon": -57.98958,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Mar del Sud",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20,
+   "sensacion_c": 27.5,
+   "lluvia_prob_pct": 3,
+   "rafagas_kmh": 46.4,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-general-alvarado-mar-del-sud/"
+  },
+  {
+   "id": "bue-general-alvarado-miramar",
+   "playa": "Miramar",
+   "municipio": "General Alvarado",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.2755,
+   "lon": -57.83174,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Región Mar del Plata",
+   "fuente_url": "https://regionmardelplata.com/noticias/intendente-de-general-alvarado-confirma-calidad-del-agua-tras-reunion-con-26380",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Miramar",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20,
+   "sensacion_c": 27.5,
+   "lluvia_prob_pct": 3,
+   "rafagas_kmh": 46.4,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-general-alvarado-miramar/"
+  },
+  {
+   "id": "bue-loberia-arenas-verdes",
+   "playa": "Arenas Verdes",
+   "municipio": "Lobería",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.54958,
+   "lon": -58.55828,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Arenas Verdes",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20.3,
+   "sensacion_c": 26.9,
+   "lluvia_prob_pct": 10,
+   "rafagas_kmh": 51.1,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-loberia-arenas-verdes/"
+  },
+  {
+   "id": "bue-magdalena-atalaya",
+   "playa": "Atalaya",
+   "municipio": "Magdalena",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -35.01392,
+   "lon": -57.53406,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Cianosemáforo de la Provincia de Buenos Aires",
+   "fuente_url": "https://www.gba.gob.ar/cianobacterias",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Atalaya",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 29.5,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 42.5,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-magdalena-atalaya/"
+  },
+  {
+   "id": "bue-magdalena-balneario-magdalena",
+   "playa": "Balneario Magdalena",
+   "municipio": "Magdalena",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -35.03075,
+   "lon": -57.50556,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Cianosemáforo de la Provincia de Buenos Aires",
+   "fuente_url": "https://www.gba.gob.ar/cianobacterias",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Balneario Magdalena",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 29.5,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 42.5,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/"
+  },
+  {
+   "id": "bue-mar-chiquita-mar-chiquita",
+   "playa": "Mar Chiquita",
+   "municipio": "Mar Chiquita",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.74926,
+   "lon": -57.42207,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Mar Chiquita",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 22.6,
+   "sensacion_c": 27.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 47.5,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-mar-chiquita-mar-chiquita/"
+  },
+  {
+   "id": "bue-mar-chiquita-mar-de-cobo",
+   "playa": "Mar de Cobo",
+   "municipio": "Mar Chiquita",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.77506,
+   "lon": -57.44711,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Mar de Cobo",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 22.6,
+   "sensacion_c": 27.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 47.5,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-mar-chiquita-mar-de-cobo/"
+  },
+  {
+   "id": "bue-mar-chiquita-santa-clara-del-mar",
+   "playa": "Santa Clara del Mar",
+   "municipio": "Mar Chiquita",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.83829,
+   "lon": -57.49802,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Santa Clara del Mar",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 22.6,
+   "sensacion_c": 27.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 47.5,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-mar-chiquita-santa-clara-del-mar/"
+  },
+  {
    "id": "bue-mar-del-plata-balneario-alfonsina",
    "playa": "Balneario Alfonsina",
    "municipio": "Mar del Plata",
@@ -32015,16 +32657,1232 @@
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-waikiki/"
   },
   {
+   "id": "bue-monte-hermoso-monte-hermoso",
+   "playa": "Monte Hermoso",
+   "municipio": "Monte Hermoso",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.98914,
+   "lon": -61.30484,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Monte Hermoso",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 23.3,
+   "sensacion_c": 29.5,
+   "lluvia_prob_pct": 45,
+   "rafagas_kmh": 60.5,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-monte-hermoso-monte-hermoso/"
+  },
+  {
+   "id": "bue-monte-hermoso-sauce-grande",
+   "playa": "Sauce Grande",
+   "municipio": "Monte Hermoso",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.99638,
+   "lon": -61.21144,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Sauce Grande",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 23.3,
+   "sensacion_c": 29.5,
+   "lluvia_prob_pct": 45,
+   "rafagas_kmh": 60.5,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-monte-hermoso-sauce-grande/"
+  },
+  {
+   "id": "bue-necochea-costa-bonita",
+   "playa": "Costa Bonita",
+   "municipio": "Necochea",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.56335,
+   "lon": -58.62827,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Municipalidad de Necochea",
+   "fuente_url": "https://necochea.gov.ar/desde-el-martes-1-de-diciembre-se-amplia-el-operativo-de-guardavidas-en-las-playas-del-distrito/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Costa Bonita",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20.2,
+   "sensacion_c": 27,
+   "lluvia_prob_pct": 18,
+   "rafagas_kmh": 58,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-necochea-costa-bonita/"
+  },
+  {
+   "id": "bue-necochea-el-cano",
+   "playa": "El Caño",
+   "municipio": "Necochea",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.58996,
+   "lon": -58.74323,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "en 2025 se señalizó como contaminada por un desagüe, y no encontramos un análisis posterior",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Ecos Diarios",
+   "fuente_url": "https://elecos.com.ar/senalizaron-sector-del-cano-para-que-la-gente-no-se-bane",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "El Caño",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20.2,
+   "sensacion_c": 27,
+   "lluvia_prob_pct": 18,
+   "rafagas_kmh": 58,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-necochea-el-cano/"
+  },
+  {
+   "id": "bue-necochea-necochea",
+   "playa": "Necochea",
+   "municipio": "Necochea",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.5851,
+   "lon": -58.72774,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Municipalidad de Necochea",
+   "fuente_url": "https://necochea.gov.ar/desde-el-martes-1-de-diciembre-se-amplia-el-operativo-de-guardavidas-en-las-playas-del-distrito/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Necochea",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20.2,
+   "sensacion_c": 27,
+   "lluvia_prob_pct": 18,
+   "rafagas_kmh": 58,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-necochea-necochea/"
+  },
+  {
+   "id": "bue-necochea-quequen",
+   "playa": "Quequén",
+   "municipio": "Necochea",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.58178,
+   "lon": -58.71059,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Diario Necochea",
+   "fuente_url": "https://diarionecochea.com/2025/01/31/el-sistema-cloacal-de-necochea-estaria-colapsado-por-la-alta-demanda/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Quequén",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 1,
+   "agua_c": 20.2,
+   "sensacion_c": 27,
+   "lluvia_prob_pct": 18,
+   "rafagas_kmh": 58,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-necochea-quequen/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-aguas-verdes",
+   "playa": "Aguas Verdes",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.63685,
+   "lon": -56.6822,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Aguas Verdes",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-aguas-verdes/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-costa-azul",
+   "playa": "Costa Azul",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.67042,
+   "lon": -56.67795,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Costa Azul",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-azul/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-costa-chica",
+   "playa": "Costa Chica",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.50826,
+   "lon": -56.6904,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Costa Chica",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-chica/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-costa-del-este",
+   "playa": "Costa del Este",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.61094,
+   "lon": -56.68479,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Costa del Este",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-del-este/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-costa-esmeralda",
+   "playa": "Costa Esmeralda",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.02616,
+   "lon": -56.78388,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Costa Esmeralda",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-esmeralda/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-la-lucila-del-mar",
+   "playa": "La Lucila del Mar",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.65839,
+   "lon": -56.67929,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "La Lucila del Mar",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-la-lucila-del-mar/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-las-toninas",
+   "playa": "Las Toninas",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.48734,
+   "lon": -56.6918,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Las Toninas",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-las-toninas/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-mar-de-ajo",
+   "playa": "Mar de Ajó",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.72098,
+   "lon": -56.67346,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Mar de Ajó",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-mar-de-ajo/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-mar-del-tuyu",
+   "playa": "Mar del Tuyú",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.5814,
+   "lon": -56.68668,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Mar del Tuyú",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-mar-del-tuyu/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-nueva-atlantis",
+   "playa": "Nueva Atlantis",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.76344,
+   "lon": -56.67429,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Nueva Atlantis",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-nueva-atlantis/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-punta-medanos",
+   "playa": "Punta Médanos",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.87987,
+   "lon": -56.66643,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Punta Médanos",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-punta-medanos/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-san-bernardo",
+   "playa": "San Bernardo",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.68605,
+   "lon": -56.67646,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "San Bernardo",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-san-bernardo/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-san-clemente-del-tuyu",
+   "playa": "San Clemente del Tuyú",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.35539,
+   "lon": -56.71562,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "San Clemente del Tuyú",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-san-clemente-del-tuyu/"
+  },
+  {
+   "id": "bue-partido-de-la-costa-santa-teresita",
+   "playa": "Santa Teresita",
+   "municipio": "Partido de la Costa",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -36.54282,
+   "lon": -56.68794,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Santa Teresita",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 24.6,
+   "sensacion_c": 25.3,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.6,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-santa-teresita/"
+  },
+  {
+   "id": "bue-patagones-bahia-san-blas",
+   "playa": "Bahía San Blas",
+   "municipio": "Patagones",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -40.55356,
+   "lon": -62.22845,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "lluvia: esperá 24 horas",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Bahía San Blas",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 23,
+   "sensacion_c": 30.1,
+   "lluvia_prob_pct": 97,
+   "rafagas_kmh": 65.5,
+   "uv": 8.4,
+   "url": "https://playabrasil.com/playas/bue-patagones-bahia-san-blas/"
+  },
+  {
+   "id": "bue-patagones-los-pocitos",
+   "playa": "Los Pocitos",
+   "municipio": "Patagones",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -40.43243,
+   "lon": -62.42331,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "lluvia: esperá 24 horas",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Los Pocitos",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 23,
+   "sensacion_c": 30.1,
+   "lluvia_prob_pct": 97,
+   "rafagas_kmh": 65.5,
+   "uv": 8.4,
+   "url": "https://playabrasil.com/playas/bue-patagones-los-pocitos/"
+  },
+  {
+   "id": "bue-pinamar-carilo",
+   "playa": "Cariló",
+   "municipio": "Pinamar",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.16598,
+   "lon": -56.8914,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Bandera Azul Argentina",
+   "fuente_url": "https://banderaazul.org.ar/index.php/blue-flag-argentina/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Cariló",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.3,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 42.5,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-pinamar-carilo/"
+  },
+  {
+   "id": "bue-pinamar-ostende",
+   "playa": "Ostende",
+   "municipio": "Pinamar",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.13229,
+   "lon": -56.86718,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Fundación Ecológica Pinamar",
+   "fuente_url": "https://www.fundacionecologicapinamar.org/post/sab%C3%ADas-que-pinamar-tiene-playas-con-est%C3%A1ndares-europeos-la-ciencia-detr%C3%A1s-de-la-bandera-azul",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Ostende",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.3,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 42.5,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-pinamar-ostende/"
+  },
+  {
+   "id": "bue-pinamar-pinamar",
+   "playa": "Pinamar",
+   "municipio": "Pinamar",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.11218,
+   "lon": -56.84978,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Fundación Ecológica Pinamar",
+   "fuente_url": "https://www.fundacionecologicapinamar.org/post/sab%C3%ADas-que-pinamar-tiene-playas-con-est%C3%A1ndares-europeos-la-ciencia-detr%C3%A1s-de-la-bandera-azul",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Pinamar",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.3,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 42.5,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-pinamar-pinamar/"
+  },
+  {
+   "id": "bue-pinamar-valeria-del-mar",
+   "playa": "Valeria del Mar",
+   "municipio": "Pinamar",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.14597,
+   "lon": -56.87623,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Bandera Azul Argentina",
+   "fuente_url": "https://banderaazul.org.ar/index.php/blue-flag-argentina/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Valeria del Mar",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.3,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 42.5,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-pinamar-valeria-del-mar/"
+  },
+  {
+   "id": "bue-punta-indio-punta-del-indio",
+   "playa": "Punta del Indio",
+   "municipio": "Punta Indio",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -35.27263,
+   "lon": -57.22659,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Cianosemáforo de la Provincia de Buenos Aires",
+   "fuente_url": "https://www.gba.gob.ar/cianobacterias",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Punta del Indio",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 28.1,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 43.2,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-punta-indio-punta-del-indio/"
+  },
+  {
+   "id": "bue-quilmes-ribera-de-quilmes",
+   "playa": "Ribera de Quilmes",
+   "municipio": "Quilmes",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.70894,
+   "lon": -58.221,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Ribera de Quilmes",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 29.8,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 37.4,
+   "uv": 9.3,
+   "url": "https://playabrasil.com/playas/bue-quilmes-ribera-de-quilmes/"
+  },
+  {
+   "id": "bue-san-cayetano-balneario-san-cayetano",
+   "playa": "Balneario San Cayetano",
+   "municipio": "San Cayetano",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.75513,
+   "lon": -59.43085,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Balneario San Cayetano",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.7,
+   "agua_c": 20.8,
+   "sensacion_c": 27.1,
+   "lluvia_prob_pct": 34,
+   "rafagas_kmh": 58,
+   "uv": 9,
+   "url": "https://playabrasil.com/playas/bue-san-cayetano-balneario-san-cayetano/"
+  },
+  {
+   "id": "bue-san-isidro-costa-de-san-isidro",
+   "playa": "Costa de San Isidro",
+   "municipio": "San Isidro",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -34.45028,
+   "lon": -58.50447,
+   "veredicto": "no_apta",
+   "motivos": [
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "La Nación, sobre la prohibición vigente desde 1975",
+   "fuente_url": "https://www.lanacion.com.ar/seguridad/tragedia-en-el-vial-costero-rige-hace-50-anos-la-prohibicion-de-banarse-en-las-aguas-de-la-orilla-nid22122024/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Costa de San Isidro",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": null,
+   "agua_c": null,
+   "sensacion_c": 32,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 36.4,
+   "uv": 9.2,
+   "url": "https://playabrasil.com/playas/bue-san-isidro-costa-de-san-isidro/"
+  },
+  {
+   "id": "bue-tres-arroyos-claromeco",
+   "playa": "Claromecó",
+   "municipio": "Tres Arroyos",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.86081,
+   "lon": -60.06702,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Claromecó",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.1,
+   "sensacion_c": 27.8,
+   "lluvia_prob_pct": 40,
+   "rafagas_kmh": 61.9,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-tres-arroyos-claromeco/"
+  },
+  {
+   "id": "bue-tres-arroyos-dunamar",
+   "playa": "Dunamar",
+   "municipio": "Tres Arroyos",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.86261,
+   "lon": -60.08561,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Dunamar",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.1,
+   "sensacion_c": 27.8,
+   "lluvia_prob_pct": 40,
+   "rafagas_kmh": 61.9,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-tres-arroyos-dunamar/"
+  },
+  {
+   "id": "bue-tres-arroyos-orense",
+   "playa": "Orense",
+   "municipio": "Tres Arroyos",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.80944,
+   "lon": -59.7343,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Orense",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.1,
+   "sensacion_c": 27.8,
+   "lluvia_prob_pct": 40,
+   "rafagas_kmh": 61.9,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-tres-arroyos-orense/"
+  },
+  {
+   "id": "bue-tres-arroyos-reta",
+   "playa": "Reta",
+   "municipio": "Tres Arroyos",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -38.90402,
+   "lon": -60.34347,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado",
+    "mucho viento"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Reta",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.9,
+   "agua_c": 21.1,
+   "sensacion_c": 27.8,
+   "lluvia_prob_pct": 40,
+   "rafagas_kmh": 61.9,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-tres-arroyos-reta/"
+  },
+  {
    "id": "bue-vicente-lopez-costa-de-vicente-lopez",
    "playa": "Costa de Vicente López",
    "municipio": "Vicente López",
    "estado": "BUE",
    "pais": "AR",
-   "lat": -34.516,
-   "lon": -58.469,
+   "lat": -34.51831,
+   "lon": -58.46972,
    "veredicto": "no_apta",
    "motivos": [
-    "está prohibido bañarse por la contaminación del Río de la Plata"
+    "está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12"
    ],
    "puntaje": null,
    "fecha_muestra": "2026-12-28",
@@ -32049,6 +33907,147 @@
    "rafagas_kmh": 42.8,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/bue-vicente-lopez-costa-de-vicente-lopez/"
+  },
+  {
+   "id": "bue-villa-gesell-las-gaviotas",
+   "playa": "Las Gaviotas",
+   "municipio": "Villa Gesell",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.33895,
+   "lon": -57.0234,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Las Gaviotas",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 21.7,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-villa-gesell-las-gaviotas/"
+  },
+  {
+   "id": "bue-villa-gesell-mar-azul",
+   "playa": "Mar Azul",
+   "municipio": "Villa Gesell",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.34663,
+   "lon": -57.02825,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Mar Azul",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 21.7,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-villa-gesell-mar-azul/"
+  },
+  {
+   "id": "bue-villa-gesell-mar-de-las-pampas",
+   "playa": "Mar de las Pampas",
+   "municipio": "Villa Gesell",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.3287,
+   "lon": -57.01732,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Mar de las Pampas",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 21.7,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-villa-gesell-mar-de-las-pampas/"
+  },
+  {
+   "id": "bue-villa-gesell-villa-gesell",
+   "playa": "Villa Gesell",
+   "municipio": "Villa Gesell",
+   "estado": "BUE",
+   "pais": "AR",
+   "lat": -37.25765,
+   "lon": -56.96405,
+   "veredicto": "sin_dato",
+   "motivos": [
+    "no encontramos un análisis de agua publicado"
+   ],
+   "puntaje": null,
+   "fecha_muestra": "2026-12-28",
+   "fuente_agua": "Chequeado",
+   "fuente_url": "https://chequeado.com/el-explicador/verano-2026-que-se-sabe-y-que-no-la-contaminacion-en-las-playas-de-argentina-y-uruguay/",
+   "puntos_aptos": 0,
+   "puntos_medidos": 1,
+   "muestras_12_meses": null,
+   "sobre_el_limite_12_meses": null,
+   "ultima_muestra": [
+    {
+     "punto": "Villa Gesell",
+     "fecha": null,
+     "valor": null
+    }
+   ],
+   "unidad_valor": "enterococos cada 100 ml",
+   "olas_m": 0.8,
+   "agua_c": 21.7,
+   "sensacion_c": 27.4,
+   "lluvia_prob_pct": 0,
+   "rafagas_kmh": 40.3,
+   "uv": 9.1,
+   "url": "https://playabrasil.com/playas/bue-villa-gesell-villa-gesell/"
   },
   {
    "id": "caba-buenos-aires-costanera-norte",

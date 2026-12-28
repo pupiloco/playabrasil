@@ -1,8 +1,8 @@
 # Playa Brasil
 
-> Estado diario de 845 playas de Brasil y 46 de Argentina: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
+> Estado diario de 845 playas de Brasil y 102 de Argentina: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-28. Actualizado 2026-12-28T15:27:44-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 46 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, el resto de la costa bonaerense y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Puerto Madryn, Río Negro y casi todo el interior. En la costa bonaerense fuera de Mar del Plata hay pronóstico de mar y clima, pero no un análisis de agua publicado.
+Día 2026-12-28. Actualizado 2026-12-28T15:38:23-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 102 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, el resto de la costa bonaerense y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Puerto Madryn, Río Negro y casi todo el interior. En la costa bonaerense fuera de Mar del Plata hay pronóstico de mar y clima, pero no un análisis de agua publicado.
 
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. En Argentina no hay calificación nacional: en el río Uruguay el resultado es una cuenta propia con los valores de CARU (35 enterococos y 200 E. coli de promedio); en los demás lugares se cita al organismo o a la prensa. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
@@ -215,8 +215,29 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Torres, RS](https://playabrasil.com/lugares/torres-rs.md): 5 playas, ninguna impropia hoy
 - [Tramandaí, RS](https://playabrasil.com/lugares/tramandai-rs.md): 3 playas, ninguna impropia hoy
 - [Xangri-lá, RS](https://playabrasil.com/lugares/xangri-la-rs.md): 3 playas, ninguna impropia hoy
+- [Berazategui, BUE](https://playabrasil.com/lugares/berazategui-bue.md): 1 playa, 1 no apta hoy
+- [Berisso, BUE](https://playabrasil.com/lugares/berisso-bue.md): 3 playas, 3 no aptas hoy
+- [Chapadmalal, BUE](https://playabrasil.com/lugares/chapadmalal-bue.md): 1 playa, sin dato hoy
+- [Coronel Dorrego, BUE](https://playabrasil.com/lugares/coronel-dorrego-bue.md): 1 playa, sin dato hoy
+- [Coronel Rosales, BUE](https://playabrasil.com/lugares/coronel-rosales-bue.md): 1 playa, sin dato hoy
+- [Ensenada, BUE](https://playabrasil.com/lugares/ensenada-bue.md): 2 playas, 2 no aptas hoy
+- [General Alvarado, BUE](https://playabrasil.com/lugares/general-alvarado-bue.md): 3 playas, sin dato hoy
+- [Lobería, BUE](https://playabrasil.com/lugares/loberia-bue.md): 1 playa, sin dato hoy
+- [Magdalena, BUE](https://playabrasil.com/lugares/magdalena-bue.md): 2 playas, sin dato hoy
+- [Mar Chiquita, BUE](https://playabrasil.com/lugares/mar-chiquita-bue.md): 3 playas, sin dato hoy
 - [Mar del Plata, BUE](https://playabrasil.com/lugares/mar-del-plata-bue.md): 18 playas, ninguna no apta hoy
+- [Monte Hermoso, BUE](https://playabrasil.com/lugares/monte-hermoso-bue.md): 2 playas, sin dato hoy
+- [Necochea, BUE](https://playabrasil.com/lugares/necochea-bue.md): 4 playas, sin dato hoy
+- [Partido de la Costa, BUE](https://playabrasil.com/lugares/partido-de-la-costa-bue.md): 14 playas, sin dato hoy
+- [Patagones, BUE](https://playabrasil.com/lugares/patagones-bue.md): 2 playas, sin dato hoy
+- [Pinamar, BUE](https://playabrasil.com/lugares/pinamar-bue.md): 4 playas, sin dato hoy
+- [Punta Indio, BUE](https://playabrasil.com/lugares/punta-indio-bue.md): 1 playa, sin dato hoy
+- [Quilmes, BUE](https://playabrasil.com/lugares/quilmes-bue.md): 1 playa, 1 no apta hoy
+- [San Cayetano, BUE](https://playabrasil.com/lugares/san-cayetano-bue.md): 1 playa, sin dato hoy
+- [San Isidro, BUE](https://playabrasil.com/lugares/san-isidro-bue.md): 1 playa, 1 no apta hoy
+- [Tres Arroyos, BUE](https://playabrasil.com/lugares/tres-arroyos-bue.md): 4 playas, sin dato hoy
 - [Vicente López, BUE](https://playabrasil.com/lugares/vicente-lopez-bue.md): 1 playa, 1 no apta hoy
+- [Villa Gesell, BUE](https://playabrasil.com/lugares/villa-gesell-bue.md): 4 playas, sin dato hoy
 - [Buenos Aires, CABA](https://playabrasil.com/lugares/buenos-aires-caba.md): 1 playa, 1 no apta hoy
 - [Villa Carlos Paz, CBA](https://playabrasil.com/lugares/villa-carlos-paz-cba.md): 1 playa, 1 no apta hoy
 - [Comodoro Rivadavia, CHU](https://playabrasil.com/lugares/comodoro-rivadavia-chu.md): 2 playas, sin dato hoy

@@ -1,6 +1,6 @@
 # Canto, Armação dos Búzios: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T15:27:44-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T15:38:23-03:00)
 - Motivo: agua apta en el último control
 - Puntaje: 89 de 100
 - Última muestra de agua: 2026-12-16 (INEA, vía PraiaLimpa)

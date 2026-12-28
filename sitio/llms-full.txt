@@ -1,6 +1,6 @@
 # Playa Brasil: estado de las playas
 
-Día 2026-12-28. Actualizado 2026-12-28T15:27:44-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 46 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, el resto de la costa bonaerense y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Puerto Madryn, Río Negro y casi todo el interior. En la costa bonaerense fuera de Mar del Plata hay pronóstico de mar y clima, pero no un análisis de agua publicado.
+Día 2026-12-28. Actualizado 2026-12-28T15:38:23-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 102 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, el resto de la costa bonaerense y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Puerto Madryn, Río Negro y casi todo el interior. En la costa bonaerense fuera de Mar del Plata hay pronóstico de mar y clima, pero no un análisis de agua publicado.
 
 Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestra de agua.
 
@@ -1371,6 +1371,54 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Rainha do Mar: Con cuidado (74/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-21.
 - Xangri-lá: Con cuidado (74/100). lluvia: esperá 24 horas; mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-21.
 
+## Berazategui (BUE)
+
+- Balneario de Hudson: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+
+## Berisso (BUE)
+
+- La Balandra: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+- Palo Blanco: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+- Playa Municipal: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+
+## Chapadmalal (BUE)
+
+- Chapadmalal: Sin dato. no encontramos un análisis de agua publicado. Olas 1,0 m. Muestra 2026-12-28.
+
+## Coronel Dorrego (BUE)
+
+- Marisol: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
+
+## Coronel Rosales (BUE)
+
+- Pehuen Có: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
+
+## Ensenada (BUE)
+
+- Punta Lara, La Pérgola: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+- Punta Lara, Parador 4: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+
+## General Alvarado (BUE)
+
+- Centinela del Mar: Sin dato. no encontramos un análisis de agua publicado. Olas 1,0 m. Muestra 2026-12-28.
+- Mar del Sud: Sin dato. no encontramos un análisis de agua publicado. Olas 1,0 m. Muestra 2026-12-28.
+- Miramar: Sin dato. no encontramos un análisis de agua publicado. Olas 1,0 m. Muestra 2026-12-28.
+
+## Lobería (BUE)
+
+- Arenas Verdes: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,0 m. Muestra 2026-12-28.
+
+## Magdalena (BUE)
+
+- Atalaya: Sin dato. no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+- Balneario Magdalena: Sin dato. no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+
+## Mar Chiquita (BUE)
+
+- Mar Chiquita: Sin dato. no encontramos un análisis de agua publicado. Olas 0,9 m. Muestra 2026-12-28.
+- Mar de Cobo: Sin dato. no encontramos un análisis de agua publicado. Olas 0,9 m. Muestra 2026-12-28.
+- Santa Clara del Mar: Sin dato. no encontramos un análisis de agua publicado. Olas 0,9 m. Muestra 2026-12-28.
+
 ## Mar del Plata (BUE)
 
 - Balneario Alfonsina: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
@@ -1392,9 +1440,80 @@ Formato: playa, veredicto, puntaje, motivos, olas estimadas y fecha de la muestr
 - Punta Mogotes: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
 - Waikiki: Andá (89/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,2 m. Muestra 2026-12-28.
 
+## Monte Hermoso (BUE)
+
+- Monte Hermoso: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
+- Sauce Grande: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
+
+## Necochea (BUE)
+
+- Costa Bonita: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,0 m. Muestra 2026-12-28.
+- El Caño: Sin dato. en 2025 se señalizó como contaminada por un desagüe, y no encontramos un análisis posterior; mucho viento. Olas 1,0 m. Muestra 2026-12-28.
+- Necochea: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,0 m. Muestra 2026-12-28.
+- Quequén: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,0 m. Muestra 2026-12-28.
+
+## Partido de la Costa (BUE)
+
+- Aguas Verdes: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Costa Azul: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Costa Chica: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Costa del Este: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Costa Esmeralda: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- La Lucila del Mar: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Las Toninas: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Mar de Ajó: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Mar del Tuyú: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Nueva Atlantis: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Punta Médanos: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- San Bernardo: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- San Clemente del Tuyú: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Santa Teresita: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+
+## Patagones (BUE)
+
+- Bahía San Blas: Sin dato. no encontramos un análisis de agua publicado; lluvia: esperá 24 horas; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
+- Los Pocitos: Sin dato. no encontramos un análisis de agua publicado; lluvia: esperá 24 horas; mucho viento. Olas 0,8 m. Muestra 2026-12-28.
+
+## Pinamar (BUE)
+
+- Cariló: Sin dato. no encontramos un análisis de agua publicado. Olas 0,9 m. Muestra 2026-12-28.
+- Ostende: Sin dato. no encontramos un análisis de agua publicado. Olas 0,9 m. Muestra 2026-12-28.
+- Pinamar: Sin dato. no encontramos un análisis de agua publicado. Olas 0,9 m. Muestra 2026-12-28.
+- Valeria del Mar: Sin dato. no encontramos un análisis de agua publicado. Olas 0,9 m. Muestra 2026-12-28.
+
+## Punta Indio (BUE)
+
+- Punta del Indio: Sin dato. no encontramos un análisis de agua publicado. Olas s/d m. Muestra 2026-12-28.
+
+## Quilmes (BUE)
+
+- Ribera de Quilmes: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+
+## San Cayetano (BUE)
+
+- Balneario San Cayetano: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,7 m. Muestra 2026-12-28.
+
+## San Isidro (BUE)
+
+- Costa de San Isidro: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+
+## Tres Arroyos (BUE)
+
+- Claromecó: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-28.
+- Dunamar: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-28.
+- Orense: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-28.
+- Reta: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-28.
+
 ## Vicente López (BUE)
 
-- Costa de Vicente López: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata. Olas s/d m. Muestra 2026-12-28.
+- Costa de Vicente López: No te metas al agua. está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12. Olas s/d m. Muestra 2026-12-28.
+
+## Villa Gesell (BUE)
+
+- Las Gaviotas: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Mar Azul: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Mar de las Pampas: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
+- Villa Gesell: Sin dato. no encontramos un análisis de agua publicado. Olas 0,8 m. Muestra 2026-12-28.
 
 ## Buenos Aires (CABA)
 
