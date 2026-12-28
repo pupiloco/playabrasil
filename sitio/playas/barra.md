@@ -1,6 +1,6 @@
 # Barra da Tijuca, Río de Janeiro: Con cuidado
 
-- Día: 2026-12-28 (actualizado 2026-12-28T17:01:59-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T20:06:13-03:00)
 - Motivo: agua apta en 2 de sus 4 puntos; en los últimos boletines cambió seguido
 - Puntaje: 58 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
