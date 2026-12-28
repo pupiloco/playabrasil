@@ -31,7 +31,7 @@ class Pagina(unittest.TestCase):
 
 
 class Ubicar(unittest.TestCase):
-    OSM = [{"type": "city", "name": "Cairu", "lat": "-13.49", "lon": "-39.04", "address": {"city": "Cairu"}}, {"type": "beach", "name": "Segunda Praia", "lat": "-13.3813", "lon": "-38.9119", "address": {"municipality": "Cairu"}}]
+    OSM = [{"type": "city", "category": "place", "name": "Cairu", "lat": "-13.49", "lon": "-39.04", "address": {"city": "Cairu"}}, {"type": "beach", "category": "natural", "name": "2ª Praia de Morro de São Paulo", "lat": "-13.3813", "lon": "-38.9119", "address": {"municipality": "Cairu"}}]
     def ubicar(self, osm, coord=None):
         pedidos = []
         def bajar(u, espera=0): pedidos.append(u); return MMA if u == R.MMA else json.dumps(osm).encode()
@@ -46,9 +46,23 @@ class Ubicar(unittest.TestCase):
     def test_no_repite_busquedas(self):
         c, _, _ = self.ubicar(self.OSM); antes = json.dumps(c); _, _, p = self.ubicar([], c); self.assertEqual(p, []); self.assertEqual(json.dumps(c), antes)
 
-    def test_nunca_el_centro_de_la_ciudad(self): self.assertIsNone(R.en_osm(self.OSM[:1], "BA", "Cairu"))
+    def test_nunca_el_centro_de_la_ciudad(self): self.assertIsNone(R.en_osm(self.OSM[:1], "BA", ("Cairu", "Cairu", "")))
 
-    def test_otra_ciudad_no(self): self.assertIsNone(R.en_osm(self.OSM, "BA", "Itacaré"))
+    def test_una_calle_no(self): self.assertIsNone(R.en_osm([{"type": "residential", "category": "highway", "name": "Praia de Jatiúca", "lat": "-9.6", "lon": "-35.7", "address": {"city": "Maceió"}}], "AL", ("Maceió", "Praia de Jatiúca", "")))
+
+    def test_un_corte_no_se_anota_como_no_encontrada(self):
+        def bajar(u, espera=0):
+            if u == R.MMA: return MMA
+            raise OSError("503")
+        c = {}; av = R.ubicar([("BA", x) for x in R.leer_pagina(BA, "BA")], c, bajar, "2026-12-28", dormir=lambda s: None)
+        self.assertTrue(all(v[0] is not None for v in c.values())); self.assertEqual(av, [])
+
+    def test_otro_punto_de_la_misma_playa(self):
+        x = [("Salvador", "Rio Vermelho", "Um lugar novo, sem nada em comum", 1, "2026-12-25"), *R.leer_pagina(BA, "BA")[1:3]]; c = {}
+        R.ubicar([("BA", y) for y in x], c, lambda u, e=0: MMA if u == R.MMA else self.fail("no hacía falta buscar"), "2026-12-28", dormir=lambda s: None)
+        self.assertEqual(len(R.con_coordenadas("BA", x, c)[0]), 3)
+
+    def test_otra_ciudad_no(self): self.assertIsNone(R.en_osm(self.OSM, "BA", ("Itacaré", "2a. Praia de Morro de São Paulo", "")))
 
 
 class Integra(unittest.TestCase):
