@@ -1,0 +1,91 @@
+import io, json, sys, unittest
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import actualizar as a
+
+PLAYAS = a.leer("playas.json")
+RIO = [b for b in PLAYAS if b["zona"] != "buzios"]
+CL = {1: "propria", 0: "impropria", None: "amostragem-nao-realizada"}
+
+
+def pagina(playas, estados, fecha="28/12/2026"):
+    return "".join(f'<div class="beach"><div class="status {CL[e]}">x</div><div class="name"><a href="/x/">{b["praia"]}</a></div><div class="location">{p["ref"].replace(chr(39), "&#39;")}</div></div>'
+                   for b in playas for p, e in zip(b["puntos"], estados[b["id"]])) + f"<p>Atualizado em {fecha}</p>"
+
+
+class Boletin(unittest.TestCase):
+    est = {b["id"]: [(i + j) % 2 for j, _ in enumerate(b["puntos"])] for i, b in enumerate(RIO)}
+
+    def test_ida_y_vuelta(self):
+        f, pts = a.parsear_boletin(pagina(RIO, self.est))
+        r, faltan = a.cruzar(pts, RIO)
+        self.assertEqual((f, faltan, r), ("2026-12-28", [], self.est))
+
+    def test_punto_desaparecido_no_inventa(self):
+        _, pts = a.parsear_boletin(pagina(RIO, self.est))
+        r, faltan = a.cruzar([p for p in pts if p[0] != "Leme"], RIO)
+        self.assertEqual(r["leme"], [None]); self.assertEqual(len(faltan), 1)
+
+    def test_pagina_rota(self):
+        for h in ("<html></html>", "Atualizado em 28/12/2026", pagina(RIO, self.est).replace("status propria", "status rara")):
+            with self.assertRaises(ValueError): a.parsear_boletin(h)
+
+
+class Valores(unittest.TestCase):
+    def test_csv_por_codigo_y_por_nombre(self):
+        c = "Praia;Ponto;Localização;Data;Enterococos (NMP/100mL)\nArpoador;AR 00;Canto esquerdo;21/12/2026;<10\nArpoador;AR00;x;14/12/2026;1.200\nIpanema;ZZ9;Em frente à Rua Garcia D'Ávila;21/12/2026;>2419,6\nMarte;Q;x;21/12/2026;5\n"
+        r = a.extraer_valores(a.filas("x.csv", c.encode("latin-1")), PLAYAS)
+        self.assertEqual([v["valor"] for v in r["arpoador/0"]], [1200, 10]); self.assertTrue(r["arpoador/0"][1]["menor"])
+        self.assertEqual(r["ipanema/1"][0]["valor"], 2420); self.assertEqual(set(r), {"arpoador/0", "ipanema/1"})
+
+    def test_xlsx_con_titulo(self):
+        import openpyxl
+        from datetime import datetime
+        w = openpyxl.Workbook(); h = w.active; b = io.BytesIO()
+        for f in (["INEA"], ["Data da coleta", "Código do ponto", "Enterococos"], [datetime(2026, 12, 21), "BZ0004", 41]): h.append(f)
+        w.save(b); r = a.extraer_valores(a.filas("x.xlsx", b.getvalue()), PLAYAS)
+        self.assertEqual(r["geriba/0"][0], dict(fecha="2026-12-21", valor=41, menor=False, mayor=False))
+
+    def test_sin_tabla(self):
+        with self.assertRaises(ValueError): a.extraer_valores([[["a", "b"], [1, 2]]], PLAYAS)
+
+
+class Clima(unittest.TestCase):
+    dias = [f"2026-12-{d}" for d in range(22, 31)]
+
+    def caso(self):
+        ks = "temperature_2m_max apparent_temperature_max precipitation_sum precipitation_probability_max uv_index_max wind_gusts_10m_max wind_direction_10m_dominant".split()
+        met = [{"daily": {"time": self.dias, **{k: list(range(9)) for k in ks}}} for _ in a.CLIMA]
+        mar = [{"daily": {"wave_height_max": [1.0] * 8}, "hourly": {"time": [d + "T12:00" for d in self.dias[1:]], "sea_surface_temperature": [24.0] * 8}} for _ in a.MAR]
+        return met, mar
+
+    def test_separa_ayer(self):
+        met, mar = self.caso(); met[0]["daily"]["precipitation_sum"][0] = 12
+        d = a.armar_clima(met, mar, "x")
+        self.assertEqual((d["dias"][0], d["zonas"]["sul"]["lluvia_ayer"], d["zonas"]["sul"]["tmax"][0], d["mar"]["sul"]["agua"][0]), ("2026-12-23", 12, 1, 24.0))
+
+    def test_hueco_no_se_publica(self):
+        met, mar = self.caso(); mar[2]["daily"]["wave_height_max"][3] = None
+        with self.assertRaises(ValueError): a.armar_clima(met, mar, "x")
+
+
+class Corrida(unittest.TestCase):
+    def test_fuente_caida_conserva_datos(self):
+        import tempfile, shutil
+        orig, bajar = a.DATOS, a.bajar
+        with tempfile.TemporaryDirectory() as t:
+            shutil.copytree(orig, t, dirs_exist_ok=True); a.DATOS = Path(t)
+            try:
+                antes = a.leer("boletines.json")
+                def b(u, e=60):
+                    if "praialimpa" not in u: raise OSError("caída")
+                    g = [x for x in PLAYAS if (x["zona"] == "buzios") == ("buzios" in u)]
+                    return pagina(g, {x["id"]: [1] * len(x["puntos"]) for x in g}, "29/12/2026").encode()
+                a.bajar = b; cl = a.leer("clima.json"); self.assertEqual(a.main(), 0); self.assertEqual(a.main(), 0)
+                h = a.leer("boletines.json"); self.assertEqual(len(h["rio"]), len(antes["rio"]) + 1); self.assertEqual(h["rio"][-1]["playas"]["ipanema"], 1)
+                self.assertEqual(a.leer("clima.json"), cl); self.assertFalse(a.leer("estado.json")["fuentes"]["clima"]["ok"])
+                a.bajar = lambda *_: (_ for _ in ()).throw(OSError("todo caído")); self.assertEqual(a.main(), 1); self.assertEqual(a.leer("boletines.json"), h)
+            finally: a.DATOS, a.bajar = orig, bajar
+
+
+if __name__ == "__main__": unittest.main()

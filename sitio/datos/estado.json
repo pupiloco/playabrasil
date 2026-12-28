@@ -1,0 +1,18 @@
+{
+ "corrida": "2026-12-28T01:22:00-03:00",
+ "fuentes": {
+  "boletines": {
+   "ok": true,
+   "ultimo_ok": "2026-12-28"
+  },
+  "clima": {
+   "ok": true,
+   "ultimo_ok": "2026-12-28"
+  },
+  "valores": {
+   "ok": false,
+   "ultimo_ok": null,
+   "detalle": "Todavía no se pudo leer el archivo del INEA"
+  }
+ }
+}

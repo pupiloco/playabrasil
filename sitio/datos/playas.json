@@ -1,0 +1,1009 @@
+[
+ {
+  "id": "arpoador",
+  "nombre": "Arpoador",
+  "zona": "sul",
+  "praia": "Arpoador",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 85.7,
+  "verano_24_25": 71.4,
+  "texto": "La punta este de Ipanema. Olas y surf cuando hay swell.",
+  "nota": "Es un solo punto de muestreo. Pegada empieza Ipanema, así que mirá también cómo está esa.",
+  "puntos": [
+   {
+    "ref": "Canto esquerdo da praia",
+    "nombre": "Canto izquierdo",
+    "ll": [
+     -22.98829,
+     -43.19526
+    ],
+    "codigo": "AR00"
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "diabo",
+  "nombre": "Diabo",
+  "zona": "sul",
+  "praia": "Diabo",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 95.2,
+  "verano_24_25": 89.3,
+  "texto": "Playa chica entre el Arpoador y el fuerte, con mar fuerte.",
+  "nota": "Mejor para sentarse que para nadar si hay olas.",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -22.98833,
+     -43.1891
+    ],
+    "codigo": "PD00"
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "leme",
+  "nombre": "Leme",
+  "zona": "sul",
+  "praia": "Leme",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": 89.3,
+  "texto": "La punta norte de Copacabana, contra el morro.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Aurelino Leal",
+    "nombre": "Rua Aurelino Leal",
+    "ll": [
+     -22.96319,
+     -43.16794
+    ]
+   }
+  ],
+  "exposicion": "semi"
+ },
+ {
+  "id": "vermelha",
+  "nombre": "Vermelha",
+  "zona": "sul",
+  "praia": "Vermelha",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": 85.7,
+  "texto": "Ensenada chica al pie del Pan de Azúcar, con agua calma.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -22.95521,
+     -43.16461
+    ]
+   }
+  ],
+  "exposicion": "reparada"
+ },
+ {
+  "id": "copacabana",
+  "nombre": "Copacabana",
+  "zona": "sul",
+  "praia": "Copacabana",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 98.8,
+  "verano_24_25": 83,
+  "texto": "Larga y en curva. El problema se concentra en la punta del fuerte.",
+  "nota": "Es larga: fijate qué tramo está apto. La punta de Rua Francisco Otaviano, junto al fuerte, falla seguido.",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Francisco Otaviano",
+    "nombre": "Rua Francisco Otaviano",
+    "ll": [
+     -22.98569,
+     -43.18872
+    ],
+    "codigo": "CP100"
+   },
+   {
+    "ref": "Em frente à Rua Souza Lima",
+    "nombre": "Rua Souza Lima",
+    "ll": [
+     -22.98186,
+     -43.18945
+    ],
+    "codigo": "CP04"
+   },
+   {
+    "ref": "Em frente à Rua Santa Clara",
+    "nombre": "Rua Santa Clara",
+    "ll": [
+     -22.97323,
+     -43.18554
+    ],
+    "codigo": "CP05"
+   },
+   {
+    "ref": "Em frente à Rua República do Peru",
+    "nombre": "Rua República do Peru",
+    "ll": [
+     -22.96916,
+     -43.18051
+    ],
+    "codigo": "CP08"
+   }
+  ],
+  "exposicion": "semi"
+ },
+ {
+  "id": "vidigal",
+  "nombre": "Vidigal",
+  "zona": "sul",
+  "praia": "Vidigal",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": 78.6,
+  "texto": "Playa corta debajo de la Avenida Niemeyer.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -22.99212,
+     -43.23213
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "ipanema",
+  "nombre": "Ipanema",
+  "zona": "sul",
+  "praia": "Ipanema",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 85.7,
+  "verano_24_25": 88.1,
+  "texto": "La más famosa y, este año, de las que peor vienen.",
+  "nota": "En 2026, hasta mediados de noviembre, el 62,3% de las muestras dio impropia (5,9% en 2025). La Folha bajó dos puntos a “pésima” y uno a “mala”.",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Paul Redefern",
+    "nombre": "Rua Paul Redfern",
+    "ll": [
+     -22.98625,
+     -43.21435
+    ]
+   },
+   {
+    "ref": "Em frente à Rua Garcia D'Ávila",
+    "nombre": "Rua Garcia D'Ávila",
+    "ll": [
+     -22.98646,
+     -43.20925
+    ]
+   },
+   {
+    "ref": "Em frente à Rua Joana Angélica",
+    "nombre": "Rua Joana Angélica",
+    "ll": [
+     -22.98669,
+     -43.20497
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "leblon",
+  "nombre": "Leblon",
+  "zona": "sul",
+  "praia": "Leblon",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 90.5,
+  "verano_24_25": 70.2,
+  "texto": "Continuación de Ipanema al oeste del canal.",
+  "nota": "En 2026, hasta mediados de noviembre, el 50,7% de las muestras dio impropia (24,7% en 2025).",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Rita Ludolf",
+    "nombre": "Rua Rita Ludolf",
+    "ll": [
+     -22.98843,
+     -43.22692
+    ]
+   },
+   {
+    "ref": "Em frente à Rua Bartolomeu Mitre",
+    "nombre": "Rua Bartolomeu Mitre",
+    "ll": [
+     -22.9873,
+     -43.22254
+    ]
+   },
+   {
+    "ref": "Em frente à Rua Afrânio de Melo Franco",
+    "nombre": "Rua Afrânio de Melo Franco",
+    "ll": [
+     -22.98659,
+     -43.2173
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "saoconrado",
+  "nombre": "São Conrado",
+  "zona": "sul",
+  "praia": "São Conrado",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 95.2,
+  "verano_24_25": 71.4,
+  "texto": "Mar abierto con olas, donde aterrizan los parapentes.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente ao nº 220 da Avenida Prefeito Mendes de Morais",
+    "nombre": "Av. Prefeito Mendes de Morais, 220",
+    "ll": [
+     -23.00006,
+     -43.26266
+    ]
+   },
+   {
+    "ref": "Canto esquerdo da praia, próximo ao costão rochoso",
+    "nombre": "Canto izquierdo, junto al costado rocoso",
+    "ll": [
+     -22.99904,
+     -43.25501
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "pepino",
+  "nombre": "Pepino",
+  "zona": "sul",
+  "praia": "Pepino",
+  "mar": "sul",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": 82.1,
+  "texto": "La punta oeste de São Conrado.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Avenida Princesa Diana de Galles",
+    "nombre": "Av. Princesa Diana de Galles",
+    "ll": [
+     -23.00108,
+     -43.26943
+    ],
+    "codigo": "PP010"
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "urca",
+  "nombre": "Urca",
+  "zona": "sul",
+  "praia": "Urca",
+  "mar": "baia",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 52.4,
+  "verano_24_25": 60.7,
+  "texto": "Dentro de la bahía de Guanabara. Para mirar, no para nadar.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -22.94813,
+     -43.16322
+    ]
+   }
+  ],
+  "exposicion": "bahia"
+ },
+ {
+  "id": "botafogo",
+  "nombre": "Botafogo",
+  "zona": "sul",
+  "praia": "Botafogo",
+  "mar": "baia",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 2.4,
+  "verano_24_25": 5.4,
+  "texto": "La postal del Pan de Azúcar. Casi nunca da apta.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Marquês de Olinda",
+    "nombre": "Rua Marquês de Olinda",
+    "ll": [
+     -22.9443,
+     -43.1809
+    ]
+   },
+   {
+    "ref": "Em frente à comporta de Botafogo",
+    "nombre": "Compuerta de Botafogo",
+    "ll": [
+     -22.94804,
+     -43.18062
+    ]
+   }
+  ],
+  "exposicion": "bahia"
+ },
+ {
+  "id": "flamengo",
+  "nombre": "Flamengo",
+  "zona": "sul",
+  "praia": "Flamengo",
+  "mar": "baia",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 69,
+  "verano_24_25": 69.6,
+  "texto": "Parque lindo, agua de bahía.",
+  "nota": "La Folha clasificó un punto como “pésimo” y otro como “malo” en el último año.",
+  "puntos": [
+   {
+    "ref": "Foz do rio Carioca",
+    "nombre": "Desembocadura del río Carioca",
+    "ll": [
+     -22.93555,
+     -43.17029
+    ]
+   },
+   {
+    "ref": "Em frente à Rua Corrêa Dutra",
+    "nombre": "Rua Corrêa Dutra",
+    "ll": [
+     -22.92902,
+     -43.17141
+    ],
+    "codigo": "FL004"
+   }
+  ],
+  "exposicion": "bahia"
+ },
+ {
+  "id": "gloria",
+  "nombre": "Glória",
+  "zona": "sul",
+  "praia": "Glória",
+  "mar": "baia",
+  "clima": "sul",
+  "nordeste": 0,
+  "verano_25_26": 47.6,
+  "verano_24_25": 64.3,
+  "texto": "Playita al lado de la marina, dentro de la bahía.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Ao lado da Marina da Glória",
+    "nombre": "Junto a la Marina da Glória",
+    "ll": [
+     -22.91884,
+     -43.17234
+    ],
+    "codigo": "FL008"
+   }
+  ],
+  "exposicion": "bahia"
+ },
+ {
+  "id": "prainha",
+  "nombre": "Prainha",
+  "zona": "barra",
+  "praia": "Prainha",
+  "mar": "oeste",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 95.2,
+  "verano_24_25": 96.4,
+  "texto": "Playa chica rodeada de morros verdes, muy surfera.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -23.04076,
+     -43.50523
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "recreio",
+  "nombre": "Recreio",
+  "zona": "barra",
+  "praia": "Recreio",
+  "mar": "barra",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 92.9,
+  "verano_24_25": 94.6,
+  "texto": "Larga, con barrio y servicios atrás.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Manuel Jorge Lydia",
+    "nombre": "Rua Manuel Jorge Lydia",
+    "ll": [
+     -23.02657,
+     -43.45887
+    ]
+   },
+   {
+    "ref": "Canto direito da Reserva Biológica de Marapendi",
+    "nombre": "Canto derecho de la Reserva de Marapendi",
+    "ll": [
+     -23.02273,
+     -43.44563
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "reserva",
+  "nombre": "Reserva",
+  "zona": "barra",
+  "praia": "Recreio",
+  "mar": "barra",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": 98.2,
+  "texto": "Tramo sin edificios entre Barra y Recreio. La más regular de Río.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Canto esquerdo da Reserva Biológica de Marapendi",
+    "nombre": "Canto izquierdo de la Reserva de Marapendi",
+    "ll": [
+     -23.01256,
+     -43.38386
+    ]
+   },
+   {
+    "ref": "Em frente ao salão de eventos",
+    "nombre": "Altura del salón de eventos",
+    "ll": [
+     -23.01654,
+     -43.41232
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "pontal",
+  "nombre": "Pontal",
+  "zona": "barra",
+  "praia": "Pontal de Sernambetiba",
+  "mar": "barra",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 88.1,
+  "verano_24_25": 58.9,
+  "texto": "Al lado de la Pedra do Pontal.",
+  "nota": "No te metas cerca del canal.",
+  "puntos": [
+   {
+    "ref": "Em frente ao canal de Sernambetiba",
+    "nombre": "Canal de Sernambetiba",
+    "ll": [
+     -23.03456,
+     -43.49212
+    ]
+   },
+   {
+    "ref": "Em frente ao nº 6.287 da Estrada do Pontal",
+    "nombre": "Estrada do Pontal, 6287",
+    "ll": [
+     -23.03148,
+     -43.47831
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "grumari",
+  "nombre": "Grumari",
+  "zona": "barra",
+  "praia": "Grumari",
+  "mar": "oeste",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 80.5,
+  "verano_24_25": 78.6,
+  "texto": "Área protegida, casi sin construcciones.",
+  "nota": "Tiene dos puntos; mirá cuál está apto.",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -23.04816,
+     -43.5204
+    ]
+   },
+   {
+    "ref": "Canto direito da praia",
+    "nombre": "Canto derecho",
+    "ll": [
+     -23.04985,
+     -43.53335
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "barra",
+  "nombre": "Barra da Tijuca",
+  "zona": "barra",
+  "praia": "Barra da Tijuca",
+  "mar": "barra",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 81,
+  "verano_24_25": 75.9,
+  "texto": "Es larguísima: cambia mucho según el tramo.",
+  "nota": "Evitá el Quebra-Mar, donde sale el canal de las lagunas.",
+  "puntos": [
+   {
+    "ref": "Em frente à Avenida Ayrton Senna",
+    "nombre": "Av. Ayrton Senna",
+    "ll": [
+     -23.01138,
+     -43.36588
+    ]
+   },
+   {
+    "ref": "Em frente ao Riviera Country Club",
+    "nombre": "Riviera Country Club",
+    "ll": [
+     -23.01109,
+     -43.33603
+    ]
+   },
+   {
+    "ref": "Em frente ao 2º GMAR (Bombeiros)",
+    "nombre": "2º Grupamento Marítimo (GMAR)",
+    "ll": [
+     -23.01578,
+     -43.30567
+    ]
+   },
+   {
+    "ref": "Quebra-Mar - Em frente à Rua Sargento João de Faria",
+    "nombre": "Quebra-Mar",
+    "ll": [
+     -23.01531,
+     -43.2984
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "guaratiba",
+  "nombre": "Barra de Guaratiba",
+  "zona": "barra",
+  "praia": "Barra de Guaratiba",
+  "mar": "oeste",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 71.4,
+  "verano_24_25": 42.9,
+  "texto": "Junto a la salida del canal del manglar.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Escola Ana Neri",
+    "nombre": "Altura de la Escola Ana Neri",
+    "ll": [
+     -23.07388,
+     -43.56722
+    ]
+   }
+  ],
+  "exposicion": "semi"
+ },
+ {
+  "id": "joatinga",
+  "nombre": "Joatinga",
+  "zona": "barra",
+  "praia": "Joatinga",
+  "mar": "barra",
+  "clima": "barra",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": 85,
+  "texto": "Escondida debajo de Joá; con marea alta queda poca arena.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -23.01457,
+     -43.29031
+    ]
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "ferradura",
+  "nombre": "Ferradura",
+  "zona": "buzios",
+  "praia": "Ferradura",
+  "mar": "buzS",
+  "clima": "buzios",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Bahía casi cerrada, de agua mansa. Protegida del viento nordeste.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Lado esquerdo da praia, próximo à Pousada Ferradura Beach",
+    "nombre": "Lado izquierdo, junto a la Pousada Ferradura Beach",
+    "ll": [
+     -22.76863,
+     -41.88375
+    ],
+    "codigo": "BZ0012"
+   }
+  ],
+  "exposicion": "reparada"
+ },
+ {
+  "id": "geriba",
+  "nombre": "Geribá",
+  "zona": "buzios",
+  "praia": "Geribá",
+  "mar": "buzS",
+  "clima": "buzios",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Larga, con olas y paradores. Mira al sur, así que el nordeste pega de tierra.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Vieira Câmara",
+    "nombre": "Rua Vieira Câmara",
+    "ll": [
+     -22.7782,
+     -41.90685
+    ],
+    "codigo": "BZ0004"
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "tucuns",
+  "nombre": "Tucuns",
+  "zona": "buzios",
+  "praia": "Tucuns",
+  "mar": "buzS",
+  "clima": "buzios",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Larga y más vacía que Geribá, con mar abierto.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente ao Igloos Tucuns",
+    "nombre": "Frente a Igloos Tucuns",
+    "ll": [
+     -22.79023,
+     -41.92477
+    ],
+    "codigo": "BZ0002"
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "forno",
+  "nombre": "Forno",
+  "zona": "buzios",
+  "praia": "Forno",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 0,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Ensenada chica de arena rojiza, con poca infraestructura.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua de Entrada para a Praia do Forno",
+    "nombre": "Rua de entrada a la playa",
+    "ll": [
+     -22.76146,
+     -41.87592
+    ],
+    "codigo": "BZ0011"
+   }
+  ],
+  "exposicion": "reparada"
+ },
+ {
+  "id": "azeda",
+  "nombre": "Azeda",
+  "zona": "buzios",
+  "praia": "Azeda",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Chica y transparente. Se llena temprano.",
+  "nota": "Azedinha, al lado, no tiene punto propio de muestreo.",
+  "puntos": [
+   {
+    "ref": "Centro da praia",
+    "nombre": "Centro",
+    "ll": [
+     -22.74424,
+     -41.88175
+    ],
+    "codigo": "BZ0008"
+   }
+  ],
+  "exposicion": "reparada"
+ },
+ {
+  "id": "joaofernandes",
+  "nombre": "João Fernandes",
+  "zona": "buzios",
+  "praia": "João Fernandes",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Buena para snorkel, con paradores.",
+  "nota": "João Fernandinho no tiene punto propio de muestreo.",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua de Entrada para a Praia de João Fernandes",
+    "nombre": "Rua de entrada a la playa",
+    "ll": [
+     -22.74255,
+     -41.87619
+    ],
+    "codigo": "BZ0009"
+   }
+  ],
+  "exposicion": "semi"
+ },
+ {
+  "id": "tartaruga",
+  "nombre": "Tartaruga",
+  "zona": "buzios",
+  "praia": "Tartaruga",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Agua calma y piedras para snorkel.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Rua da Tartaruga em frente ao quiosque Rei do Peixe",
+    "nombre": "Rua da Tartaruga, frente al quiosco Rei do Peixe",
+    "ll": [
+     -22.75678,
+     -41.90533
+    ],
+    "codigo": "BZ0013"
+   }
+  ],
+  "exposicion": "reparada"
+ },
+ {
+  "id": "brava",
+  "nombre": "Brava",
+  "zona": "buzios",
+  "praia": "Brava",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Mira al este y recibe el oleaje de frente. Surf.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua de Entrada para a Praia Brava",
+    "nombre": "Rua de entrada a la playa",
+    "ll": [
+     -22.75529,
+     -41.8716
+    ],
+    "codigo": "BZ0010"
+   }
+  ],
+  "exposicion": "abierta"
+ },
+ {
+  "id": "ossos",
+  "nombre": "Ossos",
+  "zona": "buzios",
+  "praia": "Ossos",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Playita con barcos, a pasos del centro.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Travessa Cassiano Rodrigues",
+    "nombre": "Travessa Cassiano Rodrigues",
+    "ll": [
+     -22.74798,
+     -41.88186
+    ],
+    "codigo": "BZ0007"
+   }
+  ],
+  "exposicion": "reparada"
+ },
+ {
+  "id": "manguinhos",
+  "nombre": "Manguinhos",
+  "zona": "buzios",
+  "praia": "Manguinhos",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 100,
+  "verano_24_25": null,
+  "texto": "Larga y con poca profundidad; zona de viento y kite.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Rua Rancho Grande",
+    "nombre": "Rua Rancho Grande",
+    "ll": [
+     -22.77052,
+     -41.92357
+    ],
+    "codigo": "BZ0003"
+   }
+  ],
+  "exposicion": "semi"
+ },
+ {
+  "id": "rasa",
+  "nombre": "Rasa",
+  "zona": "buzios",
+  "praia": "Rasa",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 87.5,
+  "verano_24_25": 100,
+  "texto": "La playa del viento: kite y windsurf.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Avenida José Bento Ribeiro Dantas",
+    "nombre": "Av. José Bento Ribeiro Dantas",
+    "ll": [
+     -22.72848,
+     -41.97565
+    ],
+    "codigo": "BZ0001"
+   },
+   {
+    "ref": "Em frente ao Kite Surfe",
+    "nombre": "Frente al Kite Surfe",
+    "ll": [
+     -22.71992,
+     -41.98364
+    ],
+    "codigo": "BZ0014"
+   }
+  ],
+  "exposicion": "semi"
+ },
+ {
+  "id": "canto",
+  "nombre": "Canto",
+  "zona": "buzios",
+  "praia": "Canto",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 75,
+  "verano_24_25": null,
+  "texto": "Playa urbana del centro.",
+  "nota": "",
+  "puntos": [
+   {
+    "ref": "Em frente à Travessa dos Pescadores, ao lado direito do pier",
+    "nombre": "Travessa dos Pescadores, lado derecho del muelle",
+    "ll": [
+     -22.75519,
+     -41.89022
+    ],
+    "codigo": "BZ0005"
+   }
+  ],
+  "exposicion": "reparada"
+ },
+ {
+  "id": "armacao",
+  "nombre": "Armação",
+  "zona": "buzios",
+  "praia": "Armação",
+  "mar": "buzE",
+  "clima": "buzios",
+  "nordeste": 1,
+  "verano_25_26": 0,
+  "verano_24_25": null,
+  "texto": "Frente a la Orla Bardot, con barcos.",
+  "nota": "El verano pasado dio impropia en las 4 muestras.",
+  "puntos": [
+   {
+    "ref": "Em frente à Avenida José Bento Ribeiro Dantas nº 944",
+    "nombre": "Av. José Bento Ribeiro Dantas, 944",
+    "ll": [
+     -22.75345,
+     -41.88483
+    ],
+    "codigo": "BZ0006"
+   }
+  ],
+  "exposicion": "reparada"
+ }
+]

@@ -1,0 +1,339 @@
+{
+ "rio": [
+  {
+   "fecha": "2026-11-02",
+   "fuente": "Agenda do Poder",
+   "playas": {
+    "arpoador": 1,
+    "diabo": 1,
+    "leme": 1,
+    "vermelha": 1,
+    "copacabana": 1,
+    "vidigal": 0,
+    "ipanema": 0,
+    "leblon": 1,
+    "saoconrado": 1,
+    "pepino": 1,
+    "urca": 1,
+    "botafogo": "?",
+    "flamengo": 1,
+    "gloria": null,
+    "prainha": 1,
+    "recreio": 1,
+    "reserva": 1,
+    "pontal": 0,
+    "grumari": 1,
+    "barra": 0.5,
+    "guaratiba": 1,
+    "joatinga": null
+   }
+  },
+  {
+   "fecha": "2026-11-07",
+   "fuente": "Povo na Rua",
+   "playas": {
+    "arpoador": 1,
+    "diabo": 1,
+    "leme": 1,
+    "vermelha": 1,
+    "copacabana": 0.25,
+    "vidigal": 0,
+    "ipanema": 0,
+    "leblon": 0,
+    "saoconrado": 0,
+    "pepino": 1,
+    "urca": 0,
+    "botafogo": 0,
+    "flamengo": 1,
+    "gloria": 0,
+    "prainha": 1,
+    "recreio": 1,
+    "reserva": null,
+    "pontal": 0,
+    "grumari": 1,
+    "barra": 0.5,
+    "guaratiba": 0,
+    "joatinga": 1
+   }
+  },
+  {
+   "fecha": "2026-11-19",
+   "fuente": "Agenda do Poder y TV Prefeito",
+   "playas": {
+    "arpoador": 1,
+    "diabo": "?",
+    "leme": 1,
+    "vermelha": 1,
+    "copacabana": "?",
+    "vidigal": "?",
+    "ipanema": "?",
+    "leblon": "?",
+    "saoconrado": "?",
+    "pepino": 1,
+    "urca": 0,
+    "botafogo": 0,
+    "flamengo": 1,
+    "gloria": "?",
+    "prainha": 1,
+    "recreio": 1,
+    "reserva": 1,
+    "pontal": 0.5,
+    "grumari": 1,
+    "barra": 0.5,
+    "guaratiba": "?",
+    "joatinga": 1
+   }
+  },
+  {
+   "fecha": "2026-12-12",
+   "fuente": "Diário do Rio",
+   "playas": {
+    "arpoador": 1,
+    "diabo": 0,
+    "leme": 1,
+    "vermelha": 1,
+    "copacabana": 0.75,
+    "vidigal": 0,
+    "ipanema": 0,
+    "leblon": 0.33,
+    "saoconrado": 0,
+    "pepino": 0,
+    "urca": 0,
+    "botafogo": 0,
+    "flamengo": 0,
+    "gloria": 0,
+    "prainha": 1,
+    "recreio": 1,
+    "reserva": 1,
+    "pontal": 1,
+    "grumari": 1,
+    "barra": 0,
+    "guaratiba": 0,
+    "joatinga": null
+   }
+  },
+  {
+   "fecha": "2026-12-19",
+   "fuente": "Manchete Rio",
+   "playas": {
+    "arpoador": 1,
+    "diabo": 1,
+    "leme": 1,
+    "vermelha": 1,
+    "copacabana": 1,
+    "vidigal": 1,
+    "ipanema": 0.5,
+    "leblon": 0.5,
+    "saoconrado": 0,
+    "pepino": 0,
+    "urca": 0,
+    "botafogo": 0,
+    "flamengo": 0,
+    "gloria": 1,
+    "prainha": 1,
+    "recreio": 1,
+    "reserva": 1,
+    "pontal": 1,
+    "grumari": 1,
+    "barra": 0,
+    "guaratiba": 0,
+    "joatinga": null
+   }
+  },
+  {
+   "fecha": "2026-12-21",
+   "fuente": "PraiaLimpa",
+   "playas": {
+    "arpoador": 1,
+    "diabo": 1,
+    "leme": 1,
+    "vermelha": 1,
+    "copacabana": 0.75,
+    "vidigal": 1,
+    "ipanema": 0,
+    "leblon": 0,
+    "saoconrado": 0,
+    "pepino": 0,
+    "urca": 0,
+    "botafogo": 0,
+    "flamengo": 0,
+    "gloria": 0,
+    "prainha": 1,
+    "recreio": 1,
+    "reserva": 1,
+    "pontal": 1,
+    "grumari": 0.5,
+    "barra": 0.5,
+    "guaratiba": 0,
+    "joatinga": null
+   },
+   "puntos": {
+    "arpoador": [
+     1
+    ],
+    "diabo": [
+     1
+    ],
+    "leme": [
+     1
+    ],
+    "vermelha": [
+     1
+    ],
+    "copacabana": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "vidigal": [
+     1
+    ],
+    "ipanema": [
+     0,
+     0,
+     0
+    ],
+    "leblon": [
+     0,
+     0,
+     0
+    ],
+    "saoconrado": [
+     0,
+     0
+    ],
+    "pepino": [
+     0
+    ],
+    "urca": [
+     0
+    ],
+    "botafogo": [
+     0,
+     0
+    ],
+    "flamengo": [
+     0,
+     0
+    ],
+    "gloria": [
+     0
+    ],
+    "prainha": [
+     1
+    ],
+    "recreio": [
+     1,
+     1
+    ],
+    "reserva": [
+     1,
+     1
+    ],
+    "pontal": [
+     1,
+     1
+    ],
+    "grumari": [
+     1,
+     0
+    ],
+    "barra": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "guaratiba": [
+     0
+    ],
+    "joatinga": [
+     null
+    ]
+   }
+  }
+ ],
+ "buzios": [
+  {
+   "fecha": "2026-11-19",
+   "fuente": "TV Prefeito",
+   "playas": {
+    "ferradura": 1,
+    "geriba": 1,
+    "tucuns": 1,
+    "forno": null,
+    "azeda": 1,
+    "joaofernandes": 1,
+    "tartaruga": 1,
+    "brava": 1,
+    "ossos": 1,
+    "manguinhos": 1,
+    "rasa": 1,
+    "canto": null,
+    "armacao": 1
+   }
+  },
+  {
+   "fecha": "2026-12-16",
+   "fuente": "PraiaLimpa",
+   "playas": {
+    "ferradura": 1,
+    "geriba": 1,
+    "tucuns": 1,
+    "forno": 1,
+    "azeda": 1,
+    "joaofernandes": 1,
+    "tartaruga": 1,
+    "brava": 1,
+    "ossos": 1,
+    "manguinhos": 1,
+    "rasa": 1,
+    "canto": 1,
+    "armacao": 1
+   },
+   "puntos": {
+    "ferradura": [
+     1
+    ],
+    "geriba": [
+     1
+    ],
+    "tucuns": [
+     1
+    ],
+    "forno": [
+     1
+    ],
+    "azeda": [
+     1
+    ],
+    "joaofernandes": [
+     1
+    ],
+    "tartaruga": [
+     1
+    ],
+    "brava": [
+     1
+    ],
+    "ossos": [
+     1
+    ],
+    "manguinhos": [
+     1
+    ],
+    "rasa": [
+     1,
+     1
+    ],
+    "canto": [
+     1
+    ],
+    "armacao": [
+     1
+    ]
+   }
+  }
+ ]
+}
