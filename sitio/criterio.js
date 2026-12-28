@@ -4,7 +4,7 @@ export const VEREDICTO = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas al a
 export const ORDEN = {si: 0, ojo: 1, nd: 2, no: 3};
 export const REGION = {rio: 'Río de Janeiro', buzios: 'Búzios', SP: 'San Pablo', SC: 'Santa Catarina'};
 export const ZONA = {sul: 'Zona Sul de Río', barra: 'Barra y Grumari', buzios: 'Búzios'};
-const FACTOR = {abierta: 1, semi: .7, reparada: .4, bahia: 1, sin: 1};
+export const FACTOR = {abierta: 1, semi: .7, reparada: .4, bahia: 1, sin: 1};
 export const EXPOSICION = {abierta: 'mar abierto', semi: 'semiabierta', reparada: 'reparada', bahia: 'dentro de la bahía', sin: 'mar abierto cercano'};
 
 export const slug = s => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

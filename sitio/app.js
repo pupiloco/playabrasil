@@ -1,5 +1,6 @@
 import {VEREDICTO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js';
 import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js';
+import {lista as origen} from './origen.js';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -94,7 +95,7 @@ function lista() {
   $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? REGION[zona]}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
   <div class="aviso">Agua medida: ${f.join(', ')}.</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
   <div class="fil"><label><input type="checkbox" id="fa" ${apta ? 'checked' : ''}>Solo para meterse</label><label><input type="checkbox" id="fc" ${calma ? 'checked' : ''}>Mar calmo</label></div>
-  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/conectar/">Conectar a tu IA</a></p>`;
+  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p>`;
   $('#bu').oninput = e => { texto = e.target.value; filas(); }; $('#fa').onchange = e => { apta = e.target.checked; filas(); }; $('#fc').onchange = e => { calma = e.target.checked; filas(); };
   $('#in').onclick = () => { info = true; render(); }; filas();
 }
@@ -110,6 +111,7 @@ function ficha(b) {
   <p style="color:var(--mut)">Muestra del ${corta(b.fecha)}, ${esc(b.fuente)}.</p>
   <h3>Historial de muestras</h3><div id="hi"><p>Cargando…</p></div>
   <details><summary>Qué significa impropia</summary>${impropia(b.uf)}</details>
+  <details><summary>De dónde sale cada número</summary>${origen(b, e)}</details>
   <p style="margin-top:8px;color:var(--mut)">${b.verano != null ? `En el verano 2025/26, el ${num(b.verano)}% de las muestras dio apta. ` : ''}Puntaje del día: ${e.puntaje != null ? e.puntaje + ' de 100' : 'no aplica'}.</p><p><a href="${ruta(b)}">Pronóstico de 8 días y página de la playa</a></p>`;
   pto = Math.max(0, b.puntos.filter(p => p.ok != null).findIndex(p => p.ok === 0)); historia(b);
   $('#vo').onclick = () => { sel = null; render(); };
@@ -119,7 +121,7 @@ function ayuda() {
   <h3>Comida y agua</h3><ul><li><b>Evitá</b> camarón, queijo coalho y churrasquinho en palito de los ambulantes: en Río <a href="/preguntas/que-se-puede-comer-en-la-playa-en-rio/">está prohibido venderlos</a>.</li><li><b>Mejor</b> bebidas cerradas, helado y açaí industrial, y fruta envasada.</li><li><b>Agua:</b> embotellada o filtrada.</li></ul>
   <h3>Reglas para meterse</h3><ul><li>Si llovió fuerte, esperá 24 horas aunque figure apta.</li><li>Nunca cerca de canales, ríos o desagües.</li><li>Emergencias: SAMU 192, bomberos y guardavidas 193.</li></ul>
   <h3>Puntaje</h3><p>60 de los 100 puntos dependen del agua y 40 del mar y el clima del día. Es un criterio propio, no un índice oficial. <a href="/metodo/">Ver la fórmula</a>.</p>
-  <h3>Fuentes</h3><ul>${Object.entries(FU).map(([k, n]) => `<li>${n}: ${F[k]?.ok ? `al día (${corta(F[k].ultimo_ok)})` : `sin lectura nueva${F[k]?.ultimo_ok ? ` desde el ${corta(F[k].ultimo_ok)}` : ''}`}</li>`).join('')}<li><a href="https://praiashoje.com.br/relatorios">Verano pasado, PraiasHoje</a></li><li>Coordenadas de Río: <a href="https://github.com/pavalucas/banho-livre">Banho Livre</a> (MIT)</li></ul><p style="color:var(--mut)">Última corrida: ${corta(corrida.slice(0, 10))} a las ${corrida.slice(11, 16)}, hora de Brasil.</p>`;
+  <h3>Fuentes</h3><ul>${Object.entries(FU).map(([k, n]) => `<li>${n}: ${F[k]?.ok ? `al día (${corta(F[k].ultimo_ok)})` : `sin lectura nueva${F[k]?.ultimo_ok ? ` desde el ${corta(F[k].ultimo_ok)}` : ''}`}</li>`).join('')}<li><a href="https://praiashoje.com.br/relatorios">Verano pasado, PraiasHoje</a></li><li>Coordenadas de Río: <a href="https://github.com/pavalucas/banho-livre">Banho Livre</a> (MIT)</li></ul><p><a href="/fuentes/">De dónde sale cada número</a>.</p><p style="color:var(--mut)">Última corrida: ${corta(corrida.slice(0, 10))} a las ${corrida.slice(11, 16)}, hora de Brasil.</p>`;
   $('#vo').onclick = () => { info = false; render(); };
 }
 function render(arriba = true) { pins(); sel ? ficha(PL.find(b => b.id === sel)) : info ? ayuda() : lista(); if (arriba) $('#panel').scrollTop = 0; }

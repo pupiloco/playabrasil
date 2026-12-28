@@ -123,5 +123,6 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasia
 - [Armação](https://playabrasil.com/playas/armacao.md): Con cuidado
 
 ## Más
+- [Fuentes](https://playabrasil.com/fuentes/): de dónde sale cada número y qué es oficial, modelo o cuenta propia
 - [Método](https://playabrasil.com/metodo/): qué significa impropia y cómo se calcula el puntaje
 - [Cómo conectar](https://playabrasil.com/conectar/): MCP y API

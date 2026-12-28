@@ -1,0 +1,53 @@
+// De dónde sale cada número. Lo usan la ficha del mapa y la página /fuentes/: si cambia una fuente, se cambia acá.
+import {EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js';
+import {BACTERIA, LIMITES, mil} from './historial.js';
+
+export const TIPO = {of: 'Dato oficial', mo: 'Modelo', cu: 'Cuenta nuestra', fa: 'Falta'};
+const a = (u, t) => `<a href="${u}">${t}</a>`, u1 = (x, u, n = 1) => x == null ? 's/d' : `${num(x, n)}${u}`;
+const OM = a('https://open-meteo.com/en/docs', 'Open-Meteo'), OMM = a('https://open-meteo.com/en/docs/marine-weather-api', 'Open-Meteo, modelo de mar');
+export const ZONA_CLIMA = b => b.region === 'rio' ? 'la Zona Sul o de Barra, según la playa' : `la costa de ${b.region === 'buzios' ? 'Búzios' : b.municipio}`;
+
+const CALIF = {
+  RJ: `La pone el INEA. La leemos de ${a('https://praialimpa.net/rio-de-janeiro/', 'PraiaLimpa')}, que republica sus boletines, porque la web del INEA no nos responde.`,
+  SP: `La pone CETESB. La leemos de los datos de su ${a('https://cetesb.sp.gov.br/praias/', 'mapa de playas')}.`,
+  SC: `La pone el IMA. La leemos de su ${a('https://balneabilidade.ima.sc.gov.br/', 'mapa de balneabilidad')}.`};
+const VALOR = {
+  RJ: 'No lo tenemos: los boletines que leemos traen solo la calificación.',
+  SP: `Enterococos medidos por CETESB, de sus ${a('https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos', 'planillas de resultados')}, desde enero de 2025.`,
+  SC: `E. coli medida por el IMA, de su ${a('https://balneabilidade.ima.sc.gov.br/', 'consulta de muestras')}, desde enero de 2025.`};
+const PASADO = {
+  RJ: 'Los boletines del INEA que fuimos guardando desde noviembre de 2026.',
+  SP: `La ${a('https://sistemasinter.cetesb.sp.gov.br/praias/qualipraias-web.html', 'tabla semanal')} de CETESB, desde enero de 2026.`,
+  SC: 'La misma consulta del IMA, muestra por muestra.'};
+const VERANO = {
+  RJ: `Parte de los controles que dieron apta en ese verano, según ${a('https://praiashoje.com.br/relatorios', 'PraiasHoje')}.`,
+  SP: 'Parte de las calificaciones aptas entre el 21/12/2025 y el 20/3/2026, sobre las que guardamos de CETESB.',
+  SC: 'Parte de las calificaciones aptas entre el 21/12/2025 y el 20/3/2026, sobre las que guardamos del IMA.'};
+
+/** Agua, por estado: [nombre, tipo, texto] */
+export const agua = uf => [
+  ['Apto o impropio, y su fecha', 'of', CALIF[uf]],
+  ['Valor cada 100 ml', uf === 'RJ' ? 'fa' : 'of', VALOR[uf]],
+  ['Calificaciones anteriores', 'of', PASADO[uf]],
+  ...(uf === 'SC' ? [['Lluvia de cada muestra', 'of', 'La anota el IMA al tomar la muestra. No es el pronóstico.']] : []),
+  ...(uf === 'RJ' ? [] : [['Por qué está apta o impropia, y cuentas de 12 meses', 'cu', `Contamos las muestras guardadas que pasan de ${mil(LIMITES[uf][0])} ${BACTERIA[uf]}, el límite de la norma.`]]),
+  ['Verano 2025/26', 'cu', VERANO[uf]]];
+
+/** Mar y clima: [nombre, valor de hoy, tipo, texto]. b y e: playa y su evaluación. */
+export const dia = (b, e) => { const c = e.dia, f = FACTOR[b.exposicion]; return [
+  ['Olas', u1(e.ola, ' m'), f === 1 ? 'mo' : 'cu', `Altura máxima del día en el mar cercano, de ${OMM}.${f === 1 ? '' : ` La multiplicamos por ${num(f)} porque la playa es ${EXPOSICION[b.exposicion]}: ese descuento es una estimación nuestra.`}`],
+  ['Período de ola', u1(e.periodo, ' s', 0), 'mo', `Segundos entre una ola y la siguiente, el máximo del día. ${OMM}.`],
+  ['Temperatura del agua', u1(e.agua, ' °C'), 'mo', `Promedio del día en la superficie del mar cercano. ${OMM}. No es un termómetro en la playa.`],
+  ['Marea', e.marea.length ? e.marea.map(m => `${m[1]} ${m[0]}`).join(', ') : 's/d', 'cu', `Buscamos las subidas y bajadas en el nivel del mar hora por hora de ${OMM}. Sirve como guía, no para navegar.`],
+  ['Ráfagas', c ? `${num(c.rafagas, 0)} km/h ${cardinal(c.viento_dir)}` : 's/d', 'mo', `La ráfaga más fuerte del día y la dirección que domina. ${OM}.`],
+  ['Sensación', u1(c?.sensacion, ' °C', 0), 'mo', `La máxima del día: junta temperatura, humedad, viento y sol. ${OM}.`],
+  ['Lluvia', c ? `${c.lluvia_prob}%` : 's/d', 'mo', `La probabilidad más alta del día. Para la alerta usamos los milímetros: desde 5 mm ese día o el anterior. ${OM}.`],
+  ['Índice UV', num(c?.uv, 0), 'mo', `El máximo del día. ${OM}.`],
+  ['Amanece y atardece', c?.sol ? `${c.sol[0]} y ${c.sol[1]}` : 's/d', 'mo', `Cálculo astronómico de ${OM}, en hora de Brasil.`]]; };
+
+export const decision = e => [
+  ['Veredicto y color', '', 'cu', 'Reglas propias sobre el agua, la lluvia, las olas y la antigüedad de la muestra.'],
+  ['Puntaje', e.puntaje == null ? 'no aplica' : `${e.puntaje} de 100`, 'cu', `60 puntos salen del agua y 40 del mar y el clima. ${a('/metodo/', 'Ver la fórmula')}.`]];
+
+/** Lista para la ficha de una playa en el mapa. */
+export const lista = (b, e) => `<ul class="or">${[...agua(b.uf).map(([n, t, x]) => [n, n.startsWith('Apto') ? corta(b.fecha) : '', t, x]), ...dia(b, e), ...decision(e)].map(([n, v, t, x]) => `<li><b>${n}${v ? `: ${v}` : ''}</b> <i class="${t}">${TIPO[t]}</i><br>${x}</li>`).join('')}</ul><p>El pronóstico es para un punto de ${ZONA_CLIMA(b)}, no para cada playa. <a href="/fuentes/">Todas las fuentes</a>.</p>`;
