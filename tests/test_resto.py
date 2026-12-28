@@ -36,6 +36,11 @@ class Zonas(unittest.TestCase):
         self.assertEqual(R.zona("PE", "Cabo de Sto Agostinho", "Gaibú"), "Cabo de Santo Agostinho")
 
 
+class Nombres(unittest.TestCase):
+    def test_barrio_entre_parentesis(self): self.assertEqual([R.corto(x) for x in ("Praia do Nenel (Ilha do Boi)", "Praia de Camburi", "Balneário Quintão", "Prainha")], ["nenel", "camburi", "quintao", "prainha"])
+    def test_dos_ciudades_en_un_titulo(self): self.assertEqual([R.misma("RI", "Iguaba Grande e São Pedro d'Aldeia", c) for c in ("iguaba grande", "sao pedro d aldeia", "cabo frio")], [True, True, False]); self.assertFalse(R.misma("BA", "Conde e Entre Rios", "conde"))
+
+
 class Ubicar(unittest.TestCase):
     OSM = [{"type": "city", "category": "place", "name": "Cairu", "lat": "-13.49", "lon": "-39.04", "address": {"city": "Cairu"}}, {"type": "beach", "category": "natural", "name": "2ª Praia de Morro de São Paulo", "lat": "-13.3813", "lon": "-38.9119", "address": {"municipality": "Cairu"}}]
     def ubicar(self, osm, coord=None):

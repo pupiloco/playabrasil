@@ -39,9 +39,15 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-corto = lambda s: re.sub(r"^(praia|praias|prainha) (d[aeo]s? )?(?=\w)", "", norm(s)) or norm(s)
+def corto(s):
+    """El nombre sin «Praia de» y sin lo que va entre paréntesis, que suele ser el barrio."""
+    n = norm(re.sub(r"\([^)]*\)", " ", str(s or ""))) or norm(s)
+    return re.sub(r"^(praia|praias|prainha|balneario|baln) (d[aeo]s? )?(?=\w)", "", n) or n
 parecido = lambda a, b: SequenceMatcher(None, a, b).ratio()
 ciudad = lambda s: ALIAS.get(norm(s), norm(s))
+def misma(clave, titulo, c):
+    """En el estado de Río un título puede juntar dos ciudades: «Iguaba Grande e São Pedro d'Aldeia»."""
+    return c == ciudad(titulo) or (clave == "RI" and len(c) > 4 and f" {c} " in f" {norm(titulo)} ")
 
 
 def calificacion(t):
@@ -97,8 +103,8 @@ def en_mma(mma, clave, x):
     """La mejor coincidencia de un punto: misma ciudad y, además, la misma referencia o el mismo nombre de playa."""
     mejor = (0, None)
     for c, nombres, ref, la, lo in mma.get(UF(clave), []):
-        if c != ciudad(x[0]) or not dentro((la, lo), ESTADOS[clave][2]): continue
-        n = max((parecido(corto(x[1]), q) for q in nombres), default=0); r = parecido(norm(x[2]), ref) if x[2] and ref else 0
+        if not misma(clave, x[0], c) or not dentro((la, lo), ESTADOS[clave][2]): continue
+        n = max((.9 if q.startswith(corto(x[1]) + " ") else parecido(corto(x[1]), q) for q in nombres), default=0); r = parecido(norm(x[2]), ref) if x[2] and ref else 0
         p = n + r if n >= .85 else (1 + r if r >= .92 else 0)
         if p > mejor[0]: mejor = (p, [round(la, 5), round(lo, 5)])
     return mejor[1]
@@ -110,7 +116,7 @@ def en_osm(res, clave, x):
     for r in res:
         a = r.get("address") or {}; lugares = {ciudad(a[k]) for k in ("city", "town", "municipality", "village", "county", "city_district") if a.get(k)}
         ll = [round(float(r["lat"]), 5), round(float(r["lon"]), 5)]; playa = r.get("type") == "beach"
-        if ciudad(x[0]) not in lugares or not dentro(ll, ESTADOS[clave][2]): continue
+        if not any(misma(clave, x[0], l) for l in lugares) or not dentro(ll, ESTADOS[clave][2]): continue
         if not playa and (r.get("category") not in ("natural", "place", "leisure", "tourism", "boundary") or ciudad(r.get("name")) == ciudad(x[0])): continue
         n = parecido(corto(x[1]), corto(r.get("name")))
         p = n + (1 if playa else 0)
@@ -146,7 +152,7 @@ def ubicar(puntos, coord, bajar, hoy, tope=260, pausa=1.5, dormir=time.sleep):
         for q in [n] if norm(n).startswith("prai") else [f"Praia de {n}", f"Praia do {n}", n]:
             if usadas >= tope: return avisos + ["Quedan playas sin ubicar para la próxima corrida"]
             usadas += 1
-            u = NOMINATIM + urllib.parse.urlencode(dict(q=f"{q}, {x[0]}, {ESTADOS[c][1]}", format="jsonv2", addressdetails=1, limit=8, countrycodes="br"))
+            u = NOMINATIM + urllib.parse.urlencode(dict(q=f"{re.sub(r'[ ]*[(].*', '', q)}, {x[0]}, {ESTADOS[c][1]}", format="jsonv2", addressdetails=1, limit=8, countrycodes="br"))
             try: ll = en_osm(json.loads(bajar(u, 40)), c, x)
             except Exception as e:
                 errores, fallo = errores + 1, True

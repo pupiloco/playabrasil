@@ -1,6 +1,6 @@
-import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=4fe04625';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=4fe04625';
-import {lista as origen} from './origen.js?v=4fe04625';
+import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=959c66ef';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=959c66ef';
+import {lista as origen} from './origen.js?v=959c66ef';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};

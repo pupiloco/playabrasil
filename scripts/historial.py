@@ -308,5 +308,5 @@ def resto(dir_, estados):
     """Los demás estados: la calificación de cada boletín, una por punto y fecha."""
     n = 0
     for uf, e in estados.items():
-        n += _lote(dir_, uf, [(lugar(uf, b["municipio"]), b["id"], p["id"], p["nombre"], [[p["fecha"], p["ok"]]]) for b in e["playas"] for p in b["puntos"] if p["ok"] is not None])
+        n += _lote(dir_, uf, [(lugar(uf, b["municipio"]), b["id"], p["id"], p["nombre"], [[p["fecha"], p["ok"]]] if p["ok"] is not None else []) for b in e["playas"] for p in b["puntos"]])
     return n
