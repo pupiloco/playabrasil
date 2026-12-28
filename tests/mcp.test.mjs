@@ -4,8 +4,8 @@ import fs from 'node:fs';
 import * as F from '../functions/mcp.js';
 import {hoyBrasil} from '../sitio/criterio.js';
 
-// Datos publicados, con el pronóstico corrido para que empiece hoy
-const D = JSON.parse(fs.readFileSync(new URL('../sitio/api/v1/datos.json', import.meta.url), 'utf8')), hoy = hoyBrasil();
+// Muestra fija de los datos publicados, con el pronóstico corrido para que empiece hoy
+const D = JSON.parse(fs.readFileSync(new URL('./datos.json', import.meta.url), 'utf8')), hoy = hoyBrasil();
 D.clima.dias = D.clima.dias.map((_, i) => new Date(Date.parse(hoy + 'T12:00Z') + i * 864e5).toISOString().slice(0, 10));
 const env = {ASSETS: {fetch: async () => new Response(JSON.stringify(D))}}, V = '2026-07-28', K = 'io.modelcontextprotocol/';
 const post = async (m, h = {}) => { const r = await F.onRequestPost({env, request: new Request('https://playabrasil.com/mcp', {method: 'POST', headers: {'Content-Type': 'application/json', ...h}, body: typeof m === 'string' ? m : JSON.stringify(m)})}); const t = await r.text(); return {s: r.status, b: t ? JSON.parse(t) : null}; };

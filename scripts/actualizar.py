@@ -112,6 +112,7 @@ def agrupar(uf, puntos, previo):
         vencida = (date.fromisoformat(ultima) - date.fromisoformat(f)).days > VENCE
         k = f"{uf.lower()}-{slug(mun)}-{slug(pl)}"
         b = playas.setdefault(k, dict(id=k, nombre=pl, municipio=mun, puntos=[]))
+        if pl != b["nombre"] and not pl.isascii(): b["nombre"] = pl  # "Itagua" e "Itaguá": gana la que tiene tilde
         b["puntos"].append(dict(nombre=det or pl, ll=[round(la, 5), round(lo, 5)], ok=None if vencida else ok, fecha=f))
     if sum(x["ok"] is not None for b in playas.values() for x in b["puntos"]) < 100: raise ValueError(f"{uf}: casi no hay puntos con control vigente")
     if previo and ultima < previo["fecha"]: raise ValueError(f"{uf}: la fuente devolvió datos más viejos que los publicados")
@@ -128,7 +129,8 @@ def leer_cetesb(j):
     out = []
     for f in j["features"]:
         a, g = f["attributes"], f["geometry"]
-        nombre, _, det = titulo(a["praia"]).partition(" - ")
+        # "ENSEADA-R. CHILE" y "MARESIAS - PRAÇA DO SURF" son playa y punto; "TOQUE-TOQUE" y "PEREQUÊ-AÇU" son nombres
+        nombre, det = (re.split(r"\s+-\s+|-(?!(?:toque|açu|mirim)\b)", titulo(a["praia"]), maxsplit=1, flags=re.I) + [""])[:2]
         if det.startswith("Ilha"): nombre, det = f"{nombre} ({det})", ""
         ok = {1: 1, 0: 0}.get(a["qualidade"])
         out.append((titulo(a["municipio"]), nombre.strip(), det, g["y"], g["x"], ok, datetime.fromtimestamp(a["data_amostra_final"] / 1000, BRT).date().isoformat()))

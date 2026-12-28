@@ -91,6 +91,12 @@ class Otros(unittest.TestCase):
         self.assertEqual([p["ok"] for p in d["Maresias"]["puntos"]], [1, 0]); self.assertEqual(d["Maresias"]["historial"], [["2026-12-20", .5]])
         self.assertEqual((d["Maresias"]["id"], d["Maresias"]["municipio"]), ("sp-sao-sebastiao-maresias", "São Sebastião")); self.assertIn("Praia do Sul (Ilha Anchieta)", d)
 
+    def test_guion_pegado(self):
+        casos = {"ENSEADA-R. CHILE": ("Enseada", "R. Chile"), "TOQUE-TOQUE GRANDE": ("Toque-Toque Grande", ""), "PEREQUÊ-AÇU": ("Perequê-Açu", ""), "PEREQUÊ-MIRIM": ("Perequê-Mirim", ""), "ITARARÉ-POSTO 2": ("Itararé", "Posto 2"), "SUARÃO - AFPESP": ("Suarão", "Afpesp")}
+        for k, v in casos.items():
+            j = self.cetesb(1); j["features"][0]["attributes"]["praia"] = k; r = a.leer_cetesb(j)[0]
+            self.assertEqual((r[1].lower(), r[2].lower()), (v[0].lower(), v[1].lower()), k)
+
     def test_historial_acumula_sin_duplicar(self):
         uno = a.agrupar("SP", a.leer_cetesb(self.cetesb()), None); igual = a.agrupar("SP", a.leer_cetesb(self.cetesb()), uno)
         self.assertEqual(uno, igual)
