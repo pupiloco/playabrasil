@@ -1,0 +1,46 @@
+{
+ "uf": "RJ",
+ "unidad": "NMP de enterococos por 100 ml",
+ "limites": [100,400],
+ "playas": {
+ "armacao": {
+  "0": {"n": "Av. José Bento Ribeiro Dantas, 944", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "azeda": {
+  "0": {"n": "Centro", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "brava": {
+  "0": {"n": "Rua de entrada a la playa", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "canto": {
+  "0": {"n": "Travessa dos Pescadores, lado derecho del muelle", "m": [["2026-12-16",1]]}
+ },
+ "ferradura": {
+  "0": {"n": "Lado izquierdo, junto a la Pousada Ferradura Beach", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "forno": {
+  "0": {"n": "Rua de entrada a la playa", "m": [["2026-12-16",1]]}
+ },
+ "geriba": {
+  "0": {"n": "Rua Vieira Câmara", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "joaofernandes": {
+  "0": {"n": "Rua de entrada a la playa", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "manguinhos": {
+  "0": {"n": "Rua Rancho Grande", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "ossos": {
+  "0": {"n": "Travessa Cassiano Rodrigues", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "rasa": {
+  "0": {"n": "Av. José Bento Ribeiro Dantas", "m": [["2026-11-19",1],["2026-12-16",1]]},
+  "1": {"n": "Frente al Kite Surfe", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "tartaruga": {
+  "0": {"n": "Rua da Tartaruga, frente al quiosco Rei do Peixe", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ },
+ "tucuns": {
+  "0": {"n": "Frente a Igloos Tucuns", "m": [["2026-11-19",1],["2026-12-16",1]]}
+ }
+}}

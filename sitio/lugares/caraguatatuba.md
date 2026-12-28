@@ -1,6 +1,6 @@
 # Playas de Caraguatatuba, 2026-12-28
 
-Actualizado 2026-12-28T02:47:37-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-28T03:05:15-03:00. Última muestra de agua: 2026-12-20.
 
 ## Caraguatatuba (SP)
 
@@ -8,9 +8,9 @@ Actualizado 2026-12-28T02:47:37-03:00. Última muestra de agua: 2026-12-20.
 - Lagoa Azul: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Massaguaçu: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Mocóca: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
-- Palmeiras: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Porto Novo: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
-- Tabatinga: Con cuidado (62/100). agua apta en 1 de sus 2 puntos; lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Palmeiras: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
+- Tabatinga: Con cuidado (70/100). agua apta en 1 de sus 2 puntos; lluvia: esperá 24 horas. Olas 0,6 m. Muestra 2026-12-20.
 - Aruan: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
 - Centro: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.
 - Cocanha: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,6 m. Muestra 2026-12-20.

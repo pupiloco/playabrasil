@@ -1,14 +1,14 @@
 # Playas de Penha, 2026-12-28
 
-Actualizado 2026-12-28T02:47:37-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T03:05:15-03:00. Última muestra de agua: 2026-12-21.
 
 ## Penha (SC)
 
 - Bacia da Vovó: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
-- Praia de São Miguel: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 - Praia do Quilombo: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 - Praia Grande: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 - Praia Vermelha: Con cuidado (91/100). lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de São Miguel: Con cuidado (75/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,9 m. Muestra 2026-12-21.
 - Praia Alegre: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 - Praia da Armação do Itapocorói: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.
 - Praia da Fortaleza: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 21/12. Olas 0,9 m. Muestra 2026-12-21.

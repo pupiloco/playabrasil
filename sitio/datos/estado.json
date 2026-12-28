@@ -1,5 +1,5 @@
 {
- "corrida": "2026-12-28T02:47:37-03:00",
+ "corrida": "2026-12-28T03:05:15-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
@@ -25,6 +25,11 @@
    "ok": true,
    "ultimo_ok": "2026-12-28",
    "detalle": "265 puntos al 2026-12-21: 199 aptos, 64 impropios, 2 sin control vigente"
+  },
+  "historial": {
+   "ok": true,
+   "ultimo_ok": "2026-12-28",
+   "detalle": "34325 muestras guardadas, 33997 con valor (Río y Búzios +235, San Pablo +17462, Santa Catarina +16628)"
   }
  }
 }
