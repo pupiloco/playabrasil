@@ -16,17 +16,17 @@ export const num = (x, n = 1) => x == null ? 's/d' : x.toFixed(n).replace('.', '
 const entre = (x, a, b) => Math.min(b, Math.max(a, x)), frac = v => v.filter(x => x === 1).length / v.length;
 
 /** Junta las fuentes en una sola lista de playas con la misma forma. */
-export function armar({playas, boletines, otros, valores}) {
+export function armar({playas, boletines, otros}) {
   const a = playas.map(b => {
     const reg = b.zona === 'buzios' ? 'buzios' : 'rio', H = boletines[reg], u = H.at(-1);
     return {id: b.id, nombre: b.nombre, uf: 'RJ', region: reg, municipio: reg === 'rio' ? 'Rio de Janeiro' : 'Armação dos Búzios', zona: b.zona, clima: b.clima, mar: b.mar,
       exposicion: b.exposicion, nordeste: !!b.nordeste, verano: b.verano_25_26 ?? null, texto: b.texto, nota: b.nota, fecha: u.fecha, fuente: 'INEA, vía PraiaLimpa',
-      puntos: b.puntos.map((p, i) => ({nombre: p.nombre, ll: p.ll, ok: u.puntos[b.id][i], valores: valores?.puntos?.[`${b.id}/${i}`]})),
+      puntos: b.puntos.map((p, i) => ({nombre: p.nombre, ll: p.ll, ok: u.puntos[b.id][i], id: String(i)})),
       historial: H.slice(-12).map(e => [e.fecha, e.playas[b.id] ?? null])};
   });
   for (const [uf, d] of Object.entries(otros)) for (const b of d.playas) {
     const z = `${uf.toLowerCase()}-${slug(b.municipio)}`;
-    a.push({id: b.id, nombre: b.nombre, uf, region: uf, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: null, texto: '', nota: '',
+    a.push({id: b.id, nombre: b.nombre, uf, region: uf, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: b.verano ?? null, texto: '', nota: '',
       fecha: b.puntos.reduce((m, p) => p.fecha > m ? p.fecha : m, ''), fuente: uf === 'SP' ? 'CETESB' : 'IMA', puntos: b.puntos, historial: b.historial});
   }
   return a;
@@ -60,11 +60,12 @@ export function evaluar(b, clima, d, hoy = hoyBrasil()) {
 }
 export const ordenar = (x, y) => ORDEN[x.e.v] - ORDEN[y.e.v] || (y.e.puntaje ?? 0) - (x.e.puntaje ?? 0) || x.b.nombre.localeCompare(y.b.nombre);
 
-/** Página de una playa: propia si es de Río o Búzios; la del municipio en el resto. */
-export const ruta = b => b.uf === 'RJ' ? `/playas/${b.id}/` : `/lugares/${slug(b.municipio)}/#${b.id}`;
+export const ruta = b => `/playas/${b.id.replace(/^s[pc]-/, '')}/`;
+/** Ciudad de una playa: nombre de su página y de su archivo de historial. */
+export const lugarId = b => b.region === 'rio' ? 'rio-de-janeiro' : b.region === 'buzios' ? 'buzios' : slug(b.municipio);
 export const lugares = L => {
   const m = new Map();
-  for (const b of L) { const k = b.region === 'rio' ? 'rio-de-janeiro' : b.region === 'buzios' ? 'buzios' : slug(b.municipio); if (!m.has(k)) m.set(k, {id: k, nombre: b.region === 'rio' ? 'Río de Janeiro' : b.region === 'buzios' ? 'Búzios' : b.municipio, uf: b.uf, playas: []}); m.get(k).playas.push(b); }
+  for (const b of L) { const k = lugarId(b); if (!m.has(k)) m.set(k, {id: k, nombre: b.region === 'rio' ? 'Río de Janeiro' : b.region === 'buzios' ? 'Búzios' : b.municipio, uf: b.uf, playas: []}); m.get(k).playas.push(b); }
   return [...m.values()];
 };
 

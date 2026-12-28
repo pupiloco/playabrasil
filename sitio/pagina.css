@@ -12,3 +12,6 @@ header{background:#0a4a5e;color:#fff}header .w{display:flex;flex-wrap:wrap;gap:0
 footer{margin-top:56px;background:var(--soft);padding:22px 0;font-size:15px;color:var(--mut)}
 .corta{background:var(--soft);border-left:5px solid var(--si);border-radius:0 12px 12px 0;padding:16px 18px;font-size:19px;line-height:1.5;margin-bottom:8px}h2.q{font-size:22px;margin-top:28px}header nav{flex-wrap:wrap}.lk li{margin-bottom:9px}
 @media(max-width:480px){header nav{gap:0 13px;font-size:15.5px}th,td{padding-inline:7px}}
+.marca{display:flex;align-items:center;gap:9px}.marca svg{width:34px;height:34px;flex:none}
+.gh{width:100%;max-width:560px;height:auto;display:block;margin:8px 0}.gh rect{fill:var(--c)}.gh line{stroke:var(--mut);stroke-dasharray:3 3}.gh text{fill:var(--mut);font:600 11px Barlow,system-ui,sans-serif}.th{max-width:560px}.th th{font-weight:600;color:var(--mut)}
+details{border-top:1px solid var(--line);padding:4px 0 10px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}summary::after{content:"+";margin-left:auto;font-size:22px}details[open] summary::after{content:"–"}

@@ -7,6 +7,17 @@ Día 2026-12-28. Actualizado 2026-12-28T03:05:15-03:00. Cobertura: ciudad de Rí
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasiada bacteria fecal. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
 ## Preguntas frecuentes
+- [¿Cómo elegir a qué playa ir en Río y Búzios?](https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios.md): Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente.
+- [¿Qué mide cada estado de Brasil para decir si una playa está apta?](https://playabrasil.com/preguntas/que-mide-cada-estado-para-decir-si-una-playa-esta-apta.md): Todos siguen la norma nacional CONAMA 274, pero no miden lo mismo.
+- [¿Qué valor de enterococos o E. coli es peligroso en el mar?](https://playabrasil.com/preguntas/que-valor-de-enterococos-o-e-coli-es-peligroso.md): Cada 100 ml de agua, en Brasil, hasta 100 enterococos u 800 E.
+- [¿Qué playas de Brasil están limpias todo el año?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-limpias-todo-el-ano.md): 35 playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más.
+- [¿Cuáles son las playas más limpias de Florianópolis?](https://playabrasil.com/preguntas/playas-mas-limpias-de-florianopolis.md): Por las muestras de los últimos 12 meses, Praia do Moçambique, Praia Mole, Praia do Campeche, Praia da Lagoinha do Norte, Praia de Jurerê Internacional y Praia da Barra da Lagoa son las que más veces dieron dentro del límite.
+- [¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?](https://playabrasil.com/preguntas/bombinhas-itapema-porto-belo-o-camboriu.md): Porto Belo.
+- [¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?](https://playabrasil.com/preguntas/ubatuba-ilhabela-sao-sebastiao-o-guaruja.md): São Sebastião.
+- [¿En qué mes está más limpia el agua en las playas de Brasil?](https://playabrasil.com/preguntas/en-que-mes-esta-mas-limpia-el-agua-en-brasil.md): En las playas de San Pablo, el mejor mes fue marzo: solo el 10% de las muestras pasó el límite.
+- [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 28/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Guarujá, 28 °C en Río de Janeiro, 27 °C en Florianópolis, 27 °C en Bombinhas, 24 °C en Búzios y 24 °C en Imbituba.
+- [¿Cómo saber si el mar está peligroso para nadar?](https://playabrasil.com/preguntas/como-saber-si-el-mar-esta-peligroso-para-nadar.md): Mirá la bandera del puesto de guardavidas y preguntá dónde bañarte.
+- [¿A qué hora conviene ir a la playa en Brasil?](https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil.md): Antes de las 10:00 o después de las 14:00.
 - [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 90 de las 344 playas que sigue Playa Brasil en Río, Búzios, San Pablo y Santa Catarina tienen agua impropia en todos sus puntos de control.
 - [¿Se puede nadar en Copacabana, Ipanema y Leblon?](https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon.md): Depende de la semana y del tramo.
 - [¿Qué significa que una playa sea “imprópria” en Brasil?](https://playabrasil.com/preguntas/que-significa-praia-impropria.md): “Imprópria para banho” significa que el agua tiene más bacterias de origen fecal que las permitidas para bañarse, según la norma nacional CONAMA 274 de 2000.
@@ -21,9 +32,11 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa demasia
 - [¿Qué se puede comer en la playa en Río sin enfermarse?](https://playabrasil.com/preguntas/que-se-puede-comer-en-la-playa-en-rio.md): Conviene lo envasado de fábrica (bebidas cerradas, helados, açaí industrial, galletitas) y lo cocido en el momento en un quiosco.
 
 ## Datos
-- [Servidor MCP](https://playabrasil.com/mcp): Streamable HTTP, sin autenticación. Herramientas: estado_playa, mejores_playas, cobertura
+- [Servidor MCP](https://playabrasil.com/mcp): Streamable HTTP, sin autenticación. Herramientas: estado_playa, mejores_playas, historial_playa, cobertura
 - [Estado de hoy, JSON](https://playabrasil.com/api/v1/estado.json): todas las playas
 - [Estado de hoy, texto](https://playabrasil.com/llms-full.txt): todas las playas, por ciudad
+- Historial de muestras por ciudad, JSON: https://playabrasil.com/datos/historial/{ciudad}.json (por ejemplo florianopolis, ubatuba, rio-de-janeiro). Muestra = [fecha, 1 apto o 0 impropio, valor cada 100 ml, lluvia 0 a 3]
+- Página de cada playa, con historial y pronóstico: https://playabrasil.com/playas/
 
 ## Ciudades
 - [Río de Janeiro, RJ](https://playabrasil.com/lugares/rio-de-janeiro.md): 22 playas, 9 impropias hoy

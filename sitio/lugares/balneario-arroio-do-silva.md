@@ -4,6 +4,6 @@ Actualizado 2026-12-28T03:05:15-03:00. Última muestra de agua: 2026-12-21.
 
 ## Balneário Arroio do Silva (SC)
 
-- Praia do Arroio do Silva: Con cuidado (68/100). agua apta en 5 de sus 6 puntos. Olas 1,5 m. Muestra 2026-12-21.
+- Praia do Arroio do Silva: Con cuidado (67/100). agua apta en 5 de sus 6 puntos. Olas 1,5 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/balneario-arroio-do-silva/

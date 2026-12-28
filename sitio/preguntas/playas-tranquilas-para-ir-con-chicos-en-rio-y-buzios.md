@@ -21,7 +21,9 @@ Actualizado: 2026-12-28
 
 - Revisá que la muestra sea reciente y que no haya llovido fuerte en las últimas 24 horas. Los chicos se enferman más porque tragan agua.
 - No los dejes jugar en los arroyitos y desagües que cruzan la arena: suele ser el agua más sucia de la playa.
-- Quedate cerca de un puesto de guardavidas y al alcance de la mano, aunque el mar esté planchado.Las olas son una estimación por el tipo de playa y el pronóstico. En el lugar mandan los guardavidas.
+- Quedate cerca de un puesto de guardavidas y al alcance de la mano, aunque el mar esté planchado.
+
+Las olas son una estimación por el tipo de playa y el pronóstico. En el lugar mandan los guardavidas.
 
 ## Fuentes
 - [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)

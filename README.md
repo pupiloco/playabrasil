@@ -14,14 +14,26 @@
 | Agua en San Pablo | [CETESB](https://cetesb.sp.gov.br/praias/) | `otros.json` |
 | Agua en Santa Catarina | [IMA](https://balneabilidade.ima.sc.gov.br/) | `otros.json` |
 | Pronóstico, mar, marea y sol, 8 días | [Open-Meteo](https://open-meteo.com/) (CC BY 4.0) | `clima.json` |
+| Historial de muestras de San Pablo: valores y calificación desde 2025 | [CETESB](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos) | `historial/<ciudad>.json` |
+| Historial de muestras de Santa Catarina: valores y calificación desde 2025 | [IMA](https://balneabilidade.ima.sc.gov.br/) | `historial/<ciudad>.json` |
+| Historial de Río y Búzios: calificación desde noviembre de 2026 | INEA, vía PraiaLimpa | `historial/<ciudad>.json` |
 | Enterococos por 100 ml en Río | "Dados Brutos" del INEA | `valores.json` |
 | Catálogo de Río y Búzios | Armado a mano | `playas.json` |
 
 Si una fuente falla, queda su último dato bueno, se anota en `estado.json` y el sitio lo avisa. El lector de "Dados Brutos" se escribió sin haber visto el archivo real, porque el sitio del INEA no respondía.
 
+## Historial de muestras
+
+`scripts/historial.py` suma en cada corrida las muestras nuevas a `sitio/datos/historial/<ciudad>.json`. Nunca borra: completa lo que falta y corrige una calificación si el organismo la cambia. Cada muestra es `[fecha, calificación, valor cada 100 ml, lluvia]`:
+
+- calificación: `1` apto, `0` impropio, `0.5` en parte, `null` sin informar;
+- valor: número, `"<10"` o `">24196"` cuando el laboratorio informa un límite, `null` si no hay;
+- lluvia: `0` sin lluvia, `1` débil, `2` moderada, `3` intensa (solo Santa Catarina).
+
 ## Qué hay
 
 - `sitio/criterio.js`: el criterio de decisión. Lo usan el mapa, las páginas y el MCP.
+- `sitio/historial.js`: explicación, gráfico y tabla de las muestras. También lo usan los tres.
 - `sitio/index.html`, `app.js`: el mapa.
 - `functions/mcp.js`: servidor MCP en `/mcp`, sin dependencias, de solo lectura. Habla la revisión 2026-07-28 y las anteriores.
 - `scripts/preguntas.mjs`: los artículos de `/preguntas/`. Los números salen de los datos; lo sanitario y normativo se revisa a mano (`REVISADO`).
@@ -37,7 +49,7 @@ Production branch `main`, Framework preset None, Build command vacío, Build out
 ## Correrlo localmente
 
 ```bash
-pip install openpyxl
+pip install openpyxl pdfplumber==0.11.11
 python -m unittest discover -s tests && node --test tests/mcp.test.mjs
 python scripts/actualizar.py && node scripts/generar.mjs
 npx wrangler pages dev sitio

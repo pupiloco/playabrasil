@@ -17,7 +17,9 @@ Los especialistas que consultó La Nación recomiendan consultar si hay:
 - fiebre alta que no baja;
 - dolor abdominal fuerte;
 - mareos o poca orina;
-- sangre en el vómito o en la materia fecal.En un chico, el decaimiento marcado, la confusión, la boca seca o llorar sin lágrimas necesitan atención inmediata.
+- sangre en el vómito o en la materia fecal.
+
+En un chico, el decaimiento marcado, la confusión, la boca seca o llorar sin lágrimas necesitan atención inmediata.
 
 ## Qué no hacer
 No tomes antibióticos ni antidiarreicos por tu cuenta: en algunas infecciones pueden empeorar el cuadro. Contale al médico que estuviste en el mar y en qué playa.

@@ -9,7 +9,9 @@ Revisado: 2026-12-28
 - Río de Janeiro y Búzios: [INEA](https://www.inea.rj.gov.br/ar-agua-e-solo/balneabilidade-das-praias/). El sitio suele fallar; [PraiaLimpa](https://praialimpa.net/rio-de-janeiro/) republica los datos.
 - San Pablo: [CETESB](https://cetesb.sp.gov.br/praias/).
 - Santa Catarina: [IMA](https://balneabilidade.ima.sc.gov.br/), con mapa.
-- Bahía: [INEMA](https://www.ba.gov.br/inema/).Playa Brasil junta los tres primeros todos los días, con el pronóstico: [mapa](https://playabrasil.com/) y [45 ciudades](https://playabrasil.com/playas/).
+- Bahía: [INEMA](https://www.ba.gov.br/inema/).
+
+Playa Brasil junta los tres primeros todos los días, con el pronóstico: [mapa](https://playabrasil.com/) y [45 ciudades](https://playabrasil.com/playas/).
 
 ## Tres cosas para revisar
 

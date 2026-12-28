@@ -4,7 +4,7 @@ on:
     - cron: "17 9 * * *" # 06:17 en Brasil y Argentina
   workflow_dispatch: {}
   push:
-    branches: [main, historial]
+    branches: [main]
     paths: ["sitio/criterio.js", "scripts/**", "functions/**", "tests/**", "config.json", "sitio/datos/playas.json", ".github/workflows/diario.yml"]
 
 permissions:

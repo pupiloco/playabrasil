@@ -19,7 +19,9 @@ El Decreto Rio 56.160 de 2025 prohíbe el comercio ambulante sin permiso en la o
 
 - Mariscos y camarones que no viste cocinar.
 - Mayonesa, cremas y sándwiches sin heladera.
-- Jugos y caipirinhas con hielo de origen dudoso.Lavate las manos o usá alcohol en gel antes de comer, sobre todo si saliste del mar.
+- Jugos y caipirinhas con hielo de origen dudoso.
+
+Lavate las manos o usá alcohol en gel antes de comer, sobre todo si saliste del mar.
 
 ## Fuentes
 - [Prefeitura de Río, Decreto Rio 56.160 de 2025 sobre el uso de la orla](https://ordempublica.prefeitura.rio/wp-content/uploads/sites/30/2025/09/decreto-rio-56160.pdf)

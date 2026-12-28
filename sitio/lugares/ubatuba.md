@@ -6,7 +6,6 @@ Actualizado 2026-12-28T03:05:15-03:00. Última muestra de agua: 2026-12-20.
 
 - Domingas Dias: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Félix: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Fortaleza: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Grande: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Iperoig: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Itamambuca: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
@@ -22,19 +21,20 @@ Actualizado 2026-12-28T03:05:15-03:00. Última muestra de agua: 2026-12-20.
 - Prainha do Engenho (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Prainha do Leste (Ilha Anchieta): Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Pulso: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Santa Rita: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Sapé: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Sununga: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Tenório: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Toninhas: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Vermelha: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Vermelha do Norte: Con cuidado (89/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Lagoinha: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Dura: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Rio Itamambuca: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Fortaleza: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Lagoinha: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Dura: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Santa Rita: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Lázaro: Con cuidado (81/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Enseada: Con cuidado (76/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
-- Picinguaba: Con cuidado (76/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Enseada: Con cuidado (80/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Picinguaba: Con cuidado (80/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
+- Rio Itamambuca: Con cuidado (77/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,8 m. Muestra 2026-12-20.
 - Itaguá: No te metas al agua. demasiada bacteria fecal en sus 2 puntos, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
 - Perequê-Mirim: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 0,8 m. Muestra 2026-12-20.
 

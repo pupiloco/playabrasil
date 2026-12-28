@@ -3,6 +3,8 @@
 // Cada artículo abre con una respuesta corta que se entiende sola (es lo que se cita), sigue con el detalle y cierra con
 // fuentes. Los números salen de los datos del día. Lo normativo y sanitario está escrito a mano: REVISADO dice cuándo se
 // verificó por última vez contra las fuentes. Para sumar una pregunta, agregá un objeto a la lista de `preguntas`.
+import {LIMITES, crudo, mil} from '../sitio/historial.js';
+
 export const PUBLICADO = '2026-12-28', REVISADO = '2026-12-28';
 
 const F = {
@@ -21,12 +23,25 @@ const F = {
   nsc: ['NSC Total, diciembre de 2026, Praia Central de Balneário Camboriú', 'https://www.nsctotal.com.br/meio-ambiente/a-uma-semana-do-reveillon-praia-central-de-balneario-camboriu-tem-8-pontos-improprios-para-banho-dos-10-monitorados'],
   guia: ['Viaje na Viagem, guía de las playas de Búzios', 'https://www.viajenaviagem.com/destino/buzios/praias'],
   nscViejo: ['NSC Total, tercera semana seguida de la Praia Central impropia', 'https://www.nsctotal.com.br/?p=7038695'],
+  inema: ['INEMA, calidad de las playas de Bahía', 'https://www.ba.gov.br/inema/iniciativas/qualidade-das-praias'],
+  iat: ['IAT, inicio del control de verano 2026/27 en Paraná', 'https://www.parana.pr.gov.br/aen/Noticia/Verao-20262027-IAT-inicia-analise-de-balneabilidade-das-aguas-do-Parana'],
+  fepam: ['Gobierno de Rio Grande do Sul, Programa Balneabilidade 2026/27', 'https://estado.rs.gov.br/governo-do-estado-da-inicio-ao-monitoramento-da-qualidade-da-agua-pelo-programa-balneabilidade-2026-2027'],
+  semace: ['SEMACE, boletín semanal de Ceará con los criterios', 'https://www.ce.gov.br/semace/wp-content/uploads/sites/73/2024/10/Boletim-202410041-BOL3251187325439905130.pdf'],
+  ineaDos: ['Correio da Manhã, noviembre de 2026: el INEA pasa a dos boletines por semana en Río', 'https://www.correiodamanha.com.br/nacional/sudeste/2026/11/334541-inea-amplia-divulgacao-dos-boletins-de-balneabilidade.html'],
+  ue: ['Directiva europea 2006/7/CE de aguas de baño, anexo I', 'https://www.legislation.gov.uk/eudr/2006/7/annex/I/data.pdf'],
+  cetesbVal: ['CETESB, resultados microbiológicos semanales', 'https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos'],
+  imaVal: ['IMA, consulta de muestras por playa', 'https://balneabilidade.ima.sc.gov.br/'],
+  retorno: ['Bem Paraná, los bomberos explican las corrientes de retorno', 'https://www.bemparana.com.br/noticias/parana/bombeiros-alertam-para-correntes-de-retorno-no-litoral-do-parana-saiba-como-identificar/amp/'],
+  retornoES: ['A Gazeta, cómo identificar una corriente de retorno', 'https://www.agazeta.com.br/es/gv/corrente-de-retorno-entenda-o-que-e-e-como-se-livrar-de-afogamentos-1218'],
+  banderas: ['Estado de Minas, qué significan las banderas de los guardavidas', 'https://www.em.com.br/emalta/?p=263343'],
+  ops: ['OPS/OMS, recomendaciones para protegerse del sol', 'https://www.paho.org/es/noticias/29-12-2010-recomendaciones-oms-para-protegerse-rayos-solares'],
+  uv: ['OMS, índice UV solar mundial, guía práctica', 'https://www.comunidad.madrid/sites/default/files/doc/sanidad/epid/iuv_solar_mundial_oms.pdf'],
   datos: ['Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)', '/api/v1/estado.json'],
 };
 
 /** c: {L, LG, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar}. Devuelve los artículos ya escritos. */
 export function preguntas(c) {
-  const {L, LG, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar} = c;
+  const {L, LG, serie, clima, i0, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar} = c;
   const p = (...x) => x.map(t => `<p>${t}</p>`).join(''), ul = x => `<ul>${x.map(t => `<li>${t}</li>`).join('')}</ul>`, h = t => `<h2>${t}</h2>`;
   const y = v => v.length < 2 ? v.join('') : `${v.slice(0, -1).join(', ')} y ${v.at(-1)}`, a = b => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`, al = l => `<a href="/lugares/${l.id}/">${esc(l.nombre)}</a>`;
   const tabla = (cab, filas) => `<div class="scroll"><table><thead><tr>${cab.map(t => `<th>${t}</th>`).join('')}</tr></thead><tbody>${filas.map(f => `<tr><th>${f[0]}</th>${f.slice(1).map(t => String(t).startsWith('<td') ? t : `<td>${t}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -40,7 +55,126 @@ export function preguntas(c) {
   const calmas = L.filter(b => b.uf === 'RJ' && b.exposicion === 'reparada').map(b => ({b, e: de(b)})).sort(ordenar), calmasSi = calmas.filter(x => x.e.v === 'si').map(x => x.b);
   const central = BC?.playas.find(b => /central/i.test(b.nombre)), eC = central && de(central), otrasBC = BC?.playas.filter(b => b !== central) ?? [];
 
+  // ---- cuentas sobre las muestras guardadas ----
+  const M = L.flatMap(b => b.puntos.flatMap(q => serie(b, q).filter(m => m[2] != null).map(m => ({b, f: m[0], v: crudo(m[2]), ll: m[3], mal: crudo(m[2]) > LIMITES[b.uf][0]})))), pct = v => v.length ? v.filter(x => x.mal).length / v.length * 100 : 0, med = v => [...v].sort((x, z) => x.v - z.v)[Math.floor(v.length / 2)]?.v;
+  const lluvia = [0, 1, 2, 3].map(k => M.filter(x => x.b.uf === 'SC' && x.ll === k)), MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+  const mes = MES.map((n, i) => ({n, v: M.filter(x => x.b.uf === 'SP' && +x.f.slice(5, 7) === i + 1)})).filter(x => x.v.length > 300), mesO = [...mes].sort((x, z) => pct(x.v) - pct(z.v));
+  const an = b => b.anual, limpia = b => an(b) && an(b).sobre === 0 && an(b).n >= 25, limpias = L.filter(limpia).sort((x, z) => an(z).n - an(x).n || x.nombre.localeCompare(z.nombre)), dentro = b => (1 - an(b).sobre / an(b).n) * 100;
+  const ciudad = l => { const v = l.playas.filter(an); const n = v.reduce((q, b) => q + an(b).n, 0), m = v.reduce((q, b) => q + an(b).sobre, 0); const c = l.playas.flatMap(b => b.puntos.flatMap(q => serie(b, q).filter(x => x[1] != null && x[0] >= haceUno))); return {l, n, m, pc: n ? (1 - m / n) * 100 : null, apta: c.length ? c.reduce((q, x) => q + x[1], 0) / c.length * 100 : null}; };
+  const haceUno = new Date(Date.parse(fecha + 'T12:00Z') - 365 * 864e5).toISOString().slice(0, 10);
+  const comparar = ks => ks.map(lug).filter(Boolean).map(ciudad).filter(x => x.n).sort((x, z) => z.pc - x.pc), filaC = x => [al(x.l), pc(x.pc), pc(x.apta), mil(x.n), `${estan('si')(x.l).length + estan('ojo')(x.l).length} de ${x.l.playas.length}`];
+  const mejores = (l, n) => l.playas.filter(b => an(b)).sort((x, z) => dentro(z) - dentro(x) || an(z).n - an(x).n).slice(0, n), filaB = b => [a(b), pc(dentro(b)), an(b).n, mil(an(b).max[1]), ver(b)];
+  const FLO = lug('florianopolis'), scT = comparar(['bombinhas', 'itapema', 'porto-belo', 'balneario-camboriu']), spT = comparar(['ubatuba', 'ilhabela', 'sao-sebastiao', 'caraguatatuba', 'guaruja']);
+  const temp = [['Búzios', 'buzios'], ['Río de Janeiro', 'rio-de-janeiro'], ['Ubatuba', 'ubatuba'], ['Guarujá', 'guaruja'], ['Bombinhas', 'bombinhas'], ['Florianópolis', 'florianopolis'], ['Imbituba', 'imbituba']].map(([n, k]) => ({n, l: lug(k), t: lug(k) && de(lug(k).playas[0]).agua})).filter(x => x.t != null).sort((x, z) => z.t - x.t);
+  const solRio = de(RIO.playas[0]).dia, min = t => +t.slice(0, 2) * 60 + +t.slice(3), hm = m => `${Math.floor(m / 60)}:${String(Math.round(m % 60)).padStart(2, '0')}`, medio = solRio?.sol ? (min(solRio.sol[0]) + min(solRio.sol[1])) / 2 : 715;
+  const RB = L.filter(b => b.uf === 'RJ').map(b => ({b, e: de(b)})).sort(ordenar), opc = ids => ids.map(id).filter(Boolean).map(b => `${a(b)} (${VEREDICTO[de(b).v].toLowerCase()})`).join(', ');
+  const desde = 'enero de 2025';
+
   return [
+    {id: 'como-elegir-una-playa-en-rio-y-buzios', datos: true, q: '¿Cómo elegir a qué playa ir en Río y Búzios?', titulo: 'Cómo elegir a qué playa ir en Río y Búzios',
+      desc: `Primero el agua, después el mar y al final el plan. Mejores opciones del ${hoy}: ${y(RB.slice(0, 3).map(x => x.b.nombre))}.`,
+      corta: `Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente. Para el ${hoy}, las mejor ubicadas son ${y(RB.slice(0, 5).map(x => x.b.nombre))}.`,
+      cuerpo: h('Según lo que busques') + ul([`<b>Mar calmo, chicos o nadar tranquilo:</b> ${opc(['ferradura', 'azeda', 'tartaruga', 'vermelha'])}.`, `<b>Olas y surf:</b> ${opc(['prainha', 'arpoador', 'geriba', 'brava'])}.`, `<b>Naturaleza y pocos edificios:</b> ${opc(['grumari', 'prainha', 'reserva', 'tucuns'])}.`, `<b>Snorkel:</b> ${opc(['joaofernandes', 'tartaruga'])}.`, `<b>Servicios y movimiento:</b> ${opc(['copacabana', 'ipanema', 'geriba'])}.`, `<b>La foto, sin meterse:</b> ${opc(['botafogo', 'urca', 'flamengo'])}.`])
+        + h('Cinco preguntas antes de salir') + ul(['<b>¿Está apta?</b> Fijate el tramo, no solo la playa.', '<b>¿De cuándo es la muestra?</b> Más de tres semanas ya dice poco.', '<b>¿Llovió?</b> Con lluvia fuerte, 24 horas sin mar.', '<b>¿Cómo está el mar?</b> Con olas de más de 1,5 m conviene mirar desde la arena si no nadás bien.', '<b>¿A qué hora?</b> Temprano hay menos gente, menos viento en general y menos UV.'])
+        + p('El <a href="/">mapa</a> junta todo eso en un color y un puntaje por playa, para hoy y los próximos 7 días.'),
+      fuentes: ['datos', 'guia', 'cetesb'], rel: ['playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios', 'rio-o-buzios-donde-esta-mas-limpia-el-agua', 'a-que-hora-conviene-ir-a-la-playa-en-brasil']},
+
+    {id: 'que-mide-cada-estado-para-decir-si-una-playa-esta-apta', q: '¿Qué mide cada estado de Brasil para decir si una playa está apta?', titulo: 'Qué mide cada estado de Brasil para declarar apta una playa',
+      desc: 'Río y San Pablo miden enterococos; Santa Catarina, Bahía, Paraná y Rio Grande do Sul, E. coli; Ceará, coliformes. Límites y frecuencia por estado.',
+      corta: 'Todos siguen la norma nacional CONAMA 274, pero no miden lo mismo. Río de Janeiro y San Pablo miden enterococos. Santa Catarina, Bahía, Paraná y Rio Grande do Sul miden Escherichia coli. Ceará mide coliformes termotolerantes. Las tres son bacterias que delatan cloaca, y la calificación mira las últimas cinco muestras.',
+      cuerpo: h('Estado por estado') + tabla(['Estado', 'Qué mide', 'Límite y tope', 'Frecuencia'], [
+          ['Río de Janeiro (INEA)', 'Enterococos', '100 / 400', '<td class="tx">Dos boletines por semana en las zonas sur y sudoeste de la capital, desde noviembre de 2026</td>'],
+          ['San Pablo (CETESB)', 'Enterococos', '100 / 400', '<td class="tx">Semanal; algunas playas poco visitadas, mensual</td>'],
+          ['Santa Catarina (IMA)', 'E. coli', '800 / 2.000', '<td class="tx">Semanal de octubre a marzo; más espaciada el resto del año</td>'],
+          ['Bahía (INEMA)', 'E. coli', '800 / 2.000', '<td class="tx">Boletines por tramo de costa</td>'],
+          ['Paraná (IAT)', 'E. coli', '800 / 2.000', '<td class="tx">Semanal en verano, los viernes</td>'],
+          ['Rio Grande do Sul (FEPAM)', 'E. coli', '800 / 2.000', '<td class="tx">Semanal en verano</td>'],
+          ['Ceará (SEMACE)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Semanal en Fortaleza</td>']])
+        + p('Todos los valores son cada 100 ml de agua: primero el límite para cada muestra, después el tope para la última. Los límites de E. coli y coliformes son los de la norma nacional.')
+        + h('Cómo se usa el límite') + p('Una playa es impropia si pasa cualquiera de estas dos cosas:') + ul(['la última muestra supera el tope;', 'dos o más de las últimas cinco superan el límite. La norma lo dice al revés: es apta si el 80% o más está dentro.'])
+        + p('También puede declararse impropia por un derrame, una floración de algas tóxicas u otro riesgo, aunque las bacterias den bien.')
+        + h('¿Es una norma exigente?') + p('Es parecida a la europea, pero no se comparan directo. La Unión Europea clasifica el agua de mar por el conjunto de varias temporadas: “excelente” hasta 100 enterococos y “buena” hasta 200, en el 95% de las muestras. Brasil decide semana a semana.')
+        + h('Qué no mide ninguno') + p('Ni la basura, ni la transparencia, ni los químicos, ni las medusas, ni si el mar está peligroso. Agua cristalina puede estar impropia, y agua turbia por arena puede estar apta.'),
+      fuentes: ['conama', 'inea', 'ineaDos', 'cetesb', 'ima', 'inema', 'iat', 'fepam', 'semace', 'ue'], rel: ['que-valor-de-enterococos-o-e-coli-es-peligroso', 'que-significa-praia-impropria', 'como-saber-si-una-playa-de-brasil-esta-apta']},
+
+    {id: 'que-valor-de-enterococos-o-e-coli-es-peligroso', q: '¿Qué valor de enterococos o E. coli es peligroso en el mar?', titulo: '¿Qué valor de enterococos o E. coli es peligroso?',
+      desc: 'En Brasil, más de 100 enterococos u 800 E. coli cada 100 ml es una alerta; más de 400 o 2.000 vuelve impropia la playa. Cómo leer una muestra.',
+      corta: 'Cada 100 ml de agua, en Brasil, hasta 100 enterococos u 800 E. coli está dentro de lo permitido. Una muestra por encima es una alerta. Más de 400 enterococos o 2.000 E. coli vuelve impropia la playa con esa sola muestra. No hay un número que garantice que no te enfermes: a más bacterias, más riesgo.',
+      cuerpo: h('Cómo leer un valor') + tabla(['Enterococos', 'E. coli', 'Qué significa'], [['0 a 25', '0 a 200', '<td class="tx">Excelente, si se mantiene en el 80% de las muestras</td>'], ['26 a 50', '201 a 400', '<td class="tx">Muy buena</td>'], ['51 a 100', '401 a 800', '<td class="tx">Satisfactoria</td>'], ['101 a 400', '801 a 2.000', '<td class="tx">Alerta: con dos así entre las últimas cinco, impropia</td>'], ['Más de 400', 'Más de 2.000', '<td class="tx">Impropia de inmediato</td>']])
+        + h('Qué son') + p('Son bacterias que viven en el intestino de personas y animales. No siempre enferman por sí mismas: se miden porque, si están, es probable que también haya virus y otras bacterias que sí. Los enterococos aguantan más en agua salada, por eso Río y San Pablo los usan para el mar.')
+        + h('¿Se pueden comparar los dos?') + p('No directo. Un 300 de E. coli en Florianópolis está bien y un 300 de enterococos en Ubatuba es una alerta. Compará cada valor con su límite.')
+        + h('¿Una muestra alta aislada importa?') + p(`Es común. En nuestros registros desde ${desde}, ${num(pct(M.filter(x => x.b.uf === 'SP')), 0)}% de las muestras de San Pablo pasó de 100 enterococos y ${num(pct(M.filter(x => x.b.uf === 'SC')), 0)}% de las de Santa Catarina pasó de 800 E. coli. Importa más la serie: por eso cada playa tiene su historial.`)
+        + h('¿El agua transparente está limpia?') + p('No necesariamente. Las bacterias no se ven. Y al revés, el agua marrón cerca de un río puede ser solo arena, aunque después de una lluvia conviene desconfiar.'),
+      fuentes: ['conama', 'cetesb', 'inea', 'ima', 'datos'], rel: ['que-mide-cada-estado-para-decir-si-una-playa-esta-apta', 'que-pasa-si-me-meto-en-una-playa-impropia', 'que-playas-de-brasil-estan-limpias-todo-el-ano']},
+
+    {id: 'que-playas-de-brasil-estan-limpias-todo-el-ano', datos: true, q: '¿Qué playas de Brasil están limpias todo el año?', titulo: 'Playas de Brasil limpias todo el año, según las muestras',
+      desc: `${limpias.length} playas de San Pablo y Santa Catarina no tuvieron ninguna muestra sobre el límite en 12 meses. Lista con cantidad de muestras.`,
+      corta: `${limpias.length} playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más. Entre ellas, ${y(limpias.slice(0, 6).map(b => `${b.nombre} (${b.municipio})`))}. Son datos de CETESB e IMA hasta el ${hoy}.`,
+      cuerpo: h('La lista') + tabla(['Playa', 'Ciudad', 'Muestras', 'La más alta', 'Hoy'], limpias.map(b => [a(b), esc(b.municipio), an(b).n, mil(an(b).max[1]), ver(b)]))
+        + h('Qué tienen en común') + p('Varias están lejos de los centros urbanos grandes o dan a mar abierto. Que no hayan pasado el límite en un año no es garantía: una tormenta puede cambiarlo.')
+        + h('¿Y en Río y Búzios?') + p(`Los boletines del INEA que leemos traen la calificación sin el valor medido, así que no entran en esta lista. Por calificación, en el verano 2025/26 dieron aptas en todos los controles ${y(L.filter(b => b.uf === 'RJ' && b.verano === 100).map(b => b.nombre))}.`),
+      fuentes: ['cetesbVal', 'imaVal', 'datos'], rel: ['que-ciudades-de-brasil-tienen-el-agua-mas-limpia', 'playas-mas-limpias-de-florianopolis', 'en-que-mes-esta-mas-limpia-el-agua-en-brasil']},
+
+    ...(FLO ? [{id: 'playas-mas-limpias-de-florianopolis', datos: true, q: '¿Cuáles son las playas más limpias de Florianópolis?', titulo: 'Las playas más limpias de Florianópolis, con datos del IMA',
+      desc: `Por las muestras de 12 meses: ${y(mejores(FLO, 4).map(b => b.nombre.replace('Praia ', '')))}. Ranking completo y las que conviene evitar.`,
+      corta: `Por las muestras de los últimos 12 meses, ${y(mejores(FLO, 6).map(b => b.nombre))} son las que más veces dieron dentro del límite. Hoy, ${estan('no')(FLO).length} de las ${FLO.playas.length} playas controladas en Florianópolis están impropias en todos sus puntos.`,
+      cuerpo: h('Ranking de 12 meses') + tabla(['Playa', 'Dentro del límite', 'Muestras', 'La más alta', 'Hoy'], mejores(FLO, 25).map(filaB))
+        + h('Las que peor vienen') + tabla(['Playa', 'Dentro del límite', 'Muestras', 'La más alta', 'Hoy'], FLO.playas.filter(b => an(b)).sort((x, z) => dentro(x) - dentro(z)).slice(0, 8).map(filaB))
+        + h('Cómo leerlo') + p('“Dentro del límite” es la parte de las muestras con hasta 800 E. coli cada 100 ml. Las playas largas suman varios puntos, así que un solo desagüe les baja el promedio: abrí la playa y mirá el punto que te queda cerca.')
+        + p(`Todas, con el estado de hoy: ${al(FLO)}.`),
+      fuentes: ['imaVal', 'datos'], rel: ['bombinhas-itapema-porto-belo-o-camboriu', 'que-playas-de-brasil-estan-limpias-todo-el-ano', 'que-temperatura-tiene-el-mar-en-brasil']}] : []),
+
+    ...(scT.length > 2 ? [{id: 'bombinhas-itapema-porto-belo-o-camboriu', datos: true, q: '¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?', titulo: '¿Bombinhas, Itapema, Porto Belo o Camboriú? El agua',
+      desc: `Muestras dentro del límite en 12 meses: ${scT.map(x => `${x.l.nombre} ${pc(x.pc)}`).join(', ')}.`,
+      corta: `${scT[0].l.nombre}. En los últimos 12 meses, el ${pc(scT[0].pc)} de sus muestras dio dentro del límite, contra ${y(scT.slice(1).map(x => `${pc(x.pc)} en ${x.l.nombre}`))}. Son datos del IMA hasta el ${hoy}. Dentro de cada ciudad la diferencia entre playas es grande.`,
+      cuerpo: h('Comparación') + tabla(['Ciudad', 'Muestras dentro del límite', 'Veces calificada apta', 'Muestras', 'Playas para ir hoy'], scT.map(filaC))
+        + scT.map(x => h(`Las mejores de ${esc(x.l.nombre)}`) + tabla(['Playa', 'Dentro del límite', 'Muestras', 'La más alta', 'Hoy'], mejores(x.l, 5).map(filaB))).join('')
+        + p('Las dos columnas no coinciden porque una muestra mala pesa cinco semanas en la calificación. El porcentaje de la ciudad suma todas sus muestras: las playas con más puntos de control pesan más.'),
+      fuentes: ['imaVal', 'datos'], rel: ['se-puede-nadar-en-balneario-camboriu', 'playas-mas-limpias-de-florianopolis', 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia']}] : []),
+
+    ...(spT.length > 2 ? [{id: 'ubatuba-ilhabela-sao-sebastiao-o-guaruja', datos: true, q: '¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?', titulo: '¿Ubatuba, Ilhabela, São Sebastião o Guarujá? El agua',
+      desc: `Muestras dentro del límite en 12 meses: ${spT.slice(0, 4).map(x => `${x.l.nombre} ${pc(x.pc)}`).join(', ')}.`,
+      corta: `${spT[0].l.nombre}. En los últimos 12 meses, el ${pc(spT[0].pc)} de sus muestras dio hasta 100 enterococos, contra ${y(spT.slice(1).map(x => `${pc(x.pc)} en ${x.l.nombre}`))}. Son datos de CETESB hasta el ${hoy}. En São Sebastião está Maresias.`,
+      cuerpo: h('Comparación') + tabla(['Ciudad', 'Muestras dentro del límite', 'Veces calificada apta', 'Muestras', 'Playas para ir hoy'], spT.map(filaC))
+        + spT.map(x => h(`Las mejores de ${esc(x.l.nombre)}`) + tabla(['Playa', 'Dentro del límite', 'Muestras', 'La más alta', 'Hoy'], mejores(x.l, 5).map(filaB))).join(''),
+      fuentes: ['cetesbVal', 'datos'], rel: ['que-playas-de-brasil-estan-limpias-todo-el-ano', 'en-que-mes-esta-mas-limpia-el-agua-en-brasil', 'que-ciudades-de-brasil-tienen-el-agua-mas-limpia']}] : []),
+
+    {id: 'en-que-mes-esta-mas-limpia-el-agua-en-brasil', datos: true, q: '¿En qué mes está más limpia el agua en las playas de Brasil?', titulo: '¿En qué mes está más limpia el agua en Brasil?',
+      desc: `En San Pablo, ${mesO[0].n} fue el mejor mes y ${mesO.at(-1).n} el peor, según ${mil(mes.reduce((q, x) => q + x.v.length, 0))} muestras de CETESB. Tabla mes a mes.`,
+      corta: `En las playas de San Pablo, el mejor mes fue ${mesO[0].n}: solo el ${pc(pct(mesO[0].v))} de las muestras pasó el límite. El peor fue ${mesO.at(-1).n}, con ${pc(pct(mesO.at(-1).v))}. Sale de ${mil(mes.reduce((q, x) => q + x.v.length, 0))} muestras de CETESB desde ${desde}. Son menos de dos años de datos: es una referencia, no una regla.`,
+      cuerpo: h('Mes a mes en San Pablo') + tabla(['Mes', 'Muestras sobre el límite', 'Muestras'], mes.map(x => [x.n[0].toUpperCase() + x.n.slice(1), pc(pct(x.v)), mil(x.v.length)]))
+        + h('Por qué usamos San Pablo') + p('Es el único estado de los que seguimos que mide casi todas sus playas todas las semanas del año. Santa Catarina mide mucho menos fuera de temporada y de Río solo tenemos la calificación.')
+        + h('¿Entonces enero es mala época?') + p(`No por el agua: en enero pasó el límite el ${pc(pct(mes.find(x => x.n === 'enero')?.v ?? []))} de las muestras. Más que el mes, mirá la semana: en Santa Catarina, donde se anota la lluvia de cada muestra, el agua empeora mucho cuando llueve fuerte.`),
+      fuentes: ['cetesbVal', 'datos'], rel: ['cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia', 'que-playas-de-brasil-estan-limpias-todo-el-ano', 'que-temperatura-tiene-el-mar-en-brasil']},
+
+    {id: 'que-temperatura-tiene-el-mar-en-brasil', datos: true, q: '¿Qué temperatura tiene el mar en Brasil hoy?', titulo: 'Temperatura del mar en Brasil hoy: Río, Búzios, Floripa',
+      desc: `${temp.slice(0, 4).map(x => `${x.n}, ${num(x.t, 0)} °C`).join('; ')}. Actualizado el ${hoy}.`,
+      corta: `Al ${hoy}, el modelo marca ${y(temp.map(x => `${num(x.t, 0)} °C en ${x.n}`))}. Como referencia, desde 23 °C la mayoría se queda un rato en el agua sin problema.`,
+      cuerpo: h('Hoy, de más cálida a más fría') + tabla(['Ciudad', 'Agua', 'Olas'], temp.map(x => [al(x.l), `${num(x.t)} °C`, `${num(de(x.l.playas[0]).ola)} m`]))
+        + h('¿Por qué Búzios puede ser más fría que Río?') + p('Porque está cerca de Cabo Frio, donde el viento del nordeste empuja el agua de superficie mar adentro y sube agua fría del fondo. Con varios días de viento, la temperatura puede caer varios grados.')
+        + p('El valor sale del modelo de Open-Meteo para el mar cercano. En una bahía baja puede haber uno o dos grados más.'),
+      fuentes: ['datos'], rel: ['rio-o-buzios-donde-esta-mas-limpia-el-agua', 'como-elegir-una-playa-en-rio-y-buzios', 'en-que-mes-esta-mas-limpia-el-agua-en-brasil']},
+
+    {id: 'como-saber-si-el-mar-esta-peligroso-para-nadar', q: '¿Cómo saber si el mar está peligroso para nadar?', titulo: 'Cómo saber si el mar está peligroso para nadar',
+      desc: 'Banderas de los guardavidas en Brasil, cómo reconocer una corriente de retorno y qué hacer si te arrastra.',
+      corta: 'Mirá la bandera del puesto de guardavidas y preguntá dónde bañarte. Desconfiá de una franja sin rompiente entre dos zonas de olas: suele ser una corriente de retorno. Si te lleva, no nades en contra. Flotá, pedí ayuda con el brazo y salí nadando paralelo a la playa.',
+      cuerpo: h('Qué significan las banderas') + ul(['<b>Verde:</b> riesgo bajo. No quiere decir sin riesgo.', '<b>Amarilla:</b> riesgo medio.', '<b>Roja:</b> riesgo alto.', '<b>Lila:</b> medusas o aguas vivas.', '<b>Negra en el puesto:</b> no hay guardavidas.', '<b>Rojas clavadas en la arena:</b> ahí hay una corriente. No entres en ese tramo.', '<b>Roja y amarilla:</b> zona vigilada.'])
+        + p('Los colores pueden variar entre estados. Ante la duda, preguntá.')
+        + h('Cómo reconocer una corriente de retorno') + ul(['Una franja donde las olas no rompen, entre dos donde sí.', 'Agua que se mueve hacia adentro, a veces más oscura o con espuma y arena.', 'Cerca de piedras, morros, espigones y desembocaduras es más común.'])
+        + h('Si te arrastra') + ul(['No nades contra la corriente: te cansa y no avanzás.', 'Flotá y levantá un brazo para pedir ayuda.', 'Si podés, nadá paralelo a la playa hasta donde rompen olas y volvé por ahí.', 'Si ves a alguien en problemas, avisá al guardavidas o llamá al 193. No entres a buscarlo sin un elemento que flote.'])
+        + h('¿Y las olas?') + p('En Playa Brasil, desde 1,5 m estimados la playa pasa a “Con cuidado”. Con chicos, el límite razonable es mucho menor.'),
+      fuentes: ['banderas', 'retorno', 'retornoES'], rel: ['playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios', 'como-elegir-una-playa-en-rio-y-buzios', 'a-que-hora-conviene-ir-a-la-playa-en-brasil']},
+
+    {id: 'a-que-hora-conviene-ir-a-la-playa-en-brasil', datos: true, q: '¿A qué hora conviene ir a la playa en Brasil?', titulo: '¿A qué hora conviene ir a la playa en Brasil?',
+      desc: `Antes de las ${hm(Math.round((medio - 120) / 30) * 30)} o después de las ${hm(Math.round((medio + 120) / 30) * 30)}. Índice UV de hoy en Río: ${num(solRio?.uv, 0)}. Por qué importa y qué cambia con el viento.`,
+      corta: `Antes de las ${hm(Math.round((medio - 120) / 30) * 30)} o después de las ${hm(Math.round((medio + 120) / 30) * 30)}. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las ${hm(medio)}. El ${hoy} el índice UV llega a ${num(solRio?.uv, 0)}; la OMS recomienda protegerse desde 3.`,
+      cuerpo: h('Hoy') + tabla(['Ciudad', 'Amanece', 'Atardece', 'UV máximo', 'Ráfagas'], ['rio-de-janeiro', 'buzios', 'ubatuba', 'florianopolis'].map(lug).filter(Boolean).map(l => { const d = de(l.playas[0]).dia; return [al(l), d?.sol?.[0] ?? 's/d', d?.sol?.[1] ?? 's/d', num(d?.uv, 0), `${num(d?.rafagas, 0)} km/h`]; }))
+        + h('Qué significa el índice UV') + tabla(['Índice', 'Nivel'], [['0 a 2', 'bajo'], ['3 a 5', 'moderado'], ['6 a 7', 'alto'], ['8 a 10', 'muy alto'], ['11 o más', 'extremo']])
+        + p('Con 8 o más, sombra al mediodía, remera, sombrero y protector que se repone cada dos horas y al salir del agua. Nublado también quema.')
+        + h('¿Y el agua, a qué hora está más limpia?') + p('No hay mediciones por hora: las muestras se toman una vez por semana. Lo que sí sirve es fijarse si llovió y no bañarse cerca de desagües ni arroyos.')
+        + h('¿Y el viento?') + p('En Búzios y en la costa abierta el viento suele crecer a la tarde. Si querés mar planchado, andá a la mañana o elegí una playa reparada.'),
+      fuentes: ['uv', 'ops', 'datos'], rel: ['como-elegir-una-playa-en-rio-y-buzios', 'como-saber-si-el-mar-esta-peligroso-para-nadar', 'playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios']},
+
     {id: 'que-playas-de-brasil-estan-contaminadas', datos: true, q: '¿Qué playas de Brasil están contaminadas hoy?', titulo: 'Playas contaminadas en Brasil hoy: lista por ciudad',
       desc: `${no.length} de ${L.length} playas de Río, Búzios, San Pablo y Santa Catarina tienen agua impropia al ${hoy}. Lista por ciudad.`,
       corta: `Al ${hoy}, ${no.length} de las ${L.length} playas que sigue Playa Brasil en Río, Búzios, San Pablo y Santa Catarina tienen agua impropia en todos sus puntos de control. En la ciudad de Río son ${noRio.length}: ${y(noRio.map(b => b.nombre)) || 'ninguna'}. En Búzios, ${estan('no')(BUZ).length || 'ninguna'}. Cambia con cada boletín, en general una vez por semana.`,
@@ -66,7 +200,7 @@ export function preguntas(c) {
         + h('¿Puede estar impropia aunque la última muestra haya dado bien?') + p('Sí. La clasificación mira las últimas cinco semanas. Si dos muestras recientes dieron mal, la playa sigue impropia aunque la de esta semana esté limpia.')
         + h('¿Y si solo un sector está impropio?') + p('En las playas largas hay varios puntos de control y cada uno se clasifica por separado. Impropio en un punto no condena a toda la playa, pero sí al tramo cercano. En Playa Brasil esas figuran “Con cuidado”.')
         + h('¿Qué significan las banderas?') + p('En San Pablo, CETESB marca con bandera verde las playas aptas y con roja las impropias. No la confundas con la bandera roja de los guardavidas, que avisa de mar peligroso.'),
-      fuentes: ['inea', 'cetesb', 'ima', 'conama'], rel: ['que-pasa-si-me-meto-en-una-playa-impropia', 'como-saber-si-una-playa-de-brasil-esta-apta', 'que-playas-de-brasil-estan-contaminadas']},
+      fuentes: ['inea', 'cetesb', 'ima', 'conama'], rel: ['que-pasa-si-me-meto-en-una-playa-impropia', 'que-mide-cada-estado-para-decir-si-una-playa-esta-apta', 'que-playas-de-brasil-estan-contaminadas']},
 
     {id: 'que-pasa-si-me-meto-en-una-playa-impropia', q: '¿Qué pasa si me meto en una playa impropia?', titulo: '¿Qué pasa si me meto al mar en una playa impropia?',
       desc: 'Lo más común es una gastroenteritis. También puede haber infecciones de oídos, ojos, garganta y piel. Quiénes corren más riesgo y cuándo ir al médico.',
@@ -79,14 +213,16 @@ export function preguntas(c) {
         + p('<small>Esto es información general y no reemplaza una consulta médica.</small>'),
       fuentes: ['cetesb', 'nacion', 'cdc'], rel: ['que-significa-praia-impropria', 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia', 'se-puede-tomar-agua-de-la-canilla-en-rio-y-buzios']},
 
-    {id: 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia', q: '¿Cuánto hay que esperar para meterse al mar después de la lluvia?', titulo: '¿Cuánto esperar para nadar en el mar después de llover?',
-      desc: 'Al menos 24 horas después de una lluvia fuerte, según CETESB, aunque la playa figure apta. Por qué la lluvia ensucia el mar y qué zonas evitar siempre.',
+    {id: 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia', datos: true, q: '¿Cuánto hay que esperar para meterse al mar después de la lluvia?', titulo: '¿Cuánto esperar para nadar en el mar después de llover?',
+      desc: `Al menos 24 horas, aunque figure apta. Con lluvia intensa, el ${num(pct(lluvia[3]), 0)}% de las muestras pasa el límite; sin lluvia, el ${num(pct(lluvia[0]), 0)}%.`,
       corta: 'Al menos 24 horas después de una lluvia intensa, aunque la playa figure apta. Es la recomendación de CETESB, el organismo ambiental de San Pablo. En Santa Catarina, el IMA habla de 24 a 48 horas. La lluvia arrastra cloaca y basura de la calle al mar, y el boletín semanal puede no reflejarlo todavía.',
       cuerpo: h('Por qué la lluvia ensucia el mar') + p('El agua de lluvia baja por desagües, arroyos y canales con todo lo que encuentra: residuos, materia fecal de animales y cloaca de conexiones irregulares. Las bacterias en el mar suben de golpe cerca de esas salidas.')
+        + h('Cuánto empeora, con datos') + p(`Cruzamos ${mil(lluvia.flat().length)} muestras del IMA en Santa Catarina desde ${desde} con la lluvia anotada al tomarlas. Con lluvia intensa, el agua pasa el límite ${num(pct(lluvia[3]) / pct(lluvia[0]))} veces más que sin lluvia:`)
+        + tabla(['Lluvia', 'Muestras sobre el límite', 'Valor del medio (E. coli)', 'Muestras'], ['Sin lluvia', 'Débil', 'Moderada', 'Intensa'].map((n, i) => [n, `${num(pct(lluvia[i]))}%`, mil(med(lluvia[i])), mil(lluvia[i].length)]))
         + h('¿Y si llovió poco?') + p('Las recomendaciones hablan de lluvias intensas. Playa Brasil es más prudente: desde 5 mm en el día o el anterior, la playa pasa a “Con cuidado”.')
         + h('Zonas que conviene evitar siempre') + ul(['La salida de canales, arroyos y ríos, y los tramos pegados.', 'Los caños de desagüe pluvial sobre la arena.', 'El agua turbia o con olor, aunque el boletín diga que está apta.'])
         + p('¿Va a llover? En <a href="/playas/">la página de cada playa y ciudad</a> está el pronóstico, y el <a href="/">mapa</a> muestra los próximos 8 días.'),
-      fuentes: ['cetesb', 'ineaBol', 'nacion', 'cdc'], rel: ['que-pasa-si-me-meto-en-una-playa-impropia', 'como-saber-si-una-playa-de-brasil-esta-apta', 'que-playas-de-brasil-estan-contaminadas']},
+      fuentes: ['cetesb', 'ineaBol', 'nacion', 'cdc', 'imaVal'], rel: ['que-pasa-si-me-meto-en-una-playa-impropia', 'que-mide-cada-estado-para-decir-si-una-playa-esta-apta', 'que-playas-de-brasil-estan-contaminadas']},
 
     {id: 'rio-o-buzios-donde-esta-mas-limpia-el-agua', datos: true, q: '¿Río o Búzios: dónde está más limpia el agua?', titulo: '¿Río o Búzios? Dónde está más limpia el agua del mar',
       desc: `Último control: ${pc(pB.pc)} de los puntos aptos en Búzios y ${pc(pR.pc)} en la ciudad de Río. Comparación playa por playa.`,

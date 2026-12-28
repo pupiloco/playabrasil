@@ -21,10 +21,10 @@ Actualizado: 2026-12-28
 
 | Playa | Hoy | Puntos aptos |
 |---|---|---|
-| [Praia das Laranjeiras](https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-das-laranjeiras) | Andá | 1 de 1 |
-| [Praia de Taquaras](https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-de-taquaras) | Andá | 1 de 1 |
-| [Praia do Estaleirinho](https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-do-estaleirinho) | Andá | 1 de 1 |
-| [Praia do Estaleiro](https://playabrasil.com/lugares/balneario-camboriu/#sc-balneario-camboriu-praia-do-estaleiro) | Andá | 1 de 1 |
+| [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | Andá | 1 de 1 |
+| [Praia de Taquaras](https://playabrasil.com/playas/balneario-camboriu-praia-de-taquaras/) | Andá | 1 de 1 |
+| [Praia do Estaleirinho](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleirinho/) | Andá | 1 de 1 |
+| [Praia do Estaleiro](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleiro/) | Andá | 1 de 1 |
 
 ## ¿Es algo de este año?
 No es nuevo. En veranos anteriores la prensa local informó semanas con los 10 puntos de la Praia Central impropios. La empresa municipal de agua, Emasa, también hace controles propios.

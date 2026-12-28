@@ -4,10 +4,10 @@ Actualizado 2026-12-28T03:05:15-03:00. Última muestra de agua: 2026-12-20.
 
 ## Itanhaém (SP)
 
-- Jardim São Fernando: Con cuidado (68/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
-- Praia dos Pescadores: Con cuidado (68/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
-- Sonho: Con cuidado (68/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
-- Suarão: Con cuidado (68/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Sonho: Con cuidado (74/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Jardim São Fernando: Con cuidado (72/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Praia dos Pescadores: Con cuidado (71/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
+- Suarão: Con cuidado (70/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-20.
 - Balneário Gaivota: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
 - Balneário Jd Regina: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.
 - Campos Elíseos: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,1 m. Muestra 2026-12-20.

@@ -1,4 +1,5 @@
-import {VEREDICTO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta} from './criterio.js';
+import {VEREDICTO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -64,11 +65,27 @@ map.on('zoomend moveend', pins);
 const txt = o => o === 1 ? 'apto' : o === 0 ? 'impropio' : 'sin muestra', kl = o => o === 1 ? 'si' : o === 0 ? 'no' : 'nd';
 
 // ---- panel ----
-const IMPROPIA = '<p>“Impropia” quiere decir que el agua tiene demasiada <b>bacteria fecal</b>, señal de cloaca. En Río, el INEA la declara así si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de <b>400</b> enterococos cada 100 ml;</li><li>al menos <b>2 de las últimas 5</b> dieron más de <b>100</b>.</li></ul><p>Por eso puede figurar impropia aunque la última muestra haya dado bien.</p>';
-const FU = {boletines: 'Río y Búzios (INEA, vía PraiaLimpa)', sp: 'San Pablo (CETESB)', sc: 'Santa Catarina (IMA)', clima: 'Clima y mar (Open-Meteo)', valores: 'Valores de enterococos en Río (INEA)'};
+const QUIEN = {RJ: 'el INEA', SP: 'CETESB', SC: 'el IMA'};
+const impropia = uf => { const [x, y] = LIMITES[uf]; return `<p>“Impropia” quiere decir que el agua tiene demasiada <b>bacteria fecal</b>, señal de cloaca. ${uf === 'RJ' ? 'En Río' : uf === 'SP' ? 'En San Pablo' : 'En Santa Catarina'}, ${QUIEN[uf]} la declara así si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de <b>${mil(y)}</b> ${BACTERIA[uf]} cada 100 ml;</li><li>al menos <b>2 de las últimas 5</b> dieron más de <b>${mil(x)}</b>.</li></ul><p>Por eso puede figurar impropia aunque la última muestra haya dado bien.</p>`; };
+const HI = {}; let pto = 0;
+const traer = b => HI[lugarId(b)] ??= fetch(`/datos/historial/${lugarId(b)}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)).catch(e => { delete HI[lugarId(b)]; throw e; });
+async function historia(b) {
+  let H; try { H = (await traer(b)).playas[b.id] ?? {}; } catch { if (sel === b.id) $('#hi').innerHTML = '<p>No se pudo cargar el historial.</p>'; return; }
+  if (sel !== b.id) return;
+  const ps = b.puntos.filter(p => H[p.id]?.m.length); if (!ps.length) { $('#hi').innerHTML = '<p>Todavía no hay muestras guardadas de esta playa.</p>'; return; }
+  let todo = false;
+  const pintar = () => {
+    const p = ps[pto] ?? ps[0], m = H[p.id].m, q = porque(m, b.uf);
+    $('#hi').innerHTML = `${ps.length > 1 ? `<select id="pu" aria-label="Punto de control">${ps.map((x, i) => `<option value="${i}" ${x === p ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('')}</select>` : ''}${q ? `<p class="pq ${p.ok === 0 ? 'no' : 'si'}">${q}</p>` : ''}${grafico(m, b.uf)}<p class="pie2">${m.some(x => x[2] != null) ? 'Barras: valor de cada muestra y límites de la norma. Franja de abajo: calificación oficial.' : 'Cada barra es un control: verde apto, rojo impropio.'}</p>${tabla(m, b.uf, todo ? m.length : 8)}${m.length > 8 ? `<button class="lk" id="mt">${todo ? 'Ver menos' : `Ver las ${m.length} muestras`}</button>` : ''}<p style="color:var(--mut)">${textoAnual(anual([m], b.uf, hoy), b.uf)} ${NOTA[b.uf]}</p>`;
+    if ($('#pu')) $('#pu').onchange = e => { pto = +e.target.value; todo = false; pintar(); }; if ($('#mt')) $('#mt').onclick = () => { todo = !todo; pintar(); };
+  };
+  pintar();
+}
+const FU = {boletines: 'Río y Búzios (INEA, vía PraiaLimpa)', sp: 'San Pablo (CETESB)', sc: 'Santa Catarina (IMA)', clima: 'Clima y mar (Open-Meteo)', historial: 'Historial de muestras', valores: 'Valores de enterococos en Río (INEA)'};
 const avisos = () => [edad(CL.dias[0]) > 1 && `El pronóstico es del ${corta(CL.dias[0])}: hace ${edad(CL.dias[0])} días que no se actualiza.`, ...['boletines', 'sp', 'sc'].filter(k => F[k] && !F[k].ok).map(k => `Falló la última lectura de ${FU[k]}. Muestro el último dato bueno.`)].filter(Boolean).map(x => `<div class="aviso mal">${x}</div>`).join('');
+const exacta = (b, t) => { const n = slug(b.nombre).replace(/^praia-(d[aeo]s?-)?/, ''), q = t.replace(/^praia-(d[aeo]s?-)?/, ''); return n === q ? 2 : n.startsWith(q) ? 1 : 0; };
 function filas() {
-  const t = slug(texto), q = en(t ? 'todo' : zona).filter(b => !t || slug(`${b.nombre} ${b.municipio}`).includes(t)).map(b => ({b, e: ev(b)})).filter(x => (!apta || ['si', 'ojo'].includes(x.e.v)) && (!calma || (x.e.ola != null && x.e.ola <= .8))).sort(ordenar);
+  const t = slug(texto), q = en(t ? 'todo' : zona).filter(b => !t || slug(`${b.nombre} ${b.municipio}`).includes(t)).map(b => ({b, e: ev(b)})).filter(x => (!apta || ['si', 'ojo'].includes(x.e.v)) && (!calma || (x.e.ola != null && x.e.ola <= .8))).sort((x, z) => t ? exacta(z.b, t) - exacta(x.b, t) || ordenar(x, z) : ordenar(x, z));
   $('#res').innerHTML = q.slice(0, 40).map(({b, e}) => `<button class="it ${e.v}" data-id="${b.id}"><span class="ic">${IC[e.v]}</span><span><b>${esc(b.nombre)}</b><small>${esc(lugar(b))}: ${esc(e.motivos[0])}</small></span><span class="big">${e.puntaje ?? '–'}</span></button>`).join('') + (q.length > 40 ? `<p class="mas">Hay ${q.length - 40} más. Buscá por nombre o elegí una zona.</p>` : '') || '<p class="mas">Ninguna playa coincide.</p>';
   $('#res').querySelectorAll('.it').forEach(x => x.onclick = () => abrir(x.dataset.id));
 }
@@ -82,23 +99,24 @@ function lista() {
   $('#in').onclick = () => { info = true; render(); }; filas();
 }
 function ficha(b) {
-  const e = ev(b), c = e.dia, vals = p => p.valores?.length ? `<div class="vals">${p.valores.slice(-5).map(x => `<span class="${x.valor > 400 ? 'no' : x.valor > 100 ? 'ojo' : 'si'}"><b>${x.menor ? '&lt;' : x.mayor ? '&gt;' : ''}${x.valor}</b>${corta(x.fecha)}</span>`).join('')}</div>` : '', hay = b.puntos.some(p => p.valores?.length), H = b.historial.slice(-8);
+  const e = ev(b), c = e.dia;
   $('#panel').innerHTML = `<button class="lk" id="vo">Ver todas</button><h2 style="font-size:36px">${esc(b.nombre)}</h2><p style="color:var(--mut)">${esc(lugar(b))}. ${esc(b.texto)}</p>
   <div class="ver ${e.v}"><span class="big">${VC[e.v]}</span><span>${esc(e.motivos.join('; '))}.</span></div>${b.nota ? `<p>${esc(b.nota)}</p>` : ''}
   <div class="dat"><div><span class="big">${cu(e.ola, 'm')}</span>olas, ${EXPOSICION[b.exposicion]}</div><div><span class="big">${cu(e.periodo, 's', 0)}</span>período de ola</div><div><span class="big">${cu(e.agua, '°C')}</span>agua</div>
   <div><span class="big">${num(c?.rafagas, 0)} ${cardinal(c?.viento_dir)}</span>ráfagas, km/h${e.viento ? ', de frente' : ''}</div><div><span class="big">${cu(c?.sensacion, '°C', 0)}</span>sensación</div><div><span class="big">${c ? c.lluvia_prob + '%' : 's/d'}</span>lluvia</div>
   <div><span class="big">${num(c?.uv, 0)}</span>índice UV</div><div><span class="big">${c?.sol?.[0] ?? 's/d'}</span>amanece</div><div><span class="big">${c?.sol?.[1] ?? 's/d'}</span>atardece</div></div>
   ${e.marea.length ? `<p>Marea estimada: ${e.marea.map(m => `${m[1]} ${m[0]}`).join(', ')}.</p>` : ''}
-  <h3>Puntos medidos</h3><ul class="pts">${b.puntos.map(p => `<li class="${kl(p.ok)}"><div class="f"><i></i><span>${esc(p.nombre)}</span><b>${txt(p.ok)}</b></div>${vals(p)}</li>`).join('')}</ul>
-  <p style="color:var(--mut)">Muestra del ${corta(b.fecha)}, ${esc(b.fuente)}. ${hay ? 'Enterococos por 100 ml en las últimas muestras: verde hasta 100, amarillo hasta 400, rojo más de 400.' : 'El control publica apto o impropio, no el valor medido.'}</p>
-  <details ${e.v === 'no' ? 'open' : ''}><summary>Qué significa impropia</summary>${IMPROPIA}</details>
-  <h3>Controles anteriores</h3><div class="his">${H.map(([f, v]) => { const n = typeof v === 'number'; return `<span class="${!n ? 'nd' : v >= .999 ? 'si' : v > 0 ? 'ojo' : 'no'}"><b>${n ? Math.round(v * 100) + '%' : v === '?' ? '≠' : 's/d'}</b>${corta(f)}</span>`; }).join('') || 'Sin historial todavía.'}</div>
-  <p style="margin-top:8px;color:var(--mut)">Porcentaje de puntos aptos.${H.some(x => x[1] === '?') ? ' “≠”: dos medios publicaron resultados distintos.' : ''}${b.verano != null ? ` En el verano 2025/26, el ${num(b.verano)}% de las muestras dio apta.` : ''} Puntaje del día: ${e.puntaje != null ? e.puntaje + ' de 100' : 'no aplica'}.</p><p><a href="${ruta(b)}">${b.uf === 'RJ' ? 'Pronóstico de 8 días' : `Todas las playas de ${esc(b.municipio)}`}</a></p>`;
+  <h3>Puntos medidos</h3><ul class="pts">${b.puntos.map(p => `<li class="${kl(p.ok)}"><div class="f"><i></i><span>${esc(p.nombre)}</span><b>${txt(p.ok)}</b></div></li>`).join('')}</ul>
+  <p style="color:var(--mut)">Muestra del ${corta(b.fecha)}, ${esc(b.fuente)}.</p>
+  <h3>Historial de muestras</h3><div id="hi"><p>Cargando…</p></div>
+  <details><summary>Qué significa impropia</summary>${impropia(b.uf)}</details>
+  <p style="margin-top:8px;color:var(--mut)">${b.verano != null ? `En el verano 2025/26, el ${num(b.verano)}% de las muestras dio apta. ` : ''}Puntaje del día: ${e.puntaje != null ? e.puntaje + ' de 100' : 'no aplica'}.</p><p><a href="${ruta(b)}">Pronóstico de 8 días y página de la playa</a></p>`;
+  pto = Math.max(0, b.puntos.filter(p => p.ok != null).findIndex(p => p.ok === 0)); historia(b);
   $('#vo').onclick = () => { sel = null; render(); };
 }
 function ayuda() {
-  $('#panel').innerHTML = `<button class="lk" id="vo">Volver a la lista</button><h2 style="font-size:32px">Cómo leer el mapa</h2><h3>Impropia</h3>${IMPROPIA}
-  <h3>Comida y agua</h3><ul><li><b>Evitá</b> camarón, queijo coalho, churrasquinho y mariscos de ambulante. En las playas de Río está <a href="https://www.legisweb.com.br/legislacao/?id=404254">prohibido venderlos</a>.</li><li><b>Mejor</b> bebidas cerradas, helado y açaí industrial, y fruta envasada.</li><li><b>Agua:</b> embotellada o filtrada.</li></ul>
+  $('#panel').innerHTML = `<button class="lk" id="vo">Volver a la lista</button><h2 style="font-size:32px">Cómo leer el mapa</h2><h3>Impropia</h3>${impropia('RJ')}<p>En San Pablo es igual. En Santa Catarina miden E. coli, con límites de 800 y 2.000. <a href="/preguntas/que-mide-cada-estado-para-decir-si-una-playa-esta-apta/">Qué mide cada estado</a>.</p>
+  <h3>Comida y agua</h3><ul><li><b>Evitá</b> camarón, queijo coalho y churrasquinho en palito de los ambulantes: en Río <a href="/preguntas/que-se-puede-comer-en-la-playa-en-rio/">está prohibido venderlos</a>.</li><li><b>Mejor</b> bebidas cerradas, helado y açaí industrial, y fruta envasada.</li><li><b>Agua:</b> embotellada o filtrada.</li></ul>
   <h3>Reglas para meterse</h3><ul><li>Si llovió fuerte, esperá 24 horas aunque figure apta.</li><li>Nunca cerca de canales, ríos o desagües.</li><li>Emergencias: SAMU 192, bomberos y guardavidas 193.</li></ul>
   <h3>Puntaje</h3><p>60 de los 100 puntos dependen del agua y 40 del mar y el clima del día. Es un criterio propio, no un índice oficial. <a href="/metodo/">Ver la fórmula</a>.</p>
   <h3>Fuentes</h3><ul>${Object.entries(FU).map(([k, n]) => `<li>${n}: ${F[k]?.ok ? `al día (${corta(F[k].ultimo_ok)})` : `sin lectura nueva${F[k]?.ultimo_ok ? ` desde el ${corta(F[k].ultimo_ok)}` : ''}`}</li>`).join('')}<li><a href="https://praiashoje.com.br/relatorios">Verano pasado, PraiasHoje</a></li><li>Coordenadas de Río: <a href="https://github.com/pavalucas/banho-livre">Banho Livre</a> (MIT)</li></ul><p style="color:var(--mut)">Última corrida: ${corta(corrida.slice(0, 10))} a las ${corrida.slice(11, 16)}, hora de Brasil.</p>`;

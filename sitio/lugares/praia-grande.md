@@ -4,7 +4,7 @@ Actualizado 2026-12-28T03:05:15-03:00. Última muestra de agua: 2026-12-20.
 
 ## Praia Grande (SP)
 
-- Ocian: Con cuidado (72/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
+- Ocian: Con cuidado (76/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-20.
 - Aviação: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 - Balneario Flórida: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
 - Boqueirão: No te metas al agua. demasiada bacteria fecal en su único punto, según el control del 20/12. Olas 1,2 m. Muestra 2026-12-20.
