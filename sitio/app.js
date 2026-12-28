@@ -1,6 +1,6 @@
-import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=6035278e';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=6035278e';
-import {lista as origen} from './origen.js?v=6035278e';
+import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=1bbde194';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=1bbde194';
+import {lista as origen} from './origen.js?v=1bbde194';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -9,7 +9,7 @@ if (!r?.ok) { $('#panel').insertAdjacentHTML('afterbegin', '<div class="aviso ma
 const {playas, clima: CL, fuentes: F, corrida} = await r.json(), PL = expandir(playas), hoy = hoyBrasil(), edad = s => dias(hoy, s), movil = () => innerWidth <= 860;
 document.documentElement.dataset.corrida = corrida; dispatchEvent(new Event('datos'));
 // Lo que solo se ve al abrir una playa (nombres de los puntos, mareas, sol) llega después de dibujar el mapa
-let DT = 0; const detalle = (async () => { await new Promise(f => setTimeout(f, 300)); try { const x = await fetch('/datos/detalle.json'); if (!x.ok) throw 0; sumar(PL, CL, await x.json()); DT = 1; cache = null; } catch { DT = -1; } if (sel) ficha(PL.find(b => b.id === sel)); })();
+let DT = 0; const detalle = (async () => { await new Promise(f => setTimeout(f, location.hash ? 0 : 300)); try { const x = await fetch('/datos/detalle.json'); if (!x.ok) throw 0; sumar(PL, CL, await x.json()); DT = 1; cache = null; } catch { DT = -1; } if (sel) ficha(PL.find(b => b.id === sel)); })();
 const guardar = v => { try { localStorage.setItem('zona', v); } catch {} }, previa = () => { try { return localStorage.getItem('zona'); } catch { return null; } };
 
 const IR = {todo: 'Todo', NE: 'Nordeste', ES: 'E. Santo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios', RI: 'Costa de Río', SP: 'San Pablo', S: 'Sur'};
@@ -126,7 +126,7 @@ function ayuda() {
   <h3>Comida y agua</h3><ul><li><b>Evitá</b> camarón, queijo coalho y churrasquinho en palito de los ambulantes: en Río <a href="/preguntas/que-se-puede-comer-en-la-playa-en-rio/">está prohibido venderlos</a>.</li><li><b>Mejor</b> bebidas cerradas, helado y açaí industrial, y fruta envasada.</li><li><b>Agua:</b> embotellada o filtrada.</li></ul>
   <h3>Reglas para meterse</h3><ul><li>Si llovió fuerte, esperá 24 horas aunque figure apta.</li><li>Nunca cerca de canales, ríos o desagües.</li><li>Emergencias: SAMU 192, bomberos y guardavidas 193.</li></ul>
   <h3>Puntaje</h3><p>60 de los 100 puntos dependen del agua y 40 del mar y el clima del día. Es un criterio propio, no un índice oficial. <a href="/metodo/">Ver la fórmula</a>.</p>
-  <h3>Usarla como app</h3><p>En iPhone: tocá Compartir y después “Agregar a inicio”. En Android: menú del navegador, “Instalar app”. Se abre sin conexión con los últimos datos que hayas visto.</p>
+  <h3>Usarla como app</h3><p>En iPhone: tocá Compartir y después “Agregar a inicio”. En Android: menú del navegador, “Instalar app”. ${navigator.serviceWorker?.controller ? '<b>Ya está guardada en este dispositivo:</b> se abre sin conexión con los últimos datos que hayas visto.' : 'Se abre sin conexión con los últimos datos que hayas visto.'}</p>
   <h3>Fuentes</h3><ul>${Object.entries(FU).map(([k, n]) => `<li>${n}: ${F[k]?.ok ? `al día (${corta(F[k].ultimo_ok)})` : `sin lectura nueva${F[k]?.ultimo_ok ? ` desde el ${corta(F[k].ultimo_ok)}` : ''}`}</li>`).join('')}<li><a href="https://praiashoje.com.br/relatorios">Verano pasado, PraiasHoje</a></li><li>Coordenadas de Río: <a href="https://github.com/pavalucas/banho-livre">Banho Livre</a> (MIT)</li></ul><p><a href="/fuentes/">De dónde sale cada número</a>.</p><p style="color:var(--mut)">Última corrida: ${corta(corrida.slice(0, 10))} a las ${corrida.slice(11, 16)}, hora de Brasil.</p>`;
   $('#vo').onclick = volver;
 }
