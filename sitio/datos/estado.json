@@ -1,18 +1,20 @@
 {
- "corrida": "2026-12-28T01:22:00-03:00",
+ "corrida": "2026-12-28T01:41:54-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
-   "ultimo_ok": "2026-12-28"
+   "ultimo_ok": "2026-12-28",
+   "detalle": "Boletines del 2026-12-21 y 2026-12-16"
   },
   "clima": {
    "ok": true,
-   "ultimo_ok": "2026-12-28"
+   "ultimo_ok": "2026-12-28",
+   "detalle": "Pronóstico del 2026-12-28 al 2027-01-04"
   },
   "valores": {
    "ok": false,
    "ultimo_ok": null,
-   "detalle": "Todavía no se pudo leer el archivo del INEA"
+   "detalle": "ValueError: no encontré el enlace a Dados Brutos. URLError: <urlopen error timed out>; URLError: <urlopen error timed out>"
   }
  }
 }
