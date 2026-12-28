@@ -2,7 +2,7 @@
 
 Espera a que Cloudflare haya desplegado. Si falla, lo deja en el log: nunca rompe la corrida.
 """
-import json, subprocess, sys, time, urllib.request
+import json, socket, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 RAIZ, BASE = Path(__file__).resolve().parent.parent, "https://playabrasil.com"
@@ -17,6 +17,8 @@ def main():
     cambios = subprocess.run(["git", "diff", "--name-only", sys.argv[1], "HEAD", "--", "sitio"], cwd=RAIZ, check=True, capture_output=True, text=True).stdout.split()
     urls = sorted(f"{BASE}/{f[len('sitio/'):-len('index.html')]}" for f in cambios if f.endswith("index.html"))
     if not urls: return print("Ninguna página cambió")
+    try: socket.getaddrinfo(BASE.split("//")[1], 443)
+    except OSError: return print("::notice::playabrasil.com todavía no apunta a Cloudflare Pages; no aviso a buscadores")
     quiero = json.loads((RAIZ / "sitio/api/v1/datos.json").read_text("utf-8"))["corrida"]
     for _ in range(12):
         try:

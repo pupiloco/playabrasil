@@ -307,7 +307,8 @@ def main():
             d = f(); est["fuentes"][nombre] = dict(ok=True, ultimo_ok=hoy.date().isoformat(), detalle=d); bien += 1; print("OK   ", nombre, d)
         except Exception as e:
             est["fuentes"].setdefault(nombre, {"ultimo_ok": None}).update(ok=False, detalle=f"{type(e).__name__}: {e}"[:400])
-            print(f"::warning title={nombre}::{type(e).__name__}: {e}")
+            nivel = "notice" if nombre == "valores" else "warning"  # valores es opcional: el sitio del INEA casi nunca responde
+            print(f"::{nivel} title={nombre}::{type(e).__name__}: {e}")
     est["corrida"] = hoy.isoformat(timespec="seconds"); escribir("estado.json", est)
     # Boletines y clima son imprescindibles: si caen los dos, el job sale en rojo.
     ok = est["fuentes"]; return 0 if ok["boletines"]["ok"] or ok["clima"]["ok"] else 1
