@@ -1,6 +1,6 @@
 // Historial de muestras: por qué una playa está como está, gráfico y tabla. Lo usan el mapa, las páginas y el MCP.
 // Muestra: [fecha, calificación (1 apto, 0 impropio, 0.5 parcial, null), valor cada 100 ml (número, "<10", ">24196" o null), lluvia 0-3]
-import {ESTADO} from './criterio.js?v=959c66ef';
+import {ESTADO} from './criterio.js?v=6035278e';
 export const LIMITES = Object.fromEntries(Object.entries(ESTADO).map(([k, e]) => [k, e.lim]));
 export const BACTERIA = Object.fromEntries(Object.entries(ESTADO).map(([k, e]) => [k, e.bac]));
 const LLUVIA = ['sin lluvia', 'débil', 'moderada', 'intensa'];

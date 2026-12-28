@@ -56,7 +56,7 @@ Production branch `main`, Framework preset None, Build command vacío, Build out
 
 ```bash
 pip install openpyxl pdfplumber==0.11.11
-python -m unittest discover -s tests && node --test tests/mcp.test.mjs
+python -m unittest discover -s tests && node --test tests/mcp.test.mjs tests/liviano.test.mjs
 python scripts/actualizar.py && node scripts/generar.mjs
 npx wrangler pages dev sitio
 ```
@@ -64,3 +64,9 @@ npx wrangler pages dev sitio
 ## Límites
 
 El veredicto y el puntaje son un criterio propio, explicado en [/metodo/](https://playabrasil.com/metodo/). Las coordenadas de Río y Búzios son aproximadas. Mapa © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright). Licencias de terceros en [`LICENCIAS.md`](LICENCIAS.md).
+
+## Velocidad y app instalable
+
+- El mapa abre con `sitio/datos/mapa.json`, que trae solo lo necesario para decidir. Nombres de los puntos, mareas y sol llegan después, en `detalle.json`. Los arma `compactar` en `sitio/criterio.js`, y `tests/liviano.test.mjs` controla que el veredicto sea el mismo que con los datos completos.
+- `scripts/sw.js` es la plantilla del servicio que permite abrir el sitio sin conexión. Páginas y datos se piden primero a la red; lo guardado se usa si no hay conexión o si tarda más de 4 segundos, con un aviso de la fecha. `generar.mjs` lo publica como `sitio/sw.js`.
+- Los estilos de la portada se editan en `sitio/estilo.css`; `generar.mjs` los mete dentro de `index.html`.

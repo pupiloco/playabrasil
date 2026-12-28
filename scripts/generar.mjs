@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
-import {BASE, VEREDICTO, REGION, ZONA, EXPOSICION, armar, evaluar, ordenar, lugares, hoyBrasil, corta, num, cardinal, ruta, lugarId, ESTADO} from '../sitio/criterio.js';
+import {compactar, BASE, VEREDICTO, REGION, ZONA, EXPOSICION, armar, evaluar, ordenar, lugares, hoyBrasil, corta, num, cardinal, ruta, lugarId, ESTADO} from '../sitio/criterio.js';
 import {anual, textoAnual, porque, grafico, tabla, LIMITES, BACTERIA, NOTA, crudo, mil} from '../sitio/historial.js';
 import {TIPO, agua as oAgua, dia as oDia, decision} from '../sitio/origen.js';
 import {preguntas, PUBLICADO, REVISADO} from './preguntas.mjs';
@@ -13,8 +13,8 @@ const poner = (f, t) => { const u = new URL(f, S); fs.mkdirSync(path.dirname(u.p
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 
 // Versión de estilos y scripts en su dirección: sin esto, quien ya entró ve archivos viejos hasta 4 horas (caché de Cloudflare)
-const sinV = t => t.replace(/(\.(?:js|css))\?v=\w+/g, '$1'), RECURSOS = ['app.js', 'criterio.js', 'historial.js', 'origen.js', 'estilo.css', 'pagina.css'], texto = f => sinV(fs.readFileSync(new URL(f, S), 'utf8'));
-const V = createHash('sha256').update(RECURSOS.map(texto).join('\n')).digest('hex').slice(0, 8), conV = t => sinV(t).replace(/(["'](?:\.?\/)(?:app|criterio|historial|origen|estilo|pagina)\.(?:js|css))(?=["'])/g, `$1?v=${V}`);
+const sinV = t => t.replace(/(\.(?:js|css))\?v=\w+/g, '$1'), RECURSOS = ['app.js', 'criterio.js', 'historial.js', 'origen.js', 'pwa.js', 'pagina.css'], texto = f => sinV(fs.readFileSync(new URL(f, S), 'utf8'));
+const V = createHash('sha256').update(RECURSOS.map(texto).join('\n')).digest('hex').slice(0, 8), conV = t => sinV(t).replace(/(["'](?:\.?\/)(?:app|criterio|historial|origen|pwa|estilo|pagina)\.(?:js|css))(?=["'])/g, `$1?v=${V}`);
 for (const f of ['app.js', 'origen.js', 'historial.js']) poner(f, conV(texto(f)));
 
 const clima = leer('clima'), estado = leer('estado'), L = armar({playas: leer('playas'), boletines: leer('boletines'), otros: leer('otros'), resto: CFG.resto && fs.existsSync(new URL('datos/resto.json', S)) ? leer('resto') : {}});
@@ -27,6 +27,13 @@ const E = new Map(L.map(b => [b.id, D0.map((_, i) => evaluar(b, clima, i, hoy))]
 const DN = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'], dn = s => DN[new Date(s + 'T12:00Z').getUTCDay()], larga = s => `${+s.slice(8)}/${+s.slice(5, 7)}/${s.slice(0, 4)}`;
 const hora = estado.corrida.slice(11, 16), tope = b => b.region === 'rio' ? 'Río de Janeiro' : b.municipio, estadoP = o => o === 1 ? 'apto' : o === 0 ? 'impropio' : 'sin muestra vigente', kl = o => o === 1 ? 'si' : o === 0 ? 'no' : 'nd';
 const urlLugar = l => `/lugares/${l.id}/`, porId = new Map(L.map(b => [b.id, b]));
+
+// ---- datos del mapa y app instalable ----
+const liviano = compactar(L, clima); poner('datos/mapa.json', JSON.stringify({corrida: estado.corrida, fuentes: estado.fuentes, ...liviano.mapa})); poner('datos/detalle.json', JSON.stringify(liviano.detalle));
+const propios = [...RECURSOS.map(f => `/${f}?v=${V}`), ...['vendor', 'letras'].flatMap(d => fs.readdirSync(new URL(`${d}/`, S)).filter(f => !/\.(css|txt)$/.test(f)).map(f => `/${d}/${f}`)), '/favicon.svg'];
+const SW = fs.readFileSync(new URL('sw.js', import.meta.url), 'utf8').replace(/^\/\/ Lo arma.*\n/, '// Generado: editar scripts/sw.js\n').replace('__ARCHIVOS__', JSON.stringify(propios)); poner('sw.js', SW.replace('__V__', createHash('sha256').update(SW + V).digest('hex').slice(0, 8)));
+const ICONOS = {Mapa: '<path d="M9 4 3 6.500v13.500l6-2.500 6 2.500 6-2.500V4l-6 2.500L9 4zM9 4v13.500M15 6.500V20"/>', Playas: '<circle cx="12" cy="8" r="4"/><path d="M3 16c3-2.500 6 2.500 9 0s6 2.500 9 0M3 20.500c3-2.500 6 2.500 9 0s6 2.500 9 0"/>', Preguntas: '<circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.600 2.300c-.8.400-1.100.9-1.100 1.700M12 16.800v.1"/>', Fuentes: '<ellipse cx="12" cy="6" rx="7.500" ry="2.800"/><path d="M4.500 6v12c0 1.500 3.400 2.800 7.500 2.800s7.500-1.300 7.500-2.800V6M4.500 12c0 1.500 3.400 2.800 7.500 2.800s7.500-1.300 7.500-2.800"/>'};
+const barra = url => `<nav class="bar" aria-label="Secciones">${Object.entries({Mapa: '/', Playas: '/playas/', Preguntas: '/preguntas/', Fuentes: '/fuentes/'}).map(([n, u]) => `<a href="${u}"${(u === '/' ? url === '/' : url.startsWith(u) || (n === 'Playas' && url.startsWith('/lugares/'))) ? ' aria-current="page"' : ''}><svg aria-hidden="true" viewBox="0 0 24 24">${ICONOS[n]}</svg>${n}</a>`).join('')}</nav>`;
 
 // ---- API ----
 poner('api/v1/datos.json', JSON.stringify({corrida: estado.corrida, fuentes: estado.fuentes, clima, playas: L}));
@@ -42,15 +49,15 @@ const pagina = ({url, titulo, desc, h1, cuerpo, md, ld = [], migas = [], mod, ti
   if (titulo.length > 65 || desc.length > 165) console.warn(`Largo: ${url} título ${titulo.length}, descripción ${desc.length}`);
   const bc = {'@type': 'BreadcrumbList', itemListElement: [['Playa Brasil', '/'], ...migas].map(([n, u], i) => ({'@type': 'ListItem', position: i + 1, name: n, item: BASE + u}))};
   poner(`.${url}index.html`, `<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><title>${esc(titulo)}</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es" data-corrida="${estado.corrida}"><head><meta charset="utf-8"><title>${esc(titulo)}</title><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${BASE}${url}">${md ? `<link rel="alternate" type="text/markdown" href="${BASE}${md}">` : ''}
 <meta property="og:title" content="${esc(titulo)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${BASE}${url}"><meta property="og:image" content="${BASE}/og.png"><meta property="og:type" content="${tipo}"><meta property="og:locale" content="es_AR"><meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large"><meta property="og:site_name" content="Playa Brasil"><meta name="twitter:card" content="summary_large_image">${meta}
-<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0a4a5e"><link rel="stylesheet" href="/pagina.css?v=${V}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#0a4a5e"><link rel="stylesheet" href="/pagina.css?v=${V}"><script type="module" src="/pwa.js?v=${V}"></script>
 <script type="application/ld+json">${JSON.stringify({'@context': 'https://schema.org', '@graph': [...ld, bc]}).replace(/</g, '\\u003c')}</script></head><body>
 <header><div class="w"><a class="marca" href="/"><svg aria-hidden="true" viewBox="0 0 64 64"><path fill="#ffd23f" d="M32 3A29 29 0 0 0 3.300 36.200C10 30 17.500 31 25 36.600 34.500 43.500 46.500 43 60.900 34A29 29 0 0 0 32 3z"/><path fill="#38b6cf" d="M5.400 43.500A29 29 0 0 0 59.700 41C46 49.500 33.500 50 23.500 42.800 16.500 37.800 10.800 38 5.400 43.500z"/></svg>Playa Brasil</a><p class="autor">Hecho por <a href="https://www.linkedin.com/in/facundosolar/" target="_blank" rel="noopener">Facundo Solar</a></p><nav><a href="/">Mapa</a><a href="/playas/">Playas</a><a href="/preguntas/">Preguntas</a><a href="/metodo/">Método</a><a href="/fuentes/">Fuentes</a><a href="/conectar/">IA</a></nav></div></header>
 <main class="w"><nav class="migas" aria-label="Ruta"><a href="/">Inicio</a>${migas.slice(0, -1).map(([n, u]) => ` / <a href="${u}">${esc(n)}</a>`).join('')}</nav><h1>${esc(h1)}</h1>
 ${cuerpo}</main>
-<footer><div class="w"><p>Datos de agua: INEA vía <a href="https://praialimpa.net/rio-de-janeiro/">PraiaLimpa</a>, <a href="https://cetesb.sp.gov.br/praias/">CETESB</a> e <a href="https://balneabilidade.ima.sc.gov.br/">IMA</a>. Clima y mar: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Actualizado el ${larga(estado.corrida.slice(0, 10))} a las ${hora}, hora de Brasil. <a href="/fuentes/">De dónde sale cada número</a>.</p><p>El veredicto es un criterio propio, no un índice oficial. Ante la duda, mandan el organismo ambiental de cada estado y los guardavidas.</p></div></footer></body></html>
+<footer><div class="w"><p>Datos de agua: INEA vía <a href="https://praialimpa.net/rio-de-janeiro/">PraiaLimpa</a>, <a href="https://cetesb.sp.gov.br/praias/">CETESB</a> e <a href="https://balneabilidade.ima.sc.gov.br/">IMA</a>. Clima y mar: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Actualizado el ${larga(estado.corrida.slice(0, 10))} a las ${hora}, hora de Brasil. <a href="/fuentes/">De dónde sale cada número</a>.</p><p>El veredicto es un criterio propio, no un índice oficial. Ante la duda, mandan el organismo ambiental de cada estado y los guardavidas. <a href="/metodo/">Cómo se calcula</a>. <a href="/conectar/">Conectar a tu IA</a>.</p></div></footer>${barra(url)}</body></html>
 `); URLS.push(url); MOD.set(url, mod ?? estado.corrida.slice(0, 10)); };
 const MOD = new Map([['/', estado.corrida.slice(0, 10)]]), URLS = ['/'], pl = (n, a, b) => `${n} ${n === 1 ? a : b}`, cuenta = l => { const n = l.playas.filter(b => de(b).v === 'no').length; return `${pl(l.playas.length, 'playa', 'playas')}, ${n ? pl(n, 'impropia', 'impropias') : 'ninguna impropia'}`; };
 const celda = e => `<td class="${e.v}"><b>${VEREDICTO[e.v]}</b></td>`;
@@ -106,6 +113,7 @@ for (const b of L) {
     desc: `${VEREDICTO[e.v]}. ${e.motivos[0][0].toUpperCase() + e.motivos[0].slice(1)}. ${b.anual ? `Historial de ${BACTERIA[b.norma]} y pronóstico` : 'Historial de controles y pronóstico'} de 8 días.`,
     ld: [{'@type': 'Beach', name: b.nombre, url: BASE + url, geo: {'@type': 'GeoCoordinates', latitude: b.puntos[0].ll[0], longitude: b.puntos[0].ll[1]}, address: {'@type': 'PostalAddress', addressLocality: b.municipio, addressRegion: b.uf, addressCountry: 'BR'}}],
     cuerpo: `<div class="ver ${e.v}"><b>${VEREDICTO[e.v]}</b><span>${esc(e.motivos.join('; '))}. ${dn(fecha)[0].toUpperCase() + dn(fecha).slice(1)} ${larga(fecha)}.</span></div>
+<p><a href="/#${b.id}">Ver en el mapa</a></p>
 ${RJ ? `<p>${esc(b.texto)} ${esc(b.nota)}</p>` : an ? `<p>${an}${b.verano != null ? ` En el verano 2025/26 dio apta el ${num(b.verano)}% de las veces.` : ''}</p>` : ''}
 <h2>Calidad del agua</h2><p>Muestra del ${larga(b.fecha)}, ${esc(b.fuente)}. “Impropio” significa que el agua pasó el límite de ${BACTERIA[b.norma]}, señal de cloaca. <a href="/preguntas/que-significa-praia-impropria/">Cuál es el límite</a>.</p>
 <ul class="pts">${b.puntos.map(p => `<li class="${kl(p.ok)}"><i></i>${esc(p.nombre)}<b>${estadoP(p.ok)}</b></li>`).join('')}</ul>
@@ -207,7 +215,8 @@ poner('llms-full.txt', `# Playa Brasil: estado de las playas\n\n${cab}\n\nFormat
 const top = L.map(b => ({b, e: de(b)})).filter(x => x.b.norma === 'RJ').sort(ordenar), html = fs.readFileSync(new URL('index.html', S), 'utf8');
 const fijo = `<h2>Mejores playas de Río y Búzios, ${dn(fecha)} ${corta(fecha)}</h2><ul>${top.filter(x => x.e.v === 'si').slice(0, 10).map(({b, e}) => `<li><a href="${ruta(b)}">${esc(b.nombre)}</a>: ${esc(e.motivos[0])}</li>`).join('')}</ul><p>Con agua impropia: ${top.filter(x => x.e.v === 'no').map(({b}) => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`).join(', ')}.</p><ul>${Q.map(x => `<li><a href="${uq(x)}">${esc(x.q)}</a></li>`).join('')}</ul><p><a href="/playas/">Todas las ciudades</a>, <a href="/preguntas/">preguntas</a>, <a href="/metodo/">método</a> y <a href="/conectar/">conexión para IA</a>.</p>`;
 const cambiar = (t, k, v) => { const r = new RegExp(`(<!--${k}-->)[\\s\\S]*?(<!--/${k}-->)`); if (!r.test(t)) throw new Error(`Falta la marca ${k} en index.html`); return t.replace(r, (_, a, z) => a + v + z); };
-poner('index.html', conV(cambiar(cambiar(html, 'fijo', fijo), 'google', meta)));
+poner('index.html', conV(cambiar(cambiar(cambiar(cambiar(html, 'fijo', fijo), 'google', meta), 'barra', barra('/')), 'css', `<style>${texto('vendor/leaflet-1.9.4.css').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ')}${texto('estilo.css')}</style>`)));
+for (const f of ['404.html', 'sin-conexion/index.html']) poner(f, conV(texto(f)));
 // Páginas de playas o ciudades que ya no están en la lista (por ejemplo, si cambió su nombre)
 for (const d of ['playas', 'lugares']) for (const x of fs.readdirSync(new URL(`${d}/`, S), {withFileTypes: true}))
   if (x.name !== 'index.html' && ![...URLS].includes(`/${d}/${x.name.replace(/\.md$/, '')}/`)) fs.rmSync(new URL(`${d}/${x.name}`, S), {recursive: true});

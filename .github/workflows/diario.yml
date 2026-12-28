@@ -33,7 +33,7 @@ jobs:
           node-version: 24
       - run: pip install openpyxl==3.1.5 pdfplumber==0.11.11
       - run: python -m unittest discover -s tests
-      - run: node --test tests/mcp.test.mjs
+      - run: node --test tests/mcp.test.mjs tests/liviano.test.mjs
       - name: Bajar datos frescos
         run: python scripts/actualizar.py
       - name: Armar páginas, API y textos para LLMs

@@ -26,6 +26,20 @@ export const cardinal = g => g == null ? '' : ['N', 'NE', 'E', 'SE', 'S', 'SO', 
 export const num = (x, n = 1) => x == null ? 's/d' : x.toFixed(n).replace('.', ',');
 const entre = (x, a, b) => Math.min(b, Math.max(a, x)), frac = v => v.filter(x => x === 1).length / v.length;
 
+const fuente = k => k === 'SP' ? 'CETESB' : k === 'SC' ? 'IMA' : `${ESTADO[k].org}, vía PraiaLimpa`, zonaDe = (k, m) => `${k.toLowerCase()}-${slug(m)}`;
+/** Versión liviana para abrir el mapa: lo que hace falta para decidir. El resto va aparte y se suma con `sumar`. */
+export function compactar(L, clima) {
+  const sin = (o, ks) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, Object.fromEntries(Object.entries(v).filter(([c]) => !ks.includes(c)))])), con = (o, ks) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, Object.fromEntries(ks.filter(c => v[c]).map(c => [c, v[c]]))]));
+  return {mapa: {clima: {dias: clima.dias, zonas: sin(clima.zonas, ['sol', 'uv']), mar: sin(clima.mar, ['marea', 'periodo'])}, playas: L.map(b => ({id: b.id, n: b.nombre, k: b.norma, m: b.municipio, f: b.fecha, v: b.verano ?? undefined, h: b.historial.slice(-6).map(e => e[1]), p: b.puntos.map(p => [+p.ll[0].toFixed(4), +p.ll[1].toFixed(4), p.ok]),
+      r: b.norma === 'RJ' ? {region: b.region, zona: b.zona, clima: b.clima, mar: b.mar, exposicion: b.exposicion, nordeste: b.nordeste, texto: b.texto, nota: b.nota} : undefined}))},
+    detalle: {zonas: con(clima.zonas, ['sol', 'uv']), mar: con(clima.mar, ['marea', 'periodo']), puntos: Object.fromEntries(L.map(b => [b.id, b.puntos.map(p => [p.id, p.nombre])]))}};
+}
+export const expandir = ps => ps.map(x => { const z = zonaDe(x.k, x.m); return {id: x.id, nombre: x.n, uf: x.k === 'RI' ? 'RJ' : x.k, norma: x.k, region: x.k, municipio: x.m, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: x.v ?? null, texto: '', nota: '', fecha: x.f, fuente: fuente(x.k), historial: x.h.map(v => ['', v]), puntos: x.p.map(([a, o, ok], i) => ({id: null, nombre: `Punto ${i + 1}`, ll: [a, o], ok})), ...x.r}; });
+export function sumar(L, clima, dt) {
+  for (const c of ['zonas', 'mar']) for (const [k, v] of Object.entries(dt[c])) if (clima[c][k]) Object.assign(clima[c][k], v);
+  for (const b of L) dt.puntos[b.id]?.forEach(([id, nombre], i) => { if (b.puntos[i]) Object.assign(b.puntos[i], {id, nombre}); });
+}
+
 /** Junta las fuentes en una sola lista de playas con la misma forma. */
 export function armar({playas, boletines, otros, resto = {}}) {
   const a = playas.map(b => {
@@ -36,9 +50,9 @@ export function armar({playas, boletines, otros, resto = {}}) {
       historial: H.slice(-12).map(e => [e.fecha, e.playas[b.id] ?? null])};
   });
   for (const [norma, d] of Object.entries({...otros, ...resto})) for (const b of d.playas) {
-    const z = `${norma.toLowerCase()}-${slug(b.municipio)}`, uf = norma === 'RI' ? 'RJ' : norma;
+    const z = zonaDe(norma, b.municipio), uf = norma === 'RI' ? 'RJ' : norma;
     a.push({id: b.id, nombre: b.nombre, uf, norma, region: norma, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: b.verano ?? null, texto: '', nota: '',
-      fecha: b.puntos.reduce((m, p) => p.fecha > m ? p.fecha : m, ''), fuente: uf === 'SP' ? 'CETESB' : uf === 'SC' ? 'IMA' : `${ESTADO[norma].org}, vía PraiaLimpa`, puntos: b.puntos, historial: b.historial});
+      fecha: b.puntos.reduce((m, p) => p.fecha > m ? p.fecha : m, ''), fuente: fuente(norma), puntos: b.puntos, historial: b.historial});
   }
   return a;
 }
@@ -66,7 +80,7 @@ export function evaluar(b, clima, d, hoy = hoyBrasil()) {
   const agua = u * 35 + (b.verano == null ? r * 25 : r * 15 + b.verano / 10), mar = ola == null ? .5 : entre(1 - (ola - .6) / 1.4, 0, 1);
   const cli = c ? entre(1 - c.lluvia_prob[d] / 250 - Math.max(0, c.sensacion[d] - 36) * .04 - (viento ? .35 : raf > 50 ? .1 : 0), 0, 1) : .5;
   return {v, motivos: m, puntaje: v === 'si' || v === 'ojo' ? Math.round(agua + mar * 20 + cli * 20) : null, ola, viento, aptos: si, medidos: n,
-    dia: c && {tmax: c.tmax[d], sensacion: c.sensacion[d], lluvia_prob: c.lluvia_prob[d], lluvia_mm: c.lluvia_mm[d], uv: c.uv[d], rafagas: raf, viento_dir: c.viento_dir[d], sol: c.sol?.[d]},
+    dia: c && {tmax: c.tmax[d], sensacion: c.sensacion[d], lluvia_prob: c.lluvia_prob[d], lluvia_mm: c.lluvia_mm[d], uv: c.uv?.[d], rafagas: raf, viento_dir: c.viento_dir[d], sol: c.sol?.[d]},
     agua: M?.agua?.[d] ?? null, periodo: M?.periodo?.[d] ?? null, marea: M?.marea?.[d] ?? []};
 }
 export const ordenar = (x, y) => ORDEN[x.e.v] - ORDEN[y.e.v] || (y.e.puntaje ?? 0) - (x.e.puntaje ?? 0) || x.b.nombre.localeCompare(y.b.nombre);

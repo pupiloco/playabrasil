@@ -1,12 +1,15 @@
-import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=959c66ef';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=959c66ef';
-import {lista as origen} from './origen.js?v=959c66ef';
+import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=6035278e';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=6035278e';
+import {lista as origen} from './origen.js?v=6035278e';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
-const r = await fetch('/api/v1/datos.json').catch(() => null);
+const r = await fetch('/datos/mapa.json').catch(() => null);
 if (!r?.ok) { $('#panel').insertAdjacentHTML('afterbegin', '<div class="aviso mal">No se pudo cargar el mapa. Recargá la página en un rato.</div>'); throw new Error('sin datos'); }
-const {playas: PL, clima: CL, fuentes: F, corrida} = await r.json(), hoy = hoyBrasil(), edad = s => dias(hoy, s), movil = () => innerWidth <= 860;
+const {playas, clima: CL, fuentes: F, corrida} = await r.json(), PL = expandir(playas), hoy = hoyBrasil(), edad = s => dias(hoy, s), movil = () => innerWidth <= 860;
+document.documentElement.dataset.corrida = corrida; dispatchEvent(new Event('datos'));
+// Lo que solo se ve al abrir una playa (nombres de los puntos, mareas, sol) llega después de dibujar el mapa
+let DT = 0; const detalle = (async () => { await new Promise(f => setTimeout(f, 300)); try { const x = await fetch('/datos/detalle.json'); if (!x.ok) throw 0; sumar(PL, CL, await x.json()); DT = 1; cache = null; } catch { DT = -1; } if (sel) ficha(PL.find(b => b.id === sel)); })();
 const guardar = v => { try { localStorage.setItem('zona', v); } catch {} }, previa = () => { try { return localStorage.getItem('zona'); } catch { return null; } };
 
 const IR = {todo: 'Todo', NE: 'Nordeste', ES: 'E. Santo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios', RI: 'Costa de Río', SP: 'San Pablo', S: 'Sur'};
@@ -35,7 +38,8 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, refe
 const lm = L.layerGroup().addTo(map), lp = L.layerGroup().addTo(map);
 const ir = bs => map.fitBounds(caja(bs), {paddingTopLeft: [50, movil() ? 110 : 80], paddingBottomRight: [50, 80], maxZoom: 15});
 
-function pins() {
+let cuadro = 0; const pins = () => { cuadro ||= requestAnimationFrame(() => { cuadro = 0; dibujar(); }); };
+function dibujar() {
   lm.clearLayers(); lp.clearLayers();
   const z = map.getZoom(), K = CAPAS[capa], vista = map.getBounds().pad(.3), lejos = z < 11, clave = b => z < 7 ? b.region : b.region === 'rio' || b.region === 'buzios' ? b.region : b.zona;
   const xs = PL.filter(b => lejos || vista.contains(cen(b))).map(b => ({b, e: ev(b), p: map.project(cen(b), z)})).sort(ordenar);
@@ -62,7 +66,7 @@ function pins() {
   }
   if (z >= 13.5) for (const {b} of xs) for (const p of b.puntos) L.circleMarker(p.ll, {radius: 6, weight: 2, color: '#fff', fillOpacity: 1, fillColor: p.ok === 1 ? '#0b7a4b' : p.ok === 0 ? '#c92a2a' : '#65777e'}).bindTooltip(esc(`${b.nombre}, ${p.nombre}: ${txt(p.ok)}`)).addTo(lp);
 }
-map.on('zoomend moveend', pins);
+map.on('moveend', pins);
 const txt = o => o === 1 ? 'apto' : o === 0 ? 'impropio' : 'sin muestra', kl = o => o === 1 ? 'si' : o === 0 ? 'no' : 'nd';
 
 // ---- panel ----
@@ -96,41 +100,64 @@ function lista() {
   $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? {NE: 'Nordeste', S: 'Sur'}[zona] ?? REGION[zona]}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
   <div class="aviso">${f}</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
   <div class="fil"><label><input type="checkbox" id="fa" ${apta ? 'checked' : ''}>Solo para meterse</label><label><input type="checkbox" id="fc" ${calma ? 'checked' : ''}>Mar calmo</label></div>
-  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p>`;
+  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p><div id="app"></div>`;
   $('#bu').oninput = e => { texto = e.target.value; filas(); }; $('#fa').onchange = e => { apta = e.target.checked; filas(); }; $('#fc').onchange = e => { calma = e.target.checked; filas(); };
-  $('#in').onclick = () => { info = true; render(); }; filas();
+  $('#in').onclick = () => irA('ayuda'); filas(); ofrecer();
 }
 function ficha(b) {
   const e = ev(b), c = e.dia;
   $('#panel').innerHTML = `<button class="lk" id="vo">Ver todas</button><h2 style="font-size:36px">${esc(b.nombre)}</h2><p style="color:var(--mut)">${esc(lugar(b))}. ${esc(b.texto)}</p>
-  <div class="ver ${e.v}"><span class="big">${VC[e.v]}</span><span>${esc(e.motivos.join('; '))}.</span></div>${b.nota ? `<p>${esc(b.nota)}</p>` : ''}
-  <div class="dat"><div><span class="big">${cu(e.ola, 'm')}</span>olas, ${EXPOSICION[b.exposicion]}</div><div><span class="big">${cu(e.periodo, 's', 0)}</span>período de ola</div><div><span class="big">${cu(e.agua, '°C')}</span>agua</div>
+  <div class="ver ${e.v}"><span class="big">${VC[e.v]}</span><span>${esc(e.motivos.join('; '))}.</span></div>${b.nota ? `<p>${esc(b.nota)}</p>` : ''}${DT ? '' : '<p>Cargando el detalle…</p>'}
+  <div class="dat" ${DT ? '' : 'hidden'}><div><span class="big">${cu(e.ola, 'm')}</span>olas, ${EXPOSICION[b.exposicion]}</div><div><span class="big">${cu(e.periodo, 's', 0)}</span>período de ola</div><div><span class="big">${cu(e.agua, '°C')}</span>agua</div>
   <div><span class="big">${num(c?.rafagas, 0)} ${cardinal(c?.viento_dir)}</span>ráfagas, km/h${e.viento ? ', de frente' : ''}</div><div><span class="big">${cu(c?.sensacion, '°C', 0)}</span>sensación</div><div><span class="big">${c ? c.lluvia_prob + '%' : 's/d'}</span>lluvia</div>
   <div><span class="big">${num(c?.uv, 0)}</span>índice UV</div><div><span class="big">${c?.sol?.[0] ?? 's/d'}</span>amanece</div><div><span class="big">${c?.sol?.[1] ?? 's/d'}</span>atardece</div></div>
-  ${e.marea.length ? `<p>Marea estimada: ${e.marea.map(m => `${m[1]} ${m[0]}`).join(', ')}.</p>` : ''}
+  <div ${DT ? '' : 'hidden'}>${e.marea.length ? `<p>Marea estimada: ${e.marea.map(m => `${m[1]} ${m[0]}`).join(', ')}.</p>` : ''}
   <h3>Puntos medidos</h3><ul class="pts">${b.puntos.map(p => `<li class="${kl(p.ok)}"><div class="f"><i></i><span>${esc(p.nombre)}</span><b>${txt(p.ok)}</b></div></li>`).join('')}</ul>
   <p style="color:var(--mut)">Muestra del ${corta(b.fecha)}, ${esc(b.fuente)}.</p>
   <h3>Historial de muestras</h3><div id="hi"><p>Cargando…</p></div>
   <details><summary>Qué significa impropia</summary>${impropia(b.norma)}</details>
   <details><summary>De dónde sale cada número</summary>${origen(b, e)}</details>
-  <p style="margin-top:8px;color:var(--mut)">${b.verano != null ? `En el verano 2025/26, el ${num(b.verano)}% de las muestras dio apta. ` : ''}Puntaje del día: ${e.puntaje != null ? e.puntaje + ' de 100' : 'no aplica'}.</p><p><a href="${ruta(b)}">Pronóstico de 8 días y página de la playa</a></p>`;
-  pto = Math.max(0, b.puntos.filter(p => p.ok != null).findIndex(p => p.ok === 0)); historia(b);
-  $('#vo').onclick = () => { sel = null; render(); };
+  <p style="margin-top:8px;color:var(--mut)">${b.verano != null ? `En el verano 2025/26, el ${num(b.verano)}% de las muestras dio apta. ` : ''}Puntaje del día: ${e.puntaje != null ? e.puntaje + ' de 100' : 'no aplica'}.</p><p><a href="${ruta(b)}">Pronóstico de 8 días y página de la playa</a></p></div>`;
+  pto = Math.max(0, b.puntos.filter(p => p.ok != null).findIndex(p => p.ok === 0)); if (DT) historia(b);
+  $('#vo').onclick = volver;
 }
 function ayuda() {
   $('#panel').innerHTML = `<button class="lk" id="vo">Volver a la lista</button><h2 style="font-size:32px">Cómo leer el mapa</h2><h3>Impropia</h3>${impropia('RJ')}<p>Otros estados miden E. coli (límites de 800 y 2.000) o coliformes termotolerantes (1.000 y 2.500). <a href="/preguntas/que-mide-cada-estado-para-decir-si-una-playa-esta-apta/">Qué mide cada estado</a>.</p>
   <h3>Comida y agua</h3><ul><li><b>Evitá</b> camarón, queijo coalho y churrasquinho en palito de los ambulantes: en Río <a href="/preguntas/que-se-puede-comer-en-la-playa-en-rio/">está prohibido venderlos</a>.</li><li><b>Mejor</b> bebidas cerradas, helado y açaí industrial, y fruta envasada.</li><li><b>Agua:</b> embotellada o filtrada.</li></ul>
   <h3>Reglas para meterse</h3><ul><li>Si llovió fuerte, esperá 24 horas aunque figure apta.</li><li>Nunca cerca de canales, ríos o desagües.</li><li>Emergencias: SAMU 192, bomberos y guardavidas 193.</li></ul>
   <h3>Puntaje</h3><p>60 de los 100 puntos dependen del agua y 40 del mar y el clima del día. Es un criterio propio, no un índice oficial. <a href="/metodo/">Ver la fórmula</a>.</p>
+  <h3>Usarla como app</h3><p>En iPhone: tocá Compartir y después “Agregar a inicio”. En Android: menú del navegador, “Instalar app”. Se abre sin conexión con los últimos datos que hayas visto.</p>
   <h3>Fuentes</h3><ul>${Object.entries(FU).map(([k, n]) => `<li>${n}: ${F[k]?.ok ? `al día (${corta(F[k].ultimo_ok)})` : `sin lectura nueva${F[k]?.ultimo_ok ? ` desde el ${corta(F[k].ultimo_ok)}` : ''}`}</li>`).join('')}<li><a href="https://praiashoje.com.br/relatorios">Verano pasado, PraiasHoje</a></li><li>Coordenadas de Río: <a href="https://github.com/pavalucas/banho-livre">Banho Livre</a> (MIT)</li></ul><p><a href="/fuentes/">De dónde sale cada número</a>.</p><p style="color:var(--mut)">Última corrida: ${corta(corrida.slice(0, 10))} a las ${corrida.slice(11, 16)}, hora de Brasil.</p>`;
-  $('#vo').onclick = () => { info = false; render(); };
+  $('#vo').onclick = volver;
 }
 function render(arriba = true) { pins(); sel ? ficha(PL.find(b => b.id === sel)) : info ? ayuda() : lista(); if (arriba) $('#panel').scrollTop = 0; }
-function abrir(id) { sel = id; info = false; const b = PL.find(x => x.id === id); map.setView(cen(b), Math.max(map.getZoom(), 14)); render(); if (movil()) $('#panel').scrollIntoView({block: 'start'}); }
+// Cada playa tiene su dirección (/#ipanema): se puede compartir, y «atrás» vuelve a la lista en vez de cerrar la app
+let donde = null;
+function mostrar(volviendo) {
+  let k = ''; try { k = decodeURIComponent(location.hash.slice(1)); } catch {} const b = PL.find(x => x.id === k);
+  if ((b || k === 'ayuda') && !sel && !info) donde = {p: $('#panel').scrollTop, y: scrollY};
+  sel = b?.id ?? null; info = k === 'ayuda'; if (b) map.setView(cen(b), Math.max(map.getZoom(), 14)); render();
+  if (b || info) { if (movil()) $('#panel').scrollIntoView({block: 'start'}); } else if (volviendo && donde) { $('#panel').scrollTop = donde.p; if (movil()) scrollTo(0, donde.y); }
+}
+function irA(k) { history[sel || info ? 'replaceState' : 'pushState']({app: 1}, '', '#' + k); mostrar(); }
+const abrir = id => irA(id), volver = () => { if (history.state?.app) history.back(); else { history.replaceState(null, '', '/'); mostrar(true); } };
+history.scrollRestoration = 'manual'; addEventListener('popstate', () => mostrar(true));
+
+// ---- app ----
+let instalar = null;
+const ofrecer = () => { const w = $('#app'); if (!w) return; w.innerHTML = instalar ? '<button class="bt">Instalar como app</button>' : ''; if (instalar) w.firstChild.onclick = async () => { instalar.prompt(); await instalar.userChoice; instalar = null; ofrecer(); }; };
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); instalar = e; ofrecer(); }); addEventListener('appinstalled', () => { instalar = null; ofrecer(); });
+// Una app queda abierta días: al volver, si el robot publicó datos nuevos o cambió el día, se actualiza sola
+let visto = Date.now();
+document.addEventListener('visibilitychange', async () => {
+  if (document.hidden || Date.now() - visto < 6e5) return; visto = Date.now();
+  if (hoyBrasil() !== hoy) return location.reload();
+  try { if ((await (await fetch('/datos/mapa.json', {cache: 'no-cache'})).json()).corrida !== corrida) location.reload(); } catch {}
+});
 
 // ---- controles ----
 const boton = (id, op, act, fn) => { const w = $(id); w.innerHTML = Object.entries(op).map(([k, n]) => `<button data-k="${k}" aria-pressed="${k === String(act)}">${n}</button>`).join(''); w.querySelectorAll('button').forEach(b => b.onclick = () => { w.querySelectorAll('button').forEach(y => y.setAttribute('aria-pressed', y === b)); fn(b.dataset.k); }); };
 boton('#dias', Object.fromEntries(CL.dias.map((s, i) => [i, `${s === hoy ? 'Hoy' : sem(s)} ${+s.slice(8)}`])), d, k => { d = +k; render(false); });
 boton('#capas', Object.fromEntries(Object.entries(CAPAS).map(([k, c]) => [k, c.n])), capa, k => { capa = k; pins(); });
-boton('#ir', IR, zona, k => { zona = k; guardar(k); sel = null; info = false; texto = ''; ir(en(k)); render(); });
-ir(en(zona)); render();
+boton('#ir', IR, zona, k => { zona = k; guardar(k); if (sel || info) history.replaceState(null, '', '/'); sel = null; info = false; texto = ''; ir(en(k)); render(); });
+ir(en(zona)); mostrar();

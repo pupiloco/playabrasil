@@ -27,3 +27,5 @@ SOFTWARE.
 ```
 
 Las ubicaciones de las playas fuera de Río, San Pablo y Santa Catarina vienen del archivo "APP Praia Limpa" del Ministerio de Ambiente de Brasil (CC BY) y de OpenStreetMap (ODbL, © colaboradores de OpenStreetMap).
+
+El mapa usa [Leaflet](https://leafletjs.com/) 1.9.4 (BSD de 2 cláusulas, texto en `sitio/vendor/leaflet-LICENSE.txt`). Las letras Barlow y Barlow Condensed son de The Barlow Project Authors (SIL Open Font License 1.1, texto en `sitio/letras/OFL.txt`), recortadas a los caracteres del español y el portugués.
