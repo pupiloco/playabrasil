@@ -1,6 +1,6 @@
 # Azeda, Armação dos Búzios: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T10:45:41-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T10:49:59-03:00)
 - Motivo: agua apta en el último control
 - Puntaje: 91 de 100
 - Última muestra de agua: 2026-12-16 (INEA, vía PraiaLimpa)

@@ -1,6 +1,6 @@
 # São Conrado, Río de Janeiro: No te metas al agua
 
-- Día: 2026-12-28 (actualizado 2026-12-28T10:45:41-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T10:49:59-03:00)
 - Motivo: impropia por enterococos en sus 2 puntos, según el control del 21/12
 - Puntaje: no aplica
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)

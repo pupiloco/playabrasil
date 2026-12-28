@@ -1,6 +1,6 @@
 # Playas de Ilha Comprida, 2026-12-28
 
-Actualizado 2026-12-28T10:45:41-03:00. Última muestra de agua: 2026-02-01.
+Actualizado 2026-12-28T10:49:59-03:00. Última muestra de agua: 2026-02-01.
 
 ## Ilha Comprida (SP)
 
