@@ -2,7 +2,18 @@
 export const BASE = 'https://playabrasil.com';
 export const VEREDICTO = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas al agua', nd: 'Sin dato'};
 export const ORDEN = {si: 0, ojo: 1, nd: 2, no: 3};
-export const REGION = {rio: 'Río de Janeiro', buzios: 'Búzios', SP: 'San Pablo', SC: 'Santa Catarina'};
+/** Quién controla en cada estado, qué bacteria mide y sus límites cada 100 ml: [por muestra, tope de la última]. De norte a sur.
+ *  RJ: ciudad de Río y Búzios. RI: el resto del estado de Río, donde el INEA usa una u otra según el lugar. */
+export const ESTADO = {
+  MA: {n: 'Maranhão', org: 'SEMA', bac: 'enterococos', lim: [100, 400]}, CE: {n: 'Ceará', org: 'SEMACE', bac: 'coliformes termotolerantes', lim: [1000, 2500]},
+  PB: {n: 'Paraíba', org: 'SUDEMA', bac: 'coliformes termotolerantes', lim: [1000, 2500]}, PE: {n: 'Pernambuco', org: 'CPRH', bac: 'coliformes termotolerantes', lim: [1000, 2500]},
+  AL: {n: 'Alagoas', org: 'IMA de Alagoas', bac: 'E. coli', lim: [800, 2000]}, SE: {n: 'Sergipe', org: 'ADEMA', bac: 'coliformes termotolerantes', lim: [1000, 2500]},
+  BA: {n: 'Bahía', org: 'INEMA', bac: 'E. coli', lim: [800, 2000]}, ES: {n: 'Espírito Santo', org: 'cada municipio', bac: 'coliformes termotolerantes', lim: [1000, 2500]},
+  RJ: {n: 'Río de Janeiro', org: 'INEA', bac: 'enterococos', lim: [100, 400]}, RI: {n: 'Resto del estado de Río', org: 'INEA', bac: 'coliformes o enterococos', lim: null},
+  SP: {n: 'San Pablo', org: 'CETESB', bac: 'enterococos', lim: [100, 400]}, PR: {n: 'Paraná', org: 'IAT', bac: 'E. coli', lim: [800, 2000]},
+  SC: {n: 'Santa Catarina', org: 'IMA', bac: 'E. coli', lim: [800, 2000]}, RS: {n: 'Rio Grande do Sul', org: 'FEPAM', bac: 'E. coli', lim: [800, 2000]}};
+export const REGION = {rio: 'Río de Janeiro', buzios: 'Búzios', ...Object.fromEntries(Object.entries(ESTADO).filter(([k]) => k !== 'RJ').map(([k, e]) => [k, e.n]))};
+export const GRUPO = {NE: ['MA', 'CE', 'PB', 'PE', 'AL', 'SE', 'BA'], S: ['PR', 'SC', 'RS']};
 export const ZONA = {sul: 'Zona Sul de Río', barra: 'Barra y Grumari', buzios: 'Búzios'};
 export const FACTOR = {abierta: 1, semi: .7, reparada: .4, bahia: 1, sin: 1};
 export const EXPOSICION = {abierta: 'mar abierto', semi: 'semiabierta', reparada: 'reparada', bahia: 'dentro de la bahía', sin: 'mar abierto cercano'};
@@ -16,18 +27,18 @@ export const num = (x, n = 1) => x == null ? 's/d' : x.toFixed(n).replace('.', '
 const entre = (x, a, b) => Math.min(b, Math.max(a, x)), frac = v => v.filter(x => x === 1).length / v.length;
 
 /** Junta las fuentes en una sola lista de playas con la misma forma. */
-export function armar({playas, boletines, otros}) {
+export function armar({playas, boletines, otros, resto = {}}) {
   const a = playas.map(b => {
     const reg = b.zona === 'buzios' ? 'buzios' : 'rio', H = boletines[reg], u = H.at(-1);
-    return {id: b.id, nombre: b.nombre, uf: 'RJ', region: reg, municipio: reg === 'rio' ? 'Rio de Janeiro' : 'Armação dos Búzios', zona: b.zona, clima: b.clima, mar: b.mar,
+    return {id: b.id, nombre: b.nombre, uf: 'RJ', norma: 'RJ', region: reg, municipio: reg === 'rio' ? 'Rio de Janeiro' : 'Armação dos Búzios', zona: b.zona, clima: b.clima, mar: b.mar,
       exposicion: b.exposicion, nordeste: !!b.nordeste, verano: b.verano_25_26 ?? null, texto: b.texto, nota: b.nota, fecha: u.fecha, fuente: 'INEA, vía PraiaLimpa',
       puntos: b.puntos.map((p, i) => ({nombre: p.nombre, ll: p.ll, ok: u.puntos[b.id][i], id: String(i)})),
       historial: H.slice(-12).map(e => [e.fecha, e.playas[b.id] ?? null])};
   });
-  for (const [uf, d] of Object.entries(otros)) for (const b of d.playas) {
-    const z = `${uf.toLowerCase()}-${slug(b.municipio)}`;
-    a.push({id: b.id, nombre: b.nombre, uf, region: uf, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: b.verano ?? null, texto: '', nota: '',
-      fecha: b.puntos.reduce((m, p) => p.fecha > m ? p.fecha : m, ''), fuente: uf === 'SP' ? 'CETESB' : 'IMA', puntos: b.puntos, historial: b.historial});
+  for (const [norma, d] of Object.entries({...otros, ...resto})) for (const b of d.playas) {
+    const z = `${norma.toLowerCase()}-${slug(b.municipio)}`, uf = norma === 'RI' ? 'RJ' : norma;
+    a.push({id: b.id, nombre: b.nombre, uf, norma, region: norma, municipio: b.municipio, zona: z, clima: z, mar: z, exposicion: 'sin', nordeste: false, verano: b.verano ?? null, texto: '', nota: '',
+      fecha: b.puntos.reduce((m, p) => p.fecha > m ? p.fecha : m, ''), fuente: uf === 'SP' ? 'CETESB' : uf === 'SC' ? 'IMA' : `${ESTADO[norma].org}, vía PraiaLimpa`, puntos: b.puntos, historial: b.historial});
   }
   return a;
 }
@@ -40,7 +51,7 @@ export function evaluar(b, clima, d, hoy = hoyBrasil()) {
   const viento = !!(c && b.nordeste && raf >= 45 && c.viento_dir[d] <= 100), m = [];
   let v = 'si';
   if (!con.length) { v = 'nd'; m.push(`no hay una muestra vigente (la última es del ${f})`); }
-  else if (!si) { v = 'no'; m.push(`impropia por ${b.uf === 'SC' ? 'E. coli' : 'enterococos'} en ${n > 1 ? `sus ${n} puntos` : 'su único punto'}, según el control del ${f}`); }
+  else if (!si) { v = 'no'; m.push(`impropia por ${ESTADO[b.norma].bac} en ${n > 1 ? `sus ${n} puntos` : 'su único punto'}, según el control del ${f}`); }
   else {
     if (u < 1) m.push(`agua apta en ${si} de sus ${n} puntos`);
     if (h.length > 2 && r < .7) m.push('en los últimos boletines cambió seguido');
@@ -62,10 +73,10 @@ export const ordenar = (x, y) => ORDEN[x.e.v] - ORDEN[y.e.v] || (y.e.puntaje ?? 
 
 export const ruta = b => `/playas/${b.id.replace(/^s[pc]-/, '')}/`;
 /** Ciudad de una playa: nombre de su página y de su archivo de historial. */
-export const lugarId = b => b.region === 'rio' ? 'rio-de-janeiro' : b.region === 'buzios' ? 'buzios' : slug(b.municipio);
+export const lugarId = b => b.region === 'rio' ? 'rio-de-janeiro' : b.region === 'buzios' ? 'buzios' : slug(b.municipio) + (['SP', 'SC'].includes(b.norma) ? '' : `-${b.uf.toLowerCase()}`);
 export const lugares = L => {
   const m = new Map();
-  for (const b of L) { const k = lugarId(b); if (!m.has(k)) m.set(k, {id: k, nombre: b.region === 'rio' ? 'Río de Janeiro' : b.region === 'buzios' ? 'Búzios' : b.municipio, uf: b.uf, playas: []}); m.get(k).playas.push(b); }
+  for (const b of L) { const k = lugarId(b); if (!m.has(k)) m.set(k, {id: k, nombre: b.region === 'rio' ? 'Río de Janeiro' : b.region === 'buzios' ? 'Búzios' : b.municipio, uf: b.uf, norma: b.norma, playas: []}); m.get(k).playas.push(b); }
   return [...m.values()];
 };
 
@@ -77,9 +88,9 @@ export function buscar(L, texto) {
   const r = L.map(b => [p(b), b]).filter(x => x[0]), mx = Math.max(0, ...r.map(x => x[0]));
   return r.filter(x => x[0] === mx).map(x => x[1]);
 }
-const ALIAS = {rj: 'rio', rio: 'rio', 'rio-de-janeiro': 'rio', 'armacao-dos-buzios': 'buzios', sp: 'SP', 'sao-paulo': 'SP', 'san-pablo': 'SP', sc: 'SC', 'santa-catarina': 'SC', santa: 'SC', floripa: 'florianopolis', camboriu: 'balneario-camboriu', 'balneario': 'balneario-camboriu', 'zona-sul': 'sul', 'zona-sul-de-rio': 'sul', barra: 'barra', 'barra-y-grumari': 'barra'};
+const ALIAS = {...Object.fromEntries(Object.entries(ESTADO).filter(([k]) => !['RJ', 'RI'].includes(k)).flatMap(([k, e]) => [[k.toLowerCase(), k], [slug(e.n), k]])), nordeste: 'NE', northeast: 'NE', norte: 'NE', sur: 'S', south: 'S', 'estado-de-rio': 'RI', recife: 'recife', noronha: 'fernando-de-noronha', rj: 'rio', rio: 'rio', 'rio-de-janeiro': 'rio', 'armacao-dos-buzios': 'buzios', sp: 'SP', 'sao-paulo': 'SP', 'san-pablo': 'SP', sc: 'SC', 'santa-catarina': 'SC', santa: 'SC', floripa: 'florianopolis', camboriu: 'balneario-camboriu', 'balneario': 'balneario-camboriu', 'zona-sul': 'sul', 'zona-sul-de-rio': 'sul', barra: 'barra', 'barra-y-grumari': 'barra'};
 export function enLugar(L, texto) {
   const s = slug(texto); if (!s || ['brasil', 'brazil', 'todo', 'todas'].includes(s)) return L;
-  const k = ALIAS[s] ?? s, t = L.filter(b => b.region === k || b.region === k.toUpperCase() || b.zona === k || slug(b.municipio) === k);
+  const k = ALIAS[s] ?? s, t = L.filter(b => GRUPO[k]?.includes(b.norma) || b.region === k || b.region === k.toUpperCase() || b.zona === k || slug(b.municipio) === k);
   return t.length ? t : L.filter(b => k.length > 3 && slug(b.municipio).includes(k));
 }

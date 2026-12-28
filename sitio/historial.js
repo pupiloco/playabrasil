@@ -1,7 +1,8 @@
 // Historial de muestras: por qué una playa está como está, gráfico y tabla. Lo usan el mapa, las páginas y el MCP.
 // Muestra: [fecha, calificación (1 apto, 0 impropio, 0.5 parcial, null), valor cada 100 ml (número, "<10", ">24196" o null), lluvia 0-3]
-export const LIMITES = {RJ: [100, 400], SP: [100, 400], SC: [800, 2000]};
-export const BACTERIA = {RJ: 'enterococos', SP: 'enterococos', SC: 'E. coli'};
+import {ESTADO} from './criterio.js?v=4fe04625';
+export const LIMITES = Object.fromEntries(Object.entries(ESTADO).map(([k, e]) => [k, e.lim]));
+export const BACTERIA = Object.fromEntries(Object.entries(ESTADO).map(([k, e]) => [k, e.bac]));
 const LLUVIA = ['sin lluvia', 'débil', 'moderada', 'intensa'];
 export const crudo = v => v == null ? null : +String(v).replace(/[<>]/, '');
 export const mil = v => v == null ? 's/d' : String(v).replace(/\d+/, n => n.length > 3 ? n.replace(/\B(?=(\d{3})+$)/g, '.') : n);
@@ -34,16 +35,16 @@ export const textoAnual = (a, uf) => !a ? '' : a.sobre ? `En los últimos 12 mes
 export function grafico(m, uf, n = 30) {
   const v = m.slice(-n), L = LIMITES[uf], hay = v.some(x => x[2] != null), A = 360, x0 = 4, base = 118, alto = 96, w = (A - x0 - 34) / Math.max(v.length, 12);
   if (!v.length) return '';
-  const lg = x => Math.log10(Math.max(x, 1) + 1), top = Math.max(lg(L[1]) * 1.12, ...v.map(x => lg(crudo(x[2]) ?? 0))), y = x => base - lg(x) / top * alto;
+  const lg = x => Math.log10(Math.max(x, 1) + 1), top = Math.max(lg(L?.[1] ?? 1) * 1.12, ...v.map(x => lg(crudo(x[2]) ?? 0))), y = x => base - lg(x) / top * alto;
   const barras = v.map((x, i) => { const X = x0 + i * w, [c, t] = califica(x[1]), H = hay ? (x[2] == null ? 0 : Math.max(2, base - y(crudo(x[2])))) : 40;
     return `<g class="${hay ? nivelValor(x[2], L) : c}"><title>${f2(x[0])}: ${x[2] != null ? `${ent(mil(x[2]))}, ` : ''}${t}</title><rect x="${X.toFixed(1)}" y="${(base - H).toFixed(1)}" width="${(w - 2).toFixed(1)}" height="${H.toFixed(1)}" rx="1.5"/></g><rect class="${c}" x="${X.toFixed(1)}" y="122" width="${(w - 2).toFixed(1)}" height="5" rx="1.5"/>`; }).join('');
   const lim = hay ? L.map(x => `<line x1="0" x2="${A - 32}" y1="${y(x).toFixed(1)}" y2="${y(x).toFixed(1)}"/><text x="${A - 28}" y="${(y(x) + 4).toFixed(1)}">${mil(x)}</text>`).join('') : '';
   const fin = x0 + v.length * w - 2, fechas = `<text x="${x0}" y="142">${f2(v[0][0])}</text>${v.length > 1 ? `<text x="${Math.max(fin, 110).toFixed(1)}" y="142" text-anchor="end">${f2(v.at(-1)[0])}</text>` : ''}`;
-  return `<svg class="gh" viewBox="0 0 ${A} 146" role="img" aria-label="${hay ? `Valores de ${BACTERIA[uf]} de las últimas ${v.length} muestras` : `Calificación de los últimos ${v.length} controles`}">${lim}${barras}${fechas}</svg>`;
+  return `<svg class="gh" viewBox="0 ${hay ? 0 : 74} ${A} ${hay ? 146 : 72}" role="img" aria-label="${hay ? `Valores de ${BACTERIA[uf]} de las últimas ${v.length} muestras` : `Calificación de los últimos ${v.length} controles`}">${lim}${barras}${fechas}</svg>`;
 }
 
 export function tabla(m, uf, n = 10) {
   const v = m.slice(-n).reverse(), hay = m.some(x => x[2] != null), ll = m.some(x => x[3] != null);
   return `<table class="th"><thead><tr><th>Fecha</th>${hay ? '<th>Valor</th>' : ''}<th>Calificación</th>${ll ? '<th>Lluvia</th>' : ''}</tr></thead><tbody>${v.map(x => { const [c, t] = califica(x[1]); return `<tr><td>${f2(x[0])}</td>${hay ? `<td class="${nivelValor(x[2], LIMITES[uf])}"><b>${ent(mil(x[2]))}</b></td>` : ''}<td class="${c}"><b>${t}</b></td>${ll ? `<td>${LLUVIA[x[3]] ?? 's/d'}</td>` : ''}</tr>`; }).join('')}</tbody></table>`;
 }
-export const NOTA = {RJ: 'Los boletines que leemos del INEA traen solo la calificación, sin el valor medido. Este historial empieza en noviembre de 2026 y crece con cada boletín.', SP: 'Enterococos cada 100 ml (CETESB). Desde enero de 2025; la calificación semanal, desde enero de 2026.', SC: 'E. coli cada 100 ml (IMA), desde enero de 2025. En temporada se mide por semana; el resto del año, menos.'};
+export const NOTA = {...Object.fromEntries(Object.entries(ESTADO).map(([k, e]) => [k, `Leemos la calificación en PraiaLimpa, que republica los boletines (${e.org}), sin el valor medido. Este historial empieza en diciembre de 2026 y crece con cada boletín.`])), RJ: 'Los boletines que leemos del INEA traen solo la calificación, sin el valor medido. Este historial empieza en noviembre de 2026 y crece con cada boletín.', SP: 'Enterococos cada 100 ml (CETESB). Desde enero de 2025; la calificación semanal, desde enero de 2026.', SC: 'E. coli cada 100 ml (IMA), desde enero de 2025. En temporada se mide por semana; el resto del año, menos.'};

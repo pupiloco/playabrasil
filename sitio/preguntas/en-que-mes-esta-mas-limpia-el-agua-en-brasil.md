@@ -29,6 +29,6 @@ No por el agua: en enero pasó el límite el 20% de las muestras. Más que el me
 
 ## Fuentes
 - [CETESB, resultados microbiológicos semanales](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos)
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
 Para citar: Playa Brasil, “¿En qué mes está más limpia el agua en las playas de Brasil?”, https://playabrasil.com/preguntas/en-que-mes-esta-mas-limpia-el-agua-en-brasil/, actualizado el 28/12/2026.

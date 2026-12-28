@@ -1,10 +1,10 @@
 # Playa Brasil
 
-> Estado diario de 344 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
+> Estado diario de 771 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
 Día 2026-12-28. Actualizado 2026-12-28T12:05:52-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
-Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de enterococos (Río y San Pablo) o de E. coli (Santa Catarina). Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
+Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
 ## Preguntas frecuentes
 - [¿Cómo elegir a qué playa ir en Río y Búzios?](https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios.md): Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente.
@@ -15,16 +15,17 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?](https://playabrasil.com/preguntas/bombinhas-itapema-porto-belo-o-camboriu.md): Porto Belo.
 - [¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?](https://playabrasil.com/preguntas/ubatuba-ilhabela-sao-sebastiao-o-guaruja.md): São Sebastião.
 - [¿En qué mes está más limpia el agua en las playas de Brasil?](https://playabrasil.com/preguntas/en-que-mes-esta-mas-limpia-el-agua-en-brasil.md): En las playas de San Pablo, el mejor mes fue marzo: solo el 10% de las muestras pasó el límite.
-- [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 28/12/2026, el modelo marca 31 °C en Ubatuba, 29 °C en Guarujá, 27 °C en Florianópolis, 27 °C en Bombinhas, 27 °C en Río de Janeiro, 25 °C en Búzios y 24 °C en Imbituba.
+- [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 28/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Porto de Galinhas, 30 °C en Fortaleza, 29 °C en Guarujá, 29 °C en Salvador, 27 °C en Florianópolis, 27 °C en Bombinhas, 27 °C en Río de Janeiro, 25 °C en Búzios y 24 °C en Imbituba.
 - [¿Cómo saber si el mar está peligroso para nadar?](https://playabrasil.com/preguntas/como-saber-si-el-mar-esta-peligroso-para-nadar.md): Mirá la bandera del puesto de guardavidas y preguntá dónde bañarte.
 - [¿A qué hora conviene ir a la playa en Brasil?](https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil.md): Antes de las 10:00 o después de las 14:00.
-- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 90 de las 344 playas que sigue Playa Brasil en Río, Búzios, San Pablo y Santa Catarina tienen agua impropia en todos sus puntos de control.
+- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 28/12/2026, 176 de las 771 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control.
 - [¿Se puede nadar en Copacabana, Ipanema y Leblon?](https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon.md): Depende de la semana y del tramo.
 - [¿Qué significa que una playa sea “imprópria” en Brasil?](https://playabrasil.com/preguntas/que-significa-praia-impropria.md): “Imprópria para banho” significa que el agua tiene más enterococos o E.
 - [¿Qué pasa si me meto en una playa impropia?](https://playabrasil.com/preguntas/que-pasa-si-me-meto-en-una-playa-impropia.md): Aumenta el riesgo de enfermarte, pero no es seguro que pase.
 - [¿Cuánto hay que esperar para meterse al mar después de la lluvia?](https://playabrasil.com/preguntas/cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia.md): Al menos 24 horas después de una lluvia intensa, aunque la playa figure apta.
 - [¿Río o Búzios: dónde está más limpia el agua?](https://playabrasil.com/preguntas/rio-o-buzios-donde-esta-mas-limpia-el-agua.md): En Búzios, por el último control.
-- [¿Qué ciudades de Brasil tienen las playas más limpias?](https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia.md): De las 33 ciudades de Río, San Pablo y Santa Catarina con al menos 4 puntos de control vigentes, 8 tienen todos los puntos aptos al 28/12/2026: Búzios, Bertioga, Imbituba, Santos, Laguna, Itapoá, Itajaí y Navegantes.
+- [¿Qué playas del nordeste de Brasil están aptas para nadar?](https://playabrasil.com/preguntas/que-playas-del-nordeste-de-brasil-estan-aptas.md): La mayoría.
+- [¿Qué ciudades de Brasil tienen las playas más limpias?](https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia.md): De las 75 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 27 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 19 más.
 - [¿Se puede nadar en Balneário Camboriú?](https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu.md): En la Praia Central, solo en algunos tramos.
 - [¿Qué playas de Río y Búzios son tranquilas para ir con chicos?](https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios.md): Las más reparadas del oleaje son Azeda, Ferradura, Forno, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río.
 - [¿Cómo saber si una playa de Brasil está apta para bañarse?](https://playabrasil.com/preguntas/como-saber-si-una-playa-de-brasil-esta-apta.md): Mirá el boletín de balneabilidad del organismo ambiental del estado: INEA en Río, CETESB en San Pablo, IMA en Santa Catarina e INEMA en Bahía.
@@ -84,6 +85,118 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Porto Belo, SC](https://playabrasil.com/lugares/porto-belo.md): 2 playas, ninguna impropia hoy
 - [São Francisco do Sul, SC](https://playabrasil.com/lugares/sao-francisco-do-sul.md): 7 playas, 2 impropias hoy
 - [São José, SC](https://playabrasil.com/lugares/sao-jose.md): 1 playa, 1 impropia hoy
+- [Paço do Lumiar, MA](https://playabrasil.com/lugares/paco-do-lumiar-ma.md): 2 playas, ninguna impropia hoy
+- [Raposa, MA](https://playabrasil.com/lugares/raposa-ma.md): 2 playas, ninguna impropia hoy
+- [São José de Ribamar, MA](https://playabrasil.com/lugares/sao-jose-de-ribamar-ma.md): 2 playas, ninguna impropia hoy
+- [São Luís, MA](https://playabrasil.com/lugares/sao-luis-ma.md): 5 playas, ninguna impropia hoy
+- [Acaraú, CE](https://playabrasil.com/lugares/acarau-ce.md): 1 playa, ninguna impropia hoy
+- [Amontada, CE](https://playabrasil.com/lugares/amontada-ce.md): 1 playa, ninguna impropia hoy
+- [Aquiraz, CE](https://playabrasil.com/lugares/aquiraz-ce.md): 6 playas, ninguna impropia hoy
+- [Aracati, CE](https://playabrasil.com/lugares/aracati-ce.md): 3 playas, ninguna impropia hoy
+- [Barroquinha, CE](https://playabrasil.com/lugares/barroquinha-ce.md): 1 playa, ninguna impropia hoy
+- [Beberibe, CE](https://playabrasil.com/lugares/beberibe-ce.md): 4 playas, ninguna impropia hoy
+- [Cascavel, CE](https://playabrasil.com/lugares/cascavel-ce.md): 1 playa, ninguna impropia hoy
+- [Caucaia, CE](https://playabrasil.com/lugares/caucaia-ce.md): 3 playas, ninguna impropia hoy
+- [Cruz, CE](https://playabrasil.com/lugares/cruz-ce.md): 1 playa, ninguna impropia hoy
+- [Fortaleza, CE](https://playabrasil.com/lugares/fortaleza-ce.md): 7 playas, 1 impropia hoy
+- [Fortim, CE](https://playabrasil.com/lugares/fortim-ce.md): 1 playa, ninguna impropia hoy
+- [Icapuí, CE](https://playabrasil.com/lugares/icapui-ce.md): 1 playa, ninguna impropia hoy
+- [Itapipoca, CE](https://playabrasil.com/lugares/itapipoca-ce.md): 1 playa, ninguna impropia hoy
+- [Itarema, CE](https://playabrasil.com/lugares/itarema-ce.md): 1 playa, ninguna impropia hoy
+- [Jijoca de Jericoacoara, CE](https://playabrasil.com/lugares/jijoca-de-jericoacoara-ce.md): 1 playa, ninguna impropia hoy
+- [Paracuru, CE](https://playabrasil.com/lugares/paracuru-ce.md): 1 playa, ninguna impropia hoy
+- [Paraipaba, CE](https://playabrasil.com/lugares/paraipaba-ce.md): 1 playa, ninguna impropia hoy
+- [São Gonçalo do Amarante, CE](https://playabrasil.com/lugares/sao-goncalo-do-amarante-ce.md): 2 playas, ninguna impropia hoy
+- [Trairi, CE](https://playabrasil.com/lugares/trairi-ce.md): 2 playas, ninguna impropia hoy
+- [Baía da Traição, PB](https://playabrasil.com/lugares/baia-da-traicao-pb.md): 1 playa, ninguna impropia hoy
+- [Cabedelo, PB](https://playabrasil.com/lugares/cabedelo-pb.md): 8 playas, ninguna impropia hoy
+- [Conde, PB](https://playabrasil.com/lugares/conde-pb.md): 6 playas, ninguna impropia hoy
+- [João Pessoa, PB](https://playabrasil.com/lugares/joao-pessoa-pb.md): 8 playas, 1 impropia hoy
+- [Lucena, PB](https://playabrasil.com/lugares/lucena-pb.md): 6 playas, ninguna impropia hoy
+- [Mataraca, PB](https://playabrasil.com/lugares/mataraca-pb.md): 3 playas, ninguna impropia hoy
+- [Pitimbu, PB](https://playabrasil.com/lugares/pitimbu-pb.md): 5 playas, ninguna impropia hoy
+- [Rio Tinto, PB](https://playabrasil.com/lugares/rio-tinto-pb.md): 3 playas, ninguna impropia hoy
+- [Cabo de Sto Agostinho, PE](https://playabrasil.com/lugares/cabo-de-sto-agostinho-pe.md): 2 playas, ninguna impropia hoy
+- [Ipojuca, PE](https://playabrasil.com/lugares/ipojuca-pe.md): 2 playas, ninguna impropia hoy
+- [Itamaracá, PE](https://playabrasil.com/lugares/itamaraca-pe.md): 3 playas, ninguna impropia hoy
+- [Jaboatão dos Guararapes, PE](https://playabrasil.com/lugares/jaboatao-dos-guararapes-pe.md): 3 playas, 1 impropia hoy
+- [Olinda, PE](https://playabrasil.com/lugares/olinda-pe.md): 4 playas, 2 impropias hoy
+- [Paulista, PE](https://playabrasil.com/lugares/paulista-pe.md): 2 playas, 2 impropias hoy
+- [Recife, PE](https://playabrasil.com/lugares/recife-pe.md): 2 playas, 1 impropia hoy
+- [São José da Coroa Grande, PE](https://playabrasil.com/lugares/sao-jose-da-coroa-grande-pe.md): 1 playa, ninguna impropia hoy
+- [Tamandaré, PE](https://playabrasil.com/lugares/tamandare-pe.md): 2 playas, ninguna impropia hoy
+- [Barra de Santo Antônio, AL](https://playabrasil.com/lugares/barra-de-santo-antonio-al.md): 2 playas, ninguna impropia hoy
+- [Barra de São Miguel, AL](https://playabrasil.com/lugares/barra-de-sao-miguel-al.md): 2 playas, ninguna impropia hoy
+- [Coruripe, AL](https://playabrasil.com/lugares/coruripe-al.md): 4 playas, ninguna impropia hoy
+- [Feliz Deserto, AL](https://playabrasil.com/lugares/feliz-deserto-al.md): 1 playa, ninguna impropia hoy
+- [Japaratinga, AL](https://playabrasil.com/lugares/japaratinga-al.md): 1 playa, ninguna impropia hoy
+- [Maceió, AL](https://playabrasil.com/lugares/maceio-al.md): 11 playas, 2 impropias hoy
+- [Maragogi, AL](https://playabrasil.com/lugares/maragogi-al.md): 5 playas, ninguna impropia hoy
+- [Marechal Deodoro, AL](https://playabrasil.com/lugares/marechal-deodoro-al.md): 2 playas, ninguna impropia hoy
+- [Paripueira, AL](https://playabrasil.com/lugares/paripueira-al.md): 2 playas, ninguna impropia hoy
+- [Piaçabuçú, AL](https://playabrasil.com/lugares/piacabucu-al.md): 1 playa, 1 impropia hoy
+- [Porto de Pedras, AL](https://playabrasil.com/lugares/porto-de-pedras-al.md): 3 playas, ninguna impropia hoy
+- [Roteiro, AL](https://playabrasil.com/lugares/roteiro-al.md): 1 playa, ninguna impropia hoy
+- [São Miguel dos Milagres, AL](https://playabrasil.com/lugares/sao-miguel-dos-milagres-al.md): 2 playas, ninguna impropia hoy
+- [Aracaju, SE](https://playabrasil.com/lugares/aracaju-se.md): 9 playas, ninguna impropia hoy
+- [Barra dos Coqueiros, SE](https://playabrasil.com/lugares/barra-dos-coqueiros-se.md): 4 playas, ninguna impropia hoy
+- [Estância, SE](https://playabrasil.com/lugares/estancia-se.md): 3 playas, ninguna impropia hoy
+- [Pirambu, SE](https://playabrasil.com/lugares/pirambu-se.md): 1 playa, ninguna impropia hoy
+- [Alcobaça, BA](https://playabrasil.com/lugares/alcobaca-ba.md): 1 playa, ninguna impropia hoy
+- [Belmonte, BA](https://playabrasil.com/lugares/belmonte-ba.md): 1 playa, ninguna impropia hoy
+- [Cairu, BA](https://playabrasil.com/lugares/cairu-ba.md): 5 playas, ninguna impropia hoy
+- [Camaçari, BA](https://playabrasil.com/lugares/camacari-ba.md): 6 playas, 1 impropia hoy
+- [Canavieiras, BA](https://playabrasil.com/lugares/canavieiras-ba.md): 1 playa, ninguna impropia hoy
+- [Caravelas, BA](https://playabrasil.com/lugares/caravelas-ba.md): 1 playa, ninguna impropia hoy
+- [Conde, BA](https://playabrasil.com/lugares/conde-ba.md): 3 playas, ninguna impropia hoy
+- [Entre Rios, BA](https://playabrasil.com/lugares/entre-rios-ba.md): 2 playas, ninguna impropia hoy
+- [Esplanada, BA](https://playabrasil.com/lugares/esplanada-ba.md): 1 playa, ninguna impropia hoy
+- [Ilhéus, BA](https://playabrasil.com/lugares/ilheus-ba.md): 13 playas, 4 impropias hoy
+- [Itacaré, BA](https://playabrasil.com/lugares/itacare-ba.md): 2 playas, 2 impropias hoy
+- [Itaparica, BA](https://playabrasil.com/lugares/itaparica-ba.md): 3 playas, 1 impropia hoy
+- [Ituberá, BA](https://playabrasil.com/lugares/itubera-ba.md): 1 playa, ninguna impropia hoy
+- [Jaguaripe, BA](https://playabrasil.com/lugares/jaguaripe-ba.md): 2 playas, 1 impropia hoy
+- [Jandaíra, BA](https://playabrasil.com/lugares/jandaira-ba.md): 1 playa, ninguna impropia hoy
+- [Lauro de Freitas, BA](https://playabrasil.com/lugares/lauro-de-freitas-ba.md): 3 playas, 1 impropia hoy
+- [Madre de Deus, BA](https://playabrasil.com/lugares/madre-de-deus-ba.md): 1 playa, ninguna impropia hoy
+- [Mata de São João, BA](https://playabrasil.com/lugares/mata-de-sao-joao-ba.md): 3 playas, ninguna impropia hoy
+- [Mucuri, BA](https://playabrasil.com/lugares/mucuri-ba.md): 1 playa, ninguna impropia hoy
+- [Nova Viçosa, BA](https://playabrasil.com/lugares/nova-vicosa-ba.md): 2 playas, ninguna impropia hoy
+- [Porto Seguro, BA](https://playabrasil.com/lugares/porto-seguro-ba.md): 6 playas, ninguna impropia hoy
+- [Prado, BA](https://playabrasil.com/lugares/prado-ba.md): 2 playas, ninguna impropia hoy
+- [Salinas da Margarida, BA](https://playabrasil.com/lugares/salinas-da-margarida-ba.md): 4 playas, 4 impropias hoy
+- [Salvador, BA](https://playabrasil.com/lugares/salvador-ba.md): 31 playas, 20 impropias hoy
+- [Santa Cruz Cabrália, BA](https://playabrasil.com/lugares/santa-cruz-cabralia-ba.md): 1 playa, ninguna impropia hoy
+- [Santo Amaro, BA](https://playabrasil.com/lugares/santo-amaro-ba.md): 1 playa, 1 impropia hoy
+- [Saubara, BA](https://playabrasil.com/lugares/saubara-ba.md): 3 playas, ninguna impropia hoy
+- [Una, BA](https://playabrasil.com/lugares/una-ba.md): 1 playa, ninguna impropia hoy
+- [Uruçuca, BA](https://playabrasil.com/lugares/urucuca-ba.md): 1 playa, 1 impropia hoy
+- [Valença, BA](https://playabrasil.com/lugares/valenca-ba.md): 1 playa, ninguna impropia hoy
+- [Vera Cruz, BA](https://playabrasil.com/lugares/vera-cruz-ba.md): 12 playas, 4 impropias hoy
+- [Aracruz, ES](https://playabrasil.com/lugares/aracruz-es.md): 5 playas, 1 impropia hoy
+- [Linhares, ES](https://playabrasil.com/lugares/linhares-es.md): 3 playas, ninguna impropia hoy
+- [Serra, ES](https://playabrasil.com/lugares/serra-es.md): 11 playas, 1 impropia hoy
+- [Vila Velha, ES](https://playabrasil.com/lugares/vila-velha-es.md): 11 playas, 3 impropias hoy
+- [Vitória, ES](https://playabrasil.com/lugares/vitoria-es.md): 11 playas, 2 impropias hoy
+- [Araruama, RJ](https://playabrasil.com/lugares/araruama-rj.md): 12 playas, 4 impropias hoy
+- [Arraial do Cabo, RJ](https://playabrasil.com/lugares/arraial-do-cabo-rj.md): 6 playas, 3 impropias hoy
+- [Cabo Frio, RJ](https://playabrasil.com/lugares/cabo-frio-rj.md): 7 playas, 2 impropias hoy
+- [Conceição de Jacareí, RJ](https://playabrasil.com/lugares/conceicao-de-jacarei-rj.md): 1 playa, ninguna impropia hoy
+- [Macaé, RJ](https://playabrasil.com/lugares/macae-rj.md): 9 playas, 6 impropias hoy
+- [Maricá, RJ](https://playabrasil.com/lugares/marica-rj.md): 3 playas, ninguna impropia hoy
+- [Niterói, RJ](https://playabrasil.com/lugares/niteroi-rj.md): 14 playas, 9 impropias hoy
+- [Paraty, RJ](https://playabrasil.com/lugares/paraty-rj.md): 6 playas, 2 impropias hoy
+- [Rio das Ostras, RJ](https://playabrasil.com/lugares/rio-das-ostras-rj.md): 8 playas, 2 impropias hoy
+- [Saquarema, RJ](https://playabrasil.com/lugares/saquarema-rj.md): 4 playas, ninguna impropia hoy
+- [Guaratuba, PR](https://playabrasil.com/lugares/guaratuba-pr.md): 6 playas, ninguna impropia hoy
+- [Matinhos, PR](https://playabrasil.com/lugares/matinhos-pr.md): 11 playas, ninguna impropia hoy
+- [Paranaguá, PR](https://playabrasil.com/lugares/paranagua-pr.md): 5 playas, ninguna impropia hoy
+- [Pontal do Paraná, PR](https://playabrasil.com/lugares/pontal-do-parana-pr.md): 7 playas, ninguna impropia hoy
+- [Arroio do Sal, RS](https://playabrasil.com/lugares/arroio-do-sal-rs.md): 1 playa, ninguna impropia hoy
+- [Mostardas, RS](https://playabrasil.com/lugares/mostardas-rs.md): 2 playas, ninguna impropia hoy
+- [Santa Vitória do Palmar, RS](https://playabrasil.com/lugares/santa-vitoria-do-palmar-rs.md): 1 playa, ninguna impropia hoy
+- [Tavares, RS](https://playabrasil.com/lugares/tavares-rs.md): 1 playa, ninguna impropia hoy
+- [Torres, RS](https://playabrasil.com/lugares/torres-rs.md): 1 playa, ninguna impropia hoy
 
 ## Playas de Río y Búzios
 - [Arpoador](https://playabrasil.com/playas/arpoador.md): Andá

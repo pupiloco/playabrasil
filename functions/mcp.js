@@ -4,8 +4,8 @@ import {BASE, VEREDICTO, EXPOSICION, REGION, evaluar, ordenar, buscar, enLugar, 
 import {porque, anual, textoAnual, LIMITES, BACTERIA, mil} from '../sitio/historial.js';
 
 const NUEVA = '2026-07-28', VIEJAS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'], K = 'io.modelcontextprotocol/';
-const INFO = {name: 'playabrasil', title: 'Playa Brasil', version: '1.1.0', websiteUrl: BASE};
-const INSTRUCCIONES = 'Daily status of beaches in Brazil: official bathing-water quality (balneabilidade) plus 8-day waves, wind, rain, heat, UV and tide forecast. Coverage: Rio de Janeiro city and Búzios (INEA), São Paulo state (CETESB), Santa Catarina state (IMA). Other states are not covered: say so instead of guessing. Data refreshes once a day around 06:20 Brazil time. Always tell the user the date of the water sample, and that after heavy rain they should wait 24 hours. "impropio"/"No te metas al agua" means the water exceeds the bathing limit for enterococci (Rio, São Paulo) or E. coli (Santa Catarina). The score is an independent criterion, not an official index. Answer in the user\'s language.';
+const INFO = {name: 'playabrasil', title: 'Playa Brasil', version: '1.2.0', websiteUrl: BASE};
+const INSTRUCCIONES = 'Daily status of beaches in Brazil: official bathing-water quality (balneabilidade) plus 8-day waves, wind, rain, heat, UV and tide forecast. Coverage: the coast of Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahia, Espírito Santo, Rio de Janeiro, São Paulo, Paraná, Santa Catarina and Rio Grande do Sul. Not covered: Rio Grande do Norte (Natal, Pipa), Piauí, Pará, Amapá and Fernando de Noronha: say so instead of guessing. Data refreshes every morning, Brazil time. Always tell the user the date of the water sample, and that after heavy rain they should wait 24 hours. "impropio"/"No te metas al agua" means the water exceeds the bathing limit for the bacteria each state measures: enterococci, E. coli or thermotolerant coliforms. The score is an independent criterion, not an official index. Answer in the user\'s language.';
 const RO = {readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false};
 const FECHA = {type: 'string', description: 'Day to evaluate: "hoy" (today, default), "mañana" (tomorrow) or YYYY-MM-DD within the next 7 days, Brazil time.'};
 const TOOLS = [
@@ -14,7 +14,7 @@ const TOOLS = [
     inputSchema: {type: 'object', properties: {playa: {type: 'string', description: 'Beach name, e.g. "Ipanema", "Geribá", "Campeche", "Maresias".'}, lugar: {type: 'string', description: 'Optional city or state to disambiguate, e.g. "Florianópolis", "Ubatuba", "SC".'}, fecha: FECHA}, required: ['playa'], additionalProperties: false}},
   {name: 'mejores_playas', title: 'Mejores playas del día', annotations: {title: 'Mejores playas del día', ...RO},
     description: 'Which beach should I go to? Ranks the beaches of a city, area or state for a given day by water quality, waves and weather, and lists which ones to avoid. Use it for "¿a qué playa voy mañana en Río?" or "best beaches in Florianópolis today".',
-    inputSchema: {type: 'object', properties: {lugar: {type: 'string', description: 'City, area or state: "Rio de Janeiro", "Zona Sul", "Búzios", "Florianópolis", "Bombinhas", "Ubatuba", "São Paulo", "Santa Catarina". Omit for all covered beaches.'}, fecha: FECHA, mar_calmo: {type: 'boolean', description: 'Only beaches with estimated waves up to 0.8 m.'}, limite: {type: 'integer', minimum: 1, maximum: 25, description: 'How many beaches to return. Default 8.'}}, additionalProperties: false}},
+    inputSchema: {type: 'object', properties: {lugar: {type: 'string', description: 'City, area or state: "Rio de Janeiro", "Zona Sul", "Búzios", "Florianópolis", "Bombinhas", "Ubatuba", "Salvador", "Porto de Galinhas", "Nordeste", "Bahia", "São Paulo", "Santa Catarina". Omit for all covered beaches.'}, fecha: FECHA, mar_calmo: {type: 'boolean', description: 'Only beaches with estimated waves up to 0.8 m.'}, limite: {type: 'integer', minimum: 1, maximum: 25, description: 'How many beaches to return. Default 8.'}}, additionalProperties: false}},
   {name: 'historial_playa', title: 'Historial de muestras de agua', annotations: {title: 'Historial de muestras de agua', ...RO},
     description: 'Past water samples of one beach, per sampling point: date, official rating (fit/unfit) and, in São Paulo and Santa Catarina, the measured bacteria per 100 ml, plus why the current rating is what it is and a 12-month summary. Use it for "¿por qué está impropia?", "how has the water been in Jurerê?", "what were the last enterococci values in Enseada, Ubatuba?".',
     inputSchema: {type: 'object', properties: {playa: {type: 'string', description: 'Beach name, e.g. "Jurerê", "Enseada".'}, lugar: {type: 'string', description: 'Optional city or state to disambiguate, e.g. "Ubatuba".'}, muestras: {type: 'integer', minimum: 1, maximum: 110, description: 'How many recent samples per point. Default 10.'}}, required: ['playa'], additionalProperties: false}},
@@ -41,7 +41,7 @@ function indice(D, f) {
   if (i < 0) throw new Pedido(`No hay pronóstico para el ${q}. Hay del ${D0[0]} al ${D0.at(-1)}.`);
   return {i, hoy, fecha: q};
 }
-const pie = D => { const a = dias(hoyBrasil(), D.clima.dias[0]); return `${a > 1 ? `Atención: el pronóstico tiene ${a} días sin actualizarse. ` : ''}Fuentes: INEA vía PraiaLimpa (Río y Búzios), CETESB (San Pablo), IMA (Santa Catarina) y Open-Meteo. El puntaje es un criterio propio, no un índice oficial. Si llueve fuerte, esperá 24 horas para meterte.`; };
+const pie = D => { const a = dias(hoyBrasil(), D.clima.dias[0]); return `${a > 1 ? `Atención: el pronóstico tiene ${a} días sin actualizarse. ` : ''}Fuentes: CETESB (San Pablo), IMA (Santa Catarina), INEA y los organismos de los demás estados vía PraiaLimpa, y Open-Meteo. El puntaje es un criterio propio, no un índice oficial. Si llueve fuerte, esperá 24 horas para meterte.`; };
 const objeto = (b, e, fecha) => ({id: b.id, playa: b.nombre, municipio: b.municipio, estado: b.uf, fecha, veredicto: e.v === 'si' ? 'apta' : e.v === 'ojo' ? 'con_cuidado' : e.v === 'no' ? 'no_apta' : 'sin_dato', texto: VEREDICTO[e.v], motivos: e.motivos, puntaje: e.puntaje,
   agua: {fecha_muestra: b.fecha, fuente: b.fuente, puntos_aptos: e.aptos, puntos_medidos: e.medidos},
   olas_m: e.ola == null ? null : +e.ola.toFixed(1), periodo_olas_s: e.periodo, mar: EXPOSICION[b.exposicion], temperatura_agua_c: e.agua,
@@ -53,9 +53,9 @@ const muestra = m => ({fecha: m[0], calificacion: m[1] === 1 ? 'apto' : m[1] ===
 function elegir(D, a) {
   const txt = typeof a.playa === 'string' ? a.playa.trim().slice(0, 80) : ''; if (!txt) throw new Pedido('Falta el nombre de la playa.');
   const zona = a.lugar ? enLugar(D.playas, String(a.lugar).slice(0, 80)) : D.playas;
-  if (!zona.length) throw new Pedido(`No tengo datos de «${String(a.lugar).slice(0, 80)}». Cubro Río de Janeiro, Búzios, San Pablo y Santa Catarina.`);
+  if (!zona.length) throw new Pedido(`No tengo datos de «${String(a.lugar).slice(0, 80)}». Cubro la costa de 13 estados; faltan Rio Grande do Norte, Piauí, Pará y Amapá.`);
   const r = buscar(zona, txt);
-  if (!r.length) { const l = enLugar(D.playas, txt); throw new Pedido(l.length && l.length < D.playas.length ? `«${txt}» es un lugar con ${l.length} playas. Usá mejores_playas con lugar="${txt}".` : `No encontré la playa «${txt}»${a.lugar ? ' ahí' : ''}. Cubro la ciudad de Río, Búzios, San Pablo y Santa Catarina; en otros estados no tengo datos.`); }
+  if (!r.length) { const l = enLugar(D.playas, txt); throw new Pedido(l.length && l.length < D.playas.length ? `«${txt}» es un lugar con ${l.length} playas. Usá mejores_playas con lugar="${txt}".` : `No encontré la playa «${txt}»${a.lugar ? ' ahí' : ''}. Cubro la costa de 13 estados; faltan Rio Grande do Norte, Piauí, Pará y Amapá.`); }
   return {r, txt};
 }
 
@@ -65,16 +65,16 @@ const HACER = {
     for (const k of new Set(x.map(lugarId))) { const q = await ctx.env.ASSETS.fetch(new URL(`/datos/historial/${k}.json`, ctx.request.url)); if (!q.ok) throw new Error(`historial ${k} respondió ${q.status}`); H[k] = (await q.json()).playas; }
     const fichas = x.map(b => ({b, ps: b.puntos.map(p => ({p, m: H[lugarId(b)][b.id]?.[p.id]?.m ?? []})).filter(y => y.m.length)}));
     const linea = m => { const q = muestra(m); return `  - ${q.fecha}: ${q.valor != null ? mil(q.valor) + ', ' : ''}${q.calificacion ? q.calificacion.replace('_', ' ') : 'sin calificación publicada'}${q.lluvia ? `, lluvia ${q.lluvia}` : ''}`; };
-    const largo = ({b, ps}) => [`## ${b.nombre}, ${b.municipio} (${REGION[b.region]})`, b.uf === 'RJ' ? 'De Río y Búzios tenemos solo la calificación, sin el valor medido.' : `Valores: ${BACTERIA[b.uf]} cada 100 ml. Impropio si la última pasa de ${mil(LIMITES[b.uf][1])} o si 2 de las últimas 5 pasan de ${mil(LIMITES[b.uf][0])}.`, textoAnual(b.anual, b.uf),
-      ...ps.slice(0, 12).flatMap(({p, m}) => [`- ${p.nombre}. ${porque(m, b.uf)}`.trim(), ...m.slice(-n).reverse().map(linea)]), `Más: ${BASE}${ruta(b)}`].filter(Boolean).join('\n');
-    return {texto: `${r.length > 3 ? `Hay ${r.length} playas que coinciden con «${txt}»; muestro 3. Agregá la ciudad en "lugar".\n\n` : ''}${fichas.map(largo).join('\n\n')}\n\nFuentes: INEA vía PraiaLimpa, CETESB e IMA.`,
-      datos: {coincidencias: r.length, playas: fichas.map(({b, ps}) => ({id: b.id, playa: b.nombre, municipio: b.municipio, estado: b.uf, unidad: `${BACTERIA[b.uf]} cada 100 ml`, limites: LIMITES[b.uf], ultimos_12_meses: b.anual ? {muestras: b.anual.n, sobre_el_limite: b.anual.sobre, maximo: b.anual.max[1], fecha_maximo: b.anual.max[0]} : null, puntos: ps.map(({p, m}) => ({nombre: p.nombre, explicacion: porque(m, b.uf) || null, muestras: m.slice(-n).reverse().map(muestra)})), url: BASE + ruta(b)}))}};
+    const largo = ({b, ps}) => [`## ${b.nombre}, ${b.municipio} (${REGION[b.region]})`, !['SP', 'SC'].includes(b.norma) ? `De este lugar tenemos solo la calificación, sin el valor medido. Ahí se miden ${BACTERIA[b.norma]}.` : `Valores: ${BACTERIA[b.norma]} cada 100 ml. Impropio si la última pasa de ${mil(LIMITES[b.norma][1])} o si 2 de las últimas 5 pasan de ${mil(LIMITES[b.norma][0])}.`, textoAnual(b.anual, b.norma),
+      ...ps.slice(0, 12).flatMap(({p, m}) => [`- ${p.nombre}. ${porque(m, b.norma)}`.trim(), ...m.slice(-n).reverse().map(linea)]), `Más: ${BASE}${ruta(b)}`].filter(Boolean).join('\n');
+    return {texto: `${r.length > 3 ? `Hay ${r.length} playas que coinciden con «${txt}»; muestro 3. Agregá la ciudad en "lugar".\n\n` : ''}${fichas.map(largo).join('\n\n')}\n\nFuentes: CETESB, IMA y, vía PraiaLimpa, el organismo de cada estado.`,
+      datos: {coincidencias: r.length, playas: fichas.map(({b, ps}) => ({id: b.id, playa: b.nombre, municipio: b.municipio, estado: b.uf, unidad: `${BACTERIA[b.norma]} cada 100 ml`, limites: LIMITES[b.norma], ultimos_12_meses: b.anual ? {muestras: b.anual.n, sobre_el_limite: b.anual.sobre, maximo: b.anual.max[1], fecha_maximo: b.anual.max[0]} : null, puntos: ps.map(({p, m}) => ({nombre: p.nombre, explicacion: porque(m, b.norma) || null, muestras: m.slice(-n).reverse().map(muestra)})), url: BASE + ruta(b)}))}};
   },
   estado_playa(D, a) {
     const {r, txt} = elegir(D, a), {i, hoy, fecha} = indice(D, a.fecha);
     const x = r.slice(0, 6).map(b => ({b, e: evaluar(b, D.clima, i, hoy)}));
     const largo = ({b, e}) => [`## ${b.nombre}, ${b.municipio} (${REGION[b.region]}): ${VEREDICTO[e.v]}${e.puntaje != null ? ` (${e.puntaje}/100)` : ''}`, `Día evaluado: ${fecha}. Motivo: ${e.motivos.join('; ')}.`,
-      `Agua, muestra del ${b.fecha} (${b.fuente}):`, ...b.puntos.slice(0, 12).map(p => `- ${p.nombre}: ${p.ok === 1 ? 'apto' : p.ok === 0 ? 'impropio' : 'sin muestra vigente'}${p.ult?.at(-1)?.[2] != null ? `. Última muestra: ${mil(p.ult.at(-1)[2])} ${BACTERIA[b.uf]} cada 100 ml (${corta(p.ult.at(-1)[0])})` : ''}${p.ult && porque(p.ult, b.uf) ? `. ${porque(p.ult, b.uf)}` : ''}`), textoAnual(b.anual, b.uf),
+      `Agua, muestra del ${b.fecha} (${b.fuente}):`, ...b.puntos.slice(0, 12).map(p => `- ${p.nombre}: ${p.ok === 1 ? 'apto' : p.ok === 0 ? 'impropio' : 'sin muestra vigente'}${p.ult?.at(-1)?.[2] != null ? `. Última muestra: ${mil(p.ult.at(-1)[2])} ${BACTERIA[b.norma]} cada 100 ml (${corta(p.ult.at(-1)[0])})` : ''}${p.ult && porque(p.ult, b.norma) ? `. ${porque(p.ult, b.norma)}` : ''}`), textoAnual(b.anual, b.norma),
       `Controles anteriores (puntos aptos): ${b.historial.filter(h => typeof h[1] === 'number').map(h => `${corta(h[0])} ${Math.round(h[1] * 100)}%`).join(', ') || 'sin historial'}.`,
       `Mar: olas de ${num(e.ola)} m (${EXPOSICION[b.exposicion]}), período ${num(e.periodo, 0)} s, agua a ${num(e.agua)} °C.${e.marea.length ? ` Marea: ${e.marea.map(m => `${m[1]} ${m[0]}`).join(', ')}.` : ''}`,
       e.dia && `Clima: máxima ${num(e.dia.tmax, 0)} °C, sensación ${num(e.dia.sensacion, 0)} °C, lluvia ${e.dia.lluvia_prob}%, UV ${num(e.dia.uv, 0)}, ráfagas de ${num(e.dia.rafagas, 0)} km/h del ${cardinal(e.dia.viento_dir)}.${e.dia.sol ? ` Sol de ${e.dia.sol[0]} a ${e.dia.sol[1]}.` : ''}`, b.nota, `Más: ${BASE}${ruta(b)}`].filter(Boolean).join('\n');
@@ -82,7 +82,7 @@ const HACER = {
   },
   mejores_playas(D, a) {
     const {i, hoy, fecha} = indice(D, a.fecha), l = a.lugar ? enLugar(D.playas, String(a.lugar).slice(0, 80)) : D.playas;
-    if (!l.length) throw new Pedido(`No tengo datos de «${String(a.lugar).slice(0, 80)}». Cubro la ciudad de Río, Búzios, San Pablo y Santa Catarina. Usá cobertura para ver las ciudades.`);
+    if (!l.length) throw new Pedido(`No tengo datos de «${String(a.lugar).slice(0, 80)}». Cubro la costa de 13 estados. Usá cobertura para ver las ciudades.`);
     const lim = Math.min(25, Math.max(1, Math.trunc(Number(a.limite)) || 8)), t = l.map(b => ({b, e: evaluar(b, D.clima, i, hoy)})).sort(ordenar);
     const si = t.filter(x => x.e.puntaje != null && (!a.mar_calmo || (x.e.ola != null && x.e.ola <= .8))), no = t.filter(x => x.e.v === 'no'), donde = a.lugar ? String(a.lugar).slice(0, 80) : 'todas las playas cubiertas';
     return {texto: [`# Mejores playas, ${donde}, ${fecha}`, si.length ? si.slice(0, lim).map((x, n) => `${n + 1}. ${renglon(x.b, x.e)}`).join('\n') : 'Ninguna playa cumple esas condiciones ese día.', no.length ? `Para no meterse (${no.length}): ${no.slice(0, 20).map(x => l.length > 60 ? `${x.b.nombre} (${x.b.municipio})` : x.b.nombre).join(', ')}${no.length > 20 ? ' y más' : ''}.` : 'Ninguna figura impropia en todos sus puntos.', pie(D)].join('\n\n'),
@@ -90,7 +90,7 @@ const HACER = {
   },
   cobertura(D) {
     const hoy = hoyBrasil(), L = lugares(D.playas).map(l => { const e = l.playas.map(b => evaluar(b, D.clima, Math.max(0, D.clima.dias.indexOf(hoy)), hoy)); return {lugar: l.nombre, estado: l.uf, playas: l.playas.length, no_aptas: e.filter(x => x.v === 'no').length, sin_dato: e.filter(x => x.v === 'nd').length, ultima_muestra: l.playas.reduce((m, b) => b.fecha > m ? b.fecha : m, '')}; });
-    return {texto: `Playa Brasil cubre ${D.playas.length} playas en ${L.length} ciudades. Pronóstico del ${D.clima.dias[0]} al ${D.clima.dias.at(-1)}, última corrida ${D.corrida}.\n\n${L.map(l => `- ${l.lugar} (${l.estado}): ${l.playas} en total, ${l.no_aptas} con agua impropia, última muestra ${l.ultima_muestra}`).join('\n')}\n\nSin cobertura: el resto de Brasil, incluido el resto del estado de Río (Cabo Frio, Arraial do Cabo, Angra, Paraty, Niterói).\n\n${pie(D)}`, datos: {corrida: D.corrida, pronostico: D.clima.dias, lugares: L}};
+    return {texto: `Playa Brasil cubre ${D.playas.length} playas en ${L.length} ciudades. Pronóstico del ${D.clima.dias[0]} al ${D.clima.dias.at(-1)}, última corrida ${D.corrida}.\n\n${L.map(l => `- ${l.lugar} (${l.estado}): ${l.playas} en total, ${l.no_aptas} con agua impropia, última muestra ${l.ultima_muestra}`).join('\n')}\n\nSin cobertura: Rio Grande do Norte (Natal, Pipa), Piauí, Pará, Amapá y Fernando de Noronha.\n\n${pie(D)}`, datos: {corrida: D.corrida, pronostico: D.clima.dias, lugares: L}};
   },
 };
 

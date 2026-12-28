@@ -1,6 +1,6 @@
-import {VEREDICTO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=7d8fe369';
-import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=7d8fe369';
-import {lista as origen} from './origen.js?v=7d8fe369';
+import {VEREDICTO, ESTADO, GRUPO, REGION, ZONA, EXPOSICION, ORDEN, evaluar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=4fe04625';
+import {porque, anual, textoAnual, grafico, tabla, NOTA, LIMITES, BACTERIA, mil} from './historial.js?v=4fe04625';
+import {lista as origen} from './origen.js?v=4fe04625';
 const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Sin dato'};
@@ -9,8 +9,8 @@ if (!r?.ok) { $('#panel').insertAdjacentHTML('afterbegin', '<div class="aviso ma
 const {playas: PL, clima: CL, fuentes: F, corrida} = await r.json(), hoy = hoyBrasil(), edad = s => dias(hoy, s), movil = () => innerWidth <= 860;
 const guardar = v => { try { localStorage.setItem('zona', v); } catch {} }, previa = () => { try { return localStorage.getItem('zona'); } catch { return null; } };
 
-const IR = {todo: 'Todo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios', SP: 'San Pablo', SC: 'Sta. Catarina'};
-const en = z => z === 'todo' ? PL : PL.filter(b => b.zona === z || b.region === z);
+const IR = {todo: 'Todo', NE: 'Nordeste', ES: 'E. Santo', sul: 'Zona Sul', barra: 'Barra', buzios: 'Búzios', RI: 'Costa de Río', SP: 'San Pablo', S: 'Sur'};
+const en = z => z === 'todo' ? PL : PL.filter(b => b.zona === z || b.region === z || GRUPO[z]?.includes(b.norma));
 let d = Math.max(0, CL.dias.indexOf(hoy)), capa = 'v', sel = null, apta = false, calma = false, info = false, texto = '', zona = IR[previa()] ? previa() : 'todo', cache;
 const evs = () => cache?.d === d ? cache.m : (cache = {d, m: new Map(PL.map(b => [b.id, evaluar(b, CL, d, hoy)]))}).m, ev = b => evs().get(b.id);
 const lugar = b => b.region === 'rio' ? ZONA[b.zona] : b.region === 'buzios' ? 'Búzios' : `${b.municipio}, ${b.uf}`;
@@ -28,7 +28,7 @@ const CAPAS = {
 const cen = b => { const p = b.puntos, n = p.length; return n % 2 ? p[(n - 1) / 2].ll : [0, 1].map(k => (p[n / 2 - 1].ll[k] + p[n / 2].ll[k]) / 2); };
 const cu = (x, u, n) => x == null ? 's/d' : `${num(x, n)} ${u}`;
 const caja = bs => L.latLngBounds(bs.flatMap(b => b.puntos.map(p => p.ll)));
-const map = L.map('map', {zoomControl: false, minZoom: 5, maxZoom: 18, zoomSnap: .5, attributionControl: false});
+const map = L.map('map', {zoomControl: false, minZoom: 3, maxZoom: 18, zoomSnap: .5, attributionControl: false});
 L.control.zoom({position: 'bottomright', zoomInTitle: 'Acercar', zoomOutTitle: 'Alejar'}).addTo(map);
 L.control.attribution({prefix: false, position: 'bottomleft'}).addAttribution('© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>').addTo(map);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, referrerPolicy: 'strict-origin-when-cross-origin'}).addTo(map);
@@ -42,7 +42,7 @@ function pins() {
   let gs = [];
   if (lejos) { // de lejos: por estado y después por ciudad, juntando las que se pisan
     const m = new Map(); for (const x of xs) { const k = clave(x.b); m.has(k) ? m.get(k).push(x) : m.set(k, [x]); }
-    const cs = [...m.values()].map(v => ({xs: v, p: map.project(caja(v.map(x => x.b)).getCenter(), z), nombre: z < 7 ? REGION[v[0].b.region] : REGION[v[0].b.region === v[0].b.uf ? '' : v[0].b.region] ?? v[0].b.municipio})).sort((a, b) => b.xs.length - a.xs.length);
+    const cs = [...m.values()].map(v => ({xs: v, p: map.project(caja(v.map(x => x.b)).getCenter(), z), nombre: z < 7 || ['rio', 'buzios'].includes(v[0].b.region) ? REGION[v[0].b.region] : v[0].b.municipio})).sort((a, b) => b.xs.length - a.xs.length);
     for (const g of cs) { const c = gs.find(o => Math.abs(o.p.x - g.p.x) < 110 && Math.abs(o.p.y - g.p.y) < 52); c ? (c.xs.push(...g.xs), (c.mas ??= []).push(g.nombre)) : gs.push(g); }
   } else { const lim = z >= 15 ? 0 : z >= 13 ? 30 : 46; for (const x of xs) { const g = gs.find(g => x.b.id !== sel && g.xs[0].b.id !== sel && g.p.distanceTo(x.p) < lim); g ? g.xs.push(x) : gs.push({xs: [x], p: x.p}); } }
   // Rótulos: abajo, a la derecha, a la izquierda o arriba, lo primero que no se pise
@@ -66,8 +66,8 @@ map.on('zoomend moveend', pins);
 const txt = o => o === 1 ? 'apto' : o === 0 ? 'impropio' : 'sin muestra', kl = o => o === 1 ? 'si' : o === 0 ? 'no' : 'nd';
 
 // ---- panel ----
-const QUIEN = {RJ: 'el INEA', SP: 'CETESB', SC: 'el IMA'};
-const impropia = uf => { const [x, y] = LIMITES[uf]; return `<p>“Impropia” quiere decir que el agua pasó el límite de <b>${BACTERIA[uf]}</b>, señal de cloaca. ${uf === 'RJ' ? 'En Río' : uf === 'SP' ? 'En San Pablo' : 'En Santa Catarina'}, ${QUIEN[uf]} la declara así si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de <b>${mil(y)}</b> ${BACTERIA[uf]} cada 100 ml;</li><li>al menos <b>2 de las últimas 5</b> dieron más de <b>${mil(x)}</b>.</li></ul><p>Por eso puede figurar impropia aunque la última muestra haya dado bien.</p>`; };
+
+const impropia = k => { const {bac, lim, org, n} = ESTADO[k], [x, y] = lim ?? []; return `<p>“Impropia” quiere decir que el agua pasó el límite de <b>${bac}</b>, señal de cloaca. ${lim ? `En ${n}, ${org === 'cada municipio' ? 'el municipio' : org} la declara así si pasa cualquiera de estas dos cosas:</p><ul><li>la última muestra dio más de <b>${mil(y)}</b> cada 100 ml;</li><li>al menos <b>2 de las últimas 5</b> dieron más de <b>${mil(x)}</b>.</li></ul>` : 'El INEA mira la última muestra y las últimas cinco.</p>'}<p>Por eso puede figurar impropia aunque la última muestra haya dado bien.</p>`; };
 const HI = {}; let pto = 0;
 const traer = b => HI[lugarId(b)] ??= fetch(`/datos/historial/${lugarId(b)}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)).catch(e => { delete HI[lugarId(b)]; throw e; });
 async function historia(b) {
@@ -76,14 +76,14 @@ async function historia(b) {
   const ps = b.puntos.filter(p => H[p.id]?.m.length); if (!ps.length) { $('#hi').innerHTML = '<p>Todavía no hay muestras guardadas de esta playa.</p>'; return; }
   let todo = false;
   const pintar = () => {
-    const p = ps[pto] ?? ps[0], m = H[p.id].m, q = porque(m, b.uf);
-    $('#hi').innerHTML = `${ps.length > 1 ? `<select id="pu" aria-label="Punto de control">${ps.map((x, i) => `<option value="${i}" ${x === p ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('')}</select>` : ''}${q ? `<p class="pq ${p.ok === 0 ? 'no' : 'si'}">${q}</p>` : ''}${grafico(m, b.uf)}<p class="pie2">${m.some(x => x[2] != null) ? 'Barras: valor de cada muestra y límites de la norma. Franja de abajo: calificación oficial.' : 'Cada barra es un control: verde apto, rojo impropio.'}</p>${tabla(m, b.uf, todo ? m.length : 8)}${m.length > 8 ? `<button class="lk" id="mt">${todo ? 'Ver menos' : `Ver las ${m.length} muestras`}</button>` : ''}<p style="color:var(--mut)">${textoAnual(anual([m], b.uf, hoy), b.uf)} ${NOTA[b.uf]}</p>`;
+    const p = ps[pto] ?? ps[0], m = H[p.id].m, q = porque(m, b.norma);
+    $('#hi').innerHTML = `${ps.length > 1 ? `<select id="pu" aria-label="Punto de control">${ps.map((x, i) => `<option value="${i}" ${x === p ? 'selected' : ''}>${esc(x.nombre)}</option>`).join('')}</select>` : ''}${q ? `<p class="pq ${p.ok === 0 ? 'no' : 'si'}">${q}</p>` : ''}${grafico(m, b.norma)}<p class="pie2">${m.some(x => x[2] != null) ? 'Barras: valor de cada muestra y límites de la norma. Franja de abajo: calificación oficial.' : 'Cada barra es un control: verde apto, rojo impropio.'}</p>${tabla(m, b.norma, todo ? m.length : 8)}${m.length > 8 ? `<button class="lk" id="mt">${todo ? 'Ver menos' : `Ver las ${m.length} muestras`}</button>` : ''}<p style="color:var(--mut)">${textoAnual(anual([m], b.norma, hoy), b.norma)} ${NOTA[b.norma]}</p>`;
     if ($('#pu')) $('#pu').onchange = e => { pto = +e.target.value; todo = false; pintar(); }; if ($('#mt')) $('#mt').onclick = () => { todo = !todo; pintar(); };
   };
   pintar();
 }
-const FU = {boletines: 'Río y Búzios (INEA, vía PraiaLimpa)', sp: 'San Pablo (CETESB)', sc: 'Santa Catarina (IMA)', clima: 'Clima y mar (Open-Meteo)', historial: 'Historial de muestras', valores: 'Valores de enterococos en Río (INEA)'};
-const avisos = () => [edad(CL.dias[0]) > 1 && `El pronóstico es del ${corta(CL.dias[0])}: hace ${edad(CL.dias[0])} días que no se actualiza.`, ...['boletines', 'sp', 'sc'].filter(k => F[k] && !F[k].ok).map(k => `Falló la última lectura de ${FU[k]}. Muestro el último dato bueno.`)].filter(Boolean).map(x => `<div class="aviso mal">${x}</div>`).join('');
+const FU = {boletines: 'Río y Búzios (INEA, vía PraiaLimpa)', sp: 'San Pablo (CETESB)', sc: 'Santa Catarina (IMA)', clima: 'Clima y mar (Open-Meteo)', resto: 'Los demás estados (vía PraiaLimpa)', historial: 'Historial de muestras', valores: 'Valores de enterococos en Río (INEA)'};
+const avisos = () => [edad(CL.dias[0]) > 1 && `El pronóstico es del ${corta(CL.dias[0])}: hace ${edad(CL.dias[0])} días que no se actualiza.`, ...['boletines', 'sp', 'sc', 'resto'].filter(k => F[k] && !F[k].ok).map(k => `Falló la última lectura de ${FU[k]}. Muestro el último dato bueno.`)].filter(Boolean).map(x => `<div class="aviso mal">${x}</div>`).join('');
 const exacta = (b, t) => { const n = slug(b.nombre).replace(/^praia-(d[aeo]s?-)?/, ''), q = t.replace(/^praia-(d[aeo]s?-)?/, ''); return n === q ? 2 : n.startsWith(q) ? 1 : 0; };
 function filas() {
   const t = slug(texto), q = en(t ? 'todo' : zona).filter(b => !t || slug(`${b.nombre} ${b.municipio}`).includes(t)).map(b => ({b, e: ev(b)})).filter(x => (!apta || ['si', 'ojo'].includes(x.e.v)) && (!calma || (x.e.ola != null && x.e.ola <= .8))).sort((x, z) => t ? exacta(z.b, t) - exacta(x.b, t) || ordenar(x, z) : ordenar(x, z));
@@ -91,9 +91,10 @@ function filas() {
   $('#res').querySelectorAll('.it').forEach(x => x.onclick = () => abrir(x.dataset.id));
 }
 function lista() {
-  const f = [...new Set(en(zona).map(b => b.region))].map(k => [k, en(zona).filter(b => b.region === k).reduce((m, b) => b.fecha > m ? b.fecha : m, '')]).map(([k, x]) => `${REGION[k]} ${corta(x)}${edad(x) > 0 ? ` (hace ${edad(x)} ${edad(x) === 1 ? 'día' : 'días'})` : ''}`);
-  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? REGION[zona]}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
-  <div class="aviso">Agua medida: ${f.join(', ')}.</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
+  const rs = [...new Set(en(zona).map(b => b.region))].map(k => [k, en(zona).filter(b => b.region === k).reduce((m, b) => b.fecha > m ? b.fecha : m, '')]), hace = x => edad(x) > 0 ? ` (hace ${edad(x)} ${edad(x) === 1 ? 'día' : 'días'})` : '';
+  const f = rs.length <= 4 ? `Agua medida: ${rs.map(([k, x]) => `${REGION[k]} ${corta(x)}${hace(x)}`).join(', ')}.` : `Último control de agua: entre el ${corta(rs.map(r => r[1]).sort()[0])} y el ${corta(rs.map(r => r[1]).sort().at(-1))}, según el estado.`;
+  $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">${zona === 'todo' ? 'Mejores' : ZONA[zona] ?? {NE: 'Nordeste', S: 'Sur'}[zona] ?? REGION[zona]}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
+  <div class="aviso">${f}</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
   <div class="fil"><label><input type="checkbox" id="fa" ${apta ? 'checked' : ''}>Solo para meterse</label><label><input type="checkbox" id="fc" ${calma ? 'checked' : ''}>Mar calmo</label></div>
   <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p>`;
   $('#bu').oninput = e => { texto = e.target.value; filas(); }; $('#fa').onchange = e => { apta = e.target.checked; filas(); }; $('#fc').onchange = e => { calma = e.target.checked; filas(); };
@@ -110,14 +111,14 @@ function ficha(b) {
   <h3>Puntos medidos</h3><ul class="pts">${b.puntos.map(p => `<li class="${kl(p.ok)}"><div class="f"><i></i><span>${esc(p.nombre)}</span><b>${txt(p.ok)}</b></div></li>`).join('')}</ul>
   <p style="color:var(--mut)">Muestra del ${corta(b.fecha)}, ${esc(b.fuente)}.</p>
   <h3>Historial de muestras</h3><div id="hi"><p>Cargando…</p></div>
-  <details><summary>Qué significa impropia</summary>${impropia(b.uf)}</details>
+  <details><summary>Qué significa impropia</summary>${impropia(b.norma)}</details>
   <details><summary>De dónde sale cada número</summary>${origen(b, e)}</details>
   <p style="margin-top:8px;color:var(--mut)">${b.verano != null ? `En el verano 2025/26, el ${num(b.verano)}% de las muestras dio apta. ` : ''}Puntaje del día: ${e.puntaje != null ? e.puntaje + ' de 100' : 'no aplica'}.</p><p><a href="${ruta(b)}">Pronóstico de 8 días y página de la playa</a></p>`;
   pto = Math.max(0, b.puntos.filter(p => p.ok != null).findIndex(p => p.ok === 0)); historia(b);
   $('#vo').onclick = () => { sel = null; render(); };
 }
 function ayuda() {
-  $('#panel').innerHTML = `<button class="lk" id="vo">Volver a la lista</button><h2 style="font-size:32px">Cómo leer el mapa</h2><h3>Impropia</h3>${impropia('RJ')}<p>En San Pablo es igual. En Santa Catarina miden E. coli, con límites de 800 y 2.000. <a href="/preguntas/que-mide-cada-estado-para-decir-si-una-playa-esta-apta/">Qué mide cada estado</a>.</p>
+  $('#panel').innerHTML = `<button class="lk" id="vo">Volver a la lista</button><h2 style="font-size:32px">Cómo leer el mapa</h2><h3>Impropia</h3>${impropia('RJ')}<p>Otros estados miden E. coli (límites de 800 y 2.000) o coliformes termotolerantes (1.000 y 2.500). <a href="/preguntas/que-mide-cada-estado-para-decir-si-una-playa-esta-apta/">Qué mide cada estado</a>.</p>
   <h3>Comida y agua</h3><ul><li><b>Evitá</b> camarón, queijo coalho y churrasquinho en palito de los ambulantes: en Río <a href="/preguntas/que-se-puede-comer-en-la-playa-en-rio/">está prohibido venderlos</a>.</li><li><b>Mejor</b> bebidas cerradas, helado y açaí industrial, y fruta envasada.</li><li><b>Agua:</b> embotellada o filtrada.</li></ul>
   <h3>Reglas para meterse</h3><ul><li>Si llovió fuerte, esperá 24 horas aunque figure apta.</li><li>Nunca cerca de canales, ríos o desagües.</li><li>Emergencias: SAMU 192, bomberos y guardavidas 193.</li></ul>
   <h3>Puntaje</h3><p>60 de los 100 puntos dependen del agua y 40 del mar y el clima del día. Es un criterio propio, no un índice oficial. <a href="/metodo/">Ver la fórmula</a>.</p>

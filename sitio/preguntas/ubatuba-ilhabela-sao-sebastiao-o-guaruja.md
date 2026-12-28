@@ -66,6 +66,6 @@ Actualizado: 2026-12-28
 
 ## Fuentes
 - [CETESB, resultados microbiológicos semanales](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos)
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
 Para citar: Playa Brasil, “¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?”, https://playabrasil.com/preguntas/ubatuba-ilhabela-sao-sebastiao-o-guaruja/, actualizado el 28/12/2026.

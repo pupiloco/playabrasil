@@ -24,7 +24,7 @@ Actualizado: 2026-12-28
 El [mapa](https://playabrasil.com/) junta todo eso en un color y un puntaje por playa, para hoy y los próximos 7 días.
 
 ## Fuentes
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [Viaje na Viagem, guía de las playas de Búzios](https://www.viajenaviagem.com/destino/buzios/praias)
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 

@@ -1,6 +1,6 @@
 // De dónde sale cada número. Lo usan la ficha del mapa y la página /fuentes/: si cambia una fuente, se cambia acá.
-import {EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=7d8fe369';
-import {BACTERIA, LIMITES, mil} from './historial.js?v=7d8fe369';
+import {ESTADO, EXPOSICION, FACTOR, cardinal, num, corta} from './criterio.js?v=4fe04625';
+import {BACTERIA, LIMITES, mil} from './historial.js?v=4fe04625';
 
 export const TIPO = {of: 'Dato oficial', mo: 'Modelo', cu: 'Cuenta nuestra', fa: 'Falta', pr: 'Prensa'};
 const a = (u, t) => `<a href="${u}">${t}</a>`, u1 = (x, u, n = 1) => x == null ? 's/d' : `${num(x, n)}${u}`;
@@ -29,12 +29,12 @@ const PRENSA = `Los porcentajes de Ipanema y Leblon en 2026 son datos del INEA p
 
 /** Agua, por estado: [nombre, tipo, texto]. nota: descripción de la playa, para no citar la prensa donde no se usa. */
 export const agua = (uf, nota) => [
-  ['Apto o impropio, y su fecha', 'of', CALIF[uf]],
-  ['Valor cada 100 ml', uf === 'RJ' ? 'fa' : 'of', VALOR[uf]],
-  ['Calificaciones anteriores', 'of', PASADO[uf]],
+  ['Apto o impropio, y su fecha', 'of', CALIF[uf] ?? `La pone ${ESTADO[uf].org === 'cada municipio' ? 'cada municipio' : `el organismo del estado (${ESTADO[uf].org})`}. La leemos de ${a('https://praialimpa.net/', 'PraiaLimpa')}, que republica los boletines.`],
+  ['Valor cada 100 ml', VALOR[uf] && uf !== 'RJ' ? 'of' : 'fa', VALOR[uf] ?? VALOR.RJ],
+  ['Calificaciones anteriores', 'of', PASADO[uf] ?? 'Los boletines que fuimos guardando desde el 28 de diciembre de 2026.'],
   ...(uf === 'SC' ? [['Lluvia de cada muestra', 'of', 'La anota el IMA al tomar la muestra. No es el pronóstico.']] : []),
-  ...(uf === 'RJ' ? [] : [['Por qué está apta o impropia, y cuentas de 12 meses', 'cu', `Contamos las muestras guardadas que pasan de ${mil(LIMITES[uf][0])} ${BACTERIA[uf]}, el límite de la norma.`]]),
-  ['Verano 2025/26', 'cu', VERANO[uf]],
+  ...(!['SP', 'SC'].includes(uf) ? [] : [['Por qué está apta o impropia, y cuentas de 12 meses', 'cu', `Contamos las muestras guardadas que pasan de ${mil(LIMITES[uf][0])} ${BACTERIA[uf]}, el límite de la norma.`]]),
+  ...(VERANO[uf] ? [['Verano 2025/26', 'cu', VERANO[uf]]] : []),
   ...(uf === 'RJ' && (nota == null || /En 2026|Folha/.test(nota)) ? [['Datos de la descripción', 'pr', PRENSA]] : [])];
 
 /** Mar y clima: [nombre, valor de hoy, tipo, texto]. b y e: playa y su evaluación. */
@@ -54,4 +54,4 @@ export const decision = e => [
   ['Puntaje', e.puntaje == null ? 'no aplica' : `${e.puntaje} de 100`, 'cu', `60 puntos salen del agua y 40 del mar y el clima. ${a('/metodo/', 'Ver la fórmula')}.`]];
 
 /** Lista para la ficha de una playa en el mapa. */
-export const lista = (b, e) => `<ul class="or">${[...agua(b.uf, b.nota ?? '').map(([n, t, x]) => [n, n.startsWith('Apto') ? corta(b.fecha) : '', t, x]), ...dia(b, e), ...decision(e)].map(([n, v, t, x]) => `<li><b>${n}${v ? `: ${v}` : ''}</b> <i class="${t}">${TIPO[t]}</i><br>${x}</li>`).join('')}</ul><p>El pronóstico es para un punto de ${ZONA_CLIMA(b)}, no para cada playa. <a href="/fuentes/">Todas las fuentes</a>.</p>`;
+export const lista = (b, e) => `<ul class="or">${[...agua(b.norma, b.nota ?? '').map(([n, t, x]) => [n, n.startsWith('Apto') ? corta(b.fecha) : '', t, x]), ...dia(b, e), ...decision(e)].map(([n, v, t, x]) => `<li><b>${n}${v ? `: ${v}` : ''}</b> <i class="${t}">${TIPO[t]}</i><br>${x}</li>`).join('')}</ul><p>El pronóstico es para un punto de ${ZONA_CLIMA(b)}, no para cada playa. <a href="/fuentes/">Todas las fuentes</a>.</p>`;

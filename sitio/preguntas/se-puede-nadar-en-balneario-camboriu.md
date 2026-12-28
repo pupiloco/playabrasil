@@ -33,7 +33,7 @@ No es nuevo. En veranos anteriores la prensa local informó semanas con los 10 p
 Mirá [Bombinhas](https://playabrasil.com/lugares/bombinhas/), [Itapema](https://playabrasil.com/lugares/itapema/), [Porto Belo](https://playabrasil.com/lugares/porto-belo/) y [Itajaí](https://playabrasil.com/lugares/itajai/).
 
 ## Fuentes
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [NSC Total, diciembre de 2026, Praia Central de Balneário Camboriú](https://www.nsctotal.com.br/meio-ambiente/a-uma-semana-do-reveillon-praia-central-de-balneario-camboriu-tem-8-pontos-improprios-para-banho-dos-10-monitorados)
 - [NSC Total, tercera semana seguida de la Praia Central impropia](https://www.nsctotal.com.br/?p=7038695)
 - [IMA, anuario de balneabilidad (Santa Catarina)](https://balneabilidade.ima.sc.gov.br/assets/3910_05_Anuario_de_Balneabilidade.pdf)

@@ -54,6 +54,6 @@ Todas, con el estado de hoy: [Florianópolis](https://playabrasil.com/lugares/fl
 
 ## Fuentes
 - [IMA, consulta de muestras por playa](https://balneabilidade.ima.sc.gov.br/)
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
 Para citar: Playa Brasil, “¿Cuáles son las playas más limpias de Florianópolis?”, https://playabrasil.com/preguntas/playas-mas-limpias-de-florianopolis/, actualizado el 28/12/2026.

@@ -25,3 +25,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+Las ubicaciones de las playas fuera de Río, San Pablo y Santa Catarina vienen del archivo "APP Praia Limpa" del Ministerio de Ambiente de Brasil (CC BY) y de OpenStreetMap (ODbL, © colaboradores de OpenStreetMap).

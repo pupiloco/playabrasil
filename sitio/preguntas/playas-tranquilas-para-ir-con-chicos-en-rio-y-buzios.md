@@ -26,7 +26,7 @@ Actualizado: 2026-12-28
 Las olas son una estimación por el tipo de playa y el pronóstico. En el lugar mandan los guardavidas.
 
 ## Fuentes
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [Viaje na Viagem, guía de las playas de Búzios](https://www.viajenaviagem.com/destino/buzios/praias)
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 - [CDC, cómo visitar mares, lagos y ríos sin enfermarse](https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html)

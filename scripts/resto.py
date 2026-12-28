@@ -19,6 +19,15 @@ UF = lambda k: "RJ" if k == "RI" else k
 SOLO = {"RS": {"torres", "arroio do sal", "terra de areia", "capao da canoa", "xangri la", "osorio", "imbe", "tramandai", "cidreira", "balneario pinhal", "palmares do sul", "mostardas", "tavares", "sao jose do norte", "rio grande", "santa vitoria do palmar", "chui"},
         "PR": {"guaratuba", "matinhos", "pontal do parana", "paranagua", "guaraquecaba"}}
 FUERA = {"RI": {"rio de janeiro", "buzios", "armacao dos buzios"}}
+# En el estado de Río algunos títulos son zonas y no ciudades. La Ilha do Governador y Paquetá son de la capital.
+def zona(clave, c, playa):
+    n = norm(c)
+    if clave == "RI":
+        if "governador" in n or "paqueta" in n or "sepetiba" in n or "guaratiba" in n and "mangaratiba" not in n: return None
+        if "itaguai" in n: return "Itaguaí" if norm(playa) == "coroa grande" else "Mangaratiba"
+        if n == "conceicao de jacarei": return "Mangaratiba"
+        if n == "ilha grande" or "angra" in n: return "Angra dos Reis"
+    return "Cabo de Santo Agostinho" if n == "cabo de sto agostinho" else c
 DULCE = re.compile(r"^(rio|ribeirao|riacho|lagoa|lagoas|lagoinha do|lagamar|laguna|lago|cachoeira|fonte|represa|barragem|arroio|canal|corrego|acude|bica|foz do rio|balneario municipal)\b")
 MAR = {"rio vermelho", "rio das ostras", "rio doce", "lagoinha", "lagoa do pau"}  # empiezan como agua dulce y son playas de mar
 ALIAS = {"cabo de sto agostinho": "cabo de santo agostinho", "itamaraca": "ilha de itamaraca", "xangri la": "xangri la"}
@@ -51,7 +60,7 @@ def leer_pagina(pagina, clave):
         if m["h"] is not None: mun, espera = limpio(m["h"]), []
         elif m["f"]:
             d, me, a = m["f"].split("/"); out += [(*x, f"{a}-{me}-{d}") for x in espera]; espera = []
-        elif mun: espera.append((mun, limpio(m["n"]), limpio(m["l"] or ""), calificacion(limpio(m["s"]))))
+        elif mun and (c := zona(clave, mun, limpio(m["n"]))): espera.append((c, re.sub(r" BTS$", "", limpio(m["n"])), limpio(m["l"] or ""), calificacion(limpio(m["s"]))))
     def sirve(x):
         c, n = norm(x[0]), norm(x[1])
         if c in FUERA.get(clave, ()) or (clave in SOLO and c not in SOLO[clave]): return False

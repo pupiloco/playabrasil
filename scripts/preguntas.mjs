@@ -4,6 +4,7 @@
 // fuentes. Los números salen de los datos del día. Lo normativo y sanitario está escrito a mano: REVISADO dice cuándo se
 // verificó por última vez contra las fuentes. Para sumar una pregunta, agregá un objeto a la lista de `preguntas`.
 import {LIMITES, crudo, mil} from '../sitio/historial.js';
+import {GRUPO, ESTADO} from '../sitio/criterio.js';
 
 export const PUBLICADO = '2026-12-28', REVISADO = '2026-12-28';
 
@@ -28,6 +29,15 @@ const F = {
   fepam: ['Gobierno de Rio Grande do Sul, Programa Balneabilidade 2026/27', 'https://estado.rs.gov.br/governo-do-estado-da-inicio-ao-monitoramento-da-qualidade-da-agua-pelo-programa-balneabilidade-2026-2027'],
   semace: ['SEMACE, boletín semanal de Ceará con los criterios', 'https://www.ce.gov.br/semace/wp-content/uploads/sites/73/2024/10/Boletim-202410041-BOL3251187325439905130.pdf'],
   ineaDos: ['Correio da Manhã, noviembre de 2026: el INEA pasa a dos boletines por semana en Río', 'https://www.correiodamanha.com.br/nacional/sudeste/2026/11/334541-inea-amplia-divulgacao-dos-boletins-de-balneabilidade.html'],
+  ineaCampos: ['INEA, historial de Campos con el criterio para mar y lagunas', 'https://www.inea.rj.gov.br/wp-content/uploads/2026/06/campos_historico-1.pdf'],
+  imaAl: ['IMA de Alagoas, informe 32/2026 con los criterios', 'https://www.tnh1.com.br/media/uploads/reab-32-2026.pdf'],
+  idema: ['Tribuna do Norte, criterio del IDEMA en Rio Grande do Norte', 'https://tribunadonorte.com.br/?p=883655'],
+  sudema: ['A União, criterio de la SUDEMA en Paraíba', 'https://auniao.pb.gov.br/noticias/caderno_diversidade/qualidade-das-aguas-e-monitorada'],
+  cprh: ['TNH1, relevamiento de la Folha con el método de la CPRH en Pernambuco', 'https://www.tnh1.com.br/noticia/nid/nenhuma-praia-de-pernambuco-esteve-o-ano-todo-propria-para-banho/'],
+  adema: ['ADEMA, informe de julio de 2026 en Sergipe', 'https://adema.se.gov.br/wp-content/uploads/2026/07/praias-periodo-13-A-19-JULHO-2026.pdf'],
+  es: ['Folha Vitória, criterio de los municipios de Espírito Santo', 'https://www.folhavitoria.com.br/cotidiano/vai-a-praia-veja-onde-o-mar-esta-proprio-para-banho-na-grande-vitoria/'],
+  semaMa: ['Even3, estudio sobre el control de la SEMA en São Luís', 'https://static.even3.com/anais/136300.pdf'],
+  praialimpa: ['PraiaLimpa, boletines por estado', 'https://praialimpa.net/'],
   ue: ['Directiva europea 2006/7/CE de aguas de baño, anexo I', 'https://www.legislation.gov.uk/eudr/2006/7/annex/I/data.pdf'],
   cetesbVal: ['CETESB, resultados microbiológicos semanales', 'https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos'],
   imaVal: ['IMA, consulta de muestras por playa', 'https://balneabilidade.ima.sc.gov.br/'],
@@ -36,13 +46,14 @@ const F = {
   banderas: ['Estado de Minas, qué significan las banderas de los guardavidas', 'https://www.em.com.br/emalta/?p=263343'],
   ops: ['OPS/OMS, recomendaciones para protegerse del sol', 'https://www.paho.org/es/noticias/29-12-2010-recomendaciones-oms-para-protegerse-rayos-solares'],
   uv: ['OMS, índice UV solar mundial, guía práctica', 'https://www.comunidad.madrid/sites/default/files/doc/sanidad/epid/iuv_solar_mundial_oms.pdf'],
-  datos: ['Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)', '/api/v1/estado.json'],
+  datos: ['Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)', '/api/v1/estado.json'],
 };
 
 /** c: {L, LG, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar}. Devuelve los artículos ya escritos. */
 export function preguntas(c) {
   const {L, LG, serie, clima, i0, de, fecha, larga, num, esc, ruta, VEREDICTO, ordenar} = c;
   const p = (...x) => x.map(t => `<p>${t}</p>`).join(''), ul = x => `<ul>${x.map(t => `<li>${t}</li>`).join('')}</ul>`, h = t => `<h2>${t}</h2>`;
+  const sinT = t => t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const y = v => v.length < 2 ? v.join('') : `${v.slice(0, -1).join(', ')} y ${v.at(-1)}`, a = b => `<a href="${ruta(b)}">${esc(b.nombre)}</a>`, al = l => `<a href="/lugares/${l.id}/">${esc(l.nombre)}</a>`;
   const tabla = (cab, filas) => `<div class="scroll"><table><thead><tr>${cab.map(t => `<th>${t}</th>`).join('')}</tr></thead><tbody>${filas.map(f => `<tr><th>${f[0]}</th>${f.slice(1).map(t => String(t).startsWith('<td') ? t : `<td>${t}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   const ver = b => { const v = de(b).v; return `<td class="${v}"><b>${VEREDICTO[v]}</b></td>`; }, hoy = larga(fecha), nn = (n, s, q) => `${n} ${n === 1 ? s : q}`;
@@ -52,11 +63,11 @@ export function preguntas(c) {
   const no = L.filter(b => de(b).v === 'no'), noRio = estan('no')(RIO), peor = LG.map(l => ({l, n: estan('no')(l).length})).filter(x => x.n).sort((x, z) => z.n - x.n);
   const rk = LG.map(l => ({l, ...pts(l)})).filter(x => x.n >= 4).sort((x, z) => z.pc - x.pc || z.n - x.n), cien = rk.filter(x => x.pc === 100), pR = pts(RIO), pB = pts(BUZ), pc = x => `${num(x, 0)}%`;
   const tres = ['copacabana', 'ipanema', 'leblon'].map(id);
-  const calmas = L.filter(b => b.uf === 'RJ' && b.exposicion === 'reparada').map(b => ({b, e: de(b)})).sort(ordenar), calmasSi = calmas.filter(x => x.e.v === 'si').map(x => x.b);
+  const calmas = L.filter(b => b.norma === 'RJ' && b.exposicion === 'reparada').map(b => ({b, e: de(b)})).sort(ordenar), calmasSi = calmas.filter(x => x.e.v === 'si').map(x => x.b);
   const central = BC?.playas.find(b => /central/i.test(b.nombre)), eC = central && de(central), otrasBC = BC?.playas.filter(b => b !== central) ?? [];
 
   // ---- cuentas sobre las muestras guardadas ----
-  const M = L.flatMap(b => b.puntos.flatMap(q => serie(b, q).filter(m => m[2] != null).map(m => ({b, f: m[0], v: crudo(m[2]), ll: m[3], mal: crudo(m[2]) > LIMITES[b.uf][0]})))), pct = v => v.length ? v.filter(x => x.mal).length / v.length * 100 : 0, med = v => [...v].sort((x, z) => x.v - z.v)[Math.floor(v.length / 2)]?.v;
+  const M = L.flatMap(b => b.puntos.flatMap(q => serie(b, q).filter(m => m[2] != null).map(m => ({b, f: m[0], v: crudo(m[2]), ll: m[3], mal: crudo(m[2]) > LIMITES[b.norma][0]})))), pct = v => v.length ? v.filter(x => x.mal).length / v.length * 100 : 0, med = v => [...v].sort((x, z) => x.v - z.v)[Math.floor(v.length / 2)]?.v;
   const lluvia = [0, 1, 2, 3].map(k => M.filter(x => x.b.uf === 'SC' && x.ll === k)), MES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   const mes = MES.map((n, i) => ({n, v: M.filter(x => x.b.uf === 'SP' && +x.f.slice(5, 7) === i + 1)})).filter(x => x.v.length > 300), mesO = [...mes].sort((x, z) => pct(x.v) - pct(z.v));
   const an = b => b.anual, limpia = b => an(b) && an(b).sobre === 0 && an(b).n >= 25, limpias = L.filter(limpia).sort((x, z) => an(z).n - an(x).n || x.nombre.localeCompare(z.nombre)), dentro = b => (1 - an(b).sobre / an(b).n) * 100;
@@ -65,10 +76,15 @@ export function preguntas(c) {
   const comparar = ks => ks.map(lug).filter(Boolean).map(ciudad).filter(x => x.n).sort((x, z) => z.pc - x.pc), filaC = x => [al(x.l), pc(x.pc), pc(x.apta), mil(x.n), `${estan('si')(x.l).length + estan('ojo')(x.l).length} de ${x.l.playas.length}`];
   const mejores = (l, n) => l.playas.filter(b => an(b)).sort((x, z) => dentro(z) - dentro(x) || an(z).n - an(x).n).slice(0, n), filaB = b => [a(b), pc(dentro(b)), an(b).n, mil(an(b).max[1]), ver(b)];
   const FLO = lug('florianopolis'), scT = comparar(['bombinhas', 'itapema', 'porto-belo', 'balneario-camboriu']), spT = comparar(['ubatuba', 'ilhabela', 'sao-sebastiao', 'caraguatatuba', 'guaruja']);
-  const temp = [['Búzios', 'buzios'], ['Río de Janeiro', 'rio-de-janeiro'], ['Ubatuba', 'ubatuba'], ['Guarujá', 'guaruja'], ['Bombinhas', 'bombinhas'], ['Florianópolis', 'florianopolis'], ['Imbituba', 'imbituba']].map(([n, k]) => ({n, l: lug(k), t: lug(k) && de(lug(k).playas[0]).agua})).filter(x => x.t != null).sort((x, z) => z.t - x.t);
+  const temp = [['Búzios', 'buzios'], ['Río de Janeiro', 'rio-de-janeiro'], ['Ubatuba', 'ubatuba'], ['Guarujá', 'guaruja'], ['Bombinhas', 'bombinhas'], ['Florianópolis', 'florianopolis'], ['Imbituba', 'imbituba'], ['Salvador', 'salvador-ba'], ['Fortaleza', 'fortaleza-ce'], ['Porto de Galinhas', 'ipojuca-pe']].map(([n, k]) => ({n, l: lug(k), t: lug(k) && de(lug(k).playas[0]).agua})).filter(x => x.t != null).sort((x, z) => z.t - x.t);
   const solRio = de(RIO.playas[0]).dia, min = t => +t.slice(0, 2) * 60 + +t.slice(3), hm = m => `${Math.floor(m / 60)}:${String(Math.round(m % 60)).padStart(2, '0')}`, medio = solRio?.sol ? (min(solRio.sol[0]) + min(solRio.sol[1])) / 2 : 715;
-  const RB = L.filter(b => b.uf === 'RJ').map(b => ({b, e: de(b)})).sort(ordenar), opc = ids => ids.map(id).filter(Boolean).map(b => `${a(b)} (${VEREDICTO[de(b).v].toLowerCase()})`).join(', ');
+  const RB = L.filter(b => b.norma === 'RJ').map(b => ({b, e: de(b)})).sort(ordenar), opc = ids => ids.map(id).filter(Boolean).map(b => `${a(b)} (${VEREDICTO[de(b).v].toLowerCase()})`).join(', ');
   const desde = 'enero de 2025';
+  // Con todos los estados cargados, los textos hablan de Brasil; si faltan, de los tres primeros
+  const TODO = L.some(b => GRUPO.NE.includes(b.norma)), nE = new Set(L.map(b => b.uf)).size, DE = TODO ? `${nE} estados de Brasil` : 'Río, Búzios, San Pablo y Santa Catarina', varios = (v, n = 8) => v.length > n ? `${v.slice(0, n).join(', ')} y ${v.length - n} más` : y(v);
+  const NE = L.filter(b => GRUPO.NE.includes(b.norma)), neS = GRUPO.NE.map(k => { const v = NE.filter(b => b.norma === k), o = v.flatMap(b => b.puntos.map(q => q.ok)).filter(x => x != null); return {k, v, n: o.length, si: o.filter(x => x === 1).length, f: v.reduce((m, b) => b.fecha > m ? b.fecha : m, '')}; }).filter(x => x.n).sort((x, z) => z.si / z.n - x.si / x.n), neNo = NE.filter(b => de(b).v === 'no');
+  const FAMOSAS = [['Jericoacoara, Ceará', /^jericoacoara/, 'CE'], ['Canoa Quebrada, Ceará', /^canoa quebrada/, 'CE'], ['Cumbuco, Ceará', /^cumbuco/, 'CE'], ['Praia do Futuro, Fortaleza', /^praia do futuro/, 'CE'], ['Tambaú, João Pessoa', /tambau/, 'PB'], ['Boa Viagem, Recife', /boa viagem/, 'PE'], ['Porto de Galinhas, Pernambuco', /porto de galinhas/, 'PE'], ['Praia dos Carneiros, Pernambuco', /carneiros/, 'PE'], ['Maragogi, Alagoas', /maragogi/, 'AL'], ['São Miguel dos Milagres, Alagoas', /milagres/, 'AL'], ['Pajuçara, Maceió', /pajucara/, 'AL'], ['Ponta Verde, Maceió', /ponta verde/, 'AL'], ['Praia do Francês, Alagoas', /frances/, 'AL'], ['Atalaia, Aracaju', /atalaia/, 'SE'], ['Praia do Forte, Bahía', /^praia do forte/, 'BA'], ['Porto da Barra, Salvador', /porto da barra/, 'BA'], ['Morro de São Paulo, Segunda Praia', /^2a? ?praia de morro|segunda praia/, 'BA'], ['Itacaré, Bahía', /^(concha|itacare)$/, 'BA'], ['Trancoso (Nativos), Bahía', /^nativos/, 'BA'], ["Arraial d'Ajuda, Bahía", /mucuge|pitinga|araca/, 'BA']]
+    .map(([n, q, k]) => ({n, b: NE.find(b => b.norma === k && q.test(sinT(b.nombre)))})).filter(x => x.b);
 
   return [
     {id: 'como-elegir-una-playa-en-rio-y-buzios', datos: true, q: '¿Cómo elegir a qué playa ir en Río y Búzios?', titulo: 'Cómo elegir a qué playa ir en Río y Búzios',
@@ -80,8 +96,8 @@ export function preguntas(c) {
       fuentes: ['datos', 'guia', 'cetesb'], rel: ['playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios', 'rio-o-buzios-donde-esta-mas-limpia-el-agua', 'a-que-hora-conviene-ir-a-la-playa-en-brasil']},
 
     {id: 'que-mide-cada-estado-para-decir-si-una-playa-esta-apta', q: '¿Qué mide cada estado de Brasil para decir si una playa está apta?', titulo: 'Qué mide cada estado de Brasil para declarar apta una playa',
-      desc: 'Río y San Pablo miden enterococos; Santa Catarina, Bahía, Paraná y Rio Grande do Sul, E. coli; Ceará, coliformes. Límites y frecuencia por estado.',
-      corta: 'Todos siguen la norma nacional CONAMA 274, pero no miden lo mismo. Río de Janeiro y San Pablo miden enterococos. Santa Catarina, Bahía, Paraná y Rio Grande do Sul miden Escherichia coli. Ceará mide coliformes termotolerantes. Las tres son bacterias que delatan cloaca, y la calificación mira las últimas cinco muestras.',
+      desc: 'Río, San Pablo y Maranhão miden enterococos; Santa Catarina y Bahía, E. coli; Ceará y Pernambuco, coliformes. Límites de cada estado.',
+      corta: 'Todos siguen la norma nacional CONAMA 274, pero no miden lo mismo. San Pablo, Maranhão y la ciudad de Río miden enterococos. Santa Catarina, Bahía, Alagoas, Paraná y Rio Grande do Sul miden Escherichia coli. Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Sergipe y Espírito Santo miden coliformes termotolerantes. Las tres son bacterias que delatan cloaca, y la calificación mira las últimas cinco muestras.',
       cuerpo: h('Estado por estado') + tabla(['Estado', 'Qué mide', 'Límite y tope', 'Frecuencia'], [
           ['Río de Janeiro (INEA)', 'Enterococos', '100 / 400', '<td class="tx">Dos boletines por semana en las zonas sur y sudoeste de la capital, desde noviembre de 2026</td>'],
           ['San Pablo (CETESB)', 'Enterococos', '100 / 400', '<td class="tx">Semanal; algunas playas poco visitadas, mensual</td>'],
@@ -89,13 +105,21 @@ export function preguntas(c) {
           ['Bahía (INEMA)', 'E. coli', '800 / 2.000', '<td class="tx">Boletines por tramo de costa</td>'],
           ['Paraná (IAT)', 'E. coli', '800 / 2.000', '<td class="tx">Semanal en verano, los viernes</td>'],
           ['Rio Grande do Sul (FEPAM)', 'E. coli', '800 / 2.000', '<td class="tx">Semanal en verano</td>'],
-          ['Ceará (SEMACE)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Semanal en Fortaleza</td>']])
+          ['Alagoas (IMA)', 'E. coli', '800 / 2.000', '<td class="tx">Semanal</td>'],
+          ['Ceará (SEMACE)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Semanal en Fortaleza; más espaciada en el resto</td>'],
+          ['Rio Grande do Norte (IDEMA)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Semanal, con más puntos en verano</td>'],
+          ['Paraíba (SUDEMA)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Semanal</td>'],
+          ['Pernambuco (CPRH)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Semanal</td>'],
+          ['Sergipe (ADEMA)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Semanal</td>'],
+          ['Espírito Santo (cada municipio)', 'Coliformes termotolerantes', '1.000 / 2.500', '<td class="tx">Depende del municipio</td>'],
+          ['Maranhão (SEMA)', 'Enterococos', '100 / 400', '<td class="tx">Laudos periódicos en la isla de São Luís</td>']])
+        + p('En el interior del estado de Río, el INEA usa coliformes o enterococos según el lugar.')
         + p('Todos los valores son cada 100 ml de agua: primero el límite para cada muestra, después el tope para la última. Los límites de E. coli y coliformes son los de la norma nacional.')
         + h('Cómo se usa el límite') + p('Una playa es impropia si pasa cualquiera de estas dos cosas:') + ul(['la última muestra supera el tope;', 'dos o más de las últimas cinco superan el límite. La norma lo dice al revés: es apta si el 80% o más está dentro.'])
         + p('También puede declararse impropia por un derrame, una floración de algas tóxicas u otro riesgo, aunque las bacterias den bien.')
         + h('¿Es una norma exigente?') + p('Es parecida a la europea, pero no se comparan directo. La Unión Europea clasifica el agua de mar por el conjunto de varias temporadas: “excelente” hasta 100 enterococos y “buena” hasta 200, en el 95% de las muestras. Brasil decide semana a semana.')
         + h('Qué no mide ninguno') + p('Ni la basura, ni la transparencia, ni los químicos, ni las medusas, ni si el mar está peligroso. Agua cristalina puede estar impropia, y agua turbia por arena puede estar apta.'),
-      fuentes: ['conama', 'inea', 'ineaDos', 'cetesb', 'ima', 'inema', 'iat', 'fepam', 'semace', 'ue'], rel: ['que-valor-de-enterococos-o-e-coli-es-peligroso', 'que-significa-praia-impropria', 'como-saber-si-una-playa-de-brasil-esta-apta']},
+      fuentes: ['conama', 'inea', 'ineaDos', 'ineaCampos', 'cetesb', 'ima', 'inema', 'iat', 'fepam', 'imaAl', 'semace', 'idema', 'sudema', 'cprh', 'adema', 'es', 'semaMa', 'ue'], rel: ['que-valor-de-enterococos-o-e-coli-es-peligroso', 'que-significa-praia-impropria', 'como-saber-si-una-playa-de-brasil-esta-apta']},
 
     {id: 'que-valor-de-enterococos-o-e-coli-es-peligroso', q: '¿Qué valor de enterococos o E. coli es peligroso en el mar?', titulo: '¿Qué valor de enterococos o E. coli es peligroso?',
       desc: 'En Brasil, más de 100 enterococos u 800 E. coli cada 100 ml es una alerta; más de 400 o 2.000 vuelve impropia la playa. Cómo leer una muestra.',
@@ -112,7 +136,7 @@ export function preguntas(c) {
       corta: `${limpias.length} playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más. Entre ellas, ${y(limpias.slice(0, 6).map(b => `${b.nombre} (${b.municipio})`))}. Son datos de CETESB e IMA hasta el ${hoy}.`,
       cuerpo: h('La lista') + tabla(['Playa', 'Ciudad', 'Muestras', 'La más alta', 'Hoy'], limpias.map(b => [a(b), esc(b.municipio), an(b).n, mil(an(b).max[1]), ver(b)]))
         + h('Qué tienen en común') + p('Varias están lejos de los centros urbanos grandes o dan a mar abierto. Que no hayan pasado el límite en un año no es garantía: una tormenta puede cambiarlo.')
-        + h('¿Y en Río y Búzios?') + p(`Los boletines del INEA que leemos traen la calificación sin el valor medido, así que no entran en esta lista. Por calificación, en el verano 2025/26 dieron aptas en todos los controles ${y(L.filter(b => b.uf === 'RJ' && b.verano === 100).map(b => b.nombre))}.`),
+        + h('¿Y en Río y Búzios?') + p(`Los boletines del INEA que leemos traen la calificación sin el valor medido, así que no entran en esta lista. Por calificación, en el verano 2025/26 dieron aptas en todos los controles ${y(L.filter(b => b.norma === 'RJ' && b.verano === 100).map(b => b.nombre))}.`),
       fuentes: ['cetesbVal', 'imaVal', 'datos'], rel: ['que-ciudades-de-brasil-tienen-el-agua-mas-limpia', 'playas-mas-limpias-de-florianopolis', 'en-que-mes-esta-mas-limpia-el-agua-en-brasil']},
 
     ...(FLO ? [{id: 'playas-mas-limpias-de-florianopolis', datos: true, q: '¿Cuáles son las playas más limpias de Florianópolis?', titulo: 'Las playas más limpias de Florianópolis, con datos del IMA',
@@ -176,12 +200,12 @@ export function preguntas(c) {
       fuentes: ['uv', 'ops', 'datos'], rel: ['como-elegir-una-playa-en-rio-y-buzios', 'como-saber-si-el-mar-esta-peligroso-para-nadar', 'playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios']},
 
     {id: 'que-playas-de-brasil-estan-contaminadas', datos: true, q: '¿Qué playas de Brasil están contaminadas hoy?', titulo: 'Playas contaminadas en Brasil hoy: lista por ciudad',
-      desc: `${no.length} de ${L.length} playas de Río, Búzios, San Pablo y Santa Catarina tienen agua impropia al ${hoy}. Lista por ciudad.`,
-      corta: `Al ${hoy}, ${no.length} de las ${L.length} playas que sigue Playa Brasil en Río, Búzios, San Pablo y Santa Catarina tienen agua impropia en todos sus puntos de control. En la ciudad de Río son ${noRio.length}: ${y(noRio.map(b => b.nombre)) || 'ninguna'}. En Búzios, ${estan('no')(BUZ).length || 'ninguna'}. Cambia con cada boletín, en general una vez por semana.`,
+      desc: `${no.length} de ${L.length} playas de ${DE} tienen agua impropia al ${hoy}. Lista por ciudad.`,
+      corta: `Al ${hoy}, ${no.length} de las ${L.length} playas que sigue Playa Brasil en ${DE} tienen agua impropia en todos sus puntos de control. En la ciudad de Río son ${noRio.length}: ${y(noRio.map(b => b.nombre)) || 'ninguna'}. En Búzios, ${estan('no')(BUZ).length || 'ninguna'}. Cambia con cada boletín, en general una vez por semana.`,
       cuerpo: h('Ciudades con más playas impropias') + tabla(['Ciudad', 'Estado', 'Playas impropias', 'Puntos aptos'], peor.slice(0, 15).map(x => { const q = pts(x.l); return [al(x.l), x.l.uf, `${x.n} de ${x.l.playas.length}`, `${q.si} de ${q.n}`]; }))
         + p('Entrá a cada ciudad para ver el detalle por playa y qué alternativa tenés cerca. <a href="/playas/">Todas las ciudades</a>.')
         + h('¿Está peor que otros años?') + p('Sí, en Río. Según el relevamiento anual de la Folha de S.Paulo con datos del INEA, el estado pasó de 63 puntos “pésimos” a 96: son los que dieron impropio en más de la mitad de las mediciones entre noviembre de 2025 y octubre de 2026. En Ipanema, Leblon y Flamengo empeoraron todos los puntos.')
-        + h('Qué no cubre esta lista') + p('Bahía, el nordeste, Paraná y el resto del estado de Río (Cabo Frio, Arraial, Angra, Paraty, Niterói) tienen controles propios que todavía no seguimos. Que una playa no figure acá no significa que esté limpia.'),
+        + h('Qué no cubre esta lista') + p(TODO ? 'Rio Grande do Norte (Natal, Pipa), Piauí, Pará y Amapá, que no pudimos sumar, y las playas que nadie controla. Que una playa no figure acá no significa que esté limpia.' : 'Bahía, el nordeste, Paraná y el resto del estado de Río (Cabo Frio, Arraial, Angra, Paraty, Niterói) tienen controles propios que todavía no seguimos. Que una playa no figure acá no significa que esté limpia.'),
       fuentes: ['datos', 'folha', 'nacion'], rel: ['que-significa-praia-impropria', 'que-ciudades-de-brasil-tienen-el-agua-mas-limpia', 'como-saber-si-una-playa-de-brasil-esta-apta']},
 
     {id: 'se-puede-nadar-en-copacabana-ipanema-y-leblon', datos: true, q: '¿Se puede nadar en Copacabana, Ipanema y Leblon?', titulo: '¿Se puede nadar en Copacabana, Ipanema y Leblon hoy?',
@@ -233,12 +257,22 @@ export function preguntas(c) {
         + h('Mar y olas') + p('Búzios es una península: casi siempre hay una playa reparada del viento. En Río, casi todo es mar abierto.'),
       fuentes: ['datos', 'folha'], rel: ['playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios', 'se-puede-nadar-en-copacabana-ipanema-y-leblon', 'que-ciudades-de-brasil-tienen-el-agua-mas-limpia']},
 
+...(neS.length > 3 && FAMOSAS.length > 5 ? [{id: 'que-playas-del-nordeste-de-brasil-estan-aptas', datos: true, q: '¿Qué playas del nordeste de Brasil están aptas para nadar?', titulo: 'Playas del nordeste de Brasil aptas para nadar hoy',
+      desc: `${neNo.length} de ${NE.length} playas del nordeste tienen agua impropia al ${hoy}. Porto de Galinhas, Maragogi, Jericoacoara, Salvador y más.`,
+      corta: `La mayoría. Al ${hoy}, ${neNo.length} de las ${NE.length} playas del nordeste que seguimos tienen agua impropia en todos sus puntos. Entre las más buscadas, ${(v => v.length ? `dieron aptas en todos sus puntos, en las últimas tres semanas, ${y(v.slice(0, 7).map(x => x.n.split(',')[0]))}` : 'ninguna dio apta en todos sus puntos')(FAMOSAS.filter(x => de(x.b).aptos === de(x.b).medidos && (Date.parse(fecha) - Date.parse(x.b.fecha)) / 864e5 <= 21))}. El estado que peor viene es ${ESTADO[neS.at(-1).k].n}, con ${neS.at(-1).n - neS.at(-1).si} de ${neS.at(-1).n} puntos impropios.`,
+      cuerpo: h('Las más buscadas') + tabla(['Playa', 'Hoy', 'Puntos aptos', 'Último control', 'Agua'], FAMOSAS.map(x => [`<a href="${ruta(x.b)}">${esc(x.n)}</a>`, ver(x.b), `${de(x.b).aptos} de ${de(x.b).medidos}`, larga(x.b.fecha), `${num(de(x.b).agua, 0)} °C`]))
+        + h('Estado por estado') + tabla(['Estado', 'Puntos aptos', 'Playas', 'Qué mide', 'Último control'], neS.map(x => [ESTADO[x.k].n, `${x.si} de ${x.n} (${pc(x.si / x.n * 100)})`, x.v.length, ESTADO[x.k].bac, larga(x.f)]))
+        + h('Ciudades con más playas impropias') + tabla(['Ciudad', 'Playas impropias', 'Puntos aptos'], peor.filter(x => GRUPO.NE.includes(x.l.norma)).slice(0, 10).map(x => { const q = pts(x.l); return [`${al(x.l)}, ${x.l.uf}`, `${x.n} de ${x.l.playas.length}`, `${q.si} de ${q.n}`]; }))
+        + h('¿Y Natal, Pipa o Fernando de Noronha?') + p('No las tenemos. Rio Grande do Norte publica su boletín semanal, el del IDEMA, en un formato que todavía no leemos. Buscalo antes de viajar.')
+        + h('Qué mirar además') + p('La marea cambia mucho la playa en el nordeste: las piletas naturales de Porto de Galinhas o Maragogi se visitan con marea baja. En la página de cada playa están los horarios estimados.'),
+      fuentes: ['praialimpa', 'inema', 'semace', 'datos'], rel: ['que-mide-cada-estado-para-decir-si-una-playa-esta-apta', 'que-ciudades-de-brasil-tienen-el-agua-mas-limpia', 'cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia']}] : []),
+
     {id: 'que-ciudades-de-brasil-tienen-el-agua-mas-limpia', datos: true, q: '¿Qué ciudades de Brasil tienen las playas más limpias?', titulo: 'Playas más limpias de Brasil: ranking por ciudad',
-      desc: `Ranking de ${rk.length} ciudades de Río, San Pablo y Santa Catarina por porcentaje de puntos aptos en el último control oficial.`,
-      corta: `De las ${rk.length} ciudades de Río, San Pablo y Santa Catarina con al menos 4 puntos de control vigentes, ${cien.length ? `${cien.length === 1 ? 'una tiene' : `${cien.length} tienen`} todos los puntos aptos al ${hoy}: ${y(cien.map(x => x.l.nombre))}` : `la mejor al ${hoy} es ${rk[0].l.nombre}, con ${pc(rk[0].pc)} de puntos aptos`}. Las peores son ${y(rk.slice(-3).reverse().map(x => `${x.l.nombre} (${pc(x.pc)})`))}. Mide enterococos o E. coli en el agua, no transparencia ni basura.`,
+      desc: `Ranking de ${rk.length} ciudades de ${TODO ? DE : 'Río, San Pablo y Santa Catarina'} por porcentaje de puntos aptos en el último control oficial.`,
+      corta: `De las ${rk.length} ciudades de ${TODO ? DE : 'Río, San Pablo y Santa Catarina'} con al menos 4 puntos de control vigentes, ${cien.length ? `${cien.length === 1 ? 'una tiene' : `${cien.length} tienen`} todos los puntos aptos al ${hoy}: ${varios(cien.map(x => x.l.nombre))}` : `la mejor al ${hoy} es ${rk[0].l.nombre}, con ${pc(rk[0].pc)} de puntos aptos`}. Las peores son ${y(rk.slice(-3).reverse().map(x => `${x.l.nombre} (${pc(x.pc)})`))}. Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.`,
       cuerpo: h('Ranking completo') + tabla(['Ciudad', 'Aptos', 'Puntos', 'Estado'], rk.map(x => [al(x.l), pc(x.pc), `${x.si} de ${x.n}`, x.l.uf]))
-        + h('Cómo leerlo') + p('Es una foto del último boletín de cada organismo: INEA en Río, CETESB en San Pablo e IMA en Santa Catarina. Una semana de lluvia puede cambiar mucho el orden. Quedan afuera las ciudades con menos de 4 puntos, porque una sola muestra les mueve todo el porcentaje.')
-        + p('Bahía, el nordeste, Paraná y el resto del estado de Río no están en la comparación.'),
+        + h('Cómo leerlo') + p('Es una foto del último boletín de cada organismo: el del estado o, en Espírito Santo, el del municipio. Cada uno mide su bacteria, así que comparar ciudades de estados distintos es solo orientativo. Una semana de lluvia puede cambiar mucho el orden. Quedan afuera las ciudades con menos de 4 puntos, porque una sola muestra les mueve todo el porcentaje.')
+        + (TODO ? '' : p('Bahía, el nordeste, Paraná y el resto del estado de Río no están en la comparación.')),
       fuentes: ['datos', 'conama'], rel: ['que-playas-de-brasil-estan-contaminadas', 'rio-o-buzios-donde-esta-mas-limpia-el-agua', ...(BC ? ['se-puede-nadar-en-balneario-camboriu'] : [])]},
 
     ...(central ? [{id: 'se-puede-nadar-en-balneario-camboriu', datos: true, q: '¿Se puede nadar en Balneário Camboriú?', titulo: '¿Se puede nadar en Balneário Camboriú hoy?',

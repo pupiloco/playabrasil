@@ -1,8 +1,8 @@
 # Playa Brasil
 
-[playabrasil.com](https://playabrasil.com): estado diario de unas 340 playas de Brasil para decidir a cuál ir. Cruza la calidad oficial del agua con olas, viento, lluvia, calor, UV y marea.
+[playabrasil.com](https://playabrasil.com): estado diario de más de 750 playas de Brasil para decidir a cuál ir. Cruza la calidad oficial del agua con olas, viento, lluvia, calor, UV y marea.
 
-**Cobertura:** ciudad de Río y Búzios, estado de San Pablo y estado de Santa Catarina.
+**Cobertura:** la costa de 13 estados. Faltan Rio Grande do Norte, Piauí, Pará y Amapá.
 
 ## Cómo se actualiza
 
@@ -13,6 +13,8 @@
 | Agua en Río y Búzios | INEA, republicado por [PraiaLimpa](https://praialimpa.net/rio-de-janeiro/) | `boletines.json` |
 | Agua en San Pablo | [CETESB](https://cetesb.sp.gov.br/praias/) | `otros.json` |
 | Agua en Santa Catarina | [IMA](https://balneabilidade.ima.sc.gov.br/) | `otros.json` |
+| Agua en los demás estados | El organismo de cada uno, republicado por [PraiaLimpa](https://praialimpa.net/) | `resto.json` |
+| Ubicación de esas playas | [Ministerio de Ambiente](https://dados.mma.gov.br/dataset/combate_lixo_mar) (CC BY) y OpenStreetMap; se busca una sola vez | `coordenadas.json` |
 | Pronóstico, mar, marea y sol, 8 días | [Open-Meteo](https://open-meteo.com/) (CC BY 4.0) | `clima.json` |
 | Historial de muestras de San Pablo: valores y calificación desde 2025 | [CETESB](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos) | `historial/<ciudad>.json` |
 | Historial de muestras de Santa Catarina: valores y calificación desde 2025 | [IMA](https://balneabilidade.ima.sc.gov.br/) | `historial/<ciudad>.json` |
@@ -33,6 +35,8 @@ Si una fuente falla, queda su último dato bueno, se anota en `estado.json` y el
 ## Qué hay
 
 - `sitio/criterio.js`: el criterio de decisión. Lo usan el mapa, las páginas y el MCP.
+- `scripts/resto.py`: lee los estados sin lector propio y ubica sus playas. Con `"resto": false` en `config.json` dejan de mostrarse.
+- `ESTADO`, en `sitio/criterio.js`: quién controla en cada estado, qué bacteria mide y sus límites.
 - `sitio/historial.js`: explicación, gráfico y tabla de las muestras. También lo usan los tres.
 - `sitio/origen.js`: de dónde sale cada número. Lo muestran la ficha de cada playa en el mapa y [/fuentes/](https://playabrasil.com/fuentes/).
 - `sitio/index.html`, `app.js`: el mapa.

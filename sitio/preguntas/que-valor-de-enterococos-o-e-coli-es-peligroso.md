@@ -31,6 +31,6 @@ No necesariamente. Las bacterias no se ven. Y al revés, el agua marrón cerca d
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 - [INEA, cartilla “¿La playa que frecuentás está apta?” (Río de Janeiro)](https://www.inea.rj.gov.br/wp-content/uploads/2019/01/Cartilha_A-Praia-que-Voc%C3%AA-Frequenta-Est%C3%A1-Pr%C3%B3pria-para-Banho.pdf)
 - [IMA, anuario de balneabilidad (Santa Catarina)](https://balneabilidade.ima.sc.gov.br/assets/3910_05_Anuario_de_Balneabilidade.pdf)
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
 Para citar: Playa Brasil, “¿Qué valor de enterococos o E. coli es peligroso en el mar?”, https://playabrasil.com/preguntas/que-valor-de-enterococos-o-e-coli-es-peligroso/, actualizado el 28/12/2026.

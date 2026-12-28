@@ -11,7 +11,7 @@ Revisado: 2026-12-28
 - Santa Catarina: [IMA](https://balneabilidade.ima.sc.gov.br/), con mapa.
 - Bahía: [INEMA](https://www.ba.gov.br/inema/).
 
-Playa Brasil junta los tres primeros todos los días, con el pronóstico: [mapa](https://playabrasil.com/) y [45 ciudades](https://playabrasil.com/playas/).
+Playa Brasil junta los tres primeros todos los días, con el pronóstico: [mapa](https://playabrasil.com/) y [157 ciudades](https://playabrasil.com/playas/).
 
 ## Tres cosas para revisar
 

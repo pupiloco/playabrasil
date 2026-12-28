@@ -37,7 +37,7 @@ El agua de mar abierto se renueva rápido. Lo que la ensucia es lo que baja de l
 En el balance anual de la Folha (noviembre de 2025 a octubre de 2026), Ipanema tuvo un punto “ruim” y dos “péssimos”, y Leblon dos “ruins” y uno “péssimo”. Un año antes los seis eran “regulares”.
 
 ## Fuentes
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [Diário do Rio, 21/12/2026, sobre el relevamiento anual de la Folha de S.Paulo](https://diariodorio.com/meio-ambiente/2026/12/21/qualidade-da-agua-piora-em-todos-os-pontos-de-ipanema-leblon-e-flamengo-na-chegada-do-verao.html)
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 

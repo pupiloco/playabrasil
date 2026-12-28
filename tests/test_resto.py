@@ -30,6 +30,12 @@ class Pagina(unittest.TestCase):
         self.assertEqual([x[0] for x in R.leer_pagina(t, "RI")], ["Niterói", "Torres", "Alegrete"]); self.assertEqual([x[0] for x in R.leer_pagina(t, "RS")], ["Torres"])
 
 
+class Zonas(unittest.TestCase):
+    def test_zonas_de_rio(self):
+        self.assertEqual([R.zona("RI", c, p) for c, p in (("Região da Costa Verde (Mangaratiba e Itaguaí)", "Coroa Grande"), ("Região da Costa Verde (Mangaratiba e Itaguaí)", "Muriqui"), ("Ilha do Governador e Ramos", "Galeão"), ("Conceição de Jacareí", "Conceição"), ("Niterói", "Icaraí"))], ["Itaguaí", "Mangaratiba", None, "Mangaratiba", "Niterói"])
+        self.assertEqual(R.zona("PE", "Cabo de Sto Agostinho", "Gaibú"), "Cabo de Santo Agostinho")
+
+
 class Ubicar(unittest.TestCase):
     OSM = [{"type": "city", "category": "place", "name": "Cairu", "lat": "-13.49", "lon": "-39.04", "address": {"city": "Cairu"}}, {"type": "beach", "category": "natural", "name": "2ª Praia de Morro de São Paulo", "lat": "-13.3813", "lon": "-38.9119", "address": {"municipality": "Cairu"}}]
     def ubicar(self, osm, coord=None):

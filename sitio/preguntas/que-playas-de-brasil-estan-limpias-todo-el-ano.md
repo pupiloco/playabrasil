@@ -53,6 +53,6 @@ Los boletines del INEA que leemos traen la calificación sin el valor medido, as
 ## Fuentes
 - [CETESB, resultados microbiológicos semanales](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos)
 - [IMA, consulta de muestras por playa](https://balneabilidade.ima.sc.gov.br/)
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
 Para citar: Playa Brasil, “¿Qué playas de Brasil están limpias todo el año?”, https://playabrasil.com/preguntas/que-playas-de-brasil-estan-limpias-todo-el-ano/, actualizado el 28/12/2026.

@@ -24,7 +24,7 @@ El problema se concentra en la bahía de Guanabara (Botafogo, Flamengo, Urca, Gl
 Búzios es una península: casi siempre hay una playa reparada del viento. En Río, casi todo es mar abierto.
 
 ## Fuentes
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [Diário do Rio, 21/12/2026, sobre el relevamiento anual de la Folha de S.Paulo](https://diariodorio.com/meio-ambiente/2026/12/21/qualidade-da-agua-piora-em-todos-os-pontos-de-ipanema-leblon-e-flamengo-na-chegada-do-verao.html)
 
 Para citar: Playa Brasil, “¿Río o Búzios: dónde está más limpia el agua?”, https://playabrasil.com/preguntas/rio-o-buzios-donde-esta-mas-limpia-el-agua/, actualizado el 28/12/2026.

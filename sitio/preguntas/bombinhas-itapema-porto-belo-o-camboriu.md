@@ -45,10 +45,12 @@ Actualizado: 2026-12-28
 | Playa | Dentro del límite | Muestras | La más alta | Hoy |
 |---|---|---|---|---|
 | [Praia de Itapema](https://playabrasil.com/playas/itapema-praia-de-itapema/) | 78% | 256 | >24.196 | Con cuidado |
-| [Praia da Ilhota](https://playabrasil.com/playas/itapema-praia-da-ilhota/) | 72% | 32 | 24.196 | No te metas al agua |Las dos columnas no coinciden porque una muestra mala pesa cinco semanas en la calificación. El porcentaje de la ciudad suma todas sus muestras: las playas con más puntos de control pesan más.
+| [Praia da Ilhota](https://playabrasil.com/playas/itapema-praia-da-ilhota/) | 72% | 32 | 24.196 | No te metas al agua |
+
+Las dos columnas no coinciden porque una muestra mala pesa cinco semanas en la calificación. El porcentaje de la ciudad suma todas sus muestras: las playas con más puntos de control pesan más.
 
 ## Fuentes
 - [IMA, consulta de muestras por playa](https://balneabilidade.ima.sc.gov.br/)
-- [Playa Brasil, datos del día (INEA vía PraiaLimpa, CETESB, IMA y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
+- [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
 Para citar: Playa Brasil, “¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?”, https://playabrasil.com/preguntas/bombinhas-itapema-porto-belo-o-camboriu/, actualizado el 28/12/2026.

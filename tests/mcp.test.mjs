@@ -30,7 +30,7 @@ test('protocolo 2026-07-28: discover, cabeceras y errores', async () => {
 test('entradas rotas no tiran el servidor', async () => {
   for (const [m, c] of [['{', -32700], [[], -32600], [{jsonrpc: '2.0', id: 1}, -32600]]) assert.equal((await post(m)).b.error.code, c);
   assert.equal((await post({jsonrpc: '2.0', id: 1, method: 'tools/call', params: {name: 'toString'}})).b.error.code, -32602);
-  for (const a of [{}, {playa: 5}, {playa: 'Copa', fecha: 'ayer'}, {playa: 'Ipanema', fecha: '2020-01-01'}, {playa: 'Marte'}, {playa: 'Enseada', lugar: 'Bahia'}]) assert.equal((await usar('estado_playa', a)).isError, true, JSON.stringify(a));
+  for (const a of [{}, {playa: 5}, {playa: 'Copa', fecha: 'ayer'}, {playa: 'Ipanema', fecha: '2020-01-01'}, {playa: 'Marte'}, {playa: 'Enseada', lugar: 'Amazonas'}]) assert.equal((await usar('estado_playa', a)).isError, true, JSON.stringify(a));
 });
 test('respuestas', async () => {
   const i = await usar('estado_playa', {playa: 'praia de ipanema'}); assert.equal(i.structuredContent.playas.length, 1); assert.equal(i.structuredContent.playas[0].puntos.length, 3); assert.match(i.content[0].text, /Agua, muestra del \d{4}/);
@@ -38,7 +38,9 @@ test('respuestas', async () => {
   assert.equal((await usar('estado_playa', {playa: 'Enseada', lugar: 'Ubatuba'})).structuredContent.coincidencias, 1);
   const f = await usar('estado_playa', {playa: 'Florianópolis'}); assert.match(f.content[0].text, /mejores_playas/);
   const m = await usar('mejores_playas', {lugar: 'Búzios', fecha: 'mañana', limite: 3}); assert.equal(m.structuredContent.recomendadas.length, 3); assert.equal(m.structuredContent.fecha, D.clima.dias[1]); assert.ok(m.structuredContent.recomendadas.every(x => x.municipio === 'Armação dos Búzios' && x.puntaje != null));
-  const r = await usar('mejores_playas', {lugar: 'Rio de Janeiro', limite: 25}); assert.ok(r.structuredContent.recomendadas.every(x => x.veredicto !== 'no_apta')); assert.equal((await usar('mejores_playas', {lugar: 'Bahia'})).isError, true);
+  const r = await usar('mejores_playas', {lugar: 'Rio de Janeiro', limite: 25}); assert.ok(r.structuredContent.recomendadas.every(x => x.veredicto !== 'no_apta')); assert.equal((await usar('mejores_playas', {lugar: 'Amazonas'})).isError, true);
+  const ba = await usar('mejores_playas', {lugar: 'nordeste', limite: 25}); assert.ok(ba.structuredContent.evaluadas > 5); assert.ok(ba.structuredContent.recomendadas.every(x => ['BA', 'PE'].includes(x.estado)));
+  assert.match((await usar('historial_playa', {playa: 'Porto da Barra'})).content[0].text, /solo la calificación.*E\. coli/);
   assert.equal((await usar('cobertura', {})).structuredContent.lugares.reduce((n, l) => n + l.playas, 0), D.playas.length);
 });
 test('historial de muestras', async () => {
