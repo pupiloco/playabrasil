@@ -1,6 +1,6 @@
 # Playas de Río de Janeiro, 2026-12-28
 
-Actualizado 2026-12-28T10:49:59-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T10:55:04-03:00. Última muestra de agua: 2026-12-21.
 
 ## Río de Janeiro (RJ)
 

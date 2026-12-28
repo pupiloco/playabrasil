@@ -1,6 +1,6 @@
 # Vermelha, Río de Janeiro: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T10:49:59-03:00)
+- Día: 2026-12-28 (actualizado 2026-12-28T10:55:04-03:00)
 - Motivo: agua apta y con buen historial
 - Puntaje: 95 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)

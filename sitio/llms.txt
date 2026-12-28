@@ -2,7 +2,7 @@
 
 > Estado diario de 344 playas de Brasil: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-28. Actualizado 2026-12-28T10:49:59-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
+Día 2026-12-28. Actualizado 2026-12-28T10:55:04-03:00. Cobertura: ciudad de Río de Janeiro y Búzios (INEA), estado de San Pablo (CETESB) y estado de Santa Catarina (IMA). El resto de Brasil no está cubierto.
 
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de enterococos (Río y San Pablo) o de E. coli (Santa Catarina). Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
