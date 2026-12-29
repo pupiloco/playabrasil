@@ -1,6 +1,6 @@
 # Playas de Cabo de Santo Agostinho, 2026-12-29
 
-Actualizado 2026-12-29T16:57:05-03:00. Última muestra de agua: 2026-12-23.
+Actualizado 2026-12-29T17:06:22-03:00. Última muestra de agua: 2026-12-23.
 
 ## Cabo de Santo Agostinho (PE)
 
