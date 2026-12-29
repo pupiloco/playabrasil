@@ -2,7 +2,7 @@
 
 Antes de las 10:00 o después de las 14:00. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las 11:54. El 29/12/2026 el índice UV llega a 10; la OMS recomienda protegerse desde 3.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Hoy
 
@@ -36,4 +36,4 @@ En Búzios y en la costa abierta el viento suele crecer a la tarde. Si querés m
 - [OPS/OMS, recomendaciones para protegerse del sol](https://www.paho.org/es/noticias/29-12-2010-recomendaciones-oms-para-protegerse-rayos-solares)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿A qué hora conviene ir a la playa en Brasil?”, https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿A qué hora conviene ir a la playa en Brasil?”, https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil/, actualizado el 29/12/2026.

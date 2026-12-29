@@ -1,15 +1,15 @@
 {
- "corrida": "2026-12-28T23:36:19-03:00",
+ "corrida": "2026-12-29T00:14:53-03:00",
  "fuentes": {
   "boletines": {
    "ok": true,
-   "ultimo_ok": "2026-12-28",
+   "ultimo_ok": "2026-12-29",
    "detalle": "Boletines del 2026-12-21 y 2026-12-16"
   },
   "clima": {
    "ok": true,
-   "ultimo_ok": "2026-12-28",
-   "detalle": "215 zonas, del 2026-12-28 al 2027-01-04"
+   "ultimo_ok": "2026-12-29",
+   "detalle": "215 zonas, del 2026-12-29 al 2027-01-05"
   },
   "valores": {
    "ok": false,
@@ -18,27 +18,27 @@
   },
   "sp": {
    "ok": true,
-   "ultimo_ok": "2026-12-28",
+   "ultimo_ok": "2026-12-29",
    "detalle": "175 puntos al 2026-12-21: 116 aptos, 54 impropios, 5 sin control vigente"
   },
   "sc": {
    "ok": true,
-   "ultimo_ok": "2026-12-28",
+   "ultimo_ok": "2026-12-29",
    "detalle": "265 puntos al 2026-12-21: 199 aptos, 64 impropios, 2 sin control vigente"
   },
   "historial": {
    "ok": true,
-   "ultimo_ok": "2026-12-28",
-   "detalle": "35428 muestras guardadas, 34288 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +96)"
+   "ultimo_ok": "2026-12-29",
+   "detalle": "35428 muestras guardadas, 34288 con valor (Río y Búzios +0, San Pablo +0, Santa Catarina +0, demás estados +0)"
   },
   "resto": {
    "ok": true,
-   "ultimo_ok": "2026-12-28",
+   "ultimo_ok": "2026-12-29",
    "detalle": "501 playas en 11 estados; 55 sin ubicar"
   },
   "argentina": {
    "ok": true,
-   "ultimo_ok": "2026-12-28",
+   "ultimo_ok": "2026-12-29",
    "detalle": "102 playas en 8 provincias; último informe de CARU, 2026-12-21"
   }
  }

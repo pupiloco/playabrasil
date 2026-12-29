@@ -2,7 +2,7 @@
 
 De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 32 tienen todos los puntos aptos al 29/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 24 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Ranking completo
 
@@ -103,4 +103,4 @@ Es una foto del último boletín de cada organismo: el del estado o, en Espírit
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [Resolución CONAMA 274/2000, norma nacional de balneabilidad](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Anexo-1-Conama-274.pdf)
 
-Para citar: Playa Brasil, “¿Qué ciudades de Brasil tienen las playas más limpias?”, https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Qué ciudades de Brasil tienen las playas más limpias?”, https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia/, actualizado el 29/12/2026.

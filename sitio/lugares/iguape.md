@@ -1,6 +1,6 @@
 # Playas de Iguape, 2026-12-29
 
-Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-02-01.
+Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-02-01.
 
 ## Iguape (SP)
 

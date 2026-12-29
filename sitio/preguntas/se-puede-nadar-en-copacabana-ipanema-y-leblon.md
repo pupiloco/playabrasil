@@ -2,7 +2,7 @@
 
 Depende de la semana y del tramo. En el último control del INEA, del 21/12/2026, Copacabana dio aptos 3 de sus 4 puntos, Ipanema dio impropia en sus 3 puntos y Leblon dio impropia en sus 3 puntos. Hoy conviene no meterse al agua en Ipanema y Leblon. Cerca, Leme, Vermelha y Arpoador figuran aptas.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Punto por punto
 
@@ -41,4 +41,4 @@ En el balance anual de la Folha (noviembre de 2025 a octubre de 2026), Ipanema t
 - [Diário do Rio, 21/12/2026, sobre el relevamiento anual de la Folha de S.Paulo](https://diariodorio.com/meio-ambiente/2026/12/21/qualidade-da-agua-piora-em-todos-os-pontos-de-ipanema-leblon-e-flamengo-na-chegada-do-verao.html)
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 
-Para citar: Playa Brasil, “¿Se puede nadar en Copacabana, Ipanema y Leblon?”, https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Se puede nadar en Copacabana, Ipanema y Leblon?”, https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon/, actualizado el 29/12/2026.

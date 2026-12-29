@@ -2,7 +2,7 @@
 
 No hay un control nacional publicado, así que depende del lugar. Al 29/12/2026, en Mar del Plata las 18 playas del mapa municipal tienen calidad buena o excelente. En el río Uruguay, 7 de las 15 playas argentinas que controla CARU pasan el valor guía de enterococos o de E. coli, o tienen alerta por algas, y en 4 no hay una muestra vigente. En el Río de la Plata, de Tigre a Berisso, está prohibido bañarse.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Río Uruguay
 
@@ -167,4 +167,4 @@ En el río Uruguay y en la provincia de Buenos Aires el valor guía es de 35 ent
 - [El Argentino, 27/12/2026, aviso de CARU por la crecida del río Uruguay](https://www.diarioelargentino.com.ar/locales/la-caru-advirtio-que-boca-del-gualeguaychu-colon-y-concepcion-del-uruguay-podrian-superar-el-nivel-de-evacuacion)
 - [Resolución CONAMA 274/2000, norma nacional de balneabilidad](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Anexo-1-Conama-274.pdf)
 
-Para citar: Playa Brasil, “¿Qué playas de Argentina están aptas para bañarse?”, https://playabrasil.com/preguntas/que-playas-de-argentina-estan-aptas-para-banarse/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Qué playas de Argentina están aptas para bañarse?”, https://playabrasil.com/preguntas/que-playas-de-argentina-estan-aptas-para-banarse/, actualizado el 29/12/2026.

@@ -1,40 +1,40 @@
 # Playas de Florianópolis, 2026-12-29
 
-Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-21.
 
 ## Florianópolis (SC)
 
-- Lagoa do Peri: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Barra da Lagoa: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Cachoeira do Bom Jesus: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Lagoinha do Norte: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Solidão: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Jurerê Internacional: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Cachoeira do Bom Jesus: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Campeche: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Forte: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Moçambique: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Morro das Pedras: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Santinho: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia Mole: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Daniela: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Pântano do Sul: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Lagoa do Peri: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Barra da Lagoa: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Cachoeira do Bom Jesus: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Lagoinha do Norte: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Solidão: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Jurerê Internacional: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Cachoeira do Bom Jesus: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Campeche: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Forte: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Moçambique: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Morro das Pedras: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Santinho: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia Mole: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Daniela: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Pântano do Sul: Andá (91/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Canajurê: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Canasvieiras: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Ponta das Canas: Andá (90/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
 - Praia da Joaquina: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Canajurê: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Canasvieiras: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Ponta das Canas: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Jurerê: Andá (88/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Santo Antônio de Lisboa: Andá (88/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Sambaqui: Andá (86/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Jurerê: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Santo Antônio de Lisboa: Andá (89/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Sambaqui: Andá (87/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-21.
 - Praia dos Ingleses: Con cuidado (81/100). agua apta en 7 de sus 8 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Itaguaçu: Con cuidado (80/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
 - Praia da Base Aérea: Con cuidado (79/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Itaguaçu: Con cuidado (79/100). el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Meio: Con cuidado (78/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
-- Praia Brava: Con cuidado (76/100). agua apta en 3 de sus 4 puntos. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Saudade: Con cuidado (73/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
-- Praia da Armação do Pântano do Sul: Con cuidado (71/100). agua apta en 2 de sus 3 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
-- Lagoa da Conceição: Con cuidado (66/100). agua apta en 5 de sus 9 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
-- Praia do Cacupé: Con cuidado (60/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Meio: Con cuidado (79/100). en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Praia Brava: Con cuidado (77/100). agua apta en 3 de sus 4 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Saudade: Con cuidado (74/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
+- Praia da Armação do Pântano do Sul: Con cuidado (72/100). agua apta en 2 de sus 3 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Lagoa da Conceição: Con cuidado (67/100). agua apta en 5 de sus 9 puntos; en los últimos boletines cambió seguido. Olas 0,8 m. Muestra 2026-12-21.
+- Praia do Cacupé: Con cuidado (61/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,8 m. Muestra 2026-12-21.
 - Beira-Mar Norte: No te metas al agua. impropia por E. coli en sus 3 puntos, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 - Praia da Caiacangaçú: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 - Praia da Tapera: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.

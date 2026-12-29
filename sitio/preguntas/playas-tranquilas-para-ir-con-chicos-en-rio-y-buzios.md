@@ -2,7 +2,7 @@
 
 Las más reparadas del oleaje son Ferradura, Forno, Azeda, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río. Al 29/12/2026, tienen agua apta y sin alertas Ferradura, Forno, Vermelha, Azeda, Ossos, Tartaruga y Canto. Ferradura es una favorita de las familias, por el agua mansa y baja.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Estado de hoy
 
@@ -31,4 +31,4 @@ Las olas son una estimación por el tipo de playa y el pronóstico. En el lugar 
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 - [CDC, cómo visitar mares, lagos y ríos sin enfermarse](https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html)
 
-Para citar: Playa Brasil, “¿Qué playas de Río y Búzios son tranquilas para ir con chicos?”, https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Qué playas de Río y Búzios son tranquilas para ir con chicos?”, https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios/, actualizado el 29/12/2026.

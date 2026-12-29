@@ -2,7 +2,7 @@
 
 La mayoría. Al 29/12/2026, 51 de las 282 playas del nordeste que seguimos tienen agua impropia en todos sus puntos. Entre las más buscadas, dieron aptas en todos sus puntos, en las últimas tres semanas, Jericoacoara, Canoa Quebrada, Cumbuco, Praia do Futuro, Tambaú, Boa Viagem y Porto de Galinhas. El estado que peor viene es Bahía, con 45 de 125 puntos impropios.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Las más buscadas
 
@@ -68,4 +68,4 @@ La marea cambia mucho la playa en el nordeste: las piletas naturales de Porto de
 - [SEMACE, boletín semanal de Ceará con los criterios](https://www.ce.gov.br/semace/wp-content/uploads/sites/73/2024/10/Boletim-202410041-BOL3251187325439905130.pdf)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿Qué playas del nordeste de Brasil están aptas para nadar?”, https://playabrasil.com/preguntas/que-playas-del-nordeste-de-brasil-estan-aptas/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Qué playas del nordeste de Brasil están aptas para nadar?”, https://playabrasil.com/preguntas/que-playas-del-nordeste-de-brasil-estan-aptas/, actualizado el 29/12/2026.

@@ -2,7 +2,7 @@
 
 Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente. Para el 29/12/2026, las mejor ubicadas son Ferradura, Forno, Vermelha, Leme y Azeda.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Según lo que busques
 
@@ -28,4 +28,4 @@ El [mapa](https://playabrasil.com/) junta todo eso en un color y un puntaje por 
 - [Viaje na Viagem, guía de las playas de Búzios](https://www.viajenaviagem.com/destino/buzios/praias)
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 
-Para citar: Playa Brasil, “¿Cómo elegir a qué playa ir en Río y Búzios?”, https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Cómo elegir a qué playa ir en Río y Búzios?”, https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios/, actualizado el 29/12/2026.

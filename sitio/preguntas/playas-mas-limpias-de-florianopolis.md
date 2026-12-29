@@ -2,7 +2,7 @@
 
 Por las muestras de los últimos 12 meses, Praia do Moçambique, Praia Mole, Praia do Campeche, Praia da Lagoinha do Norte, Praia de Jurerê Internacional y Praia da Barra da Lagoa son las que más veces dieron dentro del límite. Hoy, 10 de las 41 playas controladas en Florianópolis están impropias en todos sus puntos.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Ranking de 12 meses
 
@@ -56,4 +56,4 @@ Todas, con el estado de hoy: [Florianópolis](https://playabrasil.com/lugares/fl
 - [IMA, consulta de muestras por playa](https://balneabilidade.ima.sc.gov.br/)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿Cuáles son las playas más limpias de Florianópolis?”, https://playabrasil.com/preguntas/playas-mas-limpias-de-florianopolis/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Cuáles son las playas más limpias de Florianópolis?”, https://playabrasil.com/preguntas/playas-mas-limpias-de-florianopolis/, actualizado el 29/12/2026.

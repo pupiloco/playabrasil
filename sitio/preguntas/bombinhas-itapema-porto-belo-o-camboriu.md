@@ -2,7 +2,7 @@
 
 Porto Belo. En los últimos 12 meses, el 89% de sus muestras dio dentro del límite, contra 88% en Balneário Camboriú, 81% en Bombinhas y 77% en Itapema. Son datos del IMA hasta el 29/12/2026. Dentro de cada ciudad la diferencia entre playas es grande.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Comparación
 
@@ -53,4 +53,4 @@ Las dos columnas no coinciden porque una muestra mala pesa cinco semanas en la c
 - [IMA, consulta de muestras por playa](https://balneabilidade.ima.sc.gov.br/)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?”, https://playabrasil.com/preguntas/bombinhas-itapema-porto-belo-o-camboriu/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?”, https://playabrasil.com/preguntas/bombinhas-itapema-porto-belo-o-camboriu/, actualizado el 29/12/2026.

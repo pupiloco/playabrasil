@@ -1,6 +1,6 @@
 # Playas de São João da Barra, 2026-12-29
 
-Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-15.
+Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-15.
 
 ## São João da Barra (RJ)
 

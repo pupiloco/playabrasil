@@ -2,7 +2,7 @@
 
 35 playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más. Entre ellas, Praia Grande (Governador Celso Ramos), Baleia (São Sebastião), Camburizinho (São Sebastião), Capricórnio (Caraguatatuba), Guaratuba (Bertioga) y Mocóca (Caraguatatuba). Son datos de CETESB e IMA hasta el 29/12/2026.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## La lista
 
@@ -55,4 +55,4 @@ Los boletines del INEA que leemos traen la calificación sin el valor medido, as
 - [IMA, consulta de muestras por playa](https://balneabilidade.ima.sc.gov.br/)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿Qué playas de Brasil están limpias todo el año?”, https://playabrasil.com/preguntas/que-playas-de-brasil-estan-limpias-todo-el-ano/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Qué playas de Brasil están limpias todo el año?”, https://playabrasil.com/preguntas/que-playas-de-brasil-estan-limpias-todo-el-ano/, actualizado el 29/12/2026.

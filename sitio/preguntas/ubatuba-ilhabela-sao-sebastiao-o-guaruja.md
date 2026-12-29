@@ -2,7 +2,7 @@
 
 São Sebastião. En los últimos 12 meses, el 91% de sus muestras dio hasta 100 enterococos, contra 88% en Ubatuba, 88% en Caraguatatuba, 85% en Ilhabela y 76% en Guarujá. Son datos de CETESB hasta el 29/12/2026. En São Sebastião está Maresias.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Comparación
 
@@ -68,4 +68,4 @@ Actualizado: 2026-12-28
 - [CETESB, resultados microbiológicos semanales](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?”, https://playabrasil.com/preguntas/ubatuba-ilhabela-sao-sebastiao-o-guaruja/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?”, https://playabrasil.com/preguntas/ubatuba-ilhabela-sao-sebastiao-o-guaruja/, actualizado el 29/12/2026.

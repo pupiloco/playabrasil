@@ -1,9 +1,9 @@
 # Playas de Valença, 2026-12-29
 
-Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-25.
 
 ## Valença (BA)
 
-- Guaibim: Andá (89/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-25.
+- Guaibim: Andá (90/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/valenca-ba/

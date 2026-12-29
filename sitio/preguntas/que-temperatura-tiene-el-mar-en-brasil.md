@@ -2,7 +2,7 @@
 
 Al 29/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Porto de Galinhas, 30 °C en Fortaleza, 30 °C en Guarujá, 29 °C en Salvador, 28 °C en Río de Janeiro, 27 °C en Bombinhas, 27 °C en Florianópolis, 24 °C en Imbituba y 24 °C en Búzios. Como referencia, desde 23 °C la mayoría se queda un rato en el agua sin problema.
 
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 
 ## Hoy, de más cálida a más fría
 
@@ -27,4 +27,4 @@ El valor sale del modelo de Open-Meteo para el mar cercano. En una bahía baja p
 ## Fuentes
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿Qué temperatura tiene el mar en Brasil hoy?”, https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil/, actualizado el 28/12/2026.
+Para citar: Playa Brasil, “¿Qué temperatura tiene el mar en Brasil hoy?”, https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil/, actualizado el 29/12/2026.
