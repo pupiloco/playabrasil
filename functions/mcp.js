@@ -1,6 +1,6 @@
 // Servidor MCP de Playa Brasil: Streamable HTTP, sin sesión, solo lectura y sin autenticación.
 // Atiende la revisión 2026-07-28 (sin handshake) y las anteriores (con initialize).
-import {BASE, VEREDICTO, EXPOSICION, REGION, evaluar, ordenar, buscar, enLugar, lugares, hoyBrasil, dias, corta, num, cardinal, ruta, lugarId, esAR, cuando} from '../sitio/criterio.js';
+import {BASE, VEREDICTO, EXPOSICION, REGION, evaluar, ordenar, buscar, enLugar, lugares, hoyBrasil, dias, corta, num, cardinal, ruta, lugarId, esAR, cuando, fechas} from '../sitio/criterio.js';
 import {porque, anual, textoAnual, LIMITES, BACTERIA, mil} from '../sitio/historial.js';
 
 const NUEVA = '2026-07-28', VIEJAS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'], K = 'io.modelcontextprotocol/';
@@ -74,7 +74,7 @@ const HACER = {
     const {r, txt} = elegir(D, a), {i, hoy, fecha} = indice(D, a.fecha);
     const x = r.slice(0, 6).map(b => ({b, e: evaluar(b, D.clima, i, hoy)}));
     const largo = ({b, e}) => [`## ${b.nombre}, ${b.municipio} (${REGION[b.region]}): ${VEREDICTO[e.v]}${e.puntaje != null ? ` (${e.puntaje}/100)` : ''}`, `Día evaluado: ${fecha}. Motivo: ${e.motivos.join('; ')}.`,
-      esAR(b) ? `Agua. ${b.url ? `${cuando(b)}Fuente: ${b.fuente}, ${b.url}` : 'No hay un análisis publicado.'}${b.texto ? ` ${b.texto}` : ''}` : `Agua, muestra del ${b.fecha} (${b.fuente}):`, ...b.puntos.slice(0, 12).map(p => `- ${p.nombre}: ${b.prohibido ? 'baño prohibido' : p.ok === 1 ? 'apto' : p.ok === 0 ? 'impropio' : 'sin muestra vigente'}${p.ult?.at(-1)?.[2] != null ? `. Última muestra: ${mil(p.ult.at(-1)[2])} ${BACTERIA[b.norma]} cada 100 ml (${corta(p.ult.at(-1)[0])})` : ''}${p.ult && porque(p.ult, b.norma) ? `. ${porque(p.ult, b.norma)}` : ''}`), textoAnual(b.anual, b.norma),
+      esAR(b) ? `Agua. ${b.url ? `${cuando(b)}Fuente: ${b.fuente}, ${b.url}` : 'No hay un análisis publicado.'}${b.texto ? ` ${b.texto}` : ''}` : `${fechas(b, D.fuentes ?? {}, D.corrida ?? fecha, hoyBrasil()).slice(0, -1).map(x => x.join(': ')).join('. ')} (${b.fuente}):`, ...b.puntos.slice(0, 12).map(p => `- ${p.nombre}: ${b.prohibido ? 'baño prohibido' : p.ok === 1 ? 'apto' : p.ok === 0 ? 'impropio' : 'sin muestra vigente'}${p.ult?.at(-1)?.[2] != null ? `. Última muestra: ${mil(p.ult.at(-1)[2])} ${BACTERIA[b.norma]} cada 100 ml (${corta(p.ult.at(-1)[0])})` : ''}${p.ult && porque(p.ult, b.norma) ? `. ${porque(p.ult, b.norma)}` : ''}`), textoAnual(b.anual, b.norma),
       `Controles anteriores (puntos aptos): ${b.historial.filter(h => typeof h[1] === 'number').map(h => `${corta(h[0])} ${Math.round(h[1] * 100)}%`).join(', ') || 'sin historial'}.`,
       (b.exposicion !== 'río' && b.exposicion !== 'lago') && `Mar: olas de ${num(e.ola)} m (${EXPOSICION[b.exposicion]}), período ${num(e.periodo, 0)} s, agua a ${num(e.agua)} °C.${e.marea.length ? ` Marea: ${e.marea.map(m => `${m[1]} ${m[0]}`).join(', ')}.` : ''}`,
       e.dia && `Clima: máxima ${num(e.dia.tmax, 0)} °C, sensación ${num(e.dia.sensacion, 0)} °C, lluvia ${e.dia.lluvia_prob}%, UV ${num(e.dia.uv, 0)}, ráfagas de ${num(e.dia.rafagas, 0)} km/h del ${cardinal(e.dia.viento_dir)}.${e.dia.sol ? ` Sol de ${e.dia.sol[0]} a ${e.dia.sol[1]}.` : ''}`, b.nota, `Más: ${BASE}${ruta(b)}`].filter(Boolean).join('\n');

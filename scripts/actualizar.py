@@ -167,6 +167,7 @@ def sc(): CRUDO["SC"] = json.loads(bajar(IMA, cuerpo=b"")); return estado_uf("SC
 
 
 # ---------- 6. los demás estados ----------
+LEIDAS = {}  # {fuente: [partes que se leyeron bien en esta corrida]}, para las que siguen con lo anterior si falla una parte
 def otros_estados():
     """Cada estado es independiente: si uno falla, queda su último dato bueno."""
     f = DATOS / "resto.json"; o = json.loads(f.read_text("utf-8")) if f.exists() else {}
@@ -183,7 +184,7 @@ def otros_estados():
     g.write_text("{\n" + ",\n".join(f" {json.dumps(k, ensure_ascii=False)}: {json.dumps(v)}" for k, v in sorted(coord.items())) + "\n}\n", "utf-8")
     for k, xs in paginas.items():
         pts, s = resto.con_coordenadas(k, xs, coord); sin += s
-        try: o[k] = agrupar(k, pts, o.get(k), 3, resto.ESTADOS[k][2])
+        try: o[k] = agrupar(k, pts, o.get(k), 3, resto.ESTADOS[k][2]); LEIDAS.setdefault("resto", []).append(k)
         except Exception as e: mal.append(f"{k}: {e}"[:160])
     escribir("resto.json", {k: o[k] for k in resto.ESTADOS if k in o})
     for a in mal: print(f"::notice title=resto::{a}")
@@ -196,7 +197,7 @@ def argentina_():
     f, g = DATOS / "argentina.json", DATOS / "caru.json"; abrir = lambda x: json.loads(x.read_text("utf-8")) if x.exists() else {}
     est, previo = abrir(g), abrir(f); d, avisos = argentina.correr(bajar, DATOS / "historial", previo, est, datetime.now(BRT).date().isoformat(), historial, playa_id)
     if sum(len(e["playas"]) for e in d.values()) < sum(len(e["playas"]) for e in previo.values()) * .6: raise ValueError("quedaron muchas menos playas que antes: " + "; ".join(avisos)[:300])
-    escribir("argentina.json", d); escribir("caru.json", est)
+    LEIDAS["argentina"] = est.pop("leidas"); escribir("argentina.json", d); escribir("caru.json", est)
     for a in avisos: print(f"::notice title=argentina::{a}")
     return f"{sum(len(e['playas']) for e in d.values())} playas en {len(d)} provincias; último informe de CARU, {est.get('ultimo', 's/d')}" + (f". {len(avisos)} avisos" if avisos else "")
 
@@ -377,11 +378,17 @@ def valores():
     raise ValueError("; ".join(errores)[:400])
 
 
+def anotar(fuentes, nombre, momento, detalle):
+    """Una lectura buena. «leido»: hora de la última lectura buena de la fuente («todo») o de cada una de sus partes."""
+    antes = fuentes.get(nombre, {}).get("leido", {})
+    fuentes[nombre] = dict(ok=True, ultimo_ok=momento[:10], detalle=detalle, leido=antes | {k: momento for k in LEIDAS.get(nombre, ["todo"])})
+
+
 def main():
     est, bien, hoy = leer("estado.json"), 0, datetime.now(BRT)
     for nombre, f in (("boletines", boletines), ("sp", sp), ("sc", sc), ("resto", otros_estados), ("argentina", argentina_), ("clima", clima), ("valores", valores), ("historial", guardar_historial)):
         try:
-            d = f(); est["fuentes"][nombre] = dict(ok=True, ultimo_ok=hoy.date().isoformat(), detalle=d); bien += 1; print("OK   ", nombre, d)
+            d = f(); anotar(est["fuentes"], nombre, hoy.isoformat(timespec="seconds"), d); bien += 1; print("OK   ", nombre, d)
         except Exception as e:
             est["fuentes"].setdefault(nombre, {"ultimo_ok": None}).update(ok=False, detalle=f"{type(e).__name__}: {e}"[:400])
             nivel = "notice" if nombre == "valores" else "warning"  # valores es opcional: el sitio del INEA casi nunca responde

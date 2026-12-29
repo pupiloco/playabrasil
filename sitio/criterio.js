@@ -35,11 +35,19 @@ export const cuando = b => b.prohibido || b.origen === 'costa' ? '' : b.origen =
 const larga = f => `${+f.slice(8, 10)}/${+f.slice(5, 7)}/${f.slice(0, 4)}`, FUENTE = {RJ: 'boletines', SP: 'sp', SC: 'sc'};
 /** «29/12/2026 a las 14:16», de la hora de la corrida. */
 export const momento = c => `${larga(c)} a las ${c.slice(11, 16)}`;
-/** De cuándo es cada dato de una playa: [título, texto]. La muestra de agua casi siempre es más vieja que el pronóstico. */
+/** Hora de la última vez que se pudo leer la fuente del agua de una playa. Vacío si se carga a mano. */
+export function leida(b, fuentes, corrida) {
+  if (b.origen === 'pub' || b.origen === 'costa') return '';
+  const k = esAR(b) ? 'argentina' : FUENTE[b.norma] ?? 'resto', F = fuentes?.[k];
+  return F?.leido?.[k === 'argentina' ? b.origen : k === 'resto' ? b.norma : 'todo'] ?? (!F || F.ok ? corrida : F.ultimo_ok ?? '');
+}
+const cuandoLeida = (c, corrida) => (c.length > 10 ? momento(c) : larga(c)) + (c.slice(0, 16) < corrida.slice(0, 16) ? ' (después no se pudo volver a leer)' : '');
+/** Dos fechas distintas: cuándo se buscaron los datos y de cuándo es el más nuevo que había. [[título, texto]] */
 export function fechas(b, fuentes, corrida, hoy) {
-  const n = dias(hoy, b.fecha), hace = n === 0 ? ', de hoy' : n > 0 ? `, hace ${n} ${n === 1 ? 'día' : 'días'}` : '', F = fuentes[esAR(b) ? 'argentina' : FUENTE[b.norma] ?? 'resto'], C = fuentes.clima;
-  const agua = b.prohibido ? 'baño prohibido, sin muestra' : b.origen === 'costa' ? 'sin un análisis publicado' : b.origen === 'mdp' ? cuando(b).replace('Dato', 'dato').replace('. ', '') : `${b.puntos.every(p => p.ok == null) ? 'último control' : b.origen === 'pub' ? 'dato' : 'muestra'} del ${larga(b.fecha)}${hace}`;
-  return [['Agua', agua + (F && !F.ok && F.ultimo_ok ? `. No se pudo volver a leer desde el ${larga(F.ultimo_ok)}` : '')], ['Mar y clima', C?.ok ? `actualizado el ${momento(corrida)}` : C?.ultimo_ok ? `actualizado el ${larga(C.ultimo_ok)}` : 's/d']];
+  const n = dias(hoy, b.fecha), hace = n === 0 ? ', de hoy' : n > 0 ? `, hace ${n} ${n === 1 ? 'día' : 'días'}` : '', c = leida(b, fuentes, corrida), C = fuentes.clima, m = C?.leido?.todo ?? (C?.ok ? corrida : C?.ultimo_ok ?? '');
+  const agua = b.prohibido ? [['Agua', 'baño prohibido, sin muestra']] : b.origen === 'costa' ? [['Agua', 'sin un análisis publicado']] : b.origen === 'pub' ? [['Agua', `dato cargado a mano, del ${larga(b.fecha)}${hace}`]]
+    : [...(c ? [['Agua actualizada', cuandoLeida(c, corrida)]] : []), b.origen === 'mdp' ? ['Dato más nuevo', cuando(b).slice(8, -2)] : [b.puntos.every(p => p.ok == null) ? 'Último control' : 'Muestra más nueva', larga(b.fecha) + hace]];
+  return [...agua, ['Mar y clima actualizados', m ? cuandoLeida(m, corrida) : 's/d']];
 }
 export const sinHistoria = b => b.prohibido || b.origen === 'costa' || (b.origen === 'pub' && !b.historial.length);
 /** «Mar del Plata, Provincia de Buenos Aires» o «Ubatuba, SP». */

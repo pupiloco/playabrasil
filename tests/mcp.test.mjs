@@ -34,7 +34,7 @@ test('entradas rotas no tiran el servidor', async () => {
   for (const a of [{}, {playa: 5}, {playa: 'Copa', fecha: 'ayer'}, {playa: 'Ipanema', fecha: '2020-01-01'}, {playa: 'Marte'}, {playa: 'Enseada', lugar: 'Amazonas'}]) assert.equal((await usar('estado_playa', a)).isError, true, JSON.stringify(a));
 });
 test('respuestas', async () => {
-  const i = await usar('estado_playa', {playa: 'praia de ipanema'}); assert.equal(i.structuredContent.playas.length, 1); assert.equal(i.structuredContent.playas[0].puntos.length, 3); assert.match(i.content[0].text, /Agua, muestra del \d{4}/);
+  const i = await usar('estado_playa', {playa: 'praia de ipanema'}); assert.equal(i.structuredContent.playas.length, 1); assert.equal(i.structuredContent.playas[0].puntos.length, 3); assert.match(i.content[0].text, /Agua actualizada: .*(Muestra más nueva|Último control): \d+\/\d+\/\d{4}/);
   const e = await usar('estado_playa', {playa: 'Enseada'}); assert.ok(e.structuredContent.coincidencias >= 3);
   assert.equal((await usar('estado_playa', {playa: 'Enseada', lugar: 'Ubatuba'})).structuredContent.coincidencias, 1);
   const f = await usar('estado_playa', {playa: 'Florianópolis'}); assert.match(f.content[0].text, /mejores_playas/);

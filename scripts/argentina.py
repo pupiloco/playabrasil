@@ -215,7 +215,7 @@ def ubicar_costa(xs, marcas, bajar):
 # ---------- armado ----------
 def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
     """Devuelve (datos por provincia, avisos). Cada fuente es independiente: si una falla, quedan sus playas de antes."""
-    avisos, nuevas = [], {}
+    avisos, nuevas = [], {}; estado["leidas"] = []
     viejas = {o: [(k, b) for k, e in previo.items() for b in e["playas"] if b["origen"] == o] for o in ("caru", "mdp", "pub")}
     base = lambda uf, n, m, **k: dict(id=playa_id(uf, m, n), nombre=n, municipio=m, **k)
 
@@ -260,6 +260,7 @@ def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
             ok, porque, al = decidir(ms, hoy); con = [m for m in ms if len(m) > 2 and m[1] is not None]
             f = con[-1][0] if ok is not None else ms[-1][0] if ms else hoy
             b.update(puntos=[dict(id="caru", nombre=b["nombre"], ll=b.pop("ll"), ok=ok, fecha=f)], porque=porque, alertas=al, historial=[[m[0], m[1]] for m in con][-12:])
+        estado["leidas"].append("caru")
     except Exception as e: avisos.append(f"CARU: {type(e).__name__}: {e}"[:220]); nuevas["caru"] = viejas["caru"]
 
     try:
@@ -275,6 +276,7 @@ def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
             b.update(puntos=[dict(id="osse", nombre=n, ll=[round(la, 5), round(lo, 5)], ok=ok, fecha=f)], historial=[[f, ok]] if ok is not None else [],
                      porque=f"calidad «{c.lower()}» según el municipio ({mes})" if ok == 0 else "", bien=f"calidad «{c.lower()}» según el municipio, {mes}")
             nuevas["mdp"].append(("BUE", b))
+        estado["leidas"].append("mdp")
     except Exception as e: avisos.append(f"Mar del Plata: {type(e).__name__}: {e}"[:220]); nuevas["mdp"] = viejas["mdp"]
 
     P = json.loads(PUBLICADOS.read_text("utf-8")); nuevas["pub"] = []
@@ -288,7 +290,7 @@ def correr(bajar, dir_, previo, estado, hoy, hist, playa_id):
         nuevas["pub"].append((x["prov"], b))
 
     C = json.loads(COSTA.read_text("utf-8"))["playas"]; ids = [(playa_id("BUE", x["municipio"], x["nombre"]), x) for x in C]; marcas = estado.setdefault("marcas", {}); nuevas["costa"] = []
-    try: estado["ciano"] = {"|".join(k): list(v) for k, v in leer_ciano(bajar(CIANO).decode("utf-8", "replace")).items()}
+    try: estado["ciano"] = {"|".join(k): list(v) for k, v in leer_ciano(bajar(CIANO).decode("utf-8", "replace")).items()}; estado["leidas"].append("ciano")
     except Exception as e: avisos.append(f"Cianosemáforo: {type(e).__name__}: {e}"[:160])
     ciano = {tuple(k.split("|")): v for k, v in estado.get("ciano", {}).items()}
     avisos += ubicar_costa([(i, x) for i, x in ids if "ciano" not in x], marcas, bajar)

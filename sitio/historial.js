@@ -1,6 +1,6 @@
 // Historial de muestras: por qué una playa está como está, gráfico y tabla. Lo usan el mapa, las páginas y el MCP.
 // Muestra: [fecha, calificación (1 apto, 0 impropio, 0.5 parcial, null), valor cada 100 ml (número, "<10", ">24196" o null), lluvia 0-3, E. coli, algas 0-2]. Las dos últimas, solo en el río Uruguay.
-import {ESTADO, LUGAR, esAR} from './criterio.js?v=0fc226b8';
+import {ESTADO, LUGAR, esAR} from './criterio.js?v=e3004af1';
 export const LIMITES = Object.fromEntries(Object.entries(LUGAR).map(([k, e]) => [k, e.lim]));
 export const BACTERIA = Object.fromEntries(Object.entries(LUGAR).map(([k, e]) => [k, e.bac]));
 const LLUVIA = ['sin lluvia', 'débil', 'moderada', 'intensa'];

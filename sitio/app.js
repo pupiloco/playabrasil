@@ -1,6 +1,6 @@
-import {VEREDICTO, ESTADO, esAR, enTexto, fechas, momento, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=0fc226b8';
-import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=0fc226b8';
-import {lista as origen} from './origen.js?v=0fc226b8';
+import {VEREDICTO, ESTADO, esAR, enTexto, fechas, momento, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=e3004af1';
+import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=e3004af1';
+import {lista as origen} from './origen.js?v=e3004af1';
 const $ = s => document.querySelector(s), GUIA = document.getElementById('guia')?.outerHTML ?? '', DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Agua sin dato'};
@@ -98,7 +98,7 @@ function filas() {
 }
 function lista() {
   const MD = PL.filter(b => !b.prohibido && b.origen !== 'costa' && b.origen !== 'mdp' && b.puntos.some(p => p.ok != null)), rs = [...new Set(MD.map(b => b.region))].map(k => [k, MD.filter(b => b.region === k).reduce((m, b) => b.fecha > m ? b.fecha : m, '')]), hace = x => edad(x) > 0 ? ` (hace ${edad(x)} ${edad(x) === 1 ? 'día' : 'días'})` : '';
-  const f = rs.length <= 4 ? `Agua medida: ${rs.map(([k, x]) => `${REGION[k]} ${corta(x)}${hace(x)}`).join(', ')}.` : `Último control de agua: entre el ${corta(rs.map(r => r[1]).sort()[0])} y el ${corta(rs.map(r => r[1]).sort().at(-1))}, según el lugar.`;
+  const f = `Buscamos análisis de agua nuevos el ${momento(corrida)}. ` + (rs.length <= 4 ? `Los últimos: ${rs.map(([k, x]) => `${REGION[k]} ${corta(x)}${hace(x)}`).join(', ')}.` : `Los más nuevos son de entre el ${corta(rs.map(r => r[1]).sort()[0])} y el ${corta(rs.map(r => r[1]).sort().at(-1))}, según el lugar.`);
   $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">Mejores${CL.dias[d] === hoy ? ' hoy' : ''}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
   <div class="aviso">${f}</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
   <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p><div id="app"></div>${GUIA}`;

@@ -26,11 +26,13 @@ test('el servicio sin conexión no tiene errores de sintaxis', () => { new Funct
 test('todo motivo de Brasil tiene su traducción al portugués', () => {
   for (const b of playas.filter(b => !esAR(b))) for (const p of [null, 0, 1]) for (const d of clima.dias.keys()) for (const v of [b.verano, 40]) for (const m of evaluar({...b, verano: v, historial: [['', 1], ['', 0], ['', 0]], puntos: b.puntos.map((x, i) => ({...x, ok: i ? x.ok : p}))}, clima, d, '2027-03-01').motivos) assert.ok(motivo(m), m);
 });
-test('fechas de cada dato', () => {
-  const F = Object.fromEntries(['boletines', 'sp', 'sc', 'resto', 'argentina', 'clima'].map(k => [k, {ok: true, ultimo_ok: '2026-12-29'}])), C = '2026-12-29T14:16:22-03:00', f = (id, fu = F) => fechas(L.find(b => b.id === id), fu, C, '2026-12-29').map(x => x[1]);
-  const x = L.find(b => b.norma === 'RJ' && b.puntos.some(p => p.ok != null)), [a, m] = f(x.id);
-  assert.match(a, /^muestra del \d+\/\d+\/\d{4}(, hace \d+ días?|, de hoy)?$/); assert.equal(m, 'actualizado el 29/12/2026 a las 14:16');
-  assert.equal(f('bue-mar-del-plata-varese')[0], 'dato de diciembre de 2026'); assert.match(f('bue-pinamar-carilo')[0], /^sin un análisis/); assert.match(f('sfe-santa-fe-costanera-este')[0], /prohibido/); assert.match(f('er-federacion-playa-grande')[0], /^muestra del 21\/12\/2026, hace 8 días$/);
-  const mal = f(x.id, {...F, boletines: {ok: false, ultimo_ok: '2026-12-27'}, clima: {ok: false, ultimo_ok: '2026-12-28'}}); assert.match(mal[0], /No se pudo volver a leer desde el 27\/12\/2026/); assert.equal(mal[1], 'actualizado el 28/12/2026');
-  for (const b of L) assert.doesNotMatch(JSON.stringify(fechas(b, F, C, '2026-12-29')), /undefined|null|NaN/);
+test('fechas de cada dato: cuándo se buscó y de cuándo es', () => {
+  const C = '2026-12-29T14:16:22-03:00', A = '2026-12-28T17:01:59-03:00', T = {ok: true, ultimo_ok: '2026-12-29', leido: {todo: C}}, F = {boletines: T, sp: T, sc: T, clima: T, resto: {ok: true, ultimo_ok: '2026-12-29', leido: {BA: C, CE: A}}, argentina: {ok: true, ultimo_ok: '2026-12-29', leido: {caru: A, mdp: C}}};
+  const f = (b, fu = F) => fechas(typeof b === 'string' ? L.find(x => x.id === b) : b, fu, C, '2026-12-29').map(x => x.join(': ')).join(' | '), x = L.find(b => b.norma === 'RJ' && b.puntos.some(p => p.ok != null));
+  assert.match(f(x), /^Agua actualizada: 29\/12\/2026 a las 14:16 \| Muestra más nueva: \d+\/\d+\/\d{4}(, hace \d+ días?|, de hoy)? \| Mar y clima actualizados: 29\/12\/2026 a las 14:16$/);
+  assert.match(f('er-federacion-playa-grande'), /^Agua actualizada: 28\/12\/2026 a las 17:01 \(después no se pudo volver a leer\) \| Muestra más nueva: 21\/12\/2026, hace 8 días \|/);
+  assert.match(f('bue-mar-del-plata-varese'), /14:16 \| Dato más nuevo: diciembre de 2026 \|/); assert.match(f('bue-pinamar-carilo'), /^Agua: sin un análisis/); assert.match(f('sfe-santa-fe-costanera-este'), /prohibido/);
+  assert.match(f({...x, norma: 'CE'}), /28\/12\/2026 a las 17:01 \(después/); assert.doesNotMatch(f({...x, norma: 'BA'}), /después/);
+  assert.match(f(x, {...F, boletines: {ok: false, ultimo_ok: '2026-12-27'}}), /^Agua actualizada: 27\/12\/2026 \(después/); // datos guardados de antes, sin la hora
+  for (const b of L) assert.doesNotMatch(f(b), /undefined|null|NaN/);
 });

@@ -92,7 +92,7 @@ class Corrida(unittest.TestCase):
             mc = next(b for b in P.values() if b["nombre"] == "Monte Caseros"); self.assertEqual(mc["puntos"][0]["ok"], 0); self.assertEqual(mc["puntos"][0]["ll"], [-30.25, -57.63])
             nan = next(b for b in P.values() if b["nombre"] == "Ñandubaysal"); self.assertIn("crecido", nan["alertas"][0])
             self.assertEqual(sum(b["puntos"][0]["ok"] == 0 for b in P.values() if b["origen"] == "mdp"), 1)
-            self.assertEqual(est["ultimo"], "2026-12-21")
+            self.assertEqual(est["ultimo"], "2026-12-21"); self.assertEqual(est["leidas"], ["caru", "mdp", "ciano"])
             costa = {b["nombre"]: b for b in P.values() if b["origen"] == "costa"}; self.assertEqual(len(costa), len(LUGARES))
             self.assertEqual(costa["La Balandra"]["puntos"][0]["ok"], 0); self.assertIn("sin riesgo al 22/12", costa["La Balandra"]["porque"]); self.assertIsNone(costa["Atalaya"]["puntos"][0]["ok"]); self.assertIsNone(costa["Pinamar"]["puntos"][0]["ok"])
             self.assertIn(costa["Cariló"]["id"], est["marcas"])
@@ -101,7 +101,7 @@ class Corrida(unittest.TestCase):
             m = json.loads((Path(d) / "mar-del-plata-bue.json").read_text())["playas"]; self.assertTrue(all(len(p["osse"]["m"]) == 1 for p in m.values()))
             # Si CARU y OSSE se caen, quedan sus playas
             def cae(u, *_): raise OSError("caído")
-            r2, av = self.correr(d, cae, json.loads(json.dumps(r)), est); self.assertEqual({k: len(v["playas"]) for k, v in r2.items()}, {k: len(v["playas"]) for k, v in r.items()}); self.assertEqual(len(av), 3)
+            r2, av = self.correr(d, cae, json.loads(json.dumps(r)), est); self.assertEqual({k: len(v["playas"]) for k, v in r2.items()}, {k: len(v["playas"]) for k, v in r.items()}); self.assertEqual(len(av), 3); self.assertEqual(est["leidas"], [])
             self.assertEqual(r2, self.correr(d, cae, json.loads(json.dumps(r2)), est)[0])
 
     def test_publicados(self):

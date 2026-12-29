@@ -1,4 +1,4 @@
-import contextlib, io, sys, unittest
+import contextlib, io, sys, unittest, unittest.mock
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import actualizar as a
@@ -130,6 +130,13 @@ class Corrida(unittest.TestCase):
                 self.assertEqual(a.leer("clima.json"), cl); self.assertFalse(a.leer("estado.json")["fuentes"]["clima"]["ok"])
                 a.bajar = lambda *_, **__: (_ for _ in ()).throw(OSError("todo caído")); self.assertEqual(a.main(), 1); self.assertEqual(a.leer("boletines.json"), h)
             finally: a.DATOS, a.bajar = orig, bajar
+
+
+class Lecturas(unittest.TestCase):
+    def test_hora_de_cada_parte(self):
+        with unittest.mock.patch.dict(a.LEIDAS, {"resto": ["BA", "CE"]}, clear=True):
+            f = {}; a.anotar(f, "resto", "2026-12-28T17:00:00-03:00", "x"); a.LEIDAS["resto"] = ["BA"]; a.anotar(f, "resto", "2026-12-29T17:00:00-03:00", "x"); a.anotar(f, "sp", "2026-12-29T17:00:00-03:00", "x")
+        self.assertEqual(f["resto"]["leido"], {"BA": "2026-12-29T17:00:00-03:00", "CE": "2026-12-28T17:00:00-03:00"}); self.assertEqual(f["sp"]["leido"], {"todo": "2026-12-29T17:00:00-03:00"})
 
 
 if __name__ == "__main__": unittest.main()
