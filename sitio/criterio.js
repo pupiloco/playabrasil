@@ -32,6 +32,15 @@ export const num = (x, n = 1) => x == null ? 's/d' : x.toFixed(n).replace('.', '
 const MES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
 /** Cuándo se midió, para Argentina: Mar del Plata informa solo el mes. */
 export const cuando = b => b.prohibido || b.origen === 'costa' ? '' : b.origen === 'mdp' ? `Dato de ${MES[+b.fecha.slice(5, 7) - 1]} de ${b.fecha.slice(0, 4)}. ` : `Dato del ${+b.fecha.slice(8)}/${+b.fecha.slice(5, 7)}/${b.fecha.slice(0, 4)}. `;
+const larga = f => `${+f.slice(8, 10)}/${+f.slice(5, 7)}/${f.slice(0, 4)}`, FUENTE = {RJ: 'boletines', SP: 'sp', SC: 'sc'};
+/** «29/12/2026 a las 14:16», de la hora de la corrida. */
+export const momento = c => `${larga(c)} a las ${c.slice(11, 16)}`;
+/** De cuándo es cada dato de una playa: [título, texto]. La muestra de agua casi siempre es más vieja que el pronóstico. */
+export function fechas(b, fuentes, corrida, hoy) {
+  const n = dias(hoy, b.fecha), hace = n === 0 ? ', de hoy' : n > 0 ? `, hace ${n} ${n === 1 ? 'día' : 'días'}` : '', F = fuentes[esAR(b) ? 'argentina' : FUENTE[b.norma] ?? 'resto'], C = fuentes.clima;
+  const agua = b.prohibido ? 'baño prohibido, sin muestra' : b.origen === 'costa' ? 'sin un análisis publicado' : b.origen === 'mdp' ? cuando(b).replace('Dato', 'dato').replace('. ', '') : `${b.puntos.every(p => p.ok == null) ? 'último control' : b.origen === 'pub' ? 'dato' : 'muestra'} del ${larga(b.fecha)}${hace}`;
+  return [['Agua', agua + (F && !F.ok && F.ultimo_ok ? `. No se pudo volver a leer desde el ${larga(F.ultimo_ok)}` : '')], ['Mar y clima', C?.ok ? `actualizado el ${momento(corrida)}` : C?.ultimo_ok ? `actualizado el ${larga(C.ultimo_ok)}` : 's/d']];
+}
 export const sinHistoria = b => b.prohibido || b.origen === 'costa' || (b.origen === 'pub' && !b.historial.length);
 /** «Mar del Plata, Provincia de Buenos Aires» o «Ubatuba, SP». */
 export const enTexto = b => esAR(b) ? (b.norma === 'CABA' || b.municipio === REGION[b.norma] ? REGION[b.norma] : `${b.municipio}, ${REGION[b.norma]}`) : `${b.municipio}, ${b.uf}`;
