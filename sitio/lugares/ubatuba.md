@@ -1,6 +1,6 @@
 # Playas de Ubatuba, 2026-12-29
 
-Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-29T16:57:05-03:00. Última muestra de agua: 2026-12-20.
 
 ## Ubatuba (SP)
 
@@ -29,12 +29,12 @@ Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-20.
 - Vermelha do Norte: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
 - Fortaleza: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
 - Lagoinha: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
-- Dura: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- Dura: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
 - Santa Rita: Con cuidado (82/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
 - Lázaro: Con cuidado (78/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
-- Enseada: Con cuidado (77/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
-- Picinguaba: Con cuidado (77/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
-- Rio Itamambuca: Con cuidado (75/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- Enseada: Con cuidado (76/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- Picinguaba: Con cuidado (76/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- Rio Itamambuca: Con cuidado (74/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
 - Itaguá: No te metas al agua. impropia por enterococos en sus 2 puntos, según el control del 20/12. Olas 1,0 m. Muestra 2026-12-20.
 - Perequê-Mirim: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 1,0 m. Muestra 2026-12-20.
 

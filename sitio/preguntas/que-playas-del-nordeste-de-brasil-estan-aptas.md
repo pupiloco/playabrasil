@@ -24,7 +24,7 @@ Actualizado: 2026-12-29
 | [Atalaia, Aracaju](https://playabrasil.com/playas/se-aracaju-praia-de-atalaia-velha/) | Andá | 1 de 1 | 21/12/2026 | 30 °C |
 | [Praia do Forte, Bahía](https://playabrasil.com/playas/ba-mata-de-sao-joao-praia-do-forte/) | Andá | 1 de 1 | 25/12/2026 | 29 °C |
 | [Porto da Barra, Salvador](https://playabrasil.com/playas/ba-salvador-porto-da-barra/) | No te metas al agua | 0 de 1 | 25/12/2026 | 29 °C |
-| [Morro de São Paulo, Segunda Praia](https://playabrasil.com/playas/ba-cairu-2a-praia-de-morro-de-sao-paulo/) | Andá | 1 de 1 | 25/12/2026 | 29 °C |
+| [Morro de São Paulo, Segunda Praia](https://playabrasil.com/playas/ba-cairu-2a-praia-de-morro-de-sao-paulo/) | Con cuidado | 1 de 1 | 25/12/2026 | 29 °C |
 | [Itacaré, Bahía](https://playabrasil.com/playas/ba-itacare-concha/) | No te metas al agua | 0 de 1 | 25/12/2026 | 29 °C |
 | [Trancoso (Nativos), Bahía](https://playabrasil.com/playas/ba-porto-seguro-nativos/) | Andá | 1 de 1 | 25/12/2026 | 28 °C |
 | [Arraial d'Ajuda, Bahía](https://playabrasil.com/playas/ba-porto-seguro-aracaipe/) | Andá | 1 de 1 | 25/12/2026 | 28 °C |

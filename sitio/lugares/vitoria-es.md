@@ -1,6 +1,6 @@
 # Playas de Vitória, 2026-12-29
 
-Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-29T16:57:05-03:00. Última muestra de agua: 2026-12-21.
 
 ## Vitória (ES)
 
@@ -16,7 +16,7 @@ Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-21.
 - Praia do Nenel (Ilha do Boi): Andá (93/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
 - Praia Grande (Ilha do Boi): Andá (93/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-21.
 - Praia de Camburi (Jardim da Penha): Con cuidado (78/100). agua apta en 3 de sus 4 puntos. Olas 0,8 m. Muestra 2026-12-21.
-- Praia de Santa Helena (Enseada do Suá): Con cuidado (74/100). agua apta en 2 de sus 3 puntos. Olas 0,8 m. Muestra 2026-12-21.
+- Praia de Santa Helena (Enseada do Suá): Con cuidado (73/100). agua apta en 2 de sus 3 puntos. Olas 0,8 m. Muestra 2026-12-21.
 - Praia de Jesus de Nazareth (Jesus de Nazareth): No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 - Praia de Santo Antônio (Santo Antônio): No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.
 - Praia do Canal de Camburi (Santa Luíza): No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 21/12. Olas 0,8 m. Muestra 2026-12-21.

@@ -1,13 +1,13 @@
 # Playas de Itanhaém, 2026-12-29
 
-Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-29T16:57:05-03:00. Última muestra de agua: 2026-12-20.
 
 ## Itanhaém (SP)
 
 - Sonho: Con cuidado (69/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
 - Jardim São Fernando: Con cuidado (67/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
-- Praia dos Pescadores: Con cuidado (67/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
-- Suarão: Con cuidado (66/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
+- Praia dos Pescadores: Con cuidado (66/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
+- Suarão: Con cuidado (65/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
 - Balneário Gaivota: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 1,3 m. Muestra 2026-12-20.
 - Balneário Jd Regina: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 1,3 m. Muestra 2026-12-20.
 - Campos Elíseos: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 1,3 m. Muestra 2026-12-20.

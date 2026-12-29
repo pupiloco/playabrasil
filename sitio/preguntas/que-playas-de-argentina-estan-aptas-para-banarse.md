@@ -11,7 +11,7 @@ Actualizado: 2026-12-29
 | [Ñandubaysal](https://playabrasil.com/playas/er-gualeguaychu-nandubaysal/) | Gualeguaychú | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 1 muestra reciente, y la regla pide 5 |
 | [Playa Las Palmeras](https://playabrasil.com/playas/er-concordia-playa-las-palmeras/) | Concordia | Con cuidado | hay cianobacterias en alerta 1: enjuagate con agua limpia al salir; lluvia: esperá 24 horas |
 | [Playa Sol](https://playabrasil.com/playas/er-concordia-playa-sol/) | Concordia | Con cuidado | la última muestra dio 39 enterococos, más del valor guía; lluvia: esperá 24 horas |
-| [Balneario San José](https://playabrasil.com/playas/er-san-jose-balneario-san-jose/) | San José | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 2 muestras recientes, y la regla pide 5; el 22/12 no se pudo tomar la muestra |
+| [Balneario San José](https://playabrasil.com/playas/er-san-jose-balneario-san-jose/) | San José | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 2 muestras recientes, y la regla pide 5; el 22/12 no se pudo tomar la muestra; lluvia: esperá 24 horas |
 | [Banco Pelay](https://playabrasil.com/playas/er-concepcion-del-uruguay-banco-pelay/) | Concepción del Uruguay | Sin dato | en la visita del 8/12 no se pudo tomar la muestra: condiciones adversas o inseguras |
 | [Playa Los Médicos](https://playabrasil.com/playas/er-concordia-playa-los-medicos/) | Concordia | Sin dato | no hay una muestra vigente (la última es del 25/3/2026) |
 | [Playa Nebel](https://playabrasil.com/playas/er-concordia-playa-nebel/) | Concordia | Sin dato | no hay una muestra vigente (la última es del 16/3/2026) |
@@ -116,8 +116,8 @@ La Fundación Ecológica Pinamar toma muestras todos los meses para el programa 
 | [Playa Municipal](https://playabrasil.com/playas/bue-berisso-playa-municipal/) | Berisso | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Punta Lara, La Pérgola](https://playabrasil.com/playas/bue-ensenada-punta-lara-la-pergola/) | Ensenada | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Punta Lara, Parador 4](https://playabrasil.com/playas/bue-ensenada-punta-lara-parador-4/) | Ensenada | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
-| [Atalaya](https://playabrasil.com/playas/bue-magdalena-atalaya/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12 |
-| [Balneario Magdalena](https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12 |
+| [Atalaya](https://playabrasil.com/playas/bue-magdalena-atalaya/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12; lluvia: esperá 24 horas |
+| [Balneario Magdalena](https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12; lluvia: esperá 24 horas |
 | [Punta del Indio](https://playabrasil.com/playas/bue-punta-indio-punta-del-indio/) | Punta Indio | Sin dato | no encontramos un análisis de agua publicado |
 | [Ribera de Quilmes](https://playabrasil.com/playas/bue-quilmes-ribera-de-quilmes/) | Quilmes | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Costa de San Isidro](https://playabrasil.com/playas/bue-san-isidro-costa-de-san-isidro/) | San Isidro | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |

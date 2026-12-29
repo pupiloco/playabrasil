@@ -1,10 +1,10 @@
 # Playas de Praia Grande, 2026-12-29
 
-Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-29T16:57:05-03:00. Última muestra de agua: 2026-12-20.
 
 ## Praia Grande (SP)
 
-- Ocian: Con cuidado (71/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
+- Ocian: Con cuidado (70/100). en los últimos boletines cambió seguido; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-20.
 - Aviação: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 1,3 m. Muestra 2026-12-20.
 - Balneario Flórida: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 1,3 m. Muestra 2026-12-20.
 - Boqueirão: No te metas al agua. impropia por enterococos en su único punto, según el control del 20/12. Olas 1,3 m. Muestra 2026-12-20.

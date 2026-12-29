@@ -1,12 +1,12 @@
 # Playas de Saquarema, 2026-12-29
 
-Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-09.
+Actualizado 2026-12-29T16:57:05-03:00. Última muestra de agua: 2026-12-09.
 
 ## Saquarema (RJ)
 
-- Boqueirão: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
-- Gravatá: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
-- Itaúna: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
-- Saquarema: Andá (91/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
+- Boqueirão: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
+- Gravatá: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
+- Itaúna: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
+- Saquarema: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-09.
 
 Fuente: https://playabrasil.com/lugares/saquarema-rj/
