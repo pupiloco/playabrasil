@@ -116,7 +116,7 @@ class Otros(unittest.TestCase):
 class Corrida(unittest.TestCase):
     def test_fuente_caida_conserva_datos(self):
         import tempfile, shutil
-        orig, bajar = a.DATOS, a.bajar
+        orig, bajar = a.DATOS, a.bajar; p = unittest.mock.patch.object(a.time, "sleep"); p.start(); self.addCleanup(p.stop)
         with tempfile.TemporaryDirectory() as t, contextlib.redirect_stdout(io.StringIO()):
             shutil.copytree(orig, t, dirs_exist_ok=True); a.DATOS = Path(t)
             try:
