@@ -4,12 +4,12 @@
  "limites": null,
  "playas": {
  "ce-aracati-canoa-quebrada": {
-  "da39a3ee": {"n": "Canoa Quebrada", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Canoa Quebrada", "m": [["2026-11-24",1],["2026-12-28",1]]}
  },
  "ce-aracati-majorlandia": {
-  "da39a3ee": {"n": "Majorlândia", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Majorlândia", "m": [["2026-11-24",1],["2026-12-28",1]]}
  },
  "ce-aracati-quixaba": {
-  "da39a3ee": {"n": "Quixaba", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Quixaba", "m": [["2026-11-24",1],["2026-12-28",1]]}
  }
 }}

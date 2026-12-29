@@ -1,11 +1,11 @@
 # Playas de Conde, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-25.
 
 ## Conde (BA)
 
-- Barra de Itariri: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-25.
-- Siribinha: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-25.
-- Sítio do Conde: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-25.
+- Barra de Itariri: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-25.
+- Siribinha: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-25.
+- Sítio do Conde: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/conde-ba/

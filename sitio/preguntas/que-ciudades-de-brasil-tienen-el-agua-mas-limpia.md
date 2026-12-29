@@ -1,6 +1,6 @@
 # ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 86 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 32 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 24 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
+De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 32 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 24 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
 Actualizado: 2026-12-28
 
@@ -46,10 +46,12 @@ Actualizado: 2026-12-28
 | [João Pessoa](https://playabrasil.com/lugares/joao-pessoa-pb/) | 89% | 16 de 18 | PB |
 | [Balneário Rincão](https://playabrasil.com/lugares/balneario-rincao/) | 88% | 7 de 8 | SC |
 | [Aracruz](https://playabrasil.com/lugares/aracruz-es/) | 88% | 7 de 8 | ES |
+| [Linhares](https://playabrasil.com/lugares/linhares-es/) | 88% | 7 de 8 | ES |
 | [Casimiro de Abreu e Unamar (Cabo Frio)](https://playabrasil.com/lugares/casimiro-de-abreu-e-unamar-cabo-frio-rj/) | 88% | 7 de 8 | RJ |
 | [São Sebastião](https://playabrasil.com/lugares/sao-sebastiao/) | 87% | 26 de 30 | SP |
 | [São Luís](https://playabrasil.com/lugares/sao-luis-ma/) | 86% | 12 de 14 | MA |
 | [Balneário Gaivota](https://playabrasil.com/lugares/balneario-gaivota/) | 86% | 6 de 7 | SC |
+| [Maceió](https://playabrasil.com/lugares/maceio-al/) | 83% | 15 de 18 | AL |
 | [Balneário Arroio do Silva](https://playabrasil.com/lugares/balneario-arroio-do-silva/) | 83% | 5 de 6 | SC |
 | [Porto Belo](https://playabrasil.com/lugares/porto-belo/) | 83% | 5 de 6 | SC |
 | [Camaçari](https://playabrasil.com/lugares/camacari-ba/) | 83% | 5 de 6 | BA |
@@ -63,7 +65,6 @@ Actualizado: 2026-12-28
 | [Guarujá](https://playabrasil.com/lugares/guaruja/) | 75% | 9 de 12 | SP |
 | [Vitória](https://playabrasil.com/lugares/vitoria-es/) | 74% | 20 de 27 | ES |
 | [Maragogi](https://playabrasil.com/lugares/maragogi-al/) | 73% | 8 de 11 | AL |
-| [Maceió](https://playabrasil.com/lugares/maceio-al/) | 72% | 13 de 18 | AL |
 | [Palhoça](https://playabrasil.com/lugares/palhoca/) | 71% | 5 de 7 | SC |
 | [Ilhéus](https://playabrasil.com/lugares/ilheus-ba/) | 69% | 9 de 13 | BA |
 | [Vera Cruz](https://playabrasil.com/lugares/vera-cruz-ba/) | 67% | 8 de 12 | BA |

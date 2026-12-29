@@ -1,9 +1,9 @@
 # Playas de Paulo Lopes, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-21.
 
 ## Paulo Lopes (SC)
 
-- Praia da Guarda do Embaú: Con cuidado (92/100). lluvia: esperá 24 horas. Olas 0,7 m. Muestra 2026-12-21.
+- Praia da Guarda do Embaú: Con cuidado (90/100). lluvia: esperá 24 horas. Olas 0,7 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/paulo-lopes/

@@ -1,11 +1,11 @@
 # Playas de Caucaia, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-11-24.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-28.
 
 ## Caucaia (CE)
 
-- Cumbuco: Con cuidado (85/100). la medición tiene más de 3 semanas. Olas 1,3 m. Muestra 2026-11-24.
-- Icaraí: Con cuidado (85/100). la medición tiene más de 3 semanas. Olas 1,3 m. Muestra 2026-11-24.
-- Tabuba: Con cuidado (85/100). la medición tiene más de 3 semanas. Olas 1,3 m. Muestra 2026-11-24.
+- Cumbuco: Andá (84/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-28.
+- Icaraí: Andá (84/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-28.
+- Tabuba: Andá (84/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/caucaia-ce/

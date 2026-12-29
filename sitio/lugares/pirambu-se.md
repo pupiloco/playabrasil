@@ -1,9 +1,9 @@
 # Playas de Pirambu, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-12-22.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-22.
 
 ## Pirambu (SE)
 
-- Praia de Pirambu: Andá (89/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
+- Praia de Pirambu: Andá (90/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-22.
 
 Fuente: https://playabrasil.com/lugares/pirambu-se/

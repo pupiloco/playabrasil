@@ -8,11 +8,11 @@ Actualizado: 2026-12-28
 
 | Ciudad | Agua | Olas |
 |---|---|---|
-| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 30,6 °C | 0,8 m |
+| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 30,6 °C | 0,9 m |
 | [Ipojuca](https://playabrasil.com/lugares/ipojuca-pe/) | 29,8 °C | 1,2 m |
 | [Fortaleza](https://playabrasil.com/lugares/fortaleza-ce/) | 29,7 °C | 1,4 m |
 | [Guarujá](https://playabrasil.com/lugares/guaruja/) | 29,4 °C | 1,2 m |
-| [Salvador](https://playabrasil.com/lugares/salvador-ba/) | 28,6 °C | 1,0 m |
+| [Salvador](https://playabrasil.com/lugares/salvador-ba/) | 28,6 °C | 1,1 m |
 | [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 27,3 °C | 0,8 m |
 | [Bombinhas](https://playabrasil.com/lugares/bombinhas/) | 27,1 °C | 0,9 m |
 | [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 26,9 °C | 0,7 m |

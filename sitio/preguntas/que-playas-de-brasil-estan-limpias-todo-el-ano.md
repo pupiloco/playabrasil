@@ -25,14 +25,14 @@ Actualizado: 2026-12-28
 | [Praia da Barra de Ibiraquera](https://playabrasil.com/playas/imbituba-praia-da-barra-de-ibiraquera/) | Imbituba | 32 | 677 | Andá |
 | [Praia da Vigia](https://playabrasil.com/playas/garopaba-praia-da-vigia/) | Garopaba | 32 | 767 | Andá |
 | [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | Balneário Camboriú | 32 | 617 | Con cuidado |
-| [Praia de Itapirubá](https://playabrasil.com/playas/laguna-praia-de-itapiruba/) | Laguna | 32 | 355 | Andá |
+| [Praia de Itapirubá](https://playabrasil.com/playas/laguna-praia-de-itapiruba/) | Laguna | 32 | 355 | Con cuidado |
 | [Praia de Quatro Ilhas](https://playabrasil.com/playas/bombinhas-praia-de-quatro-ilhas/) | Bombinhas | 32 | 691 | Andá |
 | [Praia do Arroio Corrente](https://playabrasil.com/playas/jaguaruna-praia-do-arroio-corrente/) | Jaguaruna | 32 | 487 | Andá |
 | [Praia do Atalaia](https://playabrasil.com/playas/itajai-praia-do-atalaia/) | Itajaí | 32 | 771 | Con cuidado |
-| [Praia do Cardoso](https://playabrasil.com/playas/laguna-praia-do-cardoso/) | Laguna | 32 | 399 | Andá |
+| [Praia do Cardoso](https://playabrasil.com/playas/laguna-praia-do-cardoso/) | Laguna | 32 | 399 | Con cuidado |
 | [Praia do Cerro](https://playabrasil.com/playas/barra-velha-praia-do-cerro/) | Barra Velha | 32 | 145 | Con cuidado |
 | [Praia do Estaleiro](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleiro/) | Balneário Camboriú | 32 | 98 | Con cuidado |
-| [Praia do Gi](https://playabrasil.com/playas/laguna-praia-do-gi/) | Laguna | 32 | 350 | Andá |
+| [Praia do Gi](https://playabrasil.com/playas/laguna-praia-do-gi/) | Laguna | 32 | 350 | Con cuidado |
 | [Praia do Mariscal](https://playabrasil.com/playas/bombinhas-praia-do-mariscal/) | Bombinhas | 32 | 771 | Andá |
 | [Praia do Moçambique](https://playabrasil.com/playas/florianopolis-praia-do-mocambique/) | Florianópolis | 32 | 110 | Andá |
 | [Praia do Morro dos Conventos](https://playabrasil.com/playas/ararangua-praia-do-morro-dos-conventos/) | Araranguá | 32 | 500 | Con cuidado |

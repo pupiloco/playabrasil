@@ -4,43 +4,43 @@
  "limites": null,
  "playas": {
  "al-maceio-praia-da-avenida": {
-  "ea8befab": {"n": "Av. Assis Chateaubriand, interseção com a Rua Barão de Anadia", "m": [["2026-12-14",0]]},
-  "fbadcc2b": {"n": "Av. da Paz, frente ao Posto SHELL", "m": [["2026-12-14",0]]}
+  "ea8befab": {"n": "Av. Assis Chateaubriand, interseção com a Rua Barão de Anadia", "m": [["2026-12-14",0],["2026-12-21",0]]},
+  "fbadcc2b": {"n": "Av. da Paz, frente ao Posto SHELL", "m": [["2026-12-14",0],["2026-12-21",0]]}
  },
  "al-maceio-praia-da-pajucara": {
-  "0b28c4e3": {"n": "Av. Dr Antônio Gouveia, interseção com a Rua João Carneiro", "m": [["2026-12-14",0]]},
-  "24246efe": {"n": "Av. Dr Antônio Gouveia, frente ao Restaurante Parmegiano", "m": [["2026-12-14",1]]}
+  "0b28c4e3": {"n": "Av. Dr Antônio Gouveia, interseção com a Rua João Carneiro", "m": [["2026-12-14",0],["2026-12-21",1]]},
+  "24246efe": {"n": "Av. Dr Antônio Gouveia, frente ao Restaurante Parmegiano", "m": [["2026-12-14",1],["2026-12-21",1]]}
  },
  "al-maceio-praia-da-ponta-verde": {
-  "341e00ea": {"n": "Av. Silvio Carlos Viana, frente Corretora Márcio Raposo", "m": [["2026-12-14",0]]}
+  "341e00ea": {"n": "Av. Silvio Carlos Viana, frente Corretora Márcio Raposo", "m": [["2026-12-14",0],["2026-12-21",0]]}
  },
  "al-maceio-praia-de-cruz-das-almas": {
-  "6e14dbe0": {"n": "Av. Eustáquio Gomes, frente ao Condomínio Solaris", "m": [["2026-12-14",1]]},
-  "d0df376f": {"n": "Av. Eustáquio Gomes, frente ao Leroy Merlin", "m": [["2026-12-14",1]]},
-  "e7ae4442": {"n": "Av. Brigadeiro Eduardo Gomes, frente ao RITZ Residence", "m": [["2026-12-14",0]]}
+  "6e14dbe0": {"n": "Av. Eustáquio Gomes, frente ao Condomínio Solaris", "m": [["2026-12-14",1],["2026-12-21",1]]},
+  "d0df376f": {"n": "Av. Eustáquio Gomes, frente ao Leroy Merlin", "m": [["2026-12-14",1],["2026-12-21",1]]},
+  "e7ae4442": {"n": "Av. Brigadeiro Eduardo Gomes, frente ao RITZ Residence", "m": [["2026-12-14",0],["2026-12-21",1]]}
  },
  "al-maceio-praia-de-garca-torta": {
-  "5a906b1e": {"n": "Frente à Rua principal, perpendicular à Rua São Pedro", "m": [["2026-12-14",1]]}
+  "5a906b1e": {"n": "Frente à Rua principal, perpendicular à Rua São Pedro", "m": [["2026-12-14",1],["2026-12-21",1]]}
  },
  "al-maceio-praia-de-guaxuma": {
-  "2fa66e23": {"n": "Frente à entrada principal de acesso, Ao lado do Mariali Maceió", "m": [["2026-12-14",1]]}
+  "2fa66e23": {"n": "Frente à entrada principal de acesso, Ao lado do Mariali Maceió", "m": [["2026-12-14",1],["2026-12-21",1]]}
  },
  "al-maceio-praia-de-ipioca": {
-  "e5584f4a": {"n": "Rua Hilda de Melo Aciole, Frente à Rua de principal acesso e ao lado do Residence Water Front", "m": [["2026-12-14",1]]}
+  "e5584f4a": {"n": "Rua Hilda de Melo Aciole, Frente à Rua de principal acesso e ao lado do Residence Water Front", "m": [["2026-12-14",1],["2026-12-21",1]]}
  },
  "al-maceio-praia-de-jacarecica": {
-  "9f9729b7": {"n": "Rua Herry V. Vieira de Paula, Frente à Rua\"A”", "m": [["2026-12-14",1]]}
+  "9f9729b7": {"n": "Rua Herry V. Vieira de Paula, Frente à Rua\"A”", "m": [["2026-12-14",1],["2026-12-21",1]]}
  },
  "al-maceio-praia-de-jatiuca": {
-  "c228d921": {"n": "Av. Álvaro Otacílio, frente ao Hotel Maceió Atlantic", "m": [["2026-12-14",1]]}
+  "c228d921": {"n": "Av. Álvaro Otacílio, frente ao Hotel Maceió Atlantic", "m": [["2026-12-14",1],["2026-12-21",1]]}
  },
  "al-maceio-praia-de-ponta-verde": {
-  "de79a7e3": {"n": "Av. Álvaro Otacílio, entre as Ruas General. Dr. João Saleiro Pitão e Dr.Rubens Canuto", "m": [["2026-12-14",1]]}
+  "de79a7e3": {"n": "Av. Álvaro Otacílio, entre as Ruas General. Dr. João Saleiro Pitão e Dr.Rubens Canuto", "m": [["2026-12-14",1],["2026-12-21",1]]}
  },
  "al-maceio-praia-do-pontal-da-barra": {
-  "a13b78ba": {"n": "Av. Assis Chateaubriand, frente ao SINDIFISCO", "m": [["2026-12-14",1]]},
-  "a2366f72": {"n": "Av. Assis Chateaubriand, ao BOPE", "m": [["2026-12-14",1]]},
-  "b59a1613": {"n": "Av. Assis Chateaubriand, ±500m ao Norte do Emissário da CASAL", "m": [["2026-12-14",1]]},
-  "db051a72": {"n": "Av. Assis Chateaubriand/Frente ao Motonaútica", "m": [["2026-12-14",1]]}
+  "a13b78ba": {"n": "Av. Assis Chateaubriand, frente ao SINDIFISCO", "m": [["2026-12-14",1],["2026-12-21",1]]},
+  "a2366f72": {"n": "Av. Assis Chateaubriand, ao BOPE", "m": [["2026-12-14",1],["2026-12-21",1]]},
+  "b59a1613": {"n": "Av. Assis Chateaubriand, ±500m ao Norte do Emissário da CASAL", "m": [["2026-12-14",1],["2026-12-21",1]]},
+  "db051a72": {"n": "Av. Assis Chateaubriand/Frente ao Motonaútica", "m": [["2026-12-14",1],["2026-12-21",1]]}
  }
 }}

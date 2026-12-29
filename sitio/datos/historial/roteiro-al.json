@@ -4,7 +4,7 @@
  "limites": null,
  "playas": {
  "al-roteiro-praia-do-gunga": {
-  "3fd96bc0": {"n": "Est. da Lagoa do Roteiro, ±200m da Foz", "m": [["2026-12-14",1]]},
-  "f40be276": {"n": "±200m da Foz da Lagoa do Roteiro", "m": [["2026-12-14",1]]}
+  "3fd96bc0": {"n": "Est. da Lagoa do Roteiro, ±200m da Foz", "m": [["2026-12-14",1],["2026-12-21",1]]},
+  "f40be276": {"n": "±200m da Foz da Lagoa do Roteiro", "m": [["2026-12-14",1],["2026-12-21",1]]}
  }
 }}

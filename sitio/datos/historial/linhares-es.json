@@ -4,17 +4,25 @@
  "limites": null,
  "playas": {
  "es-linhares-pontal-do-ipiranga": {
+  "0c61df3c": {"n": "Avenida das Luas – 1°", "m": [["2026-12-21",1]]},
   "0f7c0053": {"n": "Avenida do Sol – Riozinho – Boletim vencido", "m": []},
+  "4599b656": {"n": "Avenida do Sol – Riozinho", "m": [["2026-12-21",1]]},
   "55782dde": {"n": "Avenida Júpiter – 2° – Boletim vencido", "m": []},
   "61dc104e": {"n": "Avenida das Luas – 1° – Boletim vencido", "m": []},
-  "cd39c3a8": {"n": "Avenida Netuno – 3° – Boletim vencido", "m": []}
+  "90265c55": {"n": "Avenida Netuno – 3°", "m": [["2026-12-21",1]]},
+  "cd39c3a8": {"n": "Avenida Netuno – 3° – Boletim vencido", "m": []},
+  "fba0fffc": {"n": "Avenida Júpiter – 2°", "m": [["2026-12-21",1]]}
  },
  "es-linhares-povoacao": {
+  "3be16e01": {"n": "Avenida Caboclo Bernardo", "m": [["2026-12-21",1]]},
   "f9e5ceba": {"n": "Avenida Caboclo Bernardo – Boletim vencido", "m": []}
  },
  "es-linhares-regencia": {
+  "2253a0e7": {"n": "Porto de Regência – Rio Doce", "m": [["2026-12-21",0]]},
   "43ed5392": {"n": "Porto de Regência – Rio Doce – Boletim vencido", "m": []},
   "46f26965": {"n": "Avenida Careba, vila de Regência – Boletim vencido", "m": []},
+  "71abe6ce": {"n": "Avenida Careba, vila de Regência", "m": [["2026-12-21",1]]},
+  "a43fffe8": {"n": "Reserva Biológica de Comboios – Base Tamar – REBio", "m": [["2026-12-21",1]]},
   "b884bf01": {"n": "Reserva Biológica de Comboios – Base Tamar – REBio – Boletim vencido", "m": []}
  }
 }}

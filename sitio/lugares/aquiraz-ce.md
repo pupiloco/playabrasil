@@ -1,14 +1,14 @@
 # Playas de Aquiraz, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-11-24.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-28.
 
 ## Aquiraz (CE)
 
-- Barro Preto: Con cuidado (83/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
-- Batoque: Con cuidado (83/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
-- Iguape: Con cuidado (83/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
-- Porto das Dunas: Con cuidado (83/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
-- Prainha: Con cuidado (83/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
-- Presídio: Con cuidado (83/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
+- Barro Preto: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
+- Batoque: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
+- Iguape: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
+- Porto das Dunas: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
+- Prainha: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
+- Presídio: Andá (83/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/aquiraz-ce/

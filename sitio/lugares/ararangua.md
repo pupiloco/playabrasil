@@ -1,9 +1,9 @@
 # Playas de Araranguá, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-21.
 
 ## Araranguá (SC)
 
-- Praia do Morro dos Conventos: Con cuidado (79/100). lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
+- Praia do Morro dos Conventos: Con cuidado (80/100). lluvia: esperá 24 horas. Olas 1,5 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/ararangua/

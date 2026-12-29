@@ -4,22 +4,22 @@
  "limites": null,
  "playas": {
  "ce-aquiraz-barro-preto": {
-  "da39a3ee": {"n": "Barro Preto", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Barro Preto", "m": [["2026-11-24",1],["2026-12-28",1]]}
  },
  "ce-aquiraz-batoque": {
-  "da39a3ee": {"n": "Batoque", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Batoque", "m": [["2026-11-24",1],["2026-12-28",1]]}
  },
  "ce-aquiraz-iguape": {
-  "da39a3ee": {"n": "Iguape", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Iguape", "m": [["2026-11-24",1],["2026-12-28",1]]}
  },
  "ce-aquiraz-porto-das-dunas": {
-  "7981e4fd": {"n": "Ponto 33", "m": [["2026-11-24",1]]},
-  "cbe005d8": {"n": "Na altura da rua Antonio Alencar.", "m": [["2026-11-24",1]]}
+  "7981e4fd": {"n": "Ponto 33", "m": [["2026-11-24",1],["2026-12-28",1]]},
+  "cbe005d8": {"n": "Na altura da rua Antonio Alencar.", "m": [["2026-11-24",1],["2026-12-28",1]]}
  },
  "ce-aquiraz-prainha": {
-  "da39a3ee": {"n": "Prainha", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Prainha", "m": [["2026-11-24",1],["2026-12-28",1]]}
  },
  "ce-aquiraz-presidio": {
-  "da39a3ee": {"n": "Presídio", "m": [["2026-11-24",1]]}
+  "da39a3ee": {"n": "Presídio", "m": [["2026-11-24",1],["2026-12-28",1]]}
  }
 }}

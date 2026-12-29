@@ -1,10 +1,10 @@
 # Playas de Trairi, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-11-24.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-28.
 
 ## Trairi (CE)
 
-- Flecheiras: Con cuidado (84/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
-- Mundaú: Con cuidado (84/100). la medición tiene más de 3 semanas. Olas 1,4 m. Muestra 2026-11-24.
+- Flecheiras: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
+- Mundaú: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/trairi-ce/

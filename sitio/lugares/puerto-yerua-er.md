@@ -1,6 +1,6 @@
 # Playas de Puerto Yeruá, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-21.
 
 ## Puerto Yeruá (ER)
 

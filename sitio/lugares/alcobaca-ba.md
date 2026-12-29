@@ -1,9 +1,9 @@
 # Playas de Alcobaça, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-25.
 
 ## Alcobaça (BA)
 
-- Alcobaça: Andá (94/100). agua apta en el último control. Olas 0,5 m. Muestra 2026-12-25.
+- Alcobaça: Andá (93/100). agua apta en el último control. Olas 0,5 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/alcobaca-ba/

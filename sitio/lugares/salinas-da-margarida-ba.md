@@ -1,6 +1,6 @@
 # Playas de Salinas da Margarida, 2026-12-28
 
-Actualizado 2026-12-28T20:06:13-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-25.
 
 ## Salinas da Margarida (BA)
 
