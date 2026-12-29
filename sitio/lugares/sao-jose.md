@@ -1,9 +1,9 @@
 # Playas de São José, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-28.
 
 ## São José (SC)
 
-- Praia de Guararema: No te metas al agua. impropia por E. coli en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
+- Praia de Guararema: Con cuidado (69/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,7 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/sao-jose/

@@ -1,6 +1,6 @@
 # Ferradura, Armação dos Búzios: Andá
 
-- Día: 2026-12-29 (actualizado 2026-12-29T00:14:53-03:00)
+- Día: 2026-12-29 (actualizado 2026-12-29T14:16:22-03:00)
 - Motivo: agua apta en el último control
 - Puntaje: 98 de 100
 - Última muestra de agua: 2026-12-16 (INEA, vía PraiaLimpa)
@@ -11,14 +11,14 @@
 ## Próximos días
 | Día | Veredicto | Olas | Agua | Sensación | Lluvia | Ráfagas |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | Andá | 0,5 m | 23,6 °C | 34 °C | 0% | 57 km/h NE |
-| 2026-12-30 | Andá | 0,6 m | 22,6 °C | 36 °C | 0% | 61 km/h NE |
-| 2026-12-31 | Andá | 0,5 m | 22,3 °C | 35 °C | 0% | 55 km/h NE |
-| 2027-01-01 | Andá | 0,4 m | 22,8 °C | 36 °C | 4% | 48 km/h NE |
-| 2027-01-02 | Andá | 0,4 m | 23,2 °C | 36 °C | 4% | 45 km/h E |
-| 2027-01-03 | Andá | 0,4 m | 24,3 °C | 34 °C | 24% | 43 km/h E |
-| 2027-01-04 | Andá | 0,5 m | 25,3 °C | 34 °C | 41% | 40 km/h E |
-| 2027-01-05 | Con cuidado | 0,5 m | 25,6 °C | 31 °C | 63% | 41 km/h NE |
+| 2026-12-29 | Andá | 0,5 m | 24,0 °C | 34 °C | 0% | 55 km/h NE |
+| 2026-12-30 | Andá | 0,6 m | 22,8 °C | 36 °C | 0% | 61 km/h NE |
+| 2026-12-31 | Andá | 0,6 m | 22,3 °C | 34 °C | 0% | 55 km/h NE |
+| 2027-01-01 | Andá | 0,5 m | 22,7 °C | 36 °C | 2% | 51 km/h NE |
+| 2027-01-02 | Andá | 0,4 m | 23,4 °C | 35 °C | 6% | 53 km/h NE |
+| 2027-01-03 | Andá | 0,5 m | 24,4 °C | 35 °C | 20% | 40 km/h E |
+| 2027-01-04 | Andá | 0,5 m | 25,6 °C | 35 °C | 40% | 39 km/h E |
+| 2027-01-05 | Andá | 0,5 m | 25,6 °C | 31 °C | 69% | 44 km/h NE |
 
 ## Controles anteriores
 - 2026-11-19: 100% de los puntos aptos

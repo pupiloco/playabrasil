@@ -8,13 +8,13 @@ Actualizado: 2026-12-29
 El agua de lluvia baja por desagües, arroyos y canales con todo lo que encuentra: residuos, excremento de animales y cloaca de conexiones irregulares. Las bacterias en el mar suben de golpe cerca de esas salidas.
 
 ## Cuánto empeora, con datos
-Cruzamos 16.628 muestras del IMA en Santa Catarina desde enero de 2025 con la lluvia anotada al tomarlas. Con lluvia intensa, el agua pasa el límite 2,3 veces más que sin lluvia:
+Cruzamos 16.890 muestras del IMA en Santa Catarina desde enero de 2025 con la lluvia anotada al tomarlas. Con lluvia intensa, el agua pasa el límite 2,3 veces más que sin lluvia:
 
 | Lluvia | Muestras sobre el límite | Valor del medio (E. coli) | Muestras |
 |---|---|---|---|
-| Sin lluvia | 16,5% | 110 | 8.189 |
-| Débil | 17,5% | 98 | 3.920 |
-| Moderada | 25,5% | 173 | 3.310 |
+| Sin lluvia | 16,8% | 110 | 8.434 |
+| Débil | 17,5% | 98 | 3.933 |
+| Moderada | 25,4% | 173 | 3.314 |
 | Intensa | 37,8% | 379 | 1.209 |
 
 ## ¿Y si llovió poco?

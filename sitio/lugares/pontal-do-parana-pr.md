@@ -1,15 +1,15 @@
 # Playas de Pontal do Paraná, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-25.
 
 ## Pontal do Paraná (PR)
 
-- Balneário Atami Sul: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
-- Balneário Ipanema: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
-- Balneário Olho D'Água: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
-- Balneário Santa Terezinha: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
-- Balneário Shangri-Lá: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
-- Pontal do Sul: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
-- Praia de Leste: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
+- Balneário Atami Sul: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
+- Balneário Ipanema: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
+- Balneário Olho D'Água: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
+- Balneário Santa Terezinha: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
+- Balneário Shangri-Lá: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
+- Pontal do Sul: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
+- Praia de Leste: Con cuidado (84/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/pontal-do-parana-pr/

@@ -1,6 +1,6 @@
 # Playas de Villa Carlos Paz, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-10.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-10.
 
 ## Villa Carlos Paz (CBA)
 

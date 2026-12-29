@@ -9,13 +9,13 @@ Actualizado: 2026-12-29
 | Playa | Ciudad | Hoy | Olas | Agua |
 |---|---|---|---|---|
 | [Ferradura](https://playabrasil.com/playas/ferradura/) | Búzios | Andá | 0,5 m | 24 °C |
-| [Forno](https://playabrasil.com/playas/forno/) | Búzios | Andá | 0,6 m | 24 °C |
+| [Forno](https://playabrasil.com/playas/forno/) | Búzios | Andá | 0,5 m | 24 °C |
 | [Vermelha](https://playabrasil.com/playas/vermelha/) | Río | Andá | 0,4 m | 28 °C |
-| [Azeda](https://playabrasil.com/playas/azeda/) | Búzios | Andá | 0,6 m | 24 °C |
-| [Ossos](https://playabrasil.com/playas/ossos/) | Búzios | Andá | 0,6 m | 24 °C |
-| [Tartaruga](https://playabrasil.com/playas/tartaruga/) | Búzios | Andá | 0,6 m | 24 °C |
-| [Canto](https://playabrasil.com/playas/canto/) | Búzios | Andá | 0,6 m | 24 °C |
-| [Armação](https://playabrasil.com/playas/armacao/) | Búzios | Con cuidado | 0,6 m | 24 °C |
+| [Azeda](https://playabrasil.com/playas/azeda/) | Búzios | Andá | 0,5 m | 24 °C |
+| [Ossos](https://playabrasil.com/playas/ossos/) | Búzios | Andá | 0,5 m | 24 °C |
+| [Tartaruga](https://playabrasil.com/playas/tartaruga/) | Búzios | Andá | 0,5 m | 24 °C |
+| [Canto](https://playabrasil.com/playas/canto/) | Búzios | Andá | 0,5 m | 24 °C |
+| [Armação](https://playabrasil.com/playas/armacao/) | Búzios | Con cuidado | 0,5 m | 24 °C |
 
 ## Antes de meterlos al agua
 

@@ -1,15 +1,15 @@
 # Playas de Paraty, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-11-30.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-11-30.
 
 ## Paraty (RJ)
 
-- Cepilho: Con cuidado (88/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-11-30.
-- Paraty-Mirim: Con cuidado (88/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-11-30.
-- Prainha de Mambucaba: Con cuidado (88/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-11-30.
-- Tarituba: Con cuidado (88/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-11-30.
-- Jabaquara: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 30/11. Olas 0,8 m. Muestra 2026-11-30.
-- Pontal: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 30/11. Olas 0,8 m. Muestra 2026-11-30.
-- Praia do Meio (Trindade): No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 30/11. Olas 0,8 m. Muestra 2026-11-30.
+- Cepilho: Con cuidado (84/100). la medición tiene más de 3 semanas. Olas 0,9 m. Muestra 2026-11-30.
+- Paraty-Mirim: Con cuidado (84/100). la medición tiene más de 3 semanas. Olas 0,9 m. Muestra 2026-11-30.
+- Prainha de Mambucaba: Con cuidado (84/100). la medición tiene más de 3 semanas. Olas 0,9 m. Muestra 2026-11-30.
+- Tarituba: Con cuidado (84/100). la medición tiene más de 3 semanas. Olas 0,9 m. Muestra 2026-11-30.
+- Jabaquara: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 30/11. Olas 0,9 m. Muestra 2026-11-30.
+- Pontal: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 30/11. Olas 0,9 m. Muestra 2026-11-30.
+- Praia do Meio (Trindade): No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 30/11. Olas 0,9 m. Muestra 2026-11-30.
 
 Fuente: https://playabrasil.com/lugares/paraty-rj/

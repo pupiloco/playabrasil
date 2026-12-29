@@ -1,6 +1,6 @@
 # ¿Qué playas de Brasil están contaminadas hoy?
 
-Al 29/12/2026, 199 de las 845 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control. En la ciudad de Río son 9: Ipanema, Leblon, São Conrado, Pepino, Urca, Botafogo, Flamengo, Glória y Barra de Guaratiba. En Búzios, ninguna. Cambia con cada boletín, en general una vez por semana.
+Al 29/12/2026, 201 de las 845 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control. En la ciudad de Río son 9: Ipanema, Leblon, São Conrado, Pepino, Urca, Botafogo, Flamengo, Glória y Barra de Guaratiba. En Búzios, ninguna. Cambia con cada boletín, en general una vez por semana.
 
 Actualizado: 2026-12-29
 
@@ -10,8 +10,8 @@ Actualizado: 2026-12-29
 |---|---|---|---|
 | [Salvador](https://playabrasil.com/lugares/salvador-ba/) | BA | 20 de 31 | 14 de 38 |
 | [Praia Grande](https://playabrasil.com/lugares/praia-grande/) | SP | 11 de 12 | 1 de 12 |
-| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | SC | 10 de 41 | 65 de 83 |
 | [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | RJ | 9 de 22 | 18 de 38 |
+| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | SC | 9 de 41 | 64 de 83 |
 | [Governador Celso Ramos](https://playabrasil.com/lugares/governador-celso-ramos/) | SC | 9 de 23 | 21 de 32 |
 | [Niterói](https://playabrasil.com/lugares/niteroi-rj/) | RJ | 9 de 14 | 10 de 29 |
 | [Itanhaém](https://playabrasil.com/lugares/itanhaem/) | SP | 8 de 12 | 4 de 12 |

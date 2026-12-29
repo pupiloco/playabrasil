@@ -1,13 +1,13 @@
 # Playas de Aracruz, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-02.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-02.
 
 ## Aracruz (ES)
 
-- Barra do Sahy: Con cuidado (93/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
-- Praia do Sauê: Con cuidado (93/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
-- Praia dos Padres: Con cuidado (93/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
-- Praia Formosa: Con cuidado (93/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
+- Barra do Sahy: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
+- Praia do Sauê: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
+- Praia dos Padres: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
+- Praia Formosa: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 0,8 m. Muestra 2026-12-02.
 - Barra do Riacho: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 2/12. Olas 0,8 m. Muestra 2026-12-02.
 
 Fuente: https://playabrasil.com/lugares/aracruz-es/

@@ -1,6 +1,6 @@
 # ¿Se puede nadar en Balneário Camboriú?
 
-En la Praia Central, solo en algunos tramos. El control del IMA del 21/12/2026 dio aptos 2 de sus 10 puntos. Fuera del centro, dieron aptas Praia das Laranjeiras, Praia de Taquaras, Praia do Estaleirinho y Praia do Estaleiro.
+En la Praia Central, solo en algunos tramos. El control del IMA del 28/12/2026 dio aptos 5 de sus 10 puntos. Fuera del centro, dieron aptas Praia das Laranjeiras, Praia de Taquaras, Praia do Estaleirinho y Praia do Estaleiro.
 
 Actualizado: 2026-12-29
 
@@ -8,12 +8,12 @@ Actualizado: 2026-12-29
 
 - Ponto 02, Avenida Atlântica, em frente à Rua n°1001: apto
 - Ponto 13, Avenida Atlântica, entre as Ruas n°1300 e n°1400, ao lado do Posto de Guarda-Vidas: apto
+- Ponto 03, Avenida Atlântica, em frente à Rua n°2000: apto
+- Ponto 14, Avenida Atlântica, em frente à Rua n°51, esquerda da praça Almirante Tamandaré: apto
+- Ponto 04, Avenida Atlântica, em frente à Rua n°3000: apto
 - Ponto 05, Avenida Atlântica, em frente à Rua n°4900: impropio
 - Ponto 10, Avenida Atlântica, em frente à Rua n°4000: impropio
 - Ponto 11, Avenida Atlântica, em frente à Rua n°3500: impropio
-- Ponto 03, Avenida Atlântica, em frente à Rua n°2000: impropio
-- Ponto 14, Avenida Atlântica, em frente à Rua n°51, esquerda da praça Almirante Tamandaré: impropio
-- Ponto 04, Avenida Atlântica, em frente à Rua n°3000: impropio
 - Ponto 12, Avenida Atlântica, em frente à Rua n°2500: impropio
 - Ponto 01, Avenida Atlântica,  no Pontal Norte, n°225: impropio
 

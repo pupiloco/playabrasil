@@ -1,9 +1,9 @@
 # Playas de Mucuri, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-25.
 
 ## Mucuri (BA)
 
-- Mucuri: Andá (96/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Mucuri: Andá (93/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/mucuri-ba/

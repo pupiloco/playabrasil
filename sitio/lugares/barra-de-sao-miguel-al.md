@@ -1,10 +1,10 @@
 # Playas de Barra de São Miguel, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-21.
 
 ## Barra de São Miguel (AL)
 
-- Praia da Barra de São Miguel: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
-- Praia de Atalaia: Andá (90/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
+- Praia da Barra de São Miguel: Andá (90/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-21.
+- Praia de Atalaia: Andá (90/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/barra-de-sao-miguel-al/

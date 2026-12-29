@@ -87,17 +87,17 @@ Para estas 45 playas no encontramos un análisis de agua publicado. Sí tenemos 
 | [Miramar](https://playabrasil.com/playas/bue-general-alvarado-miramar/) | General Alvarado | 1,0 m | 20 °C | Seis balnearios tienen Bandera Azul, un sello que pide agua de calidad excelente. En julio de 2026 el municipio informó que el agua de mar cumplía la norma, sin publicar los valores. |
 | [Mar del Sud](https://playabrasil.com/playas/bue-general-alvarado-mar-del-sud/) | General Alvarado | 1,0 m | 20 °C | Nada publicado sobre el agua |
 | [Centinela del Mar](https://playabrasil.com/playas/bue-general-alvarado-centinela-del-mar/) | General Alvarado | 1,0 m | 20 °C | Nada publicado sobre el agua |
-| [Arenas Verdes](https://playabrasil.com/playas/bue-loberia-arenas-verdes/) | Lobería | 1,0 m | 20 °C | Nada publicado sobre el agua |
-| [Costa Bonita](https://playabrasil.com/playas/bue-necochea-costa-bonita/) | Necochea | 1,0 m | 20 °C | Guardavidas todos los días de 11 a 17. |
-| [Quequén](https://playabrasil.com/playas/bue-necochea-quequen/) | Necochea | 1,0 m | 20 °C | Según la prensa local, en 2025 las cloacas de la zona salían al mar sin tratamiento en Punta Carballido. Guardavidas todos los días de 9 a 20. |
-| [Necochea](https://playabrasil.com/playas/bue-necochea-necochea/) | Necochea | 1,0 m | 20 °C | Guardavidas todos los días de 9 a 20. |
-| [El Caño](https://playabrasil.com/playas/bue-necochea-el-cano/) | Necochea | 1,0 m | 20 °C | Ahí desemboca un desagüe pluvial. En febrero de 2025 el municipio puso carteles de no bañarse por agua contaminada. |
+| [Arenas Verdes](https://playabrasil.com/playas/bue-loberia-arenas-verdes/) | Lobería | 1,2 m | 20 °C | Nada publicado sobre el agua |
+| [Costa Bonita](https://playabrasil.com/playas/bue-necochea-costa-bonita/) | Necochea | 1,1 m | 20 °C | Guardavidas todos los días de 11 a 17. |
+| [Quequén](https://playabrasil.com/playas/bue-necochea-quequen/) | Necochea | 1,1 m | 20 °C | Según la prensa local, en 2025 las cloacas de la zona salían al mar sin tratamiento en Punta Carballido. Guardavidas todos los días de 9 a 20. |
+| [Necochea](https://playabrasil.com/playas/bue-necochea-necochea/) | Necochea | 1,1 m | 20 °C | Guardavidas todos los días de 9 a 20. |
+| [El Caño](https://playabrasil.com/playas/bue-necochea-el-cano/) | Necochea | 1,1 m | 20 °C | Ahí desemboca un desagüe pluvial. En febrero de 2025 el municipio puso carteles de no bañarse por agua contaminada. |
 | [Balneario San Cayetano](https://playabrasil.com/playas/bue-san-cayetano-balneario-san-cayetano/) | San Cayetano | 0,9 m | 21 °C | Nada publicado sobre el agua |
-| [Orense](https://playabrasil.com/playas/bue-tres-arroyos-orense/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Claromecó](https://playabrasil.com/playas/bue-tres-arroyos-claromeco/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Dunamar](https://playabrasil.com/playas/bue-tres-arroyos-dunamar/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Reta](https://playabrasil.com/playas/bue-tres-arroyos-reta/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Marisol](https://playabrasil.com/playas/bue-coronel-dorrego-marisol/) | Coronel Dorrego | 1,1 m | 23 °C | Nada publicado sobre el agua |
+| [Orense](https://playabrasil.com/playas/bue-tres-arroyos-orense/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
+| [Claromecó](https://playabrasil.com/playas/bue-tres-arroyos-claromeco/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
+| [Dunamar](https://playabrasil.com/playas/bue-tres-arroyos-dunamar/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
+| [Reta](https://playabrasil.com/playas/bue-tres-arroyos-reta/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
+| [Marisol](https://playabrasil.com/playas/bue-coronel-dorrego-marisol/) | Coronel Dorrego | 1,2 m | 23 °C | Nada publicado sobre el agua |
 | [Monte Hermoso](https://playabrasil.com/playas/bue-monte-hermoso-monte-hermoso/) | Monte Hermoso | 1,2 m | 23 °C | Nada publicado sobre el agua |
 | [Sauce Grande](https://playabrasil.com/playas/bue-monte-hermoso-sauce-grande/) | Monte Hermoso | 1,2 m | 23 °C | Nada publicado sobre el agua |
 | [Pehuen Có](https://playabrasil.com/playas/bue-coronel-rosales-pehuen-co/) | Coronel Rosales | 1,1 m | 24 °C | Nada publicado sobre el agua |

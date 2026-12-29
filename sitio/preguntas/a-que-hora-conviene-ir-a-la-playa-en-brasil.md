@@ -8,10 +8,10 @@ Actualizado: 2026-12-29
 
 | Ciudad | Amanece | Atardece | UV máximo | Ráfagas |
 |---|---|---|---|---|
-| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 05:08 | 18:40 | 10 | 42 km/h |
-| [Búzios](https://playabrasil.com/lugares/buzios/) | 05:04 | 18:35 | 10 | 57 km/h |
-| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 05:15 | 18:49 | 9 | 22 km/h |
-| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 05:19 | 19:11 | 7 | 40 km/h |
+| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 05:08 | 18:40 | 10 | 44 km/h |
+| [Búzios](https://playabrasil.com/lugares/buzios/) | 05:04 | 18:35 | 10 | 55 km/h |
+| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 05:15 | 18:49 | 10 | 27 km/h |
+| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 05:19 | 19:11 | 3 | 41 km/h |
 
 ## Qué significa el índice UV
 

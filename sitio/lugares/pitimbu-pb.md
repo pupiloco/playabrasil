@@ -1,13 +1,13 @@
 # Playas de Pitimbu, 2026-12-29
 
-Actualizado 2026-12-29T00:14:53-03:00. Última muestra de agua: 2026-12-22.
+Actualizado 2026-12-29T14:16:22-03:00. Última muestra de agua: 2026-12-22.
 
 ## Pitimbu (PB)
 
-- Barra do Abiaí: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
-- Coqueiros: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
-- Guarita: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
-- Pitimbu: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
-- Praia Bela: Andá (94/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
+- Barra do Abiaí: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
+- Coqueiros: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
+- Guarita: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
+- Pitimbu: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
+- Praia Bela: Andá (95/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-22.
 
 Fuente: https://playabrasil.com/lugares/pitimbu-pb/
