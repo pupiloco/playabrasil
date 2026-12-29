@@ -1,6 +1,6 @@
 # ¿Qué playas de Río y Búzios son tranquilas para ir con chicos?
 
-Las más reparadas del oleaje son Azeda, Ferradura, Forno, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río. Al 28/12/2026, tienen agua apta y sin alertas Vermelha, Azeda, Ferradura, Forno, Ossos, Tartaruga y Canto. Ferradura es una favorita de las familias, por el agua mansa y baja.
+Las más reparadas del oleaje son Ferradura, Forno, Azeda, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río. Al 29/12/2026, tienen agua apta y sin alertas Ferradura, Forno, Vermelha, Azeda, Ossos, Tartaruga y Canto. Ferradura es una favorita de las familias, por el agua mansa y baja.
 
 Actualizado: 2026-12-28
 
@@ -8,14 +8,14 @@ Actualizado: 2026-12-28
 
 | Playa | Ciudad | Hoy | Olas | Agua |
 |---|---|---|---|---|
-| [Vermelha](https://playabrasil.com/playas/vermelha/) | Río | Andá | 0,3 m | 27 °C |
-| [Azeda](https://playabrasil.com/playas/azeda/) | Búzios | Andá | 0,3 m | 25 °C |
-| [Ferradura](https://playabrasil.com/playas/ferradura/) | Búzios | Andá | 0,3 m | 25 °C |
-| [Forno](https://playabrasil.com/playas/forno/) | Búzios | Andá | 0,3 m | 25 °C |
-| [Ossos](https://playabrasil.com/playas/ossos/) | Búzios | Andá | 0,3 m | 25 °C |
-| [Tartaruga](https://playabrasil.com/playas/tartaruga/) | Búzios | Andá | 0,3 m | 25 °C |
-| [Canto](https://playabrasil.com/playas/canto/) | Búzios | Andá | 0,3 m | 25 °C |
-| [Armação](https://playabrasil.com/playas/armacao/) | Búzios | Con cuidado | 0,3 m | 25 °C |
+| [Ferradura](https://playabrasil.com/playas/ferradura/) | Búzios | Andá | 0,5 m | 24 °C |
+| [Forno](https://playabrasil.com/playas/forno/) | Búzios | Andá | 0,6 m | 24 °C |
+| [Vermelha](https://playabrasil.com/playas/vermelha/) | Río | Andá | 0,4 m | 28 °C |
+| [Azeda](https://playabrasil.com/playas/azeda/) | Búzios | Andá | 0,6 m | 24 °C |
+| [Ossos](https://playabrasil.com/playas/ossos/) | Búzios | Andá | 0,6 m | 24 °C |
+| [Tartaruga](https://playabrasil.com/playas/tartaruga/) | Búzios | Andá | 0,6 m | 24 °C |
+| [Canto](https://playabrasil.com/playas/canto/) | Búzios | Andá | 0,6 m | 24 °C |
+| [Armação](https://playabrasil.com/playas/armacao/) | Búzios | Con cuidado | 0,6 m | 24 °C |
 
 ## Antes de meterlos al agua
 

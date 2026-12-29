@@ -1,9 +1,9 @@
-# Playas de Belmonte, 2026-12-28
+# Playas de Belmonte, 2026-12-29
 
 Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-25.
 
 ## Belmonte (BA)
 
-- Mojiquiçaba: Andá (86/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-25.
+- Mojiquiçaba: Andá (89/100). agua apta en el último control. Olas 0,8 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/belmonte-ba/

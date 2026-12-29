@@ -1,9 +1,9 @@
-# Playas de Uruçuca, 2026-12-28
+# Playas de Uruçuca, 2026-12-29
 
 Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-25.
 
 ## Uruçuca (BA)
 
-- Pé de Serra CCA: No te metas al agua. impropia por E. coli en su único punto, según el control del 25/12. Olas 1,2 m. Muestra 2026-12-25.
+- Pé de Serra CCA: No te metas al agua. impropia por E. coli en su único punto, según el control del 25/12. Olas 1,0 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/urucuca-ba/

@@ -1,11 +1,11 @@
-# Playas de Maricá, 2026-12-28
+# Playas de Maricá, 2026-12-29
 
 Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-09.
 
 ## Maricá (RJ)
 
-- Itaipuaçu: Andá (87/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-09.
-- Maricá: Andá (87/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-09.
-- Ponta Negra: Andá (87/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-09.
+- Itaipuaçu: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-09.
+- Maricá: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-09.
+- Ponta Negra: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-09.
 
 Fuente: https://playabrasil.com/lugares/marica-rj/

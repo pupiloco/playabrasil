@@ -1,6 +1,6 @@
 # ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 32 tienen todos los puntos aptos al 28/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 24 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
+De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 32 tienen todos los puntos aptos al 29/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 24 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
 Actualizado: 2026-12-28
 

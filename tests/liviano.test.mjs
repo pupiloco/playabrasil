@@ -2,7 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {compactar, expandir, sumar, evaluar, lugarId, ruta} from '../sitio/criterio.js';
+import {motivo} from '../scripts/portugues.mjs';
+import {compactar, esAR, expandir, sumar, evaluar, lugarId, ruta} from '../sitio/criterio.js';
 
 const {playas, clima} = JSON.parse(fs.readFileSync(new URL('datos.json', import.meta.url))), AR = JSON.parse(fs.readFileSync(new URL('argentina.json', import.meta.url)));
 playas.push(...AR); for (const b of AR) { clima.zonas[b.clima] ??= Object.values(clima.zonas)[0]; if (b.mar) clima.mar[b.mar] ??= Object.values(clima.mar)[0]; }
@@ -22,3 +23,6 @@ test('con el detalle queda completo', () => {
   }
 });
 test('el servicio sin conexión no tiene errores de sintaxis', () => { new Function(fs.readFileSync(new URL('../scripts/sw.js', import.meta.url), 'utf8')); });
+test('todo motivo de Brasil tiene su traducción al portugués', () => {
+  for (const b of playas.filter(b => !esAR(b))) for (const p of [null, 0, 1]) for (const d of clima.dias.keys()) for (const v of [b.verano, 40]) for (const m of evaluar({...b, verano: v, historial: [['', 1], ['', 0], ['', 0]], puntos: b.puntos.map((x, i) => ({...x, ok: i ? x.ok : p}))}, clima, d, '2027-03-01').motivos) assert.ok(motivo(m), m);
+});

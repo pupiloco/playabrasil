@@ -1,6 +1,6 @@
 # ¿A qué hora conviene ir a la playa en Brasil?
 
-Antes de las 10:00 o después de las 14:00. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las 11:54. El 28/12/2026 el índice UV llega a 8; la OMS recomienda protegerse desde 3.
+Antes de las 10:00 o después de las 14:00. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las 11:54. El 29/12/2026 el índice UV llega a 10; la OMS recomienda protegerse desde 3.
 
 Actualizado: 2026-12-28
 
@@ -8,10 +8,10 @@ Actualizado: 2026-12-28
 
 | Ciudad | Amanece | Atardece | UV máximo | Ráfagas |
 |---|---|---|---|---|
-| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 05:08 | 18:40 | 8 | 36 km/h |
-| [Búzios](https://playabrasil.com/lugares/buzios/) | 05:03 | 18:35 | 8 | 34 km/h |
-| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 05:15 | 18:49 | 8 | 32 km/h |
-| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 05:19 | 19:11 | 8 | 42 km/h |
+| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 05:08 | 18:40 | 10 | 42 km/h |
+| [Búzios](https://playabrasil.com/lugares/buzios/) | 05:04 | 18:35 | 10 | 57 km/h |
+| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 05:15 | 18:49 | 9 | 22 km/h |
+| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 05:19 | 19:11 | 7 | 40 km/h |
 
 ## Qué significa el índice UV
 

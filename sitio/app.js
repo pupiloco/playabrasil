@@ -1,7 +1,7 @@
-import {VEREDICTO, ESTADO, esAR, enTexto, cuando, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=eef4a5d2';
-import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=eef4a5d2';
-import {lista as origen} from './origen.js?v=eef4a5d2';
-const $ = s => document.querySelector(s), DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
+import {VEREDICTO, ESTADO, esAR, enTexto, cuando, sinHistoria, REGION, ZONA, EXPOSICION, ORDEN, evaluar, expandir, sumar, ordenar, slug, hoyBrasil, dias, corta, cardinal, num, ruta, lugarId} from './criterio.js?v=81d2c47d';
+import {porque, anual, textoAnual, grafico, tabla, nota, LIMITES, BACTERIA, mil} from './historial.js?v=81d2c47d';
+import {lista as origen} from './origen.js?v=81d2c47d';
+const $ = s => document.querySelector(s), GUIA = document.getElementById('guia')?.outerHTML ?? '', DN = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'], sem = s => DN[new Date(s + 'T12:00Z').getUTCDay()];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const IC = {si: '✓', ojo: '!', no: '✕', nd: '?'}, VC = {si: 'Andá', ojo: 'Con cuidado', no: 'No te metas', nd: 'Agua sin dato'};
 const r = await fetch('/datos/mapa.json').catch(() => null);
@@ -101,7 +101,7 @@ function lista() {
   const f = rs.length <= 4 ? `Agua medida: ${rs.map(([k, x]) => `${REGION[k]} ${corta(x)}${hace(x)}`).join(', ')}.` : `Último control de agua: entre el ${corta(rs.map(r => r[1]).sort()[0])} y el ${corta(rs.map(r => r[1]).sort().at(-1))}, según el lugar.`;
   $('#panel').innerHTML = `${avisos()}<h2 style="font-size:28px">Mejores${CL.dias[d] === hoy ? ' hoy' : ''}, ${sem(CL.dias[d]).toLowerCase()} ${+CL.dias[d].slice(8)}</h2>
   <div class="aviso">${f}</div><input id="bu" type="search" placeholder="Buscar playa o ciudad" aria-label="Buscar playa o ciudad" value="${esc(texto)}">
-  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p><div id="app"></div>`;
+  <div id="res"></div><button class="lk" id="in">Qué significa, comida, agua y fuentes</button><p class="pie"><a href="/playas/">Todas las ciudades</a> <a href="/preguntas/">Preguntas frecuentes</a> <a href="/fuentes/">De dónde salen los datos</a> <a href="/conectar/">Conectar a tu IA</a></p><div id="app"></div>${GUIA}`;
   $('#bu').oninput = e => { texto = e.target.value; filas(); };
   $('#in').onclick = () => irA('ayuda'); filas(); ofrecer();
 }

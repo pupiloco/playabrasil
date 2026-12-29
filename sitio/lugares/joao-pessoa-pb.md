@@ -1,16 +1,16 @@
-# Playas de João Pessoa, 2026-12-28
+# Playas de João Pessoa, 2026-12-29
 
 Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-22.
 
 ## João Pessoa (PB)
 
-- Bessa: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-22.
-- Cabo Branco: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-22.
-- Jacarapé: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-22.
-- Manaíra: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-22.
-- Seixas: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-22.
-- Tambaú: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-22.
-- Penha: Con cuidado (58/100). agua apta en 1 de sus 2 puntos. Olas 1,3 m. Muestra 2026-12-22.
-- Sol: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 22/12. Olas 1,3 m. Muestra 2026-12-22.
+- Bessa: Andá (89/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-22.
+- Cabo Branco: Andá (89/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-22.
+- Jacarapé: Andá (89/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-22.
+- Manaíra: Andá (89/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-22.
+- Seixas: Andá (89/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-22.
+- Tambaú: Andá (89/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-22.
+- Penha: Con cuidado (59/100). agua apta en 1 de sus 2 puntos. Olas 1,2 m. Muestra 2026-12-22.
+- Sol: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 22/12. Olas 1,2 m. Muestra 2026-12-22.
 
 Fuente: https://playabrasil.com/lugares/joao-pessoa-pb/

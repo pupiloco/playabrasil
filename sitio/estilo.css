@@ -50,3 +50,4 @@ body{padding-bottom:calc(57px + env(safe-area-inset-bottom))}}
 .gr{font-size:13px;line-height:25px}.gr span{padding:0 7px}.gt{font-size:12.5px;transform:translate(-50%,-10px)}
 .it{grid-template-columns:26px 1fr auto;min-height:50px;padding:7px 2px}.it .ic{width:25px;height:25px;font-size:14px}.it b{font-size:15.5px}.it small{font-size:13.5px}.it .big{font-size:19px}}
 #res{margin-top:12px}
+#guia{border-top:1px solid var(--line);margin-top:14px;padding-top:4px}#guia h2{font-size:22px;margin:16px 0 8px}#guia li a,#guia p a{display:inline-block;padding:3px 0}

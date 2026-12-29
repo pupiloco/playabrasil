@@ -1,11 +1,11 @@
-# Playas de Aracati, 2026-12-28
+# Playas de Aracati, 2026-12-29
 
 Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-28.
 
 ## Aracati (CE)
 
-- Canoa Quebrada: Andá (83/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-28.
-- Majorlândia: Andá (83/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-28.
-- Quixaba: Andá (83/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-28.
+- Canoa Quebrada: Con cuidado (82/100). mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-28.
+- Majorlândia: Con cuidado (82/100). mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-28.
+- Quixaba: Con cuidado (82/100). mar fuerte para nadar. Olas 1,7 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/aracati-ce/

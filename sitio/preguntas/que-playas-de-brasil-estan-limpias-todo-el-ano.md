@@ -1,6 +1,6 @@
 # ¿Qué playas de Brasil están limpias todo el año?
 
-35 playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más. Entre ellas, Praia Grande (Governador Celso Ramos), Baleia (São Sebastião), Camburizinho (São Sebastião), Capricórnio (Caraguatatuba), Guaratuba (Bertioga) y Mocóca (Caraguatatuba). Son datos de CETESB e IMA hasta el 28/12/2026.
+35 playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más. Entre ellas, Praia Grande (Governador Celso Ramos), Baleia (São Sebastião), Camburizinho (São Sebastião), Capricórnio (Caraguatatuba), Guaratuba (Bertioga) y Mocóca (Caraguatatuba). Son datos de CETESB e IMA hasta el 29/12/2026.
 
 Actualizado: 2026-12-28
 
@@ -9,25 +9,25 @@ Actualizado: 2026-12-28
 | Playa | Ciudad | Muestras | La más alta | Hoy |
 |---|---|---|---|---|
 | [Praia Grande](https://playabrasil.com/playas/governador-celso-ramos-praia-grande/) | Governador Celso Ramos | 62 | 122 | Andá |
-| [Baleia](https://playabrasil.com/playas/sao-sebastiao-baleia/) | São Sebastião | 52 | 61 | Con cuidado |
-| [Camburizinho](https://playabrasil.com/playas/sao-sebastiao-camburizinho/) | São Sebastião | 52 | 26 | Con cuidado |
-| [Capricórnio](https://playabrasil.com/playas/caraguatatuba-capricornio/) | Caraguatatuba | 52 | 72 | Con cuidado |
-| [Guaratuba](https://playabrasil.com/playas/bertioga-guaratuba/) | Bertioga | 52 | 88 | Con cuidado |
-| [Mocóca](https://playabrasil.com/playas/caraguatatuba-mococa/) | Caraguatatuba | 52 | 96 | Con cuidado |
-| [Pontal](https://playabrasil.com/playas/ilha-comprida-pontal/) | Ilha Comprida | 52 | 11 | Sin dato |
-| [Praia do Prumirim](https://playabrasil.com/playas/ubatuba-praia-do-prumirim/) | Ubatuba | 52 | 51 | Con cuidado |
-| [Santiago](https://playabrasil.com/playas/sao-sebastiao-santiago/) | São Sebastião | 52 | 76 | Con cuidado |
-| [Vermelha do Norte](https://playabrasil.com/playas/ubatuba-vermelha-do-norte/) | Ubatuba | 52 | 68 | Con cuidado |
-| [Lagoa Azul](https://playabrasil.com/playas/caraguatatuba-lagoa-azul/) | Caraguatatuba | 51 | 67 | Con cuidado |
-| [Praia das Palmas (Ilha Anchieta)](https://playabrasil.com/playas/ubatuba-praia-das-palmas-ilha-anchieta/) | Ubatuba | 43 | 50 | Con cuidado |
-| [Praia do Presídio (Ilha Anchieta)](https://playabrasil.com/playas/ubatuba-praia-do-presidio-ilha-anchieta/) | Ubatuba | 43 | 64 | Con cuidado |
+| [Baleia](https://playabrasil.com/playas/sao-sebastiao-baleia/) | São Sebastião | 51 | 61 | Andá |
+| [Camburizinho](https://playabrasil.com/playas/sao-sebastiao-camburizinho/) | São Sebastião | 51 | 26 | Andá |
+| [Capricórnio](https://playabrasil.com/playas/caraguatatuba-capricornio/) | Caraguatatuba | 51 | 72 | Con cuidado |
+| [Guaratuba](https://playabrasil.com/playas/bertioga-guaratuba/) | Bertioga | 51 | 88 | Con cuidado |
+| [Mocóca](https://playabrasil.com/playas/caraguatatuba-mococa/) | Caraguatatuba | 51 | 96 | Con cuidado |
+| [Pontal](https://playabrasil.com/playas/ilha-comprida-pontal/) | Ilha Comprida | 51 | 11 | Sin dato |
+| [Praia do Prumirim](https://playabrasil.com/playas/ubatuba-praia-do-prumirim/) | Ubatuba | 51 | 51 | Con cuidado |
+| [Santiago](https://playabrasil.com/playas/sao-sebastiao-santiago/) | São Sebastião | 51 | 76 | Andá |
+| [Vermelha do Norte](https://playabrasil.com/playas/ubatuba-vermelha-do-norte/) | Ubatuba | 51 | 68 | Con cuidado |
+| [Lagoa Azul](https://playabrasil.com/playas/caraguatatuba-lagoa-azul/) | Caraguatatuba | 50 | 67 | Con cuidado |
+| [Praia das Palmas (Ilha Anchieta)](https://playabrasil.com/playas/ubatuba-praia-das-palmas-ilha-anchieta/) | Ubatuba | 42 | 50 | Con cuidado |
+| [Praia do Presídio (Ilha Anchieta)](https://playabrasil.com/playas/ubatuba-praia-do-presidio-ilha-anchieta/) | Ubatuba | 42 | 64 | Con cuidado |
 | [Bacia da Vovó](https://playabrasil.com/playas/penha-bacia-da-vovo/) | Penha | 32 | 677 | Con cuidado |
-| [Praia da Barra de Ibiraquera](https://playabrasil.com/playas/imbituba-praia-da-barra-de-ibiraquera/) | Imbituba | 32 | 677 | Andá |
-| [Praia da Vigia](https://playabrasil.com/playas/garopaba-praia-da-vigia/) | Garopaba | 32 | 767 | Andá |
+| [Praia da Barra de Ibiraquera](https://playabrasil.com/playas/imbituba-praia-da-barra-de-ibiraquera/) | Imbituba | 32 | 677 | Con cuidado |
+| [Praia da Vigia](https://playabrasil.com/playas/garopaba-praia-da-vigia/) | Garopaba | 32 | 767 | Con cuidado |
 | [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | Balneário Camboriú | 32 | 617 | Con cuidado |
 | [Praia de Itapirubá](https://playabrasil.com/playas/laguna-praia-de-itapiruba/) | Laguna | 32 | 355 | Con cuidado |
 | [Praia de Quatro Ilhas](https://playabrasil.com/playas/bombinhas-praia-de-quatro-ilhas/) | Bombinhas | 32 | 691 | Andá |
-| [Praia do Arroio Corrente](https://playabrasil.com/playas/jaguaruna-praia-do-arroio-corrente/) | Jaguaruna | 32 | 487 | Andá |
+| [Praia do Arroio Corrente](https://playabrasil.com/playas/jaguaruna-praia-do-arroio-corrente/) | Jaguaruna | 32 | 487 | Con cuidado |
 | [Praia do Atalaia](https://playabrasil.com/playas/itajai-praia-do-atalaia/) | Itajaí | 32 | 771 | Con cuidado |
 | [Praia do Cardoso](https://playabrasil.com/playas/laguna-praia-do-cardoso/) | Laguna | 32 | 399 | Con cuidado |
 | [Praia do Cerro](https://playabrasil.com/playas/barra-velha-praia-do-cerro/) | Barra Velha | 32 | 145 | Con cuidado |
@@ -39,10 +39,10 @@ Actualizado: 2026-12-28
 | [Praia Mole](https://playabrasil.com/playas/florianopolis-praia-mole/) | Florianópolis | 32 | 41 | Andá |
 | [Praia Vermelha](https://playabrasil.com/playas/penha-praia-vermelha/) | Penha | 32 | 629 | Con cuidado |
 | [Prainha](https://playabrasil.com/playas/sao-francisco-do-sul-prainha/) | São Francisco do Sul | 32 | 706 | Andá |
-| [Praia da Ribanceira](https://playabrasil.com/playas/imbituba-praia-da-ribanceira/) | Imbituba | 31 | 504 | Andá |
+| [Praia da Ribanceira](https://playabrasil.com/playas/imbituba-praia-da-ribanceira/) | Imbituba | 31 | 504 | Con cuidado |
 | [Praia das Cordas](https://playabrasil.com/playas/governador-celso-ramos-praia-das-cordas/) | Governador Celso Ramos | 31 | 169 | Andá |
 | [Praia do Magalhães](https://playabrasil.com/playas/governador-celso-ramos-praia-do-magalhaes/) | Governador Celso Ramos | 31 | 265 | Andá |
-| [Praia do Rosa](https://playabrasil.com/playas/imbituba-praia-do-rosa/) | Imbituba | 31 | 187 | Andá |
+| [Praia do Rosa](https://playabrasil.com/playas/imbituba-praia-do-rosa/) | Imbituba | 31 | 187 | Con cuidado |
 
 ## Qué tienen en común
 Varias están lejos de los centros urbanos grandes o dan a mar abierto. Que no hayan pasado el límite en un año no es garantía: una tormenta puede cambiarlo.

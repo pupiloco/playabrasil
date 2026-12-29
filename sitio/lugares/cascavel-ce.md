@@ -1,9 +1,9 @@
-# Playas de Cascavel, 2026-12-28
+# Playas de Cascavel, 2026-12-29
 
 Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-28.
 
 ## Cascavel (CE)
 
-- Barra Nova: Andá (85/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-28.
+- Barra Nova: Con cuidado (82/100). mar fuerte para nadar. Olas 1,6 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/cascavel-ce/

@@ -23,12 +23,12 @@ Actualizado: 2026-12-28
 
 | Playa | Hoy | Por qué |
 |---|---|---|
-| [Leme](https://playabrasil.com/playas/leme/) | Andá | agua apta y con buen historial |
 | [Vermelha](https://playabrasil.com/playas/vermelha/) | Andá | agua apta y con buen historial |
+| [Leme](https://playabrasil.com/playas/leme/) | Andá | agua apta y con buen historial |
 | [Arpoador](https://playabrasil.com/playas/arpoador/) | Andá | agua apta y con buen historial |
 | [Diabo](https://playabrasil.com/playas/diabo/) | Andá | agua apta y con buen historial |
-| [Vidigal](https://playabrasil.com/playas/vidigal/) | Con cuidado | en los últimos boletines cambió seguido |
 | [Copacabana](https://playabrasil.com/playas/copacabana/) | Con cuidado | agua apta en 3 de sus 4 puntos |
+| [Vidigal](https://playabrasil.com/playas/vidigal/) | Con cuidado | en los últimos boletines cambió seguido |
 | [Botafogo](https://playabrasil.com/playas/botafogo/) | No te metas al agua | impropia por enterococos en sus 2 puntos, según el control del 21/12 |
 
 ## Por qué cambia tanto

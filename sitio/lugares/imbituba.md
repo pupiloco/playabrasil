@@ -1,14 +1,14 @@
-# Playas de Imbituba, 2026-12-28
+# Playas de Imbituba, 2026-12-29
 
 Actualizado 2026-12-28T23:36:19-03:00. Última muestra de agua: 2026-12-21.
 
 ## Imbituba (SC)
 
-- Praia da Barra de Ibiraquera: Andá (82/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia da Ribanceira: Andá (82/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia da Vila: Andá (82/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia do Porto: Andá (82/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Praia do Rosa: Andá (82/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
-- Lagoa de Ibiraquera: Andá (80/100). agua apta y con buen historial. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Barra de Ibiraquera: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Ribanceira: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Praia da Vila: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Porto: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Praia do Rosa: Con cuidado (85/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
+- Lagoa de Ibiraquera: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,2 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/imbituba/

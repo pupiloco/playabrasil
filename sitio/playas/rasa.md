@@ -1,8 +1,8 @@
 # Rasa, Armação dos Búzios: Andá
 
-- Día: 2026-12-28 (actualizado 2026-12-28T23:36:19-03:00)
-- Motivo: agua apta en el último control
-- Puntaje: 90 de 100
+- Día: 2026-12-29 (actualizado 2026-12-28T23:36:19-03:00)
+- Motivo: agua apta, pero con mucho viento
+- Puntaje: 86 de 100
 - Última muestra de agua: 2026-12-16 (INEA, vía PraiaLimpa)
 
 ## Puntos de muestreo

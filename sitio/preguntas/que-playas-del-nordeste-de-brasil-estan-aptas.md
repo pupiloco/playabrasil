@@ -1,6 +1,6 @@
 # ¿Qué playas del nordeste de Brasil están aptas para nadar?
 
-La mayoría. Al 28/12/2026, 51 de las 282 playas del nordeste que seguimos tienen agua impropia en todos sus puntos. Entre las más buscadas, dieron aptas en todos sus puntos, en las últimas tres semanas, Jericoacoara, Canoa Quebrada, Cumbuco, Praia do Futuro, Tambaú, Boa Viagem y Porto de Galinhas. El estado que peor viene es Bahía, con 45 de 125 puntos impropios.
+La mayoría. Al 29/12/2026, 51 de las 282 playas del nordeste que seguimos tienen agua impropia en todos sus puntos. Entre las más buscadas, dieron aptas en todos sus puntos, en las últimas tres semanas, Jericoacoara, Canoa Quebrada, Cumbuco, Praia do Futuro, Tambaú, Boa Viagem y Porto de Galinhas. El estado que peor viene es Bahía, con 45 de 125 puntos impropios.
 
 Actualizado: 2026-12-28
 
@@ -8,15 +8,15 @@ Actualizado: 2026-12-28
 
 | Playa | Hoy | Puntos aptos | Último control | Agua |
 |---|---|---|---|---|
-| [Jericoacoara, Ceará](https://playabrasil.com/playas/ce-jijoca-de-jericoacoara-jericoacoara/) | Andá | 1 de 1 | 28/12/2026 | 29 °C |
-| [Canoa Quebrada, Ceará](https://playabrasil.com/playas/ce-aracati-canoa-quebrada/) | Andá | 1 de 1 | 28/12/2026 | 29 °C |
-| [Cumbuco, Ceará](https://playabrasil.com/playas/ce-caucaia-cumbuco/) | Andá | 1 de 1 | 28/12/2026 | 30 °C |
-| [Praia do Futuro, Fortaleza](https://playabrasil.com/playas/ce-fortaleza-praia-do-futuro/) | Andá | 10 de 10 | 23/12/2026 | 30 °C |
+| [Jericoacoara, Ceará](https://playabrasil.com/playas/ce-jijoca-de-jericoacoara-jericoacoara/) | Con cuidado | 1 de 1 | 28/12/2026 | 29 °C |
+| [Canoa Quebrada, Ceará](https://playabrasil.com/playas/ce-aracati-canoa-quebrada/) | Con cuidado | 1 de 1 | 28/12/2026 | 29 °C |
+| [Cumbuco, Ceará](https://playabrasil.com/playas/ce-caucaia-cumbuco/) | Con cuidado | 1 de 1 | 28/12/2026 | 30 °C |
+| [Praia do Futuro, Fortaleza](https://playabrasil.com/playas/ce-fortaleza-praia-do-futuro/) | Con cuidado | 10 de 10 | 23/12/2026 | 30 °C |
 | [Tambaú, João Pessoa](https://playabrasil.com/playas/pb-joao-pessoa-tambau/) | Andá | 1 de 1 | 22/12/2026 | 30 °C |
 | [Boa Viagem, Recife](https://playabrasil.com/playas/pe-recife-praia-de-boa-viagem/) | Andá | 2 de 2 | 23/12/2026 | 30 °C |
 | [Porto de Galinhas, Pernambuco](https://playabrasil.com/playas/pe-ipojuca-praia-de-porto-de-galinhas/) | Andá | 1 de 1 | 23/12/2026 | 30 °C |
 | [Praia dos Carneiros, Pernambuco](https://playabrasil.com/playas/pe-tamandare-praia-dos-carneiros/) | Andá | 1 de 1 | 23/12/2026 | 30 °C |
-| [Maragogi, Alagoas](https://playabrasil.com/playas/al-maragogi-praia-de-maragogi/) | Con cuidado | 4 de 7 | 21/12/2026 | 29 °C |
+| [Maragogi, Alagoas](https://playabrasil.com/playas/al-maragogi-praia-de-maragogi/) | Con cuidado | 4 de 7 | 21/12/2026 | 30 °C |
 | [São Miguel dos Milagres, Alagoas](https://playabrasil.com/playas/al-sao-miguel-dos-milagres-praia-s-miguel-dos-milagres/) | Andá | 1 de 1 | 21/12/2026 | 30 °C |
 | [Pajuçara, Maceió](https://playabrasil.com/playas/al-maceio-praia-da-pajucara/) | Andá | 2 de 2 | 21/12/2026 | 30 °C |
 | [Ponta Verde, Maceió](https://playabrasil.com/playas/al-maceio-praia-da-ponta-verde/) | No te metas al agua | 0 de 1 | 21/12/2026 | 30 °C |
