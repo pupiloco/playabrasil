@@ -132,6 +132,13 @@ class Corrida(unittest.TestCase):
             finally: a.DATOS, a.bajar = orig, bajar
 
 
+class Reintentos(unittest.TestCase):
+    def test_om(self):
+        r = [OSError("corte"), OSError("corte"), b'{"daily": 1}']
+        with unittest.mock.patch.object(a, "bajar", side_effect=r), unittest.mock.patch.object(a.time, "sleep"), contextlib.redirect_stdout(io.StringIO()): self.assertEqual(a.om("h", "c", [(1, 2)]), [{"daily": 1}])
+        with unittest.mock.patch.object(a, "bajar", side_effect=OSError("corte")), unittest.mock.patch.object(a.time, "sleep"), contextlib.redirect_stdout(io.StringIO()), self.assertRaises(OSError): a.om("h", "c", [(1, 2)])
+
+
 class Lecturas(unittest.TestCase):
     def test_hora_de_cada_parte(self):
         with unittest.mock.patch.dict(a.LEIDAS, {"resto": ["BA", "CE"]}, clear=True):

@@ -258,7 +258,11 @@ def mareas(horas, nivel, dias):
 
 def om(host, camino, puntos, **q):
     q |= {"latitude": ",".join(str(a) for a, _ in puntos), "longitude": ",".join(str(b) for _, b in puntos), "timezone": "America/Sao_Paulo"}
-    r = json.loads(bajar(f"https://{host}/v1/{camino}?" + urllib.parse.urlencode(q, safe=",")))
+    for i in (1, 2, 3):  # un corte de red no tiene que dejar el sitio con el pronóstico anterior
+        try: r = json.loads(bajar(f"https://{host}/v1/{camino}?" + urllib.parse.urlencode(q, safe=","))); break
+        except OSError as e:
+            if i == 3: raise
+            print(f"{host}: {type(e).__name__}: {e}. Reintento {i}"[:200]); time.sleep(20 * i)
     return r if isinstance(r, list) else [r]
 
 
