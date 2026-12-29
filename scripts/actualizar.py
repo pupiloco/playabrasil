@@ -12,7 +12,7 @@ queda anotado en estado.json y la página lo muestra.
   7. argentina: río Uruguay (CARU), Mar del Plata (OSSE) y resultados publicados en comunicados (ver argentina.py)
   8. historial: valor medido y calificación de cada muestra, por punto (ver historial.py)
 """
-import csv, html, io, json, os, re, sys, unicodedata, urllib.parse, urllib.request, zipfile
+import csv, html, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request, zipfile
 from datetime import date, datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
