@@ -1,6 +1,6 @@
 # Recreio, Río de Janeiro: Andá
 
-- Día: 2026-12-29 (actualizado 2026-12-29T17:06:22-03:00)
+- Día: 2026-12-29 (actualizado 2026-12-29T17:19:19-03:00)
 - Motivo: agua apta y con buen historial
 - Puntaje: 85 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
