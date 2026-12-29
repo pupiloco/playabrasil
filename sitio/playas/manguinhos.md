@@ -1,6 +1,6 @@
 # Manguinhos, Armação dos Búzios: Andá
 
-- Día: 2026-12-29 (actualizado 2026-12-29T17:19:19-03:00)
+- Día: 2026-12-29 (actualizado 2026-12-29T17:32:50-03:00)
 - Motivo: agua apta, pero con mucho viento
 - Puntaje: 88 de 100
 - Última muestra de agua: 2026-12-16 (INEA, vía PraiaLimpa)

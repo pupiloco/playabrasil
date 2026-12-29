@@ -1,6 +1,6 @@
 # Playas de Casimiro de Abreu e Unamar (Cabo Frio), 2026-12-29
 
-Actualizado 2026-12-29T17:19:19-03:00. Última muestra de agua: 2026-12-16.
+Actualizado 2026-12-29T17:32:50-03:00. Última muestra de agua: 2026-12-16.
 
 ## Casimiro de Abreu e Unamar (Cabo Frio) (RJ)
 
