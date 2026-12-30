@@ -1,9 +1,9 @@
 # Playas de Rio Grande, 2026-12-29
 
-Actualizado 2026-12-29T17:32:50-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-21.
 
 ## Rio Grande (RS)
 
-- Praia do Cassino: Andá (89/100). agua apta en el último control. Olas 1,0 m. Muestra 2026-12-21.
+- Praia do Cassino: Con cuidado (87/100). lluvia: esperá 24 horas. Olas 1,1 m. Muestra 2026-12-21.
 
 Fuente: https://playabrasil.com/lugares/rio-grande-rs/

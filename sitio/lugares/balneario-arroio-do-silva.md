@@ -1,6 +1,6 @@
 # Playas de Balneário Arroio do Silva, 2026-12-29
 
-Actualizado 2026-12-29T17:32:50-03:00. Última muestra de agua: 2026-12-28.
+Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-28.
 
 ## Balneário Arroio do Silva (SC)
 

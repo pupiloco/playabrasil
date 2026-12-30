@@ -1,16 +1,16 @@
 # Playas de Ilhabela, 2026-12-29
 
-Actualizado 2026-12-29T17:32:50-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-20.
 
 ## Ilhabela (SP)
 
-- Armação: Andá (83/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
-- Barreiros Norte: Andá (83/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
-- Engenho D'Água: Andá (83/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
-- Feiticeira: Andá (83/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
+- Armação: Andá (84/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
+- Barreiros Norte: Andá (84/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
+- Engenho D'Água: Andá (84/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
+- Feiticeira: Andá (84/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
+- Saco da Capela: Andá (84/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
+- Siriúba: Andá (84/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
 - Grande: Andá (83/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
-- Saco da Capela: Andá (83/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
-- Siriúba: Andá (83/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
 - Perequê: Andá (82/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
 - Itaguaçu: Andá (81/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.
 - Sino: Andá (81/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-20.

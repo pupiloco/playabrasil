@@ -1,9 +1,9 @@
 # Playas de Caravelas, 2026-12-29
 
-Actualizado 2026-12-29T17:32:50-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-25.
 
 ## Caravelas (BA)
 
-- Caravelas: Andá (94/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
+- Caravelas: Andá (93/100). agua apta en el último control. Olas 0,5 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/caravelas-ba/

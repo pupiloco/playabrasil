@@ -8,7 +8,7 @@ Actualizado: 2026-12-29
 
 | Playa | Ciudad | Hoy | Por qué |
 |---|---|---|---|
-| [Ñandubaysal](https://playabrasil.com/playas/er-gualeguaychu-nandubaysal/) | Gualeguaychú | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 1 muestra reciente, y la regla pide 5 |
+| [Ñandubaysal](https://playabrasil.com/playas/er-gualeguaychu-nandubaysal/) | Gualeguaychú | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 1 muestra reciente, y la regla pide 5; lluvia: esperá 24 horas |
 | [Playa Las Palmeras](https://playabrasil.com/playas/er-concordia-playa-las-palmeras/) | Concordia | Con cuidado | hay cianobacterias en alerta 1: enjuagate con agua limpia al salir; lluvia: esperá 24 horas |
 | [Playa Sol](https://playabrasil.com/playas/er-concordia-playa-sol/) | Concordia | Con cuidado | la última muestra dio 39 enterococos, más del valor guía; lluvia: esperá 24 horas |
 | [Balneario San José](https://playabrasil.com/playas/er-san-jose-balneario-san-jose/) | San José | Con cuidado | el río Uruguay está crecido: la playa puede estar tapada; tiene solo 2 muestras recientes, y la regla pide 5; el 22/12 no se pudo tomar la muestra; lluvia: esperá 24 horas |
@@ -58,20 +58,20 @@ Para estas 45 playas no encontramos un análisis de agua publicado. Sí tenemos 
 
 | Playa | Partido | Olas hoy | Agua | Qué se sabe |
 |---|---|---|---|---|
-| [San Clemente del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-san-clemente-del-tuyu/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Las Toninas](https://playabrasil.com/playas/bue-partido-de-la-costa-las-toninas/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Costa Chica](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-chica/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Santa Teresita](https://playabrasil.com/playas/bue-partido-de-la-costa-santa-teresita/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Mar del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-del-tuyu/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Costa del Este](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-del-este/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Aguas Verdes](https://playabrasil.com/playas/bue-partido-de-la-costa-aguas-verdes/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [La Lucila del Mar](https://playabrasil.com/playas/bue-partido-de-la-costa-la-lucila-del-mar/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Costa Azul](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-azul/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [San Bernardo](https://playabrasil.com/playas/bue-partido-de-la-costa-san-bernardo/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Mar de Ajó](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-de-ajo/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Nueva Atlantis](https://playabrasil.com/playas/bue-partido-de-la-costa-nueva-atlantis/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Punta Médanos](https://playabrasil.com/playas/bue-partido-de-la-costa-punta-medanos/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
-| [Costa Esmeralda](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-esmeralda/) | Partido de la Costa | 0,9 m | 25 °C | Nada publicado sobre el agua |
+| [San Clemente del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-san-clemente-del-tuyu/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Las Toninas](https://playabrasil.com/playas/bue-partido-de-la-costa-las-toninas/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Costa Chica](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-chica/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Santa Teresita](https://playabrasil.com/playas/bue-partido-de-la-costa-santa-teresita/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Mar del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-del-tuyu/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Costa del Este](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-del-este/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Aguas Verdes](https://playabrasil.com/playas/bue-partido-de-la-costa-aguas-verdes/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [La Lucila del Mar](https://playabrasil.com/playas/bue-partido-de-la-costa-la-lucila-del-mar/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Costa Azul](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-azul/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [San Bernardo](https://playabrasil.com/playas/bue-partido-de-la-costa-san-bernardo/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Mar de Ajó](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-de-ajo/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Nueva Atlantis](https://playabrasil.com/playas/bue-partido-de-la-costa-nueva-atlantis/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Punta Médanos](https://playabrasil.com/playas/bue-partido-de-la-costa-punta-medanos/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
+| [Costa Esmeralda](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-esmeralda/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
 | [Pinamar](https://playabrasil.com/playas/bue-pinamar-pinamar/) | Pinamar | 0,9 m | 21 °C | La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
 | [Ostende](https://playabrasil.com/playas/bue-pinamar-ostende/) | Pinamar | 0,9 m | 21 °C | La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
 | [Valeria del Mar](https://playabrasil.com/playas/bue-pinamar-valeria-del-mar/) | Pinamar | 0,9 m | 21 °C | Los balnearios Hemingway y La Pérgola tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
@@ -80,29 +80,29 @@ Para estas 45 playas no encontramos un análisis de agua publicado. Sí tenemos 
 | [Mar de las Pampas](https://playabrasil.com/playas/bue-villa-gesell-mar-de-las-pampas/) | Villa Gesell | 0,8 m | 22 °C | Nada publicado sobre el agua |
 | [Las Gaviotas](https://playabrasil.com/playas/bue-villa-gesell-las-gaviotas/) | Villa Gesell | 0,8 m | 22 °C | Nada publicado sobre el agua |
 | [Mar Azul](https://playabrasil.com/playas/bue-villa-gesell-mar-azul/) | Villa Gesell | 0,8 m | 22 °C | Nada publicado sobre el agua |
-| [Mar Chiquita](https://playabrasil.com/playas/bue-mar-chiquita-mar-chiquita/) | Mar Chiquita | 0,9 m | 23 °C | Nada publicado sobre el agua |
-| [Mar de Cobo](https://playabrasil.com/playas/bue-mar-chiquita-mar-de-cobo/) | Mar Chiquita | 0,9 m | 23 °C | Nada publicado sobre el agua |
-| [Santa Clara del Mar](https://playabrasil.com/playas/bue-mar-chiquita-santa-clara-del-mar/) | Mar Chiquita | 0,9 m | 23 °C | Nada publicado sobre el agua |
-| [Chapadmalal](https://playabrasil.com/playas/bue-chapadmalal-chapadmalal/) | Chapadmalal | 1,0 m | 20 °C | Nada publicado sobre el agua |
-| [Miramar](https://playabrasil.com/playas/bue-general-alvarado-miramar/) | General Alvarado | 1,0 m | 20 °C | Seis balnearios tienen Bandera Azul, un sello que pide agua de calidad excelente. En julio de 2026 el municipio informó que el agua de mar cumplía la norma, sin publicar los valores. |
-| [Mar del Sud](https://playabrasil.com/playas/bue-general-alvarado-mar-del-sud/) | General Alvarado | 1,0 m | 20 °C | Nada publicado sobre el agua |
-| [Centinela del Mar](https://playabrasil.com/playas/bue-general-alvarado-centinela-del-mar/) | General Alvarado | 1,0 m | 20 °C | Nada publicado sobre el agua |
+| [Mar Chiquita](https://playabrasil.com/playas/bue-mar-chiquita-mar-chiquita/) | Mar Chiquita | 1,0 m | 23 °C | Nada publicado sobre el agua |
+| [Mar de Cobo](https://playabrasil.com/playas/bue-mar-chiquita-mar-de-cobo/) | Mar Chiquita | 1,0 m | 23 °C | Nada publicado sobre el agua |
+| [Santa Clara del Mar](https://playabrasil.com/playas/bue-mar-chiquita-santa-clara-del-mar/) | Mar Chiquita | 1,0 m | 23 °C | Nada publicado sobre el agua |
+| [Chapadmalal](https://playabrasil.com/playas/bue-chapadmalal-chapadmalal/) | Chapadmalal | 1,1 m | 20 °C | Nada publicado sobre el agua |
+| [Miramar](https://playabrasil.com/playas/bue-general-alvarado-miramar/) | General Alvarado | 1,1 m | 20 °C | Seis balnearios tienen Bandera Azul, un sello que pide agua de calidad excelente. En julio de 2026 el municipio informó que el agua de mar cumplía la norma, sin publicar los valores. |
+| [Mar del Sud](https://playabrasil.com/playas/bue-general-alvarado-mar-del-sud/) | General Alvarado | 1,1 m | 20 °C | Nada publicado sobre el agua |
+| [Centinela del Mar](https://playabrasil.com/playas/bue-general-alvarado-centinela-del-mar/) | General Alvarado | 1,1 m | 20 °C | Nada publicado sobre el agua |
 | [Arenas Verdes](https://playabrasil.com/playas/bue-loberia-arenas-verdes/) | Lobería | 1,2 m | 20 °C | Nada publicado sobre el agua |
 | [Costa Bonita](https://playabrasil.com/playas/bue-necochea-costa-bonita/) | Necochea | 1,1 m | 20 °C | Guardavidas todos los días de 11 a 17. |
 | [Quequén](https://playabrasil.com/playas/bue-necochea-quequen/) | Necochea | 1,1 m | 20 °C | Según la prensa local, en 2025 las cloacas de la zona salían al mar sin tratamiento en Punta Carballido. Guardavidas todos los días de 9 a 20. |
 | [Necochea](https://playabrasil.com/playas/bue-necochea-necochea/) | Necochea | 1,1 m | 20 °C | Guardavidas todos los días de 9 a 20. |
 | [El Caño](https://playabrasil.com/playas/bue-necochea-el-cano/) | Necochea | 1,1 m | 20 °C | Ahí desemboca un desagüe pluvial. En febrero de 2025 el municipio puso carteles de no bañarse por agua contaminada. |
 | [Balneario San Cayetano](https://playabrasil.com/playas/bue-san-cayetano-balneario-san-cayetano/) | San Cayetano | 0,9 m | 21 °C | Nada publicado sobre el agua |
-| [Orense](https://playabrasil.com/playas/bue-tres-arroyos-orense/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
-| [Claromecó](https://playabrasil.com/playas/bue-tres-arroyos-claromeco/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
-| [Dunamar](https://playabrasil.com/playas/bue-tres-arroyos-dunamar/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
-| [Reta](https://playabrasil.com/playas/bue-tres-arroyos-reta/) | Tres Arroyos | 1,3 m | 21 °C | Nada publicado sobre el agua |
-| [Marisol](https://playabrasil.com/playas/bue-coronel-dorrego-marisol/) | Coronel Dorrego | 1,2 m | 23 °C | Nada publicado sobre el agua |
+| [Orense](https://playabrasil.com/playas/bue-tres-arroyos-orense/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
+| [Claromecó](https://playabrasil.com/playas/bue-tres-arroyos-claromeco/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
+| [Dunamar](https://playabrasil.com/playas/bue-tres-arroyos-dunamar/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
+| [Reta](https://playabrasil.com/playas/bue-tres-arroyos-reta/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
+| [Marisol](https://playabrasil.com/playas/bue-coronel-dorrego-marisol/) | Coronel Dorrego | 1,1 m | 23 °C | Nada publicado sobre el agua |
 | [Monte Hermoso](https://playabrasil.com/playas/bue-monte-hermoso-monte-hermoso/) | Monte Hermoso | 1,2 m | 23 °C | Nada publicado sobre el agua |
 | [Sauce Grande](https://playabrasil.com/playas/bue-monte-hermoso-sauce-grande/) | Monte Hermoso | 1,2 m | 23 °C | Nada publicado sobre el agua |
 | [Pehuen Có](https://playabrasil.com/playas/bue-coronel-rosales-pehuen-co/) | Coronel Rosales | 1,1 m | 24 °C | Nada publicado sobre el agua |
-| [Los Pocitos](https://playabrasil.com/playas/bue-patagones-los-pocitos/) | Patagones | 0,7 m | 23 °C | Nada publicado sobre el agua |
-| [Bahía San Blas](https://playabrasil.com/playas/bue-patagones-bahia-san-blas/) | Patagones | 0,7 m | 23 °C | Nada publicado sobre el agua |
+| [Los Pocitos](https://playabrasil.com/playas/bue-patagones-los-pocitos/) | Patagones | 0,8 m | 23 °C | Nada publicado sobre el agua |
+| [Bahía San Blas](https://playabrasil.com/playas/bue-patagones-bahia-san-blas/) | Patagones | 0,8 m | 23 °C | Nada publicado sobre el agua |
 
 La Fundación Ecológica Pinamar toma muestras todos los meses para el programa Bandera Azul. El sello pide agua de calidad excelente, pero se da por temporada: no dice cómo está el agua hoy.
 
@@ -116,9 +116,9 @@ La Fundación Ecológica Pinamar toma muestras todos los meses para el programa 
 | [Playa Municipal](https://playabrasil.com/playas/bue-berisso-playa-municipal/) | Berisso | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Punta Lara, La Pérgola](https://playabrasil.com/playas/bue-ensenada-punta-lara-la-pergola/) | Ensenada | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Punta Lara, Parador 4](https://playabrasil.com/playas/bue-ensenada-punta-lara-parador-4/) | Ensenada | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
-| [Atalaya](https://playabrasil.com/playas/bue-magdalena-atalaya/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12; lluvia: esperá 24 horas |
-| [Balneario Magdalena](https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12; lluvia: esperá 24 horas |
-| [Punta del Indio](https://playabrasil.com/playas/bue-punta-indio-punta-del-indio/) | Punta Indio | Sin dato | no encontramos un análisis de agua publicado |
+| [Atalaya](https://playabrasil.com/playas/bue-magdalena-atalaya/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12 |
+| [Balneario Magdalena](https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12 |
+| [Punta del Indio](https://playabrasil.com/playas/bue-punta-indio-punta-del-indio/) | Punta Indio | Sin dato | no encontramos un análisis de agua publicado; lluvia: esperá 24 horas |
 | [Ribera de Quilmes](https://playabrasil.com/playas/bue-quilmes-ribera-de-quilmes/) | Quilmes | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Costa de San Isidro](https://playabrasil.com/playas/bue-san-isidro-costa-de-san-isidro/) | San Isidro | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Costa de Vicente López](https://playabrasil.com/playas/bue-vicente-lopez-costa-de-vicente-lopez/) | Vicente López | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
@@ -134,7 +134,7 @@ El riesgo por cianobacterias sale del Cianosemáforo de la Provincia, que se act
 | [Caleta Córdova](https://playabrasil.com/playas/chu-comodoro-rivadavia-caleta-cordova/) | Comodoro Rivadavia | Sin dato | al 19/12 el municipio no había confirmado la reapertura después del derrame de diciembre | [ADNSUR](https://www.adnsur.com.ar/pulso-energetico/que-se-sabe-de-pecom--entre-las-dudas-por-el-impacto-real--las-primeras-mediciones-y-el-plan-de-comodoro-para-reabrir-las-playas_a6b2555a18995d9d337937d3b) |
 | [Costanera de Comodoro](https://playabrasil.com/playas/chu-comodoro-rivadavia-costanera-de-comodoro/) | Comodoro Rivadavia | Sin dato | al 19/12 el municipio no había confirmado la reapertura después del derrame de diciembre | [ADNSUR](https://www.adnsur.com.ar/pulso-energetico/que-se-sabe-de-pecom--entre-las-dudas-por-el-impacto-real--las-primeras-mediciones-y-el-plan-de-comodoro-para-reabrir-las-playas_a6b2555a18995d9d337937d3b) |
 | [Rada Tilly](https://playabrasil.com/playas/chu-rada-tilly-rada-tilly/) | Rada Tilly | Con cuidado | apta según Salud de Chubut, incluso donde llegó el derrame de diciembre; el comunicado no trae los valores ni la fecha de las muestras | [Secretaría de Salud de Chubut](https://www.elcomodorense.net/los-ultimos-estudios-confirmaron-que-el-agua-reune-las-condiciones-sanitarias-adecuadas-para-su-uso-recreativo) |
-| [Río Gualeguaychú](https://playabrasil.com/playas/er-gualeguaychu-rio-gualeguaychu/) | Gualeguaychú | Con cuidado | apta en el control municipal; el río Uruguay está crecido: la playa puede estar tapada; el municipio no publicó los valores; la medición tiene más de 3 semanas | [Municipalidad de Gualeguaychú](https://gualedigital.com.ar/los-analisis-confirmaron-que-el-agua-de-los-balnearios-de-gualeguaychu-es-apta-para-uso-recreativo/) |
+| [Río Gualeguaychú](https://playabrasil.com/playas/er-gualeguaychu-rio-gualeguaychu/) | Gualeguaychú | Con cuidado | apta en el control municipal; el río Uruguay está crecido: la playa puede estar tapada; el municipio no publicó los valores; lluvia: esperá 24 horas; la medición tiene más de 3 semanas | [Municipalidad de Gualeguaychú](https://gualedigital.com.ar/los-analisis-confirmaron-que-el-agua-de-los-balnearios-de-gualeguaychu-es-apta-para-uso-recreativo/) |
 | [Costanera del lago Lácar](https://playabrasil.com/playas/nqn-san-martin-de-los-andes-costanera-del-lago-lacar/) | San Martín de los Andes | Con cuidado | promedio de 56 E. coli cada 100 ml en cinco semanas; el máximo es 200; la medición tiene más de 3 semanas | [Recursos Hídricos de Neuquén](https://www.mejorinformado.com/neuquen/lago-lacar-confirmaron-agua-costanera-apta-banarse_1796668930) |
 | [Las Huellas](https://playabrasil.com/playas/nqn-villa-el-chocon-las-huellas/) | Villa El Chocón | Sin dato | la provincia habló de buenos resultados el 16/12, pero no publicó los valores; el embalse El Chocón tiene avisos por algas en algunos sectores | [Recursos Hídricos de Neuquén](https://www.patagonia.press/regionales/2026/12/16/calidad-del-agua-en-neuquen-como-llegan-los-40-balnearios-al-verano-25653.html) |
 | [Lago Correntoso](https://playabrasil.com/playas/nqn-villa-la-angostura-lago-correntoso/) | Villa La Angostura | Sin dato | la provincia habló de buenos resultados el 16/12, pero no publicó los valores | [Recursos Hídricos de Neuquén](https://www.patagonia.press/regionales/2026/12/16/calidad-del-agua-en-neuquen-como-llegan-los-40-balnearios-al-verano-25653.html) |
