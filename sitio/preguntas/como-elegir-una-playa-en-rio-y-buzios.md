@@ -1,6 +1,6 @@
 # ¿Cómo elegir a qué playa ir en Río y Búzios?
 
-Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente. Para el 30/12/2026, las mejor ubicadas son Ferradura, Forno, Vermelha, Azeda y Leme.
+Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente. Para el 30/12/2026, las mejor ubicadas son Ferradura, Forno, Vermelha, Azeda y Ossos.
 
 Actualizado: 2026-12-30
 

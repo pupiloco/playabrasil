@@ -15,7 +15,7 @@ Actualizado: 2026-12-30
 | [Tambaú, João Pessoa](https://playabrasil.com/playas/pb-joao-pessoa-tambau/) | Andá | 1 de 1 | 22/12/2026 | 30 °C |
 | [Boa Viagem, Recife](https://playabrasil.com/playas/pe-recife-praia-de-boa-viagem/) | Andá | 2 de 2 | 23/12/2026 | 30 °C |
 | [Porto de Galinhas, Pernambuco](https://playabrasil.com/playas/pe-ipojuca-praia-de-porto-de-galinhas/) | Andá | 1 de 1 | 23/12/2026 | 30 °C |
-| [Praia dos Carneiros, Pernambuco](https://playabrasil.com/playas/pe-tamandare-praia-dos-carneiros/) | Con cuidado | 1 de 1 | 23/12/2026 | 30 °C |
+| [Praia dos Carneiros, Pernambuco](https://playabrasil.com/playas/pe-tamandare-praia-dos-carneiros/) | Andá | 1 de 1 | 23/12/2026 | 30 °C |
 | [Maragogi, Alagoas](https://playabrasil.com/playas/al-maragogi-praia-de-maragogi/) | Con cuidado | 4 de 7 | 21/12/2026 | 29 °C |
 | [São Miguel dos Milagres, Alagoas](https://playabrasil.com/playas/al-sao-miguel-dos-milagres-praia-s-miguel-dos-milagres/) | Andá | 1 de 1 | 21/12/2026 | 30 °C |
 | [Pajuçara, Maceió](https://playabrasil.com/playas/al-maceio-praia-da-pajucara/) | Andá | 2 de 2 | 21/12/2026 | 30 °C |

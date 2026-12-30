@@ -1,9 +1,9 @@
 # Playas de Joinville, 2026-12-30
 
-Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-28.
+Actualizado 2026-12-30T16:58:57-03:00. Última muestra de agua: 2026-12-28.
 
 ## Joinville (SC)
 
-- Praia do Vigorelli: Con cuidado (80/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-28.
+- Praia do Vigorelli: Con cuidado (79/100). el verano pasado dio casi siempre impropia; lluvia: esperá 24 horas. Olas 0,5 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/joinville/

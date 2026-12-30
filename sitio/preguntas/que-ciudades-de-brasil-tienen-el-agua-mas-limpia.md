@@ -1,6 +1,6 @@
 # ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 30/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
+De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 29 tienen todos los puntos aptos al 30/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Aracaju, Imbituba, Cabedelo, Santos y 21 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
 Actualizado: 2026-12-30
 
@@ -12,7 +12,6 @@ Actualizado: 2026-12-30
 | [Matinhos](https://playabrasil.com/lugares/matinhos-pr/) | 100% | 14 de 14 | PR |
 | [Guaratuba](https://playabrasil.com/lugares/guaratuba-pr/) | 100% | 13 de 13 | PR |
 | [Pontal do Paraná](https://playabrasil.com/lugares/pontal-do-parana-pr/) | 100% | 11 de 11 | PR |
-| [Bertioga](https://playabrasil.com/lugares/bertioga/) | 100% | 9 de 9 | SP |
 | [Aracaju](https://playabrasil.com/lugares/aracaju-se/) | 100% | 9 de 9 | SE |
 | [Imbituba](https://playabrasil.com/lugares/imbituba/) | 100% | 8 de 8 | SC |
 | [Cabedelo](https://playabrasil.com/lugares/cabedelo-pb/) | 100% | 8 de 8 | PB |
@@ -38,10 +37,11 @@ Actualizado: 2026-12-30
 | [Maricá](https://playabrasil.com/lugares/marica-rj/) | 100% | 4 de 4 | RJ |
 | [Cidreira](https://playabrasil.com/lugares/cidreira-rs/) | 100% | 4 de 4 | RS |
 | [Tramandaí](https://playabrasil.com/lugares/tramandai-rs/) | 100% | 4 de 4 | RS |
-| [Ilhabela](https://playabrasil.com/lugares/ilhabela/) | 95% | 18 de 19 | SP |
 | [Serra](https://playabrasil.com/lugares/serra-es/) | 92% | 22 de 24 | ES |
-| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 91% | 32 de 35 | SP |
+| [Ilhabela](https://playabrasil.com/lugares/ilhabela/) | 89% | 17 de 19 | SP |
 | [João Pessoa](https://playabrasil.com/lugares/joao-pessoa-pb/) | 89% | 16 de 18 | PB |
+| [Bertioga](https://playabrasil.com/lugares/bertioga/) | 89% | 8 de 9 | SP |
+| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 89% | 31 de 35 | SP |
 | [Balneário Rincão](https://playabrasil.com/lugares/balneario-rincao/) | 88% | 7 de 8 | SC |
 | [Aracruz](https://playabrasil.com/lugares/aracruz-es/) | 88% | 7 de 8 | ES |
 | [Linhares](https://playabrasil.com/lugares/linhares-es/) | 88% | 7 de 8 | ES |
@@ -60,10 +60,10 @@ Actualizado: 2026-12-30
 | [Cabo Frio](https://playabrasil.com/lugares/cabo-frio-rj/) | 78% | 7 de 9 | RJ |
 | [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 77% | 64 de 83 | SC |
 | [Bombinhas](https://playabrasil.com/lugares/bombinhas/) | 76% | 13 de 17 | SC |
-| [Guarujá](https://playabrasil.com/lugares/guaruja/) | 75% | 9 de 12 | SP |
 | [Vitória](https://playabrasil.com/lugares/vitoria-es/) | 74% | 20 de 27 | ES |
 | [Maragogi](https://playabrasil.com/lugares/maragogi-al/) | 73% | 8 de 11 | AL |
 | [Ilhéus](https://playabrasil.com/lugares/ilheus-ba/) | 69% | 9 de 13 | BA |
+| [Guarujá](https://playabrasil.com/lugares/guaruja/) | 67% | 8 de 12 | SP |
 | [Vera Cruz](https://playabrasil.com/lugares/vera-cruz-ba/) | 67% | 8 de 12 | BA |
 | [Balneário Arroio do Silva](https://playabrasil.com/lugares/balneario-arroio-do-silva/) | 67% | 4 de 6 | SC |
 | [Itapoá](https://playabrasil.com/lugares/itapoa/) | 67% | 4 de 6 | SC |
@@ -90,8 +90,8 @@ Actualizado: 2026-12-30
 | [Itapema](https://playabrasil.com/lugares/itapema/) | 33% | 3 de 9 | SC |
 | [Peruíbe](https://playabrasil.com/lugares/peruibe/) | 33% | 2 de 6 | SP |
 | [São João da Barra](https://playabrasil.com/lugares/sao-joao-da-barra-rj/) | 29% | 2 de 7 | RJ |
+| [Mongaguá](https://playabrasil.com/lugares/mongagua/) | 14% | 1 de 7 | SP |
 | [Praia Grande](https://playabrasil.com/lugares/praia-grande/) | 8% | 1 de 12 | SP |
-| [Mongaguá](https://playabrasil.com/lugares/mongagua/) | 0% | 0 de 7 | SP |
 | [São Vicente](https://playabrasil.com/lugares/sao-vicente/) | 0% | 0 de 6 | SP |
 | [São Francisco de Itabapoana](https://playabrasil.com/lugares/sao-francisco-de-itabapoana-rj/) | 0% | 0 de 5 | RJ |
 | [Salinas da Margarida](https://playabrasil.com/lugares/salinas-da-margarida-ba/) | 0% | 0 de 4 | BA |

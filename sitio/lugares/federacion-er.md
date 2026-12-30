@@ -1,6 +1,6 @@
 # Playas de Federación, 2026-12-30
 
-Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-30T16:58:57-03:00. Última muestra de agua: 2026-12-21.
 
 ## Federación (ER)
 

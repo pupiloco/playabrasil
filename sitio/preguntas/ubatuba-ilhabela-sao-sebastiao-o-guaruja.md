@@ -9,10 +9,10 @@ Actualizado: 2026-12-30
 | Ciudad | Muestras dentro del límite | Veces calificada apta | Muestras | Playas para ir hoy |
 |---|---|---|---|---|
 | [São Sebastião](https://playabrasil.com/lugares/sao-sebastiao/) | 91% | 91% | 1.560 | 23 de 27 |
-| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 88% | 87% | 1.628 | 31 de 33 |
+| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 88% | 87% | 1.628 | 30 de 33 |
 | [Caraguatatuba](https://playabrasil.com/lugares/caraguatatuba/) | 88% | 85% | 727 | 7 de 13 |
-| [Ilhabela](https://playabrasil.com/lugares/ilhabela/) | 85% | 83% | 988 | 18 de 19 |
-| [Guarujá](https://playabrasil.com/lugares/guaruja/) | 75% | 65% | 624 | 7 de 8 |
+| [Ilhabela](https://playabrasil.com/lugares/ilhabela/) | 85% | 83% | 988 | 17 de 19 |
+| [Guarujá](https://playabrasil.com/lugares/guaruja/) | 75% | 66% | 624 | 6 de 8 |
 
 ## Las mejores de São Sebastião
 
