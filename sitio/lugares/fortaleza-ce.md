@@ -1,15 +1,15 @@
-# Playas de Fortaleza, 2026-12-29
+# Playas de Fortaleza, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-23.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-29.
 
 ## Fortaleza (CE)
 
-- Praia da Abreulândia: Con cuidado (79/100). mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-23.
-- Praia de Iracema: Con cuidado (79/100). mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-23.
-- Praia do Futuro: Con cuidado (79/100). mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-23.
-- Praia do Meireles: Con cuidado (79/100). mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-23.
-- Praia do Titanzinho: Con cuidado (79/100). mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-23.
-- Praia do Mucuripe: Con cuidado (34/100). agua apta en 1 de sus 4 puntos; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-23.
-- Praia da Leste Oeste: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 23/12. Olas 1,9 m. Muestra 2026-12-23.
+- Praia da Abreulândia: Con cuidado (71/100). mar fuerte para nadar. Olas 2,0 m. Muestra 2026-12-29.
+- Praia de Iracema: Con cuidado (71/100). mar fuerte para nadar. Olas 2,0 m. Muestra 2026-12-29.
+- Praia do Futuro: Con cuidado (71/100). mar fuerte para nadar. Olas 2,0 m. Muestra 2026-12-29.
+- Praia do Meireles: Con cuidado (71/100). mar fuerte para nadar. Olas 2,0 m. Muestra 2026-12-29.
+- Praia do Titanzinho: Con cuidado (71/100). mar fuerte para nadar. Olas 2,0 m. Muestra 2026-12-29.
+- Praia da Leste Oeste: Con cuidado (58/100). mar fuerte para nadar. Olas 2,0 m. Muestra 2026-12-29.
+- Praia do Mucuripe: Con cuidado (26/100). agua apta en 1 de sus 4 puntos; mar fuerte para nadar. Olas 2,0 m. Muestra 2026-12-29.
 
 Fuente: https://playabrasil.com/lugares/fortaleza-ce/

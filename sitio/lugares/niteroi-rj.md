@@ -1,14 +1,14 @@
-# Playas de Niterói, 2026-12-29
+# Playas de Niterói, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-21.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-21.
 
 ## Niterói (RJ)
 
-- Camboinhas: Andá (94/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
-- Itacoatiara: Andá (94/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
-- Piratininga: Andá (94/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
-- Sossego: Andá (94/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
-- Itaipu: Con cuidado (64/100). agua apta en 1 de sus 2 puntos. Olas 0,6 m. Muestra 2026-12-21.
+- Camboinhas: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
+- Itacoatiara: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
+- Piratininga: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
+- Sossego: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-21.
+- Itaipu: Con cuidado (63/100). agua apta en 1 de sus 2 puntos. Olas 0,6 m. Muestra 2026-12-21.
 - Adão: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
 - Boa Viagem: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.
 - Charitas: No te metas al agua. impropia por coliformes o enterococos en sus 3 puntos, según el control del 21/12. Olas 0,6 m. Muestra 2026-12-21.

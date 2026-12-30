@@ -1,12 +1,12 @@
-# Playas de Bertioga, 2026-12-29
+# Playas de Bertioga, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-20.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-20.
 
 ## Bertioga (SP)
 
-- Boracéia: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
-- Guaratuba: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
-- São Lourenço: Con cuidado (82/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
-- Enseada: Con cuidado (81/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-20.
+- Boracéia: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Guaratuba: Andá (92/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- Enseada: Andá (88/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
+- São Lourenço: Andá (88/100). agua apta y con buen historial. Olas 0,8 m. Muestra 2026-12-20.
 
 Fuente: https://playabrasil.com/lugares/bertioga/

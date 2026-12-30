@@ -2,7 +2,7 @@
 
 Al menos 24 horas después de una lluvia intensa, aunque la playa figure apta. Es la recomendación de CETESB, el organismo ambiental de San Pablo. En Santa Catarina, el IMA habla de 24 a 48 horas. La lluvia arrastra cloaca y basura de la calle al mar, y el boletín semanal puede no reflejarlo todavía.
 
-Actualizado: 2026-12-29
+Actualizado: 2026-12-30
 
 ## Por qué la lluvia ensucia el mar
 El agua de lluvia baja por desagües, arroyos y canales con todo lo que encuentra: residuos, excremento de animales y cloaca de conexiones irregulares. Las bacterias en el mar suben de golpe cerca de esas salidas.
@@ -35,4 +35,4 @@ Las recomendaciones hablan de lluvias intensas. Playa Brasil es más prudente: d
 - [CDC, cómo visitar mares, lagos y ríos sin enfermarse](https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html)
 - [IMA, consulta de muestras por playa](https://balneabilidade.ima.sc.gov.br/)
 
-Para citar: Playa Brasil, “¿Cuánto hay que esperar para meterse al mar después de la lluvia?”, https://playabrasil.com/preguntas/cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia/, actualizado el 29/12/2026.
+Para citar: Playa Brasil, “¿Cuánto hay que esperar para meterse al mar después de la lluvia?”, https://playabrasil.com/preguntas/cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia/, actualizado el 30/12/2026.

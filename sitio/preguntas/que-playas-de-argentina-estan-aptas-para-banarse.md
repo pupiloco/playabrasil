@@ -1,8 +1,8 @@
 # ¿Qué playas de Argentina están aptas para bañarse?
 
-No hay un control nacional publicado, así que depende del lugar. Al 29/12/2026, en Mar del Plata las 18 playas del mapa municipal tienen calidad buena o excelente. En el río Uruguay, 7 de las 15 playas argentinas que controla CARU pasan el valor guía de enterococos o de E. coli, o tienen alerta por algas, y en 4 no hay una muestra vigente. En el Río de la Plata, de Tigre a Berisso, está prohibido bañarse.
+No hay un control nacional publicado, así que depende del lugar. Al 30/12/2026, en Mar del Plata las 18 playas del mapa municipal tienen calidad buena o excelente. En el río Uruguay, 7 de las 15 playas argentinas que controla CARU pasan el valor guía de enterococos o de E. coli, o tienen alerta por algas, y en 4 no hay una muestra vigente. En el Río de la Plata, de Tigre a Berisso, está prohibido bañarse.
 
-Actualizado: 2026-12-29
+Actualizado: 2026-12-30
 
 ## Río Uruguay
 
@@ -32,24 +32,24 @@ El río viene crecido: el 27 de diciembre CARU avisó que Colón, Concepción de
 
 | Playa | Hoy | Por qué |
 |---|---|---|
-| [Balneario Alfonsina](https://playabrasil.com/playas/bue-mar-del-plata-balneario-alfonsina/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Balneario Marbella](https://playabrasil.com/playas/bue-mar-del-plata-balneario-marbella/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Balneario Paseo Hermitage](https://playabrasil.com/playas/bue-mar-del-plata-balneario-paseo-hermitage/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Britney Beach](https://playabrasil.com/playas/bue-mar-del-plata-britney-beach/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Bristol](https://playabrasil.com/playas/bue-mar-del-plata-playa-bristol/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Camet](https://playabrasil.com/playas/bue-mar-del-plata-playa-camet/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Constitución Norte](https://playabrasil.com/playas/bue-mar-del-plata-playa-constitucion-norte/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Constitución Sur](https://playabrasil.com/playas/bue-mar-del-plata-playa-constitucion-sur/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Franca](https://playabrasil.com/playas/bue-mar-del-plata-playa-franca/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Grande](https://playabrasil.com/playas/bue-mar-del-plata-playa-grande/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Las Delicias](https://playabrasil.com/playas/bue-mar-del-plata-playa-las-delicias/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Las Toscas](https://playabrasil.com/playas/bue-mar-del-plata-playa-las-toscas/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Punta Iglesia](https://playabrasil.com/playas/bue-mar-del-plata-playa-punta-iglesia/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Roja](https://playabrasil.com/playas/bue-mar-del-plata-playa-roja/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Varese](https://playabrasil.com/playas/bue-mar-del-plata-playa-varese/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Playa Violeta](https://playabrasil.com/playas/bue-mar-del-plata-playa-violeta/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Punta Mogotes](https://playabrasil.com/playas/bue-mar-del-plata-punta-mogotes/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
-| [Waikiki](https://playabrasil.com/playas/bue-mar-del-plata-waikiki/) | Andá | calidad «excelente» según el municipio, diciembre de 2026 |
+| [Balneario Alfonsina](https://playabrasil.com/playas/bue-mar-del-plata-balneario-alfonsina/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Balneario Marbella](https://playabrasil.com/playas/bue-mar-del-plata-balneario-marbella/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Balneario Paseo Hermitage](https://playabrasil.com/playas/bue-mar-del-plata-balneario-paseo-hermitage/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Britney Beach](https://playabrasil.com/playas/bue-mar-del-plata-britney-beach/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Bristol](https://playabrasil.com/playas/bue-mar-del-plata-playa-bristol/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Camet](https://playabrasil.com/playas/bue-mar-del-plata-playa-camet/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Constitución Norte](https://playabrasil.com/playas/bue-mar-del-plata-playa-constitucion-norte/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Constitución Sur](https://playabrasil.com/playas/bue-mar-del-plata-playa-constitucion-sur/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Franca](https://playabrasil.com/playas/bue-mar-del-plata-playa-franca/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Grande](https://playabrasil.com/playas/bue-mar-del-plata-playa-grande/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Las Delicias](https://playabrasil.com/playas/bue-mar-del-plata-playa-las-delicias/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Las Toscas](https://playabrasil.com/playas/bue-mar-del-plata-playa-las-toscas/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Punta Iglesia](https://playabrasil.com/playas/bue-mar-del-plata-playa-punta-iglesia/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Roja](https://playabrasil.com/playas/bue-mar-del-plata-playa-roja/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Varese](https://playabrasil.com/playas/bue-mar-del-plata-playa-varese/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Playa Violeta](https://playabrasil.com/playas/bue-mar-del-plata-playa-violeta/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Punta Mogotes](https://playabrasil.com/playas/bue-mar-del-plata-punta-mogotes/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
+| [Waikiki](https://playabrasil.com/playas/bue-mar-del-plata-waikiki/) | Con cuidado | calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar |
 
 Dato de diciembre de 2026. Obras Sanitarias publica una categoría por playa, sin el valor ni el día de la muestra.
 
@@ -58,51 +58,51 @@ Para estas 45 playas no encontramos un análisis de agua publicado. Sí tenemos 
 
 | Playa | Partido | Olas hoy | Agua | Qué se sabe |
 |---|---|---|---|---|
-| [San Clemente del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-san-clemente-del-tuyu/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Las Toninas](https://playabrasil.com/playas/bue-partido-de-la-costa-las-toninas/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Costa Chica](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-chica/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Santa Teresita](https://playabrasil.com/playas/bue-partido-de-la-costa-santa-teresita/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Mar del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-del-tuyu/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Costa del Este](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-del-este/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Aguas Verdes](https://playabrasil.com/playas/bue-partido-de-la-costa-aguas-verdes/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [La Lucila del Mar](https://playabrasil.com/playas/bue-partido-de-la-costa-la-lucila-del-mar/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Costa Azul](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-azul/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [San Bernardo](https://playabrasil.com/playas/bue-partido-de-la-costa-san-bernardo/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Mar de Ajó](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-de-ajo/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Nueva Atlantis](https://playabrasil.com/playas/bue-partido-de-la-costa-nueva-atlantis/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Punta Médanos](https://playabrasil.com/playas/bue-partido-de-la-costa-punta-medanos/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Costa Esmeralda](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-esmeralda/) | Partido de la Costa | 0,8 m | 25 °C | Nada publicado sobre el agua |
-| [Pinamar](https://playabrasil.com/playas/bue-pinamar-pinamar/) | Pinamar | 0,9 m | 21 °C | La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
-| [Ostende](https://playabrasil.com/playas/bue-pinamar-ostende/) | Pinamar | 0,9 m | 21 °C | La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
-| [Valeria del Mar](https://playabrasil.com/playas/bue-pinamar-valeria-del-mar/) | Pinamar | 0,9 m | 21 °C | Los balnearios Hemingway y La Pérgola tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
-| [Cariló](https://playabrasil.com/playas/bue-pinamar-carilo/) | Pinamar | 0,9 m | 21 °C | Los balnearios Cozumel, Hemingway y Neruda tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
-| [Villa Gesell](https://playabrasil.com/playas/bue-villa-gesell-villa-gesell/) | Villa Gesell | 0,8 m | 22 °C | La red cloacal del partido no descarga directo al mar. |
-| [Mar de las Pampas](https://playabrasil.com/playas/bue-villa-gesell-mar-de-las-pampas/) | Villa Gesell | 0,8 m | 22 °C | Nada publicado sobre el agua |
-| [Las Gaviotas](https://playabrasil.com/playas/bue-villa-gesell-las-gaviotas/) | Villa Gesell | 0,8 m | 22 °C | Nada publicado sobre el agua |
-| [Mar Azul](https://playabrasil.com/playas/bue-villa-gesell-mar-azul/) | Villa Gesell | 0,8 m | 22 °C | Nada publicado sobre el agua |
-| [Mar Chiquita](https://playabrasil.com/playas/bue-mar-chiquita-mar-chiquita/) | Mar Chiquita | 1,0 m | 23 °C | Nada publicado sobre el agua |
-| [Mar de Cobo](https://playabrasil.com/playas/bue-mar-chiquita-mar-de-cobo/) | Mar Chiquita | 1,0 m | 23 °C | Nada publicado sobre el agua |
-| [Santa Clara del Mar](https://playabrasil.com/playas/bue-mar-chiquita-santa-clara-del-mar/) | Mar Chiquita | 1,0 m | 23 °C | Nada publicado sobre el agua |
-| [Chapadmalal](https://playabrasil.com/playas/bue-chapadmalal-chapadmalal/) | Chapadmalal | 1,1 m | 20 °C | Nada publicado sobre el agua |
-| [Miramar](https://playabrasil.com/playas/bue-general-alvarado-miramar/) | General Alvarado | 1,1 m | 20 °C | Seis balnearios tienen Bandera Azul, un sello que pide agua de calidad excelente. En julio de 2026 el municipio informó que el agua de mar cumplía la norma, sin publicar los valores. |
-| [Mar del Sud](https://playabrasil.com/playas/bue-general-alvarado-mar-del-sud/) | General Alvarado | 1,1 m | 20 °C | Nada publicado sobre el agua |
-| [Centinela del Mar](https://playabrasil.com/playas/bue-general-alvarado-centinela-del-mar/) | General Alvarado | 1,1 m | 20 °C | Nada publicado sobre el agua |
-| [Arenas Verdes](https://playabrasil.com/playas/bue-loberia-arenas-verdes/) | Lobería | 1,2 m | 20 °C | Nada publicado sobre el agua |
-| [Costa Bonita](https://playabrasil.com/playas/bue-necochea-costa-bonita/) | Necochea | 1,1 m | 20 °C | Guardavidas todos los días de 11 a 17. |
-| [Quequén](https://playabrasil.com/playas/bue-necochea-quequen/) | Necochea | 1,1 m | 20 °C | Según la prensa local, en 2025 las cloacas de la zona salían al mar sin tratamiento en Punta Carballido. Guardavidas todos los días de 9 a 20. |
-| [Necochea](https://playabrasil.com/playas/bue-necochea-necochea/) | Necochea | 1,1 m | 20 °C | Guardavidas todos los días de 9 a 20. |
-| [El Caño](https://playabrasil.com/playas/bue-necochea-el-cano/) | Necochea | 1,1 m | 20 °C | Ahí desemboca un desagüe pluvial. En febrero de 2025 el municipio puso carteles de no bañarse por agua contaminada. |
-| [Balneario San Cayetano](https://playabrasil.com/playas/bue-san-cayetano-balneario-san-cayetano/) | San Cayetano | 0,9 m | 21 °C | Nada publicado sobre el agua |
-| [Orense](https://playabrasil.com/playas/bue-tres-arroyos-orense/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Claromecó](https://playabrasil.com/playas/bue-tres-arroyos-claromeco/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Dunamar](https://playabrasil.com/playas/bue-tres-arroyos-dunamar/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Reta](https://playabrasil.com/playas/bue-tres-arroyos-reta/) | Tres Arroyos | 1,2 m | 21 °C | Nada publicado sobre el agua |
-| [Marisol](https://playabrasil.com/playas/bue-coronel-dorrego-marisol/) | Coronel Dorrego | 1,1 m | 23 °C | Nada publicado sobre el agua |
+| [San Clemente del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-san-clemente-del-tuyu/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Las Toninas](https://playabrasil.com/playas/bue-partido-de-la-costa-las-toninas/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Costa Chica](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-chica/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Santa Teresita](https://playabrasil.com/playas/bue-partido-de-la-costa-santa-teresita/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Mar del Tuyú](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-del-tuyu/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Costa del Este](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-del-este/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Aguas Verdes](https://playabrasil.com/playas/bue-partido-de-la-costa-aguas-verdes/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [La Lucila del Mar](https://playabrasil.com/playas/bue-partido-de-la-costa-la-lucila-del-mar/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Costa Azul](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-azul/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [San Bernardo](https://playabrasil.com/playas/bue-partido-de-la-costa-san-bernardo/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Mar de Ajó](https://playabrasil.com/playas/bue-partido-de-la-costa-mar-de-ajo/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Nueva Atlantis](https://playabrasil.com/playas/bue-partido-de-la-costa-nueva-atlantis/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Punta Médanos](https://playabrasil.com/playas/bue-partido-de-la-costa-punta-medanos/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Costa Esmeralda](https://playabrasil.com/playas/bue-partido-de-la-costa-costa-esmeralda/) | Partido de la Costa | 1,5 m | 24 °C | Nada publicado sobre el agua |
+| [Pinamar](https://playabrasil.com/playas/bue-pinamar-pinamar/) | Pinamar | 1,5 m | 21 °C | La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
+| [Ostende](https://playabrasil.com/playas/bue-pinamar-ostende/) | Pinamar | 1,5 m | 21 °C | La red cloacal del partido no descarga directo al mar. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
+| [Valeria del Mar](https://playabrasil.com/playas/bue-pinamar-valeria-del-mar/) | Pinamar | 1,5 m | 21 °C | Los balnearios Hemingway y La Pérgola tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
+| [Cariló](https://playabrasil.com/playas/bue-pinamar-carilo/) | Pinamar | 1,5 m | 21 °C | Los balnearios Cozumel, Hemingway y Neruda tuvieron Bandera Azul en 2025/26, un sello que pide agua de calidad excelente. La Fundación Ecológica Pinamar toma muestras del mar todos los meses, pero no publica los resultados. |
+| [Villa Gesell](https://playabrasil.com/playas/bue-villa-gesell-villa-gesell/) | Villa Gesell | 1,3 m | 22 °C | La red cloacal del partido no descarga directo al mar. |
+| [Mar de las Pampas](https://playabrasil.com/playas/bue-villa-gesell-mar-de-las-pampas/) | Villa Gesell | 1,3 m | 22 °C | Nada publicado sobre el agua |
+| [Las Gaviotas](https://playabrasil.com/playas/bue-villa-gesell-las-gaviotas/) | Villa Gesell | 1,3 m | 22 °C | Nada publicado sobre el agua |
+| [Mar Azul](https://playabrasil.com/playas/bue-villa-gesell-mar-azul/) | Villa Gesell | 1,3 m | 22 °C | Nada publicado sobre el agua |
+| [Mar Chiquita](https://playabrasil.com/playas/bue-mar-chiquita-mar-chiquita/) | Mar Chiquita | 1,7 m | 22 °C | Nada publicado sobre el agua |
+| [Mar de Cobo](https://playabrasil.com/playas/bue-mar-chiquita-mar-de-cobo/) | Mar Chiquita | 1,7 m | 22 °C | Nada publicado sobre el agua |
+| [Santa Clara del Mar](https://playabrasil.com/playas/bue-mar-chiquita-santa-clara-del-mar/) | Mar Chiquita | 1,7 m | 22 °C | Nada publicado sobre el agua |
+| [Chapadmalal](https://playabrasil.com/playas/bue-chapadmalal-chapadmalal/) | Chapadmalal | 1,6 m | 20 °C | Nada publicado sobre el agua |
+| [Miramar](https://playabrasil.com/playas/bue-general-alvarado-miramar/) | General Alvarado | 1,7 m | 20 °C | Seis balnearios tienen Bandera Azul, un sello que pide agua de calidad excelente. En julio de 2026 el municipio informó que el agua de mar cumplía la norma, sin publicar los valores. |
+| [Mar del Sud](https://playabrasil.com/playas/bue-general-alvarado-mar-del-sud/) | General Alvarado | 1,7 m | 20 °C | Nada publicado sobre el agua |
+| [Centinela del Mar](https://playabrasil.com/playas/bue-general-alvarado-centinela-del-mar/) | General Alvarado | 1,7 m | 20 °C | Nada publicado sobre el agua |
+| [Arenas Verdes](https://playabrasil.com/playas/bue-loberia-arenas-verdes/) | Lobería | 1,7 m | 20 °C | Nada publicado sobre el agua |
+| [Costa Bonita](https://playabrasil.com/playas/bue-necochea-costa-bonita/) | Necochea | 1,6 m | 20 °C | Guardavidas todos los días de 11 a 17. |
+| [Quequén](https://playabrasil.com/playas/bue-necochea-quequen/) | Necochea | 1,6 m | 20 °C | Según la prensa local, en 2025 las cloacas de la zona salían al mar sin tratamiento en Punta Carballido. Guardavidas todos los días de 9 a 20. |
+| [Necochea](https://playabrasil.com/playas/bue-necochea-necochea/) | Necochea | 1,6 m | 20 °C | Guardavidas todos los días de 9 a 20. |
+| [El Caño](https://playabrasil.com/playas/bue-necochea-el-cano/) | Necochea | 1,6 m | 20 °C | Ahí desemboca un desagüe pluvial. En febrero de 2025 el municipio puso carteles de no bañarse por agua contaminada. |
+| [Balneario San Cayetano](https://playabrasil.com/playas/bue-san-cayetano-balneario-san-cayetano/) | San Cayetano | 1,2 m | 21 °C | Nada publicado sobre el agua |
+| [Orense](https://playabrasil.com/playas/bue-tres-arroyos-orense/) | Tres Arroyos | 1,5 m | 21 °C | Nada publicado sobre el agua |
+| [Claromecó](https://playabrasil.com/playas/bue-tres-arroyos-claromeco/) | Tres Arroyos | 1,5 m | 21 °C | Nada publicado sobre el agua |
+| [Dunamar](https://playabrasil.com/playas/bue-tres-arroyos-dunamar/) | Tres Arroyos | 1,5 m | 21 °C | Nada publicado sobre el agua |
+| [Reta](https://playabrasil.com/playas/bue-tres-arroyos-reta/) | Tres Arroyos | 1,5 m | 21 °C | Nada publicado sobre el agua |
+| [Marisol](https://playabrasil.com/playas/bue-coronel-dorrego-marisol/) | Coronel Dorrego | 1,2 m | 23 °C | Nada publicado sobre el agua |
 | [Monte Hermoso](https://playabrasil.com/playas/bue-monte-hermoso-monte-hermoso/) | Monte Hermoso | 1,2 m | 23 °C | Nada publicado sobre el agua |
 | [Sauce Grande](https://playabrasil.com/playas/bue-monte-hermoso-sauce-grande/) | Monte Hermoso | 1,2 m | 23 °C | Nada publicado sobre el agua |
-| [Pehuen Có](https://playabrasil.com/playas/bue-coronel-rosales-pehuen-co/) | Coronel Rosales | 1,1 m | 24 °C | Nada publicado sobre el agua |
-| [Los Pocitos](https://playabrasil.com/playas/bue-patagones-los-pocitos/) | Patagones | 0,8 m | 23 °C | Nada publicado sobre el agua |
-| [Bahía San Blas](https://playabrasil.com/playas/bue-patagones-bahia-san-blas/) | Patagones | 0,8 m | 23 °C | Nada publicado sobre el agua |
+| [Pehuen Có](https://playabrasil.com/playas/bue-coronel-rosales-pehuen-co/) | Coronel Rosales | 1,2 m | 23 °C | Nada publicado sobre el agua |
+| [Los Pocitos](https://playabrasil.com/playas/bue-patagones-los-pocitos/) | Patagones | 0,6 m | 23 °C | Nada publicado sobre el agua |
+| [Bahía San Blas](https://playabrasil.com/playas/bue-patagones-bahia-san-blas/) | Patagones | 0,6 m | 23 °C | Nada publicado sobre el agua |
 
 La Fundación Ecológica Pinamar toma muestras todos los meses para el programa Bandera Azul. El sello pide agua de calidad excelente, pero se da por temporada: no dice cómo está el agua hoy.
 
@@ -116,9 +116,9 @@ La Fundación Ecológica Pinamar toma muestras todos los meses para el programa 
 | [Playa Municipal](https://playabrasil.com/playas/bue-berisso-playa-municipal/) | Berisso | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Punta Lara, La Pérgola](https://playabrasil.com/playas/bue-ensenada-punta-lara-la-pergola/) | Ensenada | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Punta Lara, Parador 4](https://playabrasil.com/playas/bue-ensenada-punta-lara-parador-4/) | Ensenada | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
-| [Atalaya](https://playabrasil.com/playas/bue-magdalena-atalaya/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12 |
-| [Balneario Magdalena](https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12 |
-| [Punta del Indio](https://playabrasil.com/playas/bue-punta-indio-punta-del-indio/) | Punta Indio | Sin dato | no encontramos un análisis de agua publicado; lluvia: esperá 24 horas |
+| [Atalaya](https://playabrasil.com/playas/bue-magdalena-atalaya/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12; mucho viento |
+| [Balneario Magdalena](https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/) | Magdalena | Sin dato | no encontramos un análisis de agua publicado; por cianobacterias, sin riesgo al 22/12; mucho viento |
+| [Punta del Indio](https://playabrasil.com/playas/bue-punta-indio-punta-del-indio/) | Punta Indio | Sin dato | no encontramos un análisis de agua publicado; mucho viento |
 | [Ribera de Quilmes](https://playabrasil.com/playas/bue-quilmes-ribera-de-quilmes/) | Quilmes | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Costa de San Isidro](https://playabrasil.com/playas/bue-san-isidro-costa-de-san-isidro/) | San Isidro | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
 | [Costa de Vicente López](https://playabrasil.com/playas/bue-vicente-lopez-costa-de-vicente-lopez/) | Vicente López | No te metas al agua | está prohibido bañarse por la contaminación del Río de la Plata; por cianobacterias, sin riesgo al 22/12 |
@@ -167,4 +167,4 @@ En el río Uruguay y en la provincia de Buenos Aires el valor guía es de 35 ent
 - [El Argentino, 27/12/2026, aviso de CARU por la crecida del río Uruguay](https://www.diarioelargentino.com.ar/locales/la-caru-advirtio-que-boca-del-gualeguaychu-colon-y-concepcion-del-uruguay-podrian-superar-el-nivel-de-evacuacion)
 - [Resolución CONAMA 274/2000, norma nacional de balneabilidad](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Anexo-1-Conama-274.pdf)
 
-Para citar: Playa Brasil, “¿Qué playas de Argentina están aptas para bañarse?”, https://playabrasil.com/preguntas/que-playas-de-argentina-estan-aptas-para-banarse/, actualizado el 29/12/2026.
+Para citar: Playa Brasil, “¿Qué playas de Argentina están aptas para bañarse?”, https://playabrasil.com/preguntas/que-playas-de-argentina-estan-aptas-para-banarse/, actualizado el 30/12/2026.

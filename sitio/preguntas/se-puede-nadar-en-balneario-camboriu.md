@@ -2,7 +2,7 @@
 
 En la Praia Central, solo en algunos tramos. El control del IMA del 28/12/2026 dio aptos 5 de sus 10 puntos. Fuera del centro, dieron aptas Praia das Laranjeiras, Praia de Taquaras, Praia do Estaleirinho y Praia do Estaleiro.
 
-Actualizado: 2026-12-29
+Actualizado: 2026-12-30
 
 ## Praia Central, punto por punto
 
@@ -21,10 +21,10 @@ Actualizado: 2026-12-29
 
 | Playa | Hoy | Puntos aptos |
 |---|---|---|
-| [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | Con cuidado | 1 de 1 |
-| [Praia de Taquaras](https://playabrasil.com/playas/balneario-camboriu-praia-de-taquaras/) | Con cuidado | 1 de 1 |
-| [Praia do Estaleirinho](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleirinho/) | Con cuidado | 1 de 1 |
-| [Praia do Estaleiro](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleiro/) | Con cuidado | 1 de 1 |
+| [Praia das Laranjeiras](https://playabrasil.com/playas/balneario-camboriu-praia-das-laranjeiras/) | Andá | 1 de 1 |
+| [Praia de Taquaras](https://playabrasil.com/playas/balneario-camboriu-praia-de-taquaras/) | Andá | 1 de 1 |
+| [Praia do Estaleirinho](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleirinho/) | Andá | 1 de 1 |
+| [Praia do Estaleiro](https://playabrasil.com/playas/balneario-camboriu-praia-do-estaleiro/) | Andá | 1 de 1 |
 
 ## ¿Es algo de este año?
 No es nuevo. En veranos anteriores la prensa local informó semanas con los 10 puntos de la Praia Central impropios. La empresa municipal de agua, Emasa, también hace controles propios.
@@ -38,4 +38,4 @@ Mirá [Bombinhas](https://playabrasil.com/lugares/bombinhas/), [Itapema](https:/
 - [NSC Total, tercera semana seguida de la Praia Central impropia](https://www.nsctotal.com.br/?p=7038695)
 - [IMA, anuario de balneabilidad (Santa Catarina)](https://balneabilidade.ima.sc.gov.br/assets/3910_05_Anuario_de_Balneabilidade.pdf)
 
-Para citar: Playa Brasil, “¿Se puede nadar en Balneário Camboriú?”, https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu/, actualizado el 29/12/2026.
+Para citar: Playa Brasil, “¿Se puede nadar en Balneário Camboriú?”, https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu/, actualizado el 30/12/2026.

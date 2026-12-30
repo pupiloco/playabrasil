@@ -1,10 +1,10 @@
-# Playas de Gualeguaychú, 2026-12-29
+# Playas de Gualeguaychú, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-14.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-14.
 
 ## Gualeguaychú (ER)
 
-- Ñandubaysal: Con cuidado (81/100). el río Uruguay está crecido: la playa puede estar tapada; tiene solo 1 muestra reciente, y la regla pide 5; lluvia: esperá 24 horas. Olas s/d m. Muestra 2026-12-14.
-- Río Gualeguaychú: Con cuidado (81/100). apta en el control municipal; el río Uruguay está crecido: la playa puede estar tapada; el municipio no publicó los valores; lluvia: esperá 24 horas; la medición tiene más de 3 semanas. Olas s/d m. Muestra 2026-12-03.
+- Ñandubaysal: Con cuidado (80/100). el río Uruguay está crecido: la playa puede estar tapada; tiene solo 1 muestra reciente, y la regla pide 5; lluvia: esperá 24 horas. Olas s/d m. Muestra 2026-12-14.
+- Río Gualeguaychú: Con cuidado (80/100). apta en el control municipal; el río Uruguay está crecido: la playa puede estar tapada; el municipio no publicó los valores; lluvia: esperá 24 horas; la medición tiene más de 3 semanas. Olas s/d m. Muestra 2026-12-03.
 
 Fuente: https://playabrasil.com/lugares/gualeguaychu-er/

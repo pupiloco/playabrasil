@@ -1,8 +1,8 @@
 # Grumari, Río de Janeiro: Con cuidado
 
-- Día: 2026-12-29 (actualizado 2026-12-29T21:57:21-03:00)
+- Día: 2026-12-30 (actualizado 2026-12-30T14:00:26-03:00)
 - Motivo: agua apta en 1 de sus 2 puntos
-- Puntaje: 66 de 100
+- Puntaje: 65 de 100
 - Última muestra de agua: 2026-12-21 (INEA, vía PraiaLimpa)
 
 ## Puntos de muestreo
@@ -12,14 +12,14 @@
 ## Próximos días
 | Día | Veredicto | Olas | Agua | Sensación | Lluvia | Ráfagas |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | Con cuidado | 1,0 m | 28,4 °C | 44 °C | 10% | 31 km/h E |
-| 2026-12-30 | Con cuidado | 1,2 m | 28,1 °C | 44 °C | 0% | 31 km/h NE |
-| 2026-12-31 | Con cuidado | 1,1 m | 27,6 °C | 45 °C | 0% | 31 km/h NE |
-| 2027-01-01 | Con cuidado | 0,9 m | 27,6 °C | 41 °C | 57% | 35 km/h SO |
-| 2027-01-02 | Con cuidado | 1,0 m | 28,5 °C | 39 °C | 49% | 37 km/h SE |
-| 2027-01-03 | Con cuidado | 1,5 m | 28,9 °C | 38 °C | 55% | 36 km/h SE |
-| 2027-01-04 | Con cuidado | 1,6 m | 29,1 °C | 38 °C | 39% | 38 km/h SE |
-| 2027-01-05 | Con cuidado | 1,6 m | 28,2 °C | 36 °C | 92% | 34 km/h E |
+| 2026-12-30 | Con cuidado | 1,2 m | 28,1 °C | 43 °C | 0% | 29 km/h NE |
+| 2026-12-31 | Con cuidado | 1,1 m | 27,4 °C | 44 °C | 0% | 34 km/h NE |
+| 2027-01-01 | Con cuidado | 0,9 m | 27,2 °C | 39 °C | 61% | 36 km/h SO |
+| 2027-01-02 | Con cuidado | 1,2 m | 28,2 °C | 38 °C | 59% | 30 km/h SE |
+| 2027-01-03 | Con cuidado | 1,6 m | 28,5 °C | 38 °C | 25% | 33 km/h SE |
+| 2027-01-04 | Con cuidado | 1,6 m | 28,6 °C | 40 °C | 24% | 39 km/h SE |
+| 2027-01-05 | Con cuidado | 1,5 m | 28,5 °C | 38 °C | 91% | 41 km/h N |
+| 2027-01-06 | Con cuidado | 1,3 m | 27,9 °C | 32 °C | 99% | 47 km/h SO |
 
 ## Controles anteriores
 - 2026-11-02: 100% de los puntos aptos

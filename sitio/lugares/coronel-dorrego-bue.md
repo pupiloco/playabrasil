@@ -1,9 +1,9 @@
-# Playas de Coronel Dorrego, 2026-12-29
+# Playas de Coronel Dorrego, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-29.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-30.
 
 ## Coronel Dorrego (BUE)
 
-- Marisol: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,1 m. Muestra 2026-12-29.
+- Marisol: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,2 m. Muestra 2026-12-30.
 
 Fuente: https://playabrasil.com/lugares/coronel-dorrego-bue/

@@ -1,12 +1,12 @@
-# Playas de Pinamar, 2026-12-29
+# Playas de Pinamar, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-29.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-30.
 
 ## Pinamar (BUE)
 
-- Cariló: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-29.
-- Ostende: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-29.
-- Pinamar: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-29.
-- Valeria del Mar: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,9 m. Muestra 2026-12-29.
+- Cariló: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,5 m. Muestra 2026-12-30.
+- Ostende: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,5 m. Muestra 2026-12-30.
+- Pinamar: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,5 m. Muestra 2026-12-30.
+- Valeria del Mar: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 1,5 m. Muestra 2026-12-30.
 
 Fuente: https://playabrasil.com/lugares/pinamar-bue/

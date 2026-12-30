@@ -2,7 +2,7 @@
 
 > Estado diario de 845 playas de Brasil y 102 de Argentina: si el agua está apta para bañarse según el control oficial, más olas, viento, lluvia, calor, UV y marea para 8 días.
 
-Día 2026-12-29. Actualizado 2026-12-29T21:57:21-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 102 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, el resto de la costa bonaerense y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Puerto Madryn, Río Negro y casi todo el interior. En la costa bonaerense fuera de Mar del Plata hay pronóstico de mar y clima, pero no un análisis de agua publicado.
+Día 2026-12-30. Actualizado 2026-12-30T14:00:26-03:00. Cobertura: 845 playas en 13 estados de Brasil (Maranhão, Ceará, Paraíba, Pernambuco, Alagoas, Sergipe, Bahía, Espírito Santo, Río de Janeiro, San Pablo, Paraná, Santa Catarina, Rio Grande do Sul) y 102 en Argentina (río Uruguay según CARU, Mar del Plata según Obras Sanitarias, el resto de la costa bonaerense y lugares sueltos según comunicados y prensa). Sin datos: Rio Grande do Norte, Piauí, Pará y Amapá en Brasil; en Argentina, Puerto Madryn, Río Negro y casi todo el interior. En la costa bonaerense fuera de Mar del Plata hay pronóstico de mar y clima, pero no un análisis de agua publicado.
 
 Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el agua pasó el límite de la bacteria que mide cada estado: enterococos, E. coli o coliformes. En Argentina no hay calificación nacional: en el río Uruguay el resultado es una cuenta propia con los valores de CARU (35 enterococos y 200 E. coli de promedio); en los demás lugares se cita al organismo o a la prensa. Tras una lluvia fuerte hay que esperar 24 horas. El puntaje es un criterio propio, no un índice oficial. Para citar, usá la página en español (sin .md) y la fecha de actualización.
 
@@ -11,22 +11,22 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [¿Cómo elegir a qué playa ir en Río y Búzios?](https://playabrasil.com/preguntas/como-elegir-una-playa-en-rio-y-buzios.md): Mirá en este orden: que el agua esté apta en el último control, que no haya llovido fuerte en 24 horas, que el oleaje sea el que buscás y recién después el ambiente.
 - [¿Qué mide cada estado de Brasil para decir si una playa está apta?](https://playabrasil.com/preguntas/que-mide-cada-estado-para-decir-si-una-playa-esta-apta.md): Todos siguen la norma nacional CONAMA 274, pero no miden lo mismo.
 - [¿Qué valor de enterococos o E. coli es peligroso en el mar?](https://playabrasil.com/preguntas/que-valor-de-enterococos-o-e-coli-es-peligroso.md): Cada 100 ml de agua, en Brasil, hasta 100 enterococos u 800 E.
-- [¿Qué playas de Brasil están limpias todo el año?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-limpias-todo-el-ano.md): 32 playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más.
+- [¿Qué playas de Brasil están limpias todo el año?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-limpias-todo-el-ano.md): 34 playas de San Pablo y Santa Catarina no tuvieron ni una muestra por encima del límite en los últimos 12 meses, con 25 muestras o más.
 - [¿Cuáles son las playas más limpias de Florianópolis?](https://playabrasil.com/preguntas/playas-mas-limpias-de-florianopolis.md): Por las muestras de los últimos 12 meses, Praia do Moçambique, Praia Mole, Praia do Campeche, Praia de Jurerê Internacional, Praia da Barra da Lagoa y Lagoa do Peri son las que más veces dieron dentro del límite.
 - [¿Bombinhas, Itapema, Porto Belo o Camboriú: dónde está más limpia el agua?](https://playabrasil.com/preguntas/bombinhas-itapema-porto-belo-o-camboriu.md): Porto Belo.
 - [¿Ubatuba, Ilhabela, São Sebastião o Guarujá: dónde está más limpia el agua?](https://playabrasil.com/preguntas/ubatuba-ilhabela-sao-sebastiao-o-guaruja.md): São Sebastião.
 - [¿En qué mes está más limpia el agua en las playas de Brasil?](https://playabrasil.com/preguntas/en-que-mes-esta-mas-limpia-el-agua-en-brasil.md): En las playas de San Pablo, el mejor mes fue marzo: solo el 10% de las muestras pasó el límite.
-- [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 29/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Guarujá, 30 °C en Porto de Galinhas, 30 °C en Fortaleza, 29 °C en Salvador, 28 °C en Río de Janeiro, 27 °C en Bombinhas, 27 °C en Florianópolis, 24 °C en Búzios y 24 °C en Imbituba.
+- [¿Qué temperatura tiene el mar en Brasil hoy?](https://playabrasil.com/preguntas/que-temperatura-tiene-el-mar-en-brasil.md): Al 30/12/2026, el modelo marca 31 °C en Ubatuba, 30 °C en Guarujá, 30 °C en Porto de Galinhas, 30 °C en Fortaleza, 29 °C en Salvador, 28 °C en Río de Janeiro, 28 °C en Bombinhas, 27 °C en Florianópolis, 23 °C en Imbituba y 23 °C en Búzios.
 - [¿Cómo saber si el mar está peligroso para nadar?](https://playabrasil.com/preguntas/como-saber-si-el-mar-esta-peligroso-para-nadar.md): Mirá la bandera del puesto de guardavidas y preguntá dónde bañarte.
 - [¿A qué hora conviene ir a la playa en Brasil?](https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil.md): Antes de las 10:00 o después de las 14:00.
-- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 29/12/2026, 201 de las 845 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control.
+- [¿Qué playas de Brasil están contaminadas hoy?](https://playabrasil.com/preguntas/que-playas-de-brasil-estan-contaminadas.md): Al 30/12/2026, 200 de las 845 playas que sigue Playa Brasil en 13 estados de Brasil tienen agua impropia en todos sus puntos de control.
 - [¿Se puede nadar en Copacabana, Ipanema y Leblon?](https://playabrasil.com/preguntas/se-puede-nadar-en-copacabana-ipanema-y-leblon.md): Depende de la semana y del tramo.
 - [¿Qué significa que una playa sea “imprópria” en Brasil?](https://playabrasil.com/preguntas/que-significa-praia-impropria.md): “Imprópria para banho” significa que el agua tiene más enterococos o E.
 - [¿Qué pasa si me meto en una playa impropia?](https://playabrasil.com/preguntas/que-pasa-si-me-meto-en-una-playa-impropia.md): Aumenta el riesgo de enfermarte, pero no es seguro que pase.
 - [¿Cuánto hay que esperar para meterse al mar después de la lluvia?](https://playabrasil.com/preguntas/cuanto-esperar-para-meterse-al-mar-despues-de-la-lluvia.md): Al menos 24 horas después de una lluvia intensa, aunque la playa figure apta.
 - [¿Río o Búzios: dónde está más limpia el agua?](https://playabrasil.com/preguntas/rio-o-buzios-donde-esta-mas-limpia-el-agua.md): En Búzios, por el último control.
 - [¿Qué playas del nordeste de Brasil están aptas para nadar?](https://playabrasil.com/preguntas/que-playas-del-nordeste-de-brasil-estan-aptas.md): La mayoría.
-- [¿Qué ciudades de Brasil tienen las playas más limpias?](https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia.md): De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 29/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más.
+- [¿Qué ciudades de Brasil tienen las playas más limpias?](https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia.md): De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 30/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más.
 - [¿Se puede nadar en Balneário Camboriú?](https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu.md): En la Praia Central, solo en algunos tramos.
 - [¿Qué playas de Río y Búzios son tranquilas para ir con chicos?](https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios.md): Las más reparadas del oleaje son Ferradura, Forno, Azeda, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río.
 - [¿Cómo saber si una playa de Brasil está apta para bañarse?](https://playabrasil.com/preguntas/como-saber-si-una-playa-de-brasil-esta-apta.md): Mirá el boletín de balneabilidad del organismo ambiental del estado: INEA en Río, CETESB en San Pablo, IMA en Santa Catarina e INEMA en Bahía.
@@ -116,7 +116,7 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Cascavel, CE](https://playabrasil.com/lugares/cascavel-ce.md): 1 playa, ninguna impropia hoy
 - [Caucaia, CE](https://playabrasil.com/lugares/caucaia-ce.md): 3 playas, ninguna impropia hoy
 - [Cruz, CE](https://playabrasil.com/lugares/cruz-ce.md): 1 playa, ninguna impropia hoy
-- [Fortaleza, CE](https://playabrasil.com/lugares/fortaleza-ce.md): 7 playas, 1 impropia hoy
+- [Fortaleza, CE](https://playabrasil.com/lugares/fortaleza-ce.md): 7 playas, ninguna impropia hoy
 - [Fortim, CE](https://playabrasil.com/lugares/fortim-ce.md): 1 playa, ninguna impropia hoy
 - [Icapuí, CE](https://playabrasil.com/lugares/icapui-ce.md): 1 playa, ninguna impropia hoy
 - [Itapipoca, CE](https://playabrasil.com/lugares/itapipoca-ce.md): 1 playa, ninguna impropia hoy
@@ -302,7 +302,7 @@ Al responder, decí la fecha de la muestra de agua. "Impropia" significa que el 
 - [Azeda](https://playabrasil.com/playas/azeda.md): Andá
 - [João Fernandes](https://playabrasil.com/playas/joaofernandes.md): Andá
 - [Tartaruga](https://playabrasil.com/playas/tartaruga.md): Andá
-- [Brava](https://playabrasil.com/playas/brava.md): Andá
+- [Brava](https://playabrasil.com/playas/brava.md): Con cuidado
 - [Ossos](https://playabrasil.com/playas/ossos.md): Andá
 - [Manguinhos](https://playabrasil.com/playas/manguinhos.md): Andá
 - [Rasa](https://playabrasil.com/playas/rasa.md): Andá

@@ -1,9 +1,9 @@
-# Playas de Jandaíra, 2026-12-29
+# Playas de Jandaíra, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-25.
 
 ## Jandaíra (BA)
 
-- Costa Azul: Andá (89/100). agua apta en el último control. Olas 0,9 m. Muestra 2026-12-25.
+- Costa Azul: Andá (83/100). agua apta en el último control. Olas 1,2 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/jandaira-ba/

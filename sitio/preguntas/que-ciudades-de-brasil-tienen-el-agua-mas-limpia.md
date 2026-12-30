@@ -1,8 +1,8 @@
 # ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 29/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
+De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 30 tienen todos los puntos aptos al 30/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Bertioga, Aracaju, Imbituba, Cabedelo y 22 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
-Actualizado: 2026-12-29
+Actualizado: 2026-12-30
 
 ## Ranking completo
 
@@ -46,6 +46,7 @@ Actualizado: 2026-12-29
 | [Aracruz](https://playabrasil.com/lugares/aracruz-es/) | 88% | 7 de 8 | ES |
 | [Linhares](https://playabrasil.com/lugares/linhares-es/) | 88% | 7 de 8 | ES |
 | [Casimiro de Abreu e Unamar (Cabo Frio)](https://playabrasil.com/lugares/casimiro-de-abreu-e-unamar-cabo-frio-rj/) | 88% | 7 de 8 | RJ |
+| [Fortaleza](https://playabrasil.com/lugares/fortaleza-ce/) | 87% | 20 de 23 | CE |
 | [São Sebastião](https://playabrasil.com/lugares/sao-sebastiao/) | 87% | 26 de 30 | SP |
 | [São Luís](https://playabrasil.com/lugares/sao-luis-ma/) | 86% | 12 de 14 | MA |
 | [Balneário Gaivota](https://playabrasil.com/lugares/balneario-gaivota/) | 86% | 6 de 7 | SC |
@@ -53,7 +54,6 @@ Actualizado: 2026-12-29
 | [Maceió](https://playabrasil.com/lugares/maceio-al/) | 83% | 15 de 18 | AL |
 | [Porto Belo](https://playabrasil.com/lugares/porto-belo/) | 83% | 5 de 6 | SC |
 | [Camaçari](https://playabrasil.com/lugares/camacari-ba/) | 83% | 5 de 6 | BA |
-| [Fortaleza](https://playabrasil.com/lugares/fortaleza-ce/) | 83% | 19 de 23 | CE |
 | [Garopaba](https://playabrasil.com/lugares/garopaba/) | 80% | 4 de 5 | SC |
 | [Vila Velha](https://playabrasil.com/lugares/vila-velha-es/) | 79% | 11 de 14 | ES |
 | [São Francisco do Sul](https://playabrasil.com/lugares/sao-francisco-do-sul/) | 78% | 7 de 9 | SC |
@@ -103,4 +103,4 @@ Es una foto del último boletín de cada organismo: el del estado o, en Espírit
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [Resolución CONAMA 274/2000, norma nacional de balneabilidad](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Anexo-1-Conama-274.pdf)
 
-Para citar: Playa Brasil, “¿Qué ciudades de Brasil tienen las playas más limpias?”, https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia/, actualizado el 29/12/2026.
+Para citar: Playa Brasil, “¿Qué ciudades de Brasil tienen las playas más limpias?”, https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia/, actualizado el 30/12/2026.

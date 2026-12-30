@@ -1,9 +1,9 @@
-# Playas de Itapipoca, 2026-12-29
+# Playas de Itapipoca, 2026-12-30
 
-Actualizado 2026-12-29T21:57:21-03:00. Última muestra de agua: 2026-12-28.
+Actualizado 2026-12-30T14:00:26-03:00. Última muestra de agua: 2026-12-28.
 
 ## Itapipoca (CE)
 
-- Baleia: Con cuidado (77/100). mar fuerte para nadar. Olas 1,8 m. Muestra 2026-12-28.
+- Baleia: Con cuidado (72/100). mar fuerte para nadar. Olas 1,8 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/itapipoca-ce/
