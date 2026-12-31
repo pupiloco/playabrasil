@@ -4,21 +4,21 @@
  "limites": null,
  "playas": {
  "pb-conde-amor": {
-  "fa7f01fd": {"n": "Acesso à Praia do Amor", "m": [["2026-12-22",1]]}
+  "fa7f01fd": {"n": "Acesso à Praia do Amor", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-conde-barra-do-grau": {
-  "4d3bc328": {"n": "Avenida Rio Paraíba", "m": [["2026-12-22",1]]}
+  "4d3bc328": {"n": "Avenida Rio Paraíba", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-conde-carapibus": {
-  "c9b0f188": {"n": "Avenida Beira Mar", "m": [["2026-12-22",1]]}
+  "c9b0f188": {"n": "Avenida Beira Mar", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-conde-jacuma": {
-  "293baf83": {"n": "Rua Dez de Janeiro Balneário", "m": [["2026-12-22",1]]}
+  "293baf83": {"n": "Rua Dez de Janeiro Balneário", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-conde-tabatinga": {
-  "a40ba3a0": {"n": "Avenida Tabatinga I", "m": [["2026-12-22",1]]}
+  "a40ba3a0": {"n": "Avenida Tabatinga I", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-conde-tambaba": {
-  "eaccf896": {"n": "Pedra do Coqueiro de Tambaba", "m": [["2026-12-22",1]]}
+  "eaccf896": {"n": "Pedra do Coqueiro de Tambaba", "m": [["2026-12-22",1],["2026-12-29",1]]}
  }
 }}

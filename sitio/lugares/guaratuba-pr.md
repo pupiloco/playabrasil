@@ -1,14 +1,14 @@
-# Playas de Guaratuba, 2026-12-30
+# Playas de Guaratuba, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-25.
 
 ## Guaratuba (PR)
 
-- Balneário Brejatuba: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,4 m. Muestra 2026-12-25.
-- Balneário Nereidas/Eliane: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,4 m. Muestra 2026-12-25.
-- Barra do Saí: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,4 m. Muestra 2026-12-25.
-- Caieiras: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,4 m. Muestra 2026-12-25.
-- Guaratuba: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,4 m. Muestra 2026-12-25.
-- Prainha: Con cuidado (88/100). lluvia: esperá 24 horas. Olas 0,4 m. Muestra 2026-12-25.
+- Balneário Brejatuba: Andá (93/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Balneário Nereidas/Eliane: Andá (93/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Barra do Saí: Andá (93/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Caieiras: Andá (93/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Guaratuba: Andá (93/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
+- Prainha: Andá (93/100). agua apta en el último control. Olas 0,7 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/guaratuba-pr/

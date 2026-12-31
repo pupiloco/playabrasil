@@ -1,15 +1,15 @@
-# Playas de Cabo Frio, 2026-12-30
+# Playas de Cabo Frio, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-09.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-09.
 
 ## Cabo Frio (RJ)
 
-- Conchas: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-09.
-- Foguete: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-09.
-- Forte: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-09.
-- Passagem: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-09.
-- Peró: Andá (88/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-09.
-- Palmeiras: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 9/12. Olas 1,3 m. Muestra 2026-12-09.
-- Siqueira: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 9/12. Olas 1,3 m. Muestra 2026-12-09.
+- Conchas: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 1,2 m. Muestra 2026-12-09.
+- Foguete: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 1,2 m. Muestra 2026-12-09.
+- Forte: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 1,2 m. Muestra 2026-12-09.
+- Passagem: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 1,2 m. Muestra 2026-12-09.
+- Peró: Con cuidado (91/100). la medición tiene más de 3 semanas. Olas 1,2 m. Muestra 2026-12-09.
+- Palmeiras: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 9/12. Olas 1,2 m. Muestra 2026-12-09.
+- Siqueira: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 9/12. Olas 1,2 m. Muestra 2026-12-09.
 
 Fuente: https://playabrasil.com/lugares/cabo-frio-rj/

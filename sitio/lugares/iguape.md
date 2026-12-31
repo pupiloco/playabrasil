@@ -1,9 +1,9 @@
-# Playas de Iguape, 2026-12-30
+# Playas de Iguape, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-02-01.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-02-01.
 
 ## Iguape (SP)
 
-- Juréia: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 0,9 m. Muestra 2026-02-01.
+- Juréia: Sin dato. no hay una muestra vigente (la última es del 1/2). Olas 1,6 m. Muestra 2026-02-01.
 
 Fuente: https://playabrasil.com/lugares/iguape/

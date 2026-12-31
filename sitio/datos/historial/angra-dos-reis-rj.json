@@ -3,6 +3,9 @@
  "unidad": null,
  "limites": null,
  "playas": {
+ "rj-angra-dos-reis-anil": {
+  "a142c5cc": {"n": "Em frente à Av.Ayrton Senna (Est.Trem)", "m": [["2026-12-07",0]]}
+ },
  "rj-angra-dos-reis-bonfim": {
   "a391b045": {"n": "Próximo ao Pier", "m": [["2026-12-07",0]]}
  },
@@ -27,8 +30,14 @@
  "rj-angra-dos-reis-laboratorio": {
   "30046996": {"n": "Centro da Praia", "m": [["2026-12-07",1]]}
  },
+ "rj-angra-dos-reis-leste": {
+  "de7773b1": {"n": "Em frente a Av. Vereador Benedito Adelino, n° 2386", "m": [["2026-12-07",0]]}
+ },
  "rj-angra-dos-reis-mambucaba": {
   "0a68df33": {"n": "Em frente à Igreja N.S.Rosário", "m": [["2026-12-07",0]]}
+ },
+ "rj-angra-dos-reis-pontal": {
+  "9e6c5789": {"n": "Av. Canto (centro da praia)", "m": [["2026-12-07",0]]}
  },
  "rj-angra-dos-reis-praia-grande": {
   "0a8944a3": {"n": "Em frente à Casa da Praia Grande entre Cais e o Iate Clube", "m": [["2026-12-07",1]]},

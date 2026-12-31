@@ -1,6 +1,6 @@
-# Playas de Monte Caseros, 2026-12-30
+# Playas de Monte Caseros, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-15.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-15.
 
 ## Monte Caseros (COR)
 

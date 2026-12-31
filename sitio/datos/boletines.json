@@ -252,6 +252,119 @@
      null
     ]
    }
+  },
+  {
+   "fecha": "2026-12-29",
+   "fuente": "PraiaLimpa",
+   "playas": {
+    "arpoador": 1.0,
+    "diabo": 1.0,
+    "leme": 1.0,
+    "vermelha": 1.0,
+    "copacabana": 0.5,
+    "vidigal": 1.0,
+    "ipanema": 0.0,
+    "leblon": 0.0,
+    "saoconrado": 1.0,
+    "pepino": 1.0,
+    "urca": 0.0,
+    "botafogo": 0.0,
+    "flamengo": 0.0,
+    "gloria": 1.0,
+    "prainha": 1.0,
+    "recreio": 1.0,
+    "reserva": 1.0,
+    "pontal": 1.0,
+    "grumari": 0.5,
+    "barra": 0.5,
+    "guaratiba": 0.0,
+    "joatinga": 1.0
+   },
+   "puntos": {
+    "arpoador": [
+     1
+    ],
+    "diabo": [
+     1
+    ],
+    "leme": [
+     1
+    ],
+    "vermelha": [
+     1
+    ],
+    "copacabana": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "vidigal": [
+     1
+    ],
+    "ipanema": [
+     0,
+     0,
+     0
+    ],
+    "leblon": [
+     0,
+     0,
+     0
+    ],
+    "saoconrado": [
+     1,
+     1
+    ],
+    "pepino": [
+     1
+    ],
+    "urca": [
+     0
+    ],
+    "botafogo": [
+     0,
+     0
+    ],
+    "flamengo": [
+     0,
+     0
+    ],
+    "gloria": [
+     1
+    ],
+    "prainha": [
+     1
+    ],
+    "recreio": [
+     1,
+     1
+    ],
+    "reserva": [
+     1,
+     1
+    ],
+    "pontal": [
+     1,
+     1
+    ],
+    "grumari": [
+     1,
+     0
+    ],
+    "barra": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "guaratiba": [
+     0
+    ],
+    "joatinga": [
+     1
+    ]
+   }
   }
  ],
  "buzios": [

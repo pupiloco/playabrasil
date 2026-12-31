@@ -1,9 +1,9 @@
-# Playas de Baía da Traição, 2026-12-30
+# Playas de Baía da Traição, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-22.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-29.
 
 ## Baía da Traição (PB)
 
-- Praia do Forte: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-22.
+- Praia do Forte: Con cuidado (82/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
 
 Fuente: https://playabrasil.com/lugares/baia-da-traicao-pb/

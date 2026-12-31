@@ -1,26 +1,26 @@
-# Playas de Mar del Plata, 2026-12-30
+# Playas de Mar del Plata, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-29.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-29.
 
 ## Mar del Plata (BUE)
 
-- Balneario Alfonsina: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Balneario Marbella: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Balneario Paseo Hermitage: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Britney Beach: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Bristol: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Camet: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Constitución Norte: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Constitución Sur: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Franca: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Grande: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Las Delicias: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Las Toscas: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Punta Iglesia: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Roja: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Varese: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Playa Violeta: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Punta Mogotes: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
-- Waikiki: Con cuidado (72/100). calidad «excelente» según el municipio, diciembre de 2026; mar fuerte para nadar. Olas 1,9 m. Muestra 2026-12-29.
+- Balneario Alfonsina: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Balneario Marbella: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Balneario Paseo Hermitage: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Britney Beach: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Bristol: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Camet: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Constitución Norte: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Constitución Sur: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Franca: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Grande: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Las Delicias: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Las Toscas: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Punta Iglesia: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Roja: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Varese: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Playa Violeta: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Punta Mogotes: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
+- Waikiki: Andá (87/100). calidad «excelente» según el municipio, diciembre de 2026. Olas 1,4 m. Muestra 2026-12-29.
 
 Fuente: https://playabrasil.com/lugares/mar-del-plata-bue/

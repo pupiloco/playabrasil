@@ -1,14 +1,14 @@
-# Playas de Porto Seguro, 2026-12-30
+# Playas de Porto Seguro, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-25.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-25.
 
 ## Porto Seguro (BA)
 
-- Araçaípe: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
-- Coqueiros: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
-- Mucugê: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
-- Mundaí: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
-- Nativos: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
-- Taperapuã: Andá (93/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
+- Araçaípe: Andá (95/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
+- Coqueiros: Andá (95/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
+- Mucugê: Andá (95/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
+- Mundaí: Andá (95/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
+- Nativos: Andá (95/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
+- Taperapuã: Andá (95/100). agua apta en el último control. Olas 0,6 m. Muestra 2026-12-25.
 
 Fuente: https://playabrasil.com/lugares/porto-seguro-ba/

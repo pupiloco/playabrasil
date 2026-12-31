@@ -2,7 +2,7 @@
 
 En las playas de San Pablo, el mejor mes fue marzo: solo el 10% de las muestras pasó el límite. El peor fue septiembre, con 28%. Sale de 17.540 muestras de CETESB desde enero de 2025. Son menos de dos años de datos: es una referencia, no una regla.
 
-Actualizado: 2026-12-30
+Actualizado: 2026-12-31
 
 ## Mes a mes en San Pablo
 
@@ -31,4 +31,4 @@ No por el agua: en enero pasó el límite el 20% de las muestras. Más que el me
 - [CETESB, resultados microbiológicos semanales](https://www.cetesb.sp.gov.br/cetesb/qualidade_ambiental/agua/praias_litoraneas/resultados_microbiologicos)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿En qué mes está más limpia el agua en las playas de Brasil?”, https://playabrasil.com/preguntas/en-que-mes-esta-mas-limpia-el-agua-en-brasil/, actualizado el 30/12/2026.
+Para citar: Playa Brasil, “¿En qué mes está más limpia el agua en las playas de Brasil?”, https://playabrasil.com/preguntas/en-que-mes-esta-mas-limpia-el-agua-en-brasil/, actualizado el 31/12/2026.

@@ -1,21 +1,21 @@
 # ¿Qué playas de Río y Búzios son tranquilas para ir con chicos?
 
-Las más reparadas del oleaje son Ferradura, Forno, Azeda, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río. Al 30/12/2026, tienen agua apta y sin alertas Ferradura, Forno, Vermelha, Azeda, Ossos, Tartaruga y Canto. Ferradura es una favorita de las familias, por el agua mansa y baja.
+Las más reparadas del oleaje son Ferradura, Forno, Azeda, Ossos, Tartaruga, Canto y Armação en Búzios y Vermelha en Río. Al 31/12/2026, tienen agua apta y sin alertas Ferradura, Forno, Vermelha, Azeda, Ossos, Tartaruga y Canto. Ferradura es una favorita de las familias, por el agua mansa y baja.
 
-Actualizado: 2026-12-30
+Actualizado: 2026-12-31
 
 ## Estado de hoy
 
 | Playa | Ciudad | Hoy | Olas | Agua |
 |---|---|---|---|---|
-| [Ferradura](https://playabrasil.com/playas/ferradura/) | Búzios | Andá | 0,6 m | 23 °C |
-| [Forno](https://playabrasil.com/playas/forno/) | Búzios | Andá | 0,6 m | 23 °C |
+| [Ferradura](https://playabrasil.com/playas/ferradura/) | Búzios | Andá | 0,5 m | 23 °C |
+| [Forno](https://playabrasil.com/playas/forno/) | Búzios | Andá | 0,6 m | 22 °C |
 | [Vermelha](https://playabrasil.com/playas/vermelha/) | Río | Andá | 0,4 m | 28 °C |
-| [Azeda](https://playabrasil.com/playas/azeda/) | Búzios | Andá | 0,6 m | 23 °C |
-| [Ossos](https://playabrasil.com/playas/ossos/) | Búzios | Andá | 0,6 m | 23 °C |
-| [Tartaruga](https://playabrasil.com/playas/tartaruga/) | Búzios | Andá | 0,6 m | 23 °C |
-| [Canto](https://playabrasil.com/playas/canto/) | Búzios | Andá | 0,6 m | 23 °C |
-| [Armação](https://playabrasil.com/playas/armacao/) | Búzios | Con cuidado | 0,6 m | 23 °C |
+| [Azeda](https://playabrasil.com/playas/azeda/) | Búzios | Andá | 0,6 m | 22 °C |
+| [Ossos](https://playabrasil.com/playas/ossos/) | Búzios | Andá | 0,6 m | 22 °C |
+| [Tartaruga](https://playabrasil.com/playas/tartaruga/) | Búzios | Andá | 0,6 m | 22 °C |
+| [Canto](https://playabrasil.com/playas/canto/) | Búzios | Andá | 0,6 m | 22 °C |
+| [Armação](https://playabrasil.com/playas/armacao/) | Búzios | Con cuidado | 0,6 m | 22 °C |
 
 ## Antes de meterlos al agua
 
@@ -31,4 +31,4 @@ Las olas son una estimación por el tipo de playa y el pronóstico. En el lugar 
 - [CETESB, conceptos y metodología de balneabilidad (San Pablo)](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Apendice-B-Conceitos-e-Metodologias.pdf)
 - [CDC, cómo visitar mares, lagos y ríos sin enfermarse](https://www.cdc.gov/healthy-swimming/safety/how-to-safely-visit-oceans-lakes-and-rivers.html)
 
-Para citar: Playa Brasil, “¿Qué playas de Río y Búzios son tranquilas para ir con chicos?”, https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios/, actualizado el 30/12/2026.
+Para citar: Playa Brasil, “¿Qué playas de Río y Búzios son tranquilas para ir con chicos?”, https://playabrasil.com/preguntas/playas-tranquilas-para-ir-con-chicos-en-rio-y-buzios/, actualizado el 31/12/2026.

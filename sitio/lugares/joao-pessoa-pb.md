@@ -1,16 +1,16 @@
-# Playas de João Pessoa, 2026-12-30
+# Playas de João Pessoa, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-22.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-29.
 
 ## João Pessoa (PB)
 
-- Bessa: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-22.
-- Cabo Branco: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-22.
-- Jacarapé: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-22.
-- Manaíra: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-22.
-- Seixas: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-22.
-- Tambaú: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-22.
-- Penha: Con cuidado (54/100). agua apta en 1 de sus 2 puntos. Olas 1,4 m. Muestra 2026-12-22.
-- Sol: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 22/12. Olas 1,4 m. Muestra 2026-12-22.
+- Bessa: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
+- Cabo Branco: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
+- Jacarapé: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
+- Manaíra: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
+- Seixas: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
+- Tambaú: Con cuidado (83/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
+- Sol: Con cuidado (70/100). lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
+- Penha: Con cuidado (53/100). agua apta en 1 de sus 2 puntos; lluvia: esperá 24 horas. Olas 1,3 m. Muestra 2026-12-29.
 
 Fuente: https://playabrasil.com/lugares/joao-pessoa-pb/

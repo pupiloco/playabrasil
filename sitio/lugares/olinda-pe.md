@@ -1,12 +1,12 @@
-# Playas de Olinda, 2026-12-30
+# Playas de Olinda, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-23.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-23.
 
 ## Olinda (PE)
 
-- Praia de Bairro Novo: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-23.
-- Praia do Carmo: Andá (84/100). agua apta en el último control. Olas 1,4 m. Muestra 2026-12-23.
-- Praia de Rio Doce: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 23/12. Olas 1,4 m. Muestra 2026-12-23.
-- Praia dos Milagres: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 23/12. Olas 1,4 m. Muestra 2026-12-23.
+- Praia de Bairro Novo: Andá (84/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-23.
+- Praia do Carmo: Andá (84/100). agua apta en el último control. Olas 1,3 m. Muestra 2026-12-23.
+- Praia de Rio Doce: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 23/12. Olas 1,3 m. Muestra 2026-12-23.
+- Praia dos Milagres: No te metas al agua. impropia por coliformes termotolerantes en su único punto, según el control del 23/12. Olas 1,3 m. Muestra 2026-12-23.
 
 Fuente: https://playabrasil.com/lugares/olinda-pe/

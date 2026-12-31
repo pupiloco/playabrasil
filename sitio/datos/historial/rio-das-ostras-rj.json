@@ -4,30 +4,30 @@
  "limites": null,
  "playas": {
  "rj-rio-das-ostras-areia-negra": {
-  "bb9ef7b2": {"n": "À esquerda da Rua Amaral, próximo às pedras", "m": [["2026-12-08",1]]}
+  "bb9ef7b2": {"n": "À esquerda da Rua Amaral, próximo às pedras", "m": [["2026-12-08",1],["2026-12-29",1]]}
  },
  "rj-rio-das-ostras-cemiterio": {
-  "0f6df26c": {"n": "Em frente à Rua Boca da Barra n° 248", "m": [["2026-12-08",0]]},
-  "9d88e28e": {"n": "Em frente à Rua da Prata", "m": [["2026-12-08",0]]}
+  "0f6df26c": {"n": "Em frente à Rua Boca da Barra n° 248", "m": [["2026-12-08",0],["2026-12-29",0]]},
+  "9d88e28e": {"n": "Em frente à Rua da Prata", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-rio-das-ostras-centro": {
-  "d4743a01": {"n": "Em frente à Rua Bento Costa Junior", "m": [["2026-12-08",0]]},
-  "d6a7bd4b": {"n": "Em frente à Avenida Estado do Amazonas", "m": [["2026-12-08",0]]}
+  "d4743a01": {"n": "Em frente à Rua Bento Costa Junior", "m": [["2026-12-08",0],["2026-12-29",0]]},
+  "d6a7bd4b": {"n": "Em frente à Avenida Estado do Amazonas", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-rio-das-ostras-costazul": {
-  "abb29966": {"n": "Em frente à Rua Servidão", "m": [["2026-12-08",1]]}
+  "abb29966": {"n": "Em frente à Rua Servidão", "m": [["2026-12-08",1],["2026-12-29",1]]}
  },
  "rj-rio-das-ostras-joana": {
-  "9f0a0efe": {"n": "Em frente à Rua Maria Amália", "m": [["2026-12-08",1]]}
+  "9f0a0efe": {"n": "Em frente à Rua Maria Amália", "m": [["2026-12-08",1],["2026-12-29",1]]}
  },
  "rj-rio-das-ostras-mar-do-norte": {
-  "488faec2": {"n": "Em frente à Rua F", "m": [["2026-12-08",1]]}
+  "488faec2": {"n": "Em frente à Rua F", "m": [["2026-12-08",1],["2026-12-29",1]]}
  },
  "rj-rio-das-ostras-remanso": {
-  "f823831d": {"n": "Canto direito da praia, próximo ao mirante", "m": [["2026-12-08",1]]}
+  "f823831d": {"n": "Canto direito da praia, próximo ao mirante", "m": [["2026-12-08",1],["2026-12-29",1]]}
  },
  "rj-rio-das-ostras-tartarugas": {
-  "707e64e4": {"n": "Em frente à Rua Jequitibá", "m": [["2026-12-08",1]]},
-  "ea2c0722": {"n": "Em frente à Rua Figueira", "m": [["2026-12-08",1]]}
+  "707e64e4": {"n": "Em frente à Rua Jequitibá", "m": [["2026-12-08",1],["2026-12-29",1]]},
+  "ea2c0722": {"n": "Em frente à Rua Figueira", "m": [["2026-12-08",1],["2026-12-29",1]]}
  }
 }}

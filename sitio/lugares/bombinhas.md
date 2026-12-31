@@ -1,18 +1,18 @@
-# Playas de Bombinhas, 2026-12-30
+# Playas de Bombinhas, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-28.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-28.
 
 ## Bombinhas (SC)
 
-- Praia da Conceição: Andá (92/100). agua apta y con buen historial. Olas 0,6 m. Muestra 2026-12-28.
-- Praia de Quatro Ilhas: Andá (92/100). agua apta y con buen historial. Olas 0,6 m. Muestra 2026-12-28.
-- Praia do Mariscal: Andá (92/100). agua apta y con buen historial. Olas 0,6 m. Muestra 2026-12-28.
-- Praia do Retiro dos Padres: Andá (92/100). agua apta y con buen historial. Olas 0,6 m. Muestra 2026-12-28.
-- Praia do Canto Grande - Mar de Fora: Andá (91/100). agua apta y con buen historial. Olas 0,6 m. Muestra 2026-12-28.
-- Praia do Canto Grande: Con cuidado (84/100). el verano pasado dio casi siempre impropia. Olas 0,6 m. Muestra 2026-12-28.
-- Praia de Morrinhos: Con cuidado (72/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,6 m. Muestra 2026-12-28.
-- Praia de Bombas: Con cuidado (70/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 0,6 m. Muestra 2026-12-28.
-- Praia de Zimbros: Con cuidado (61/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,6 m. Muestra 2026-12-28.
-- Praia de Bombinhas: Con cuidado (56/100). agua apta en 1 de sus 3 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 0,6 m. Muestra 2026-12-28.
+- Praia da Conceição: Andá (88/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-28.
+- Praia de Quatro Ilhas: Andá (88/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-28.
+- Praia do Canto Grande - Mar de Fora: Andá (88/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-28.
+- Praia do Mariscal: Andá (88/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-28.
+- Praia do Retiro dos Padres: Andá (88/100). agua apta y con buen historial. Olas 1,0 m. Muestra 2026-12-28.
+- Praia do Canto Grande: Con cuidado (81/100). el verano pasado dio casi siempre impropia. Olas 1,0 m. Muestra 2026-12-28.
+- Praia de Morrinhos: Con cuidado (69/100). en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 1,0 m. Muestra 2026-12-28.
+- Praia de Bombas: Con cuidado (67/100). agua apta en 2 de sus 3 puntos; el verano pasado dio casi siempre impropia. Olas 1,0 m. Muestra 2026-12-28.
+- Praia de Zimbros: Con cuidado (58/100). agua apta en 1 de sus 2 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 1,0 m. Muestra 2026-12-28.
+- Praia de Bombinhas: Con cuidado (53/100). agua apta en 1 de sus 3 puntos; en los últimos boletines cambió seguido; el verano pasado dio casi siempre impropia. Olas 1,0 m. Muestra 2026-12-28.
 
 Fuente: https://playabrasil.com/lugares/bombinhas/

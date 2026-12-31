@@ -4,21 +4,21 @@
  "limites": null,
  "playas": {
  "pb-lucena-bonsucesso": {
-  "d37e1e9c": {"n": "Rua Mariano de Souza Falcão", "m": [["2026-12-22",1]]}
+  "d37e1e9c": {"n": "Rua Mariano de Souza Falcão", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-lucena-costinha": {
-  "b5770ffa": {"n": "Rua Santo Antônio", "m": [["2026-12-22",1]]}
+  "b5770ffa": {"n": "Rua Santo Antônio", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-lucena-fagundes": {
-  "ca5fc88c": {"n": "Rua Gilberto da São Patrício", "m": [["2026-12-22",1]]}
+  "ca5fc88c": {"n": "Rua Gilberto da São Patrício", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-lucena-gameleira": {
-  "7951e153": {"n": "Rua Porfírio Guedes Lucena", "m": [["2026-12-22",1]]}
+  "7951e153": {"n": "Rua Porfírio Guedes Lucena", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-lucena-lucena": {
-  "677fd143": {"n": "Rua Otávio M. Falcão", "m": [["2026-12-22",1]]}
+  "677fd143": {"n": "Rua Otávio M. Falcão", "m": [["2026-12-22",1],["2026-12-29",1]]}
  },
  "pb-lucena-ponta-de-lucena": {
-  "5b29651a": {"n": "Rua Eugênio de Souza Falcão", "m": [["2026-12-22",1]]}
+  "5b29651a": {"n": "Rua Eugênio de Souza Falcão", "m": [["2026-12-22",1],["2026-12-29",1]]}
  }
 }}

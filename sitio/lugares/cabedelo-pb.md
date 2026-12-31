@@ -1,16 +1,16 @@
-# Playas de Cabedelo, 2026-12-30
+# Playas de Cabedelo, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-22.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-29.
 
 ## Cabedelo (PB)
 
-- Areia Dourada: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
-- Camboinha: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
-- Formosa: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
-- Intermares: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
-- Miramar: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
-- Poço: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
-- Ponta de Campina: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
-- Ponta de Mato: Andá (88/100). agua apta en el último control. Olas 1,1 m. Muestra 2026-12-22.
+- Areia Dourada: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
+- Camboinha: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
+- Formosa: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
+- Intermares: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
+- Miramar: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
+- Poço: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
+- Ponta de Campina: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
+- Ponta de Mato: Con cuidado (86/100). lluvia: esperá 24 horas. Olas 1,0 m. Muestra 2026-12-29.
 
 Fuente: https://playabrasil.com/lugares/cabedelo-pb/

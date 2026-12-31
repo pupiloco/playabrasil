@@ -1,8 +1,8 @@
 # ¿Qué ciudades de Brasil tienen las playas más limpias?
 
-De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 29 tienen todos los puntos aptos al 30/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Aracaju, Imbituba, Cabedelo, Santos y 21 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
+De las 87 ciudades de 13 estados de Brasil con al menos 4 puntos de control vigentes, 29 tienen todos los puntos aptos al 31/12/2026: Búzios, Matinhos, Guaratuba, Pontal do Paraná, Aracaju, Imbituba, Cabedelo, Santos y 21 más. Las peores son Salinas da Margarida (0%), São Francisco de Itabapoana (0%) y São Vicente (0%). Mide bacterias en el agua (enterococos, E. coli o coliformes), no transparencia ni basura.
 
-Actualizado: 2026-12-30
+Actualizado: 2026-12-31
 
 ## Ranking completo
 
@@ -37,11 +37,11 @@ Actualizado: 2026-12-30
 | [Maricá](https://playabrasil.com/lugares/marica-rj/) | 100% | 4 de 4 | RJ |
 | [Cidreira](https://playabrasil.com/lugares/cidreira-rs/) | 100% | 4 de 4 | RS |
 | [Tramandaí](https://playabrasil.com/lugares/tramandai-rs/) | 100% | 4 de 4 | RS |
-| [Serra](https://playabrasil.com/lugares/serra-es/) | 92% | 22 de 24 | ES |
+| [João Pessoa](https://playabrasil.com/lugares/joao-pessoa-pb/) | 94% | 17 de 18 | PB |
 | [Ilhabela](https://playabrasil.com/lugares/ilhabela/) | 89% | 17 de 19 | SP |
-| [João Pessoa](https://playabrasil.com/lugares/joao-pessoa-pb/) | 89% | 16 de 18 | PB |
 | [Bertioga](https://playabrasil.com/lugares/bertioga/) | 89% | 8 de 9 | SP |
 | [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 89% | 31 de 35 | SP |
+| [Serra](https://playabrasil.com/lugares/serra-es/) | 88% | 21 de 24 | ES |
 | [Balneário Rincão](https://playabrasil.com/lugares/balneario-rincao/) | 88% | 7 de 8 | SC |
 | [Aracruz](https://playabrasil.com/lugares/aracruz-es/) | 88% | 7 de 8 | ES |
 | [Linhares](https://playabrasil.com/lugares/linhares-es/) | 88% | 7 de 8 | ES |
@@ -73,23 +73,23 @@ Actualizado: 2026-12-30
 | [Iguaba Grande e São Pedro d'Aldeia](https://playabrasil.com/lugares/iguaba-grande-e-sao-pedro-d-aldeia-rj/) | 57% | 8 de 14 | RJ |
 | [Palhoça](https://playabrasil.com/lugares/palhoca/) | 57% | 4 de 7 | SC |
 | [Paraty](https://playabrasil.com/lugares/paraty-rj/) | 57% | 4 de 7 | RJ |
-| [Angra dos Reis](https://playabrasil.com/lugares/angra-dos-reis-rj/) | 54% | 7 de 13 | RJ |
+| [São João da Barra](https://playabrasil.com/lugares/sao-joao-da-barra-rj/) | 57% | 4 de 7 | RJ |
+| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 56% | 22 de 39 | RJ |
+| [Niterói](https://playabrasil.com/lugares/niteroi-rj/) | 52% | 15 de 29 | RJ |
 | [Caraguatatuba](https://playabrasil.com/lugares/caraguatatuba/) | 50% | 7 de 14 | SP |
 | [Jaboatão dos Guararapes](https://playabrasil.com/lugares/jaboatao-dos-guararapes-pe/) | 50% | 2 de 4 | PE |
 | [Olinda](https://playabrasil.com/lugares/olinda-pe/) | 50% | 2 de 4 | PE |
-| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 47% | 18 de 38 | RJ |
 | [Penha](https://playabrasil.com/lugares/penha/) | 45% | 5 de 11 | SC |
+| [Macaé](https://playabrasil.com/lugares/macae-rj/) | 45% | 5 de 11 | RJ |
+| [Angra dos Reis](https://playabrasil.com/lugares/angra-dos-reis-rj/) | 44% | 7 de 16 | RJ |
 | [Araruama](https://playabrasil.com/lugares/araruama-rj/) | 43% | 9 de 21 | RJ |
 | [Arraial do Cabo](https://playabrasil.com/lugares/arraial-do-cabo-rj/) | 43% | 3 de 7 | RJ |
 | [Barra Velha](https://playabrasil.com/lugares/barra-velha/) | 40% | 2 de 5 | SC |
 | [Salvador](https://playabrasil.com/lugares/salvador-ba/) | 37% | 14 de 38 | BA |
-| [Macaé](https://playabrasil.com/lugares/macae-rj/) | 36% | 4 de 11 | RJ |
 | [Mangaratiba](https://playabrasil.com/lugares/mangaratiba-rj/) | 35% | 6 de 17 | RJ |
-| [Niterói](https://playabrasil.com/lugares/niteroi-rj/) | 34% | 10 de 29 | RJ |
 | [Itanhaém](https://playabrasil.com/lugares/itanhaem/) | 33% | 4 de 12 | SP |
 | [Itapema](https://playabrasil.com/lugares/itapema/) | 33% | 3 de 9 | SC |
 | [Peruíbe](https://playabrasil.com/lugares/peruibe/) | 33% | 2 de 6 | SP |
-| [São João da Barra](https://playabrasil.com/lugares/sao-joao-da-barra-rj/) | 29% | 2 de 7 | RJ |
 | [Mongaguá](https://playabrasil.com/lugares/mongagua/) | 14% | 1 de 7 | SP |
 | [Praia Grande](https://playabrasil.com/lugares/praia-grande/) | 8% | 1 de 12 | SP |
 | [São Vicente](https://playabrasil.com/lugares/sao-vicente/) | 0% | 0 de 6 | SP |
@@ -103,4 +103,4 @@ Es una foto del último boletín de cada organismo: el del estado o, en Espírit
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 - [Resolución CONAMA 274/2000, norma nacional de balneabilidad](https://cetesb.sp.gov.br/praias/wp-content/uploads/sites/31/2024/06/Anexo-1-Conama-274.pdf)
 
-Para citar: Playa Brasil, “¿Qué ciudades de Brasil tienen las playas más limpias?”, https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia/, actualizado el 30/12/2026.
+Para citar: Playa Brasil, “¿Qué ciudades de Brasil tienen las playas más limpias?”, https://playabrasil.com/preguntas/que-ciudades-de-brasil-tienen-el-agua-mas-limpia/, actualizado el 31/12/2026.

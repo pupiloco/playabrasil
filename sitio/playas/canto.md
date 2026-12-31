@@ -1,8 +1,8 @@
 # Canto, Armação dos Búzios: Andá
 
-- Día: 2026-12-30 (actualizado 2026-12-30T21:40:11-03:00)
+- Día: 2026-12-31 (actualizado 2026-12-31T14:13:03-03:00)
 - Motivo: agua apta, pero con mucho viento
-- Puntaje: 90 de 100
+- Puntaje: 91 de 100
 - Última muestra de agua: 2026-12-16 (INEA, vía PraiaLimpa)
 
 ## Puntos de muestreo
@@ -11,14 +11,14 @@
 ## Próximos días
 | Día | Veredicto | Olas | Agua | Sensación | Lluvia | Ráfagas |
 |---|---|---|---|---|---|---|
-| 2026-12-30 | Andá | 0,6 m | 22,7 °C | 35 °C | 0% | 63 km/h NE |
-| 2026-12-31 | Andá | 0,6 m | 21,7 °C | 35 °C | 0% | 54 km/h NE |
-| 2027-01-01 | Andá | 0,5 m | 22,0 °C | 36 °C | 2% | 45 km/h NE |
-| 2027-01-02 | Andá | 0,4 m | 23,0 °C | 35 °C | 32% | 41 km/h E |
-| 2027-01-03 | Andá | 0,5 m | 24,0 °C | 34 °C | 14% | 45 km/h E |
-| 2027-01-04 | Andá | 0,6 m | 25,2 °C | 35 °C | 12% | 49 km/h NE |
-| 2027-01-05 | Andá | 0,5 m | 25,3 °C | 36 °C | 50% | 44 km/h NE |
-| 2027-01-06 | Con cuidado | 0,4 m | 25,0 °C | 32 °C | 91% | 33 km/h N |
+| 2026-12-31 | Andá | 0,6 m | 22,0 °C | 35 °C | 0% | 53 km/h NE |
+| 2027-01-01 | Andá | 0,5 m | 22,2 °C | 36 °C | 5% | 45 km/h NE |
+| 2027-01-02 | Andá | 0,4 m | 23,1 °C | 35 °C | 27% | 39 km/h E |
+| 2027-01-03 | Andá | 0,5 m | 24,0 °C | 34 °C | 16% | 41 km/h E |
+| 2027-01-04 | Andá | 0,6 m | 24,7 °C | 34 °C | 24% | 49 km/h NE |
+| 2027-01-05 | Andá | 0,5 m | 24,3 °C | 36 °C | 65% | 43 km/h NE |
+| 2027-01-06 | Con cuidado | 0,4 m | 24,5 °C | 34 °C | 91% | 38 km/h N |
+| 2027-01-07 | Con cuidado | 0,4 m | 25,2 °C | 37 °C | 94% | 36 km/h SO |
 
 ## Controles anteriores
 - 2026-12-16: 100% de los puntos aptos

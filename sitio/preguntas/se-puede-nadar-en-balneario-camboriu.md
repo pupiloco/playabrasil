@@ -2,7 +2,7 @@
 
 En la Praia Central, solo en algunos tramos. El control del IMA del 28/12/2026 dio aptos 5 de sus 10 puntos. Fuera del centro, dieron aptas Praia das Laranjeiras, Praia de Taquaras, Praia do Estaleirinho y Praia do Estaleiro.
 
-Actualizado: 2026-12-30
+Actualizado: 2026-12-31
 
 ## Praia Central, punto por punto
 
@@ -38,4 +38,4 @@ Mirá [Bombinhas](https://playabrasil.com/lugares/bombinhas/), [Itapema](https:/
 - [NSC Total, tercera semana seguida de la Praia Central impropia](https://www.nsctotal.com.br/?p=7038695)
 - [IMA, anuario de balneabilidad (Santa Catarina)](https://balneabilidade.ima.sc.gov.br/assets/3910_05_Anuario_de_Balneabilidade.pdf)
 
-Para citar: Playa Brasil, “¿Se puede nadar en Balneário Camboriú?”, https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu/, actualizado el 30/12/2026.
+Para citar: Playa Brasil, “¿Se puede nadar en Balneário Camboriú?”, https://playabrasil.com/preguntas/se-puede-nadar-en-balneario-camboriu/, actualizado el 31/12/2026.

@@ -1,10 +1,10 @@
-# Playas de Patagones, 2026-12-30
+# Playas de Patagones, 2026-12-31
 
-Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-30.
+Actualizado 2026-12-31T14:13:03-03:00. Última muestra de agua: 2026-12-31.
 
 ## Patagones (BUE)
 
-- Bahía San Blas: Sin dato. no encontramos un análisis de agua publicado. Olas 0,7 m. Muestra 2026-12-30.
-- Los Pocitos: Sin dato. no encontramos un análisis de agua publicado. Olas 0,7 m. Muestra 2026-12-30.
+- Bahía San Blas: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,8 m. Muestra 2026-12-31.
+- Los Pocitos: Sin dato. no encontramos un análisis de agua publicado; mucho viento. Olas 0,8 m. Muestra 2026-12-31.
 
 Fuente: https://playabrasil.com/lugares/patagones-bue/

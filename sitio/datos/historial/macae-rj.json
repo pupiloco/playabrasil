@@ -4,32 +4,32 @@
  "limites": null,
  "playas": {
  "rj-macae-aeroporto": {
-  "b5de0a3f": {"n": "Em frente à Rua Dr.Geraldo M.O.Pestallozi", "m": [["2026-12-08",0]]}
+  "b5de0a3f": {"n": "Em frente à Rua Dr.Geraldo M.O.Pestallozi", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-macae-barra": {
-  "311fdfed": {"n": "Em frente à Avenida Luiz Lírio n° 253", "m": [["2026-12-08",0]]}
+  "311fdfed": {"n": "Em frente à Avenida Luiz Lírio n° 253", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-macae-barreto": {
-  "34622759": {"n": "Em frente à Rua Rotary Club", "m": [["2026-12-08",0]]}
+  "34622759": {"n": "Em frente à Rua Rotary Club", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-macae-campista": {
-  "5dff2aba": {"n": "Em frente à Rua Robert F. Kennedy", "m": [["2026-12-08",1]]},
-  "75f3037a": {"n": "Em frente à Avenida Atlântica n° 1622", "m": [["2026-12-08",1]]}
+  "5dff2aba": {"n": "Em frente à Rua Robert F. Kennedy", "m": [["2026-12-08",1],["2026-12-29",1]]},
+  "75f3037a": {"n": "Em frente à Avenida Atlântica n° 1622", "m": [["2026-12-08",1],["2026-12-29",1]]}
  },
  "rj-macae-cavaleiros": {
-  "4245d851": {"n": "Em frente à Rua Punta Del Este", "m": [["2026-12-08",1]]}
+  "4245d851": {"n": "Em frente à Rua Punta Del Este", "m": [["2026-12-08",1],["2026-12-29",1]]}
  },
  "rj-macae-forte": {
-  "727b0ba3": {"n": "Em frente à Rua Augusto de Carvalho", "m": [["2026-12-08",0]]}
+  "727b0ba3": {"n": "Em frente à Rua Augusto de Carvalho", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-macae-imbetiba": {
-  "2918d8c9": {"n": "Em frente à Rua do Sacramento", "m": [["2026-12-08",0]]},
-  "b98bba55": {"n": "Em frente à Avenida Elias Agostinho n° 500", "m": [["2026-12-08",0]]}
+  "2918d8c9": {"n": "Em frente à Rua do Sacramento", "m": [["2026-12-08",0],["2026-12-29",1]]},
+  "b98bba55": {"n": "Em frente à Avenida Elias Agostinho n° 500", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-macae-lagomar": {
-  "4fc15e66": {"n": "Em frente à Avenida W Vinte e Quatro", "m": [["2026-12-08",0]]}
+  "4fc15e66": {"n": "Em frente à Avenida W Vinte e Quatro", "m": [["2026-12-08",0],["2026-12-29",0]]}
  },
  "rj-macae-pecado": {
-  "6c30e4dc": {"n": "Em frete à Rua Ailton da Silva", "m": [["2026-12-08",1]]}
+  "6c30e4dc": {"n": "Em frete à Rua Ailton da Silva", "m": [["2026-12-08",1],["2026-12-29",1]]}
  }
 }}

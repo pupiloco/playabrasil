@@ -1,17 +1,17 @@
 # ¿A qué hora conviene ir a la playa en Brasil?
 
-Antes de las 10:00 o después de las 14:00. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las 11:55. El 30/12/2026 el índice UV llega a 10; la OMS recomienda protegerse desde 3.
+Antes de las 10:00 o después de las 14:00. El sol más fuerte es el de las dos horas antes y después del mediodía solar, que hoy en Río cae a las 11:56. El 31/12/2026 el índice UV llega a 10; la OMS recomienda protegerse desde 3.
 
-Actualizado: 2026-12-30
+Actualizado: 2026-12-31
 
 ## Hoy
 
 | Ciudad | Amanece | Atardece | UV máximo | Ráfagas |
 |---|---|---|---|---|
-| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 05:09 | 18:41 | 10 | 35 km/h |
-| [Búzios](https://playabrasil.com/lugares/buzios/) | 05:04 | 18:35 | 10 | 63 km/h |
-| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 05:16 | 18:50 | 10 | 23 km/h |
-| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 05:20 | 19:12 | 10 | 51 km/h |
+| [Río de Janeiro](https://playabrasil.com/lugares/rio-de-janeiro/) | 05:10 | 18:41 | 10 | 38 km/h |
+| [Búzios](https://playabrasil.com/lugares/buzios/) | 05:05 | 18:35 | 10 | 53 km/h |
+| [Ubatuba](https://playabrasil.com/lugares/ubatuba/) | 05:16 | 18:50 | 10 | 30 km/h |
+| [Florianópolis](https://playabrasil.com/lugares/florianopolis/) | 05:21 | 19:12 | 9 | 65 km/h |
 
 ## Qué significa el índice UV
 
@@ -36,4 +36,4 @@ En Búzios y en la costa abierta el viento suele crecer a la tarde. Si querés m
 - [OPS/OMS, recomendaciones para protegerse del sol](https://www.paho.org/es/noticias/29-12-2010-recomendaciones-oms-para-protegerse-rayos-solares)
 - [Playa Brasil, datos del día (CETESB, IMA, PraiaLimpa y Open-Meteo)](https://playabrasil.com/api/v1/estado.json)
 
-Para citar: Playa Brasil, “¿A qué hora conviene ir a la playa en Brasil?”, https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil/, actualizado el 30/12/2026.
+Para citar: Playa Brasil, “¿A qué hora conviene ir a la playa en Brasil?”, https://playabrasil.com/preguntas/a-que-hora-conviene-ir-a-la-playa-en-brasil/, actualizado el 31/12/2026.
