@@ -1,10 +1,10 @@
 # Playas de Mongaguá, 2026-12-30
 
-Actualizado 2026-12-30T16:58:57-03:00. Última muestra de agua: 2026-12-27.
+Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-27.
 
 ## Mongaguá (SP)
 
-- Central: Con cuidado (71/100). en los últimos boletines cambió seguido. Olas 0,9 m. Muestra 2026-12-27.
+- Central: Con cuidado (72/100). en los últimos boletines cambió seguido. Olas 0,9 m. Muestra 2026-12-27.
 - Agenor de Campos: No te metas al agua. impropia por enterococos en su único punto, según el control del 27/12. Olas 0,9 m. Muestra 2026-12-27.
 - Flórida Mirim: No te metas al agua. impropia por enterococos en su único punto, según el control del 27/12. Olas 0,9 m. Muestra 2026-12-27.
 - Itaóca: No te metas al agua. impropia por enterococos en su único punto, según el control del 27/12. Olas 0,9 m. Muestra 2026-12-27.

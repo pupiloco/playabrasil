@@ -1,6 +1,6 @@
 # Playas de Rio das Ostras, 2026-12-30
 
-Actualizado 2026-12-30T16:58:57-03:00. Última muestra de agua: 2026-12-08.
+Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-08.
 
 ## Rio das Ostras (RJ)
 

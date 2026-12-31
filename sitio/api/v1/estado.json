@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-30",
- "actualizado": "2026-12-30T16:58:57-03:00",
+ "actualizado": "2026-12-30T21:40:11-03:00",
  "licencia": "Citar INEA vía PraiaLimpa, CETESB, IMA, CARU, Obras Sanitarias de Mar del Plata y Open-Meteo (CC BY 4.0)",
  "documentacion": "https://playabrasil.com/conectar/",
  "playas": [
@@ -136,7 +136,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.5,
+   "olas_m": 0.4,
    "agua_c": 27.8,
    "sensacion_c": 42.4,
    "lluvia_prob_pct": 0,
@@ -156,7 +156,7 @@
    "motivos": [
     "agua apta en 3 de sus 4 puntos"
    ],
-   "puntaje": 79,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -206,7 +206,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 78,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -591,7 +591,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 82,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -611,7 +611,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 27.8,
    "sensacion_c": 43.6,
    "lluvia_prob_pct": 0,
@@ -631,7 +631,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -651,7 +651,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 27.8,
    "sensacion_c": 43.6,
    "lluvia_prob_pct": 0,
@@ -691,7 +691,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 27.8,
    "sensacion_c": 43.6,
    "lluvia_prob_pct": 0,
@@ -782,7 +782,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 27.8,
    "sensacion_c": 43.6,
    "lluvia_prob_pct": 0,
@@ -852,7 +852,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 27.8,
    "sensacion_c": 43.6,
    "lluvia_prob_pct": 0,
@@ -907,7 +907,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -942,7 +942,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1117,7 +1117,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 80,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-16",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -1132,7 +1132,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.6,
    "agua_c": 22.7,
    "sensacion_c": 34.6,
    "lluvia_prob_pct": 0,
@@ -1332,7 +1332,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 92,
+   "puntaje": 91,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 2,
@@ -1372,7 +1372,7 @@
    "motivos": [
     "agua apta en 3 de sus 4 puntos"
    ],
-   "puntaje": 79,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 3,
@@ -1422,7 +1422,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 92,
+   "puntaje": 91,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -1457,7 +1457,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 2,
@@ -1512,7 +1512,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1532,7 +1532,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -1547,7 +1547,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1582,7 +1582,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1617,7 +1617,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1652,7 +1652,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1672,7 +1672,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -1687,7 +1687,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1722,7 +1722,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1742,7 +1742,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -1757,7 +1757,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1777,7 +1777,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -1792,7 +1792,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1812,7 +1812,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -1827,7 +1827,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1847,7 +1847,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -1862,7 +1862,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1897,7 +1897,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -1937,7 +1937,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.8,
    "agua_c": 30.7,
    "sensacion_c": 43.3,
    "lluvia_prob_pct": 0,
@@ -2469,7 +2469,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2504,7 +2504,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2539,7 +2539,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2574,7 +2574,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2609,7 +2609,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2644,7 +2644,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2749,7 +2749,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2819,7 +2819,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 85,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2889,7 +2889,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2924,7 +2924,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 84,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2959,7 +2959,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -2994,7 +2994,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -3029,7 +3029,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -3064,7 +3064,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -3099,7 +3099,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 91,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -3573,7 +3573,7 @@
    "olas_m": 0.9,
    "agua_c": 30.5,
    "sensacion_c": 41.5,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 30.2,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/mongagua-agenor-de-campos/"
@@ -3590,7 +3590,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 71,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -3608,7 +3608,7 @@
    "olas_m": 0.9,
    "agua_c": 30.5,
    "sensacion_c": 41.5,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 30.2,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/mongagua-central/"
@@ -3643,7 +3643,7 @@
    "olas_m": 0.9,
    "agua_c": 30.5,
    "sensacion_c": 41.5,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 30.2,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/mongagua-florida-mirim/"
@@ -3678,7 +3678,7 @@
    "olas_m": 0.9,
    "agua_c": 30.5,
    "sensacion_c": 41.5,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 30.2,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/mongagua-itaoca/"
@@ -3713,7 +3713,7 @@
    "olas_m": 0.9,
    "agua_c": 30.5,
    "sensacion_c": 41.5,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 30.2,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/mongagua-santa-eugenia/"
@@ -3748,7 +3748,7 @@
    "olas_m": 0.9,
    "agua_c": 30.5,
    "sensacion_c": 41.5,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 30.2,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/mongagua-vera-cruz/"
@@ -3783,7 +3783,7 @@
    "olas_m": 0.9,
    "agua_c": 30.5,
    "sensacion_c": 41.5,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 30.2,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/mongagua-vila-sao-paulo/"
@@ -4431,7 +4431,7 @@
     "en los últimos boletines cambió seguido",
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 80,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -4538,7 +4538,7 @@
     "en los últimos boletines cambió seguido",
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 80,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -4610,7 +4610,7 @@
     "en los últimos boletines cambió seguido",
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 73,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -4646,7 +4646,7 @@
     "en los últimos boletines cambió seguido",
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 79,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -4821,7 +4821,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 2,
@@ -4966,7 +4966,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -5571,7 +5571,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 78,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -5851,7 +5851,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -5866,7 +5866,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -5886,7 +5886,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 87,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -5901,7 +5901,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -5921,7 +5921,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -5936,7 +5936,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -5956,7 +5956,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -5971,7 +5971,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -5991,7 +5991,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6006,7 +6006,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6026,7 +6026,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6041,7 +6041,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6061,7 +6061,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6076,7 +6076,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6116,7 +6116,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6136,7 +6136,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6151,7 +6151,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6171,7 +6171,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6186,7 +6186,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6206,7 +6206,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 2,
@@ -6226,7 +6226,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6246,7 +6246,7 @@
    "motivos": [
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 81,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6261,7 +6261,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6281,7 +6281,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6296,7 +6296,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6316,7 +6316,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6331,7 +6331,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6366,7 +6366,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6401,7 +6401,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6421,7 +6421,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6436,7 +6436,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6456,7 +6456,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6471,7 +6471,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6491,7 +6491,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6506,7 +6506,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6526,7 +6526,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6541,7 +6541,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6561,7 +6561,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6576,7 +6576,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6596,7 +6596,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6611,7 +6611,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6631,7 +6631,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6646,7 +6646,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6666,7 +6666,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6681,7 +6681,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6701,7 +6701,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6716,7 +6716,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6736,7 +6736,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 80,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6751,7 +6751,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6771,7 +6771,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 85,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6786,7 +6786,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6806,7 +6806,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6821,7 +6821,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6841,7 +6841,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6856,7 +6856,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6876,7 +6876,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6891,7 +6891,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6911,7 +6911,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6926,7 +6926,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6946,7 +6946,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6961,7 +6961,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -6981,7 +6981,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 89,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-27",
    "fuente_agua": "CETESB",
    "puntos_aptos": 1,
@@ -6996,7 +6996,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1,
    "agua_c": 31,
    "sensacion_c": 44,
    "lluvia_prob_pct": 0,
@@ -7031,7 +7031,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.3,
    "agua_c": 24.9,
    "sensacion_c": 43.2,
    "lluvia_prob_pct": 78,
@@ -7052,7 +7052,7 @@
     "agua apta en 4 de sus 6 puntos",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 64,
+   "puntaje": 60,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 4,
@@ -7092,7 +7092,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.3,
    "agua_c": 25.4,
    "sensacion_c": 43.2,
    "lluvia_prob_pct": 78,
@@ -7127,7 +7127,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.6,
    "sensacion_c": 39.9,
    "lluvia_prob_pct": 100,
@@ -7147,7 +7147,7 @@
    "motivos": [
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 80,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7162,7 +7162,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.6,
    "sensacion_c": 39.9,
    "lluvia_prob_pct": 100,
@@ -7182,7 +7182,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 84,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7197,7 +7197,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.6,
    "sensacion_c": 39.9,
    "lluvia_prob_pct": 100,
@@ -7218,7 +7218,7 @@
     "agua apta en 5 de sus 10 puntos",
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 57,
+   "puntaje": 58,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 5,
@@ -7278,7 +7278,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28,
    "sensacion_c": 38.6,
    "lluvia_prob_pct": 96,
@@ -7298,7 +7298,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7313,7 +7313,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28,
    "sensacion_c": 38.6,
    "lluvia_prob_pct": 96,
@@ -7333,7 +7333,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7348,7 +7348,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28,
    "sensacion_c": 38.6,
    "lluvia_prob_pct": 96,
@@ -7368,7 +7368,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7383,7 +7383,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28,
    "sensacion_c": 38.6,
    "lluvia_prob_pct": 96,
@@ -7403,7 +7403,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7418,7 +7418,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28,
    "sensacion_c": 38.6,
    "lluvia_prob_pct": 96,
@@ -7439,7 +7439,7 @@
     "agua apta en 6 de sus 7 puntos",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 74,
+   "puntaje": 71,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 6,
@@ -7484,7 +7484,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 25.2,
    "sensacion_c": 42.9,
    "lluvia_prob_pct": 78,
@@ -7505,7 +7505,7 @@
     "agua apta en 1 de sus 2 puntos",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 68,
+   "puntaje": 69,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7525,7 +7525,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.3,
    "sensacion_c": 40.1,
    "lluvia_prob_pct": 98,
@@ -7545,7 +7545,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 81,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7560,7 +7560,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 24.6,
    "sensacion_c": 43.1,
    "lluvia_prob_pct": 75,
@@ -7580,7 +7580,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 78,
+   "puntaje": 75,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7595,7 +7595,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 24.6,
    "sensacion_c": 43.1,
    "lluvia_prob_pct": 75,
@@ -7616,7 +7616,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 75,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7631,7 +7631,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 24.6,
    "sensacion_c": 43.1,
    "lluvia_prob_pct": 75,
@@ -7653,7 +7653,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 65,
+   "puntaje": 62,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 4,
@@ -7688,7 +7688,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 24.6,
    "sensacion_c": 43.1,
    "lluvia_prob_pct": 75,
@@ -7723,7 +7723,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.3,
    "sensacion_c": 41.1,
    "lluvia_prob_pct": 98,
@@ -7746,7 +7746,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 46,
+   "puntaje": 48,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7771,7 +7771,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.3,
    "sensacion_c": 41.1,
    "lluvia_prob_pct": 98,
@@ -7791,7 +7791,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -7806,7 +7806,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.3,
    "sensacion_c": 41.1,
    "lluvia_prob_pct": 98,
@@ -10946,7 +10946,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -10981,7 +10981,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11016,7 +11016,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -11056,7 +11056,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -11096,7 +11096,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11131,7 +11131,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 3,
@@ -11261,7 +11261,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.1,
    "sensacion_c": 38.1,
    "lluvia_prob_pct": 96,
@@ -11282,7 +11282,7 @@
     "agua apta en 3 de sus 8 puntos",
     "en los últimos boletines cambió seguido"
    ],
-   "puntaje": 56,
+   "puntaje": 57,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 3,
@@ -11332,7 +11332,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.1,
    "sensacion_c": 38.1,
    "lluvia_prob_pct": 96,
@@ -11474,7 +11474,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 82,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11489,7 +11489,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 23.5,
    "sensacion_c": 42.9,
    "lluvia_prob_pct": 63,
@@ -11509,7 +11509,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 82,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11524,7 +11524,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 23.5,
    "sensacion_c": 42.9,
    "lluvia_prob_pct": 63,
@@ -11544,7 +11544,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 82,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11559,7 +11559,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 23.5,
    "sensacion_c": 42.9,
    "lluvia_prob_pct": 63,
@@ -11630,7 +11630,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 22.1,
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 63,
@@ -11650,7 +11650,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11665,7 +11665,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 22.1,
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 63,
@@ -11685,7 +11685,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11700,7 +11700,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 22.1,
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 63,
@@ -11720,7 +11720,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11735,7 +11735,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 22.1,
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 63,
@@ -11755,7 +11755,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11770,7 +11770,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 22.1,
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 63,
@@ -11790,7 +11790,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11805,7 +11805,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 22.1,
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 63,
@@ -11825,7 +11825,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -11840,7 +11840,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.2,
    "agua_c": 22.1,
    "sensacion_c": 35.9,
    "lluvia_prob_pct": 63,
@@ -11860,7 +11860,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -11880,7 +11880,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.1,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -11900,7 +11900,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -11920,7 +11920,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.1,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12101,7 +12101,7 @@
     "el verano pasado dio casi siempre impropia",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 72,
+   "puntaje": 69,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12116,10 +12116,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 1,
    "agua_c": 24.7,
    "sensacion_c": 43.7,
-   "lluvia_prob_pct": 88,
+   "lluvia_prob_pct": 90,
    "rafagas_kmh": 48.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/passo-de-torres-praia-de-passo-de-torres/"
@@ -12171,7 +12171,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12186,7 +12186,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12226,7 +12226,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12266,7 +12266,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12301,7 +12301,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12336,7 +12336,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12356,7 +12356,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 2,
@@ -12376,7 +12376,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12396,7 +12396,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12411,7 +12411,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12431,7 +12431,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12446,7 +12446,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 0.7,
    "agua_c": 28.2,
    "sensacion_c": 38.3,
    "lluvia_prob_pct": 98,
@@ -12557,7 +12557,7 @@
     "en los últimos boletines cambió seguido",
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 78,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 3,
@@ -12582,7 +12582,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 29,
    "sensacion_c": 39.8,
    "lluvia_prob_pct": 100,
@@ -12617,7 +12617,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 29,
    "sensacion_c": 39.8,
    "lluvia_prob_pct": 100,
@@ -12637,7 +12637,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12652,7 +12652,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 29,
    "sensacion_c": 39.8,
    "lluvia_prob_pct": 100,
@@ -12687,7 +12687,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 29,
    "sensacion_c": 39.8,
    "lluvia_prob_pct": 100,
@@ -12707,7 +12707,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12722,7 +12722,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 29,
    "sensacion_c": 39.8,
    "lluvia_prob_pct": 100,
@@ -12743,7 +12743,7 @@
     "en los últimos boletines cambió seguido",
     "el verano pasado dio casi siempre impropia"
    ],
-   "puntaje": 75,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12758,7 +12758,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 29,
    "sensacion_c": 39.8,
    "lluvia_prob_pct": 100,
@@ -12778,7 +12778,7 @@
    "motivos": [
     "agua apta y con buen historial"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "IMA",
    "puntos_aptos": 1,
@@ -12793,7 +12793,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 29,
    "sensacion_c": 39.8,
    "lluvia_prob_pct": 100,
@@ -12849,7 +12849,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 80,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -12867,7 +12867,7 @@
    "olas_m": 1.3,
    "agua_c": 29.8,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 56.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-paco-do-lumiar-aracagy/"
@@ -12884,7 +12884,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 80,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -12902,7 +12902,7 @@
    "olas_m": 1.3,
    "agua_c": 29.8,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 56.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-paco-do-lumiar-olho-de-porco/"
@@ -12919,7 +12919,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 80,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -12937,7 +12937,7 @@
    "olas_m": 1.3,
    "agua_c": 29.8,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 56.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-raposa-mangue-seco/"
@@ -12954,7 +12954,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 80,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -12972,7 +12972,7 @@
    "olas_m": 1.3,
    "agua_c": 29.8,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 56.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-raposa-olho-de-porco/"
@@ -12989,7 +12989,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 80,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -13012,7 +13012,7 @@
    "olas_m": 1.3,
    "agua_c": 29.8,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 56.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-sao-jose-de-ribamar-aracagy/"
@@ -13029,7 +13029,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 80,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -13052,7 +13052,7 @@
    "olas_m": 1.3,
    "agua_c": 29.8,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 56.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-sao-jose-de-ribamar-praia-do-meio/"
@@ -13069,7 +13069,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 82,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -13097,7 +13097,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 61.6,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-sao-luis-calhau/"
@@ -13114,7 +13114,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 82,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -13142,7 +13142,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 61.6,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-sao-luis-olho-dagua/"
@@ -13159,7 +13159,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 82,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -13187,7 +13187,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 61.6,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-sao-luis-ponta-dareia/"
@@ -13204,7 +13204,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 82,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13222,7 +13222,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 61.6,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-sao-luis-ponta-do-farol/"
@@ -13239,7 +13239,7 @@
    "motivos": [
     "agua apta en 2 de sus 4 puntos"
    ],
-   "puntaje": 52,
+   "puntaje": 53,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -13272,7 +13272,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 61.6,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/ma-sao-luis-sao-marcos/"
@@ -13304,7 +13304,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.9,
+   "olas_m": 2,
    "agua_c": 29.1,
    "sensacion_c": 34,
    "lluvia_prob_pct": 100,
@@ -13320,11 +13320,11 @@
    "pais": "BR",
    "lat": -3.02256,
    "lon": -39.64624,
-   "veredicto": "apta",
+   "veredicto": "con_cuidado",
    "motivos": [
-    "agua apta en el último control"
+    "mar fuerte para nadar"
    ],
-   "puntaje": 78,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13359,7 +13359,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 72,
+   "puntaje": 73,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13394,7 +13394,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 72,
+   "puntaje": 73,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13429,7 +13429,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 72,
+   "puntaje": 73,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13464,7 +13464,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 72,
+   "puntaje": 73,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -13504,7 +13504,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 72,
+   "puntaje": 73,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13539,7 +13539,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 72,
+   "puntaje": 73,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13574,7 +13574,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 79,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13592,7 +13592,7 @@
    "olas_m": 1.8,
    "agua_c": 29.2,
    "sensacion_c": 34.4,
-   "lluvia_prob_pct": 21,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 55.8,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/ce-aracati-canoa-quebrada/"
@@ -13609,7 +13609,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 79,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13627,7 +13627,7 @@
    "olas_m": 1.8,
    "agua_c": 29.2,
    "sensacion_c": 34.4,
-   "lluvia_prob_pct": 21,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 55.8,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/ce-aracati-majorlandia/"
@@ -13644,7 +13644,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 79,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13662,7 +13662,7 @@
    "olas_m": 1.8,
    "agua_c": 29.2,
    "sensacion_c": 34.4,
-   "lluvia_prob_pct": 21,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 55.8,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/ce-aracati-quixaba/"
@@ -13679,7 +13679,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 79,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13694,7 +13694,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.5,
    "agua_c": 29.3,
    "sensacion_c": 35.1,
    "lluvia_prob_pct": 100,
@@ -13714,7 +13714,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 78,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13749,7 +13749,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 78,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13784,7 +13784,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 78,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13819,7 +13819,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 78,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13854,7 +13854,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 80,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -13869,7 +13869,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.3,
    "agua_c": 29.2,
    "sensacion_c": 36.7,
    "lluvia_prob_pct": 100,
@@ -14029,7 +14029,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 74,
+   "puntaje": 73,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14044,7 +14044,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 29.2,
    "sensacion_c": 35.6,
    "lluvia_prob_pct": 100,
@@ -14079,10 +14079,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 2,
+   "olas_m": 1.9,
    "agua_c": 29.5,
    "sensacion_c": 33.6,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.3,
    "uv": 8.5,
    "url": "https://playabrasil.com/playas/ce-fortaleza-praia-da-abreulandia/"
@@ -14099,7 +14099,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 58,
+   "puntaje": 59,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14114,10 +14114,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 2,
+   "olas_m": 1.9,
    "agua_c": 29.5,
    "sensacion_c": 33.6,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.3,
    "uv": 8.5,
    "url": "https://playabrasil.com/playas/ce-fortaleza-praia-da-leste-oeste/"
@@ -14159,10 +14159,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 2,
+   "olas_m": 1.9,
    "agua_c": 29.5,
    "sensacion_c": 33.6,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.3,
    "uv": 8.5,
    "url": "https://playabrasil.com/playas/ce-fortaleza-praia-de-iracema/"
@@ -14239,10 +14239,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 2,
+   "olas_m": 1.9,
    "agua_c": 29.5,
    "sensacion_c": 33.6,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.3,
    "uv": 8.5,
    "url": "https://playabrasil.com/playas/ce-fortaleza-praia-do-futuro/"
@@ -14284,10 +14284,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 2,
+   "olas_m": 1.9,
    "agua_c": 29.5,
    "sensacion_c": 33.6,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.3,
    "uv": 8.5,
    "url": "https://playabrasil.com/playas/ce-fortaleza-praia-do-meireles/"
@@ -14335,10 +14335,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 2,
+   "olas_m": 1.9,
    "agua_c": 29.5,
    "sensacion_c": 33.6,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.3,
    "uv": 8.5,
    "url": "https://playabrasil.com/playas/ce-fortaleza-praia-do-mucuripe/"
@@ -14370,10 +14370,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 2,
+   "olas_m": 1.9,
    "agua_c": 29.5,
    "sensacion_c": 33.6,
-   "lluvia_prob_pct": 99,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.3,
    "uv": 8.5,
    "url": "https://playabrasil.com/playas/ce-fortaleza-praia-do-titanzinho/"
@@ -14390,7 +14390,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 79,
+   "puntaje": 76,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14405,10 +14405,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 29.1,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 21,
+   "lluvia_prob_pct": 47,
    "rafagas_kmh": 55.8,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/ce-fortim-pontal-de-maceio/"
@@ -14421,11 +14421,11 @@
    "pais": "BR",
    "lat": -4.64909,
    "lon": -37.47361,
-   "veredicto": "apta",
+   "veredicto": "con_cuidado",
    "motivos": [
-    "agua apta en el último control"
+    "mar fuerte para nadar"
    ],
-   "puntaje": 80,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14443,7 +14443,7 @@
    "olas_m": 1.5,
    "agua_c": 29.1,
    "sensacion_c": 35.9,
-   "lluvia_prob_pct": 74,
+   "lluvia_prob_pct": 83,
    "rafagas_kmh": 60.1,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/ce-icapui-redonda/"
@@ -14475,7 +14475,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 29.2,
    "sensacion_c": 33.8,
    "lluvia_prob_pct": 100,
@@ -14495,7 +14495,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 71,
+   "puntaje": 70,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14510,7 +14510,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.9,
+   "olas_m": 2,
    "agua_c": 29.1,
    "sensacion_c": 34.6,
    "lluvia_prob_pct": 100,
@@ -14530,7 +14530,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 75,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14596,11 +14596,11 @@
    "pais": "BR",
    "lat": -3.34478,
    "lon": -39.1412,
-   "veredicto": "apta",
+   "veredicto": "con_cuidado",
    "motivos": [
-    "agua apta en el último control"
+    "mar fuerte para nadar"
    ],
-   "puntaje": 78,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14705,7 +14705,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 73,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14720,7 +14720,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 29.1,
    "sensacion_c": 34,
    "lluvia_prob_pct": 92,
@@ -14740,7 +14740,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 73,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-28",
    "fuente_agua": "SEMACE, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14755,7 +14755,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 29.1,
    "sensacion_c": 34,
    "lluvia_prob_pct": 92,
@@ -14775,7 +14775,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14793,7 +14793,7 @@
    "olas_m": 1.4,
    "agua_c": 29.7,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 49.3,
    "uv": 8.9,
    "url": "https://playabrasil.com/playas/pb-baia-da-traicao-praia-do-forte/"
@@ -14810,7 +14810,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14825,10 +14825,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-areia-dourada/"
@@ -14845,7 +14845,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14860,10 +14860,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-camboinha/"
@@ -14880,7 +14880,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14895,10 +14895,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-formosa/"
@@ -14915,7 +14915,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14930,10 +14930,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-intermares/"
@@ -14950,7 +14950,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -14965,10 +14965,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-miramar/"
@@ -14985,7 +14985,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15000,10 +15000,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-poco/"
@@ -15020,7 +15020,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15035,10 +15035,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-ponta-de-campina/"
@@ -15055,7 +15055,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15070,10 +15070,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-cabedelo-ponta-de-mato/"
@@ -15090,7 +15090,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15105,10 +15105,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 47.2,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-conde-amor/"
@@ -15125,7 +15125,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15140,10 +15140,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 47.2,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-conde-barra-do-grau/"
@@ -15160,7 +15160,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15175,10 +15175,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 47.2,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-conde-carapibus/"
@@ -15195,7 +15195,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15210,10 +15210,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 47.2,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-conde-jacuma/"
@@ -15230,7 +15230,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15245,10 +15245,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 47.2,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-conde-tabatinga/"
@@ -15265,7 +15265,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15280,10 +15280,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 47.2,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-conde-tambaba/"
@@ -15300,7 +15300,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -15328,7 +15328,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-bessa/"
@@ -15345,7 +15345,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 4,
@@ -15378,7 +15378,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-cabo-branco/"
@@ -15395,7 +15395,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15413,7 +15413,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-jacarape/"
@@ -15430,7 +15430,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 4,
@@ -15463,7 +15463,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-manaira/"
@@ -15480,7 +15480,7 @@
    "motivos": [
     "agua apta en 1 de sus 2 puntos"
    ],
-   "puntaje": 51,
+   "puntaje": 54,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15503,7 +15503,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-penha/"
@@ -15520,7 +15520,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -15543,7 +15543,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-seixas/"
@@ -15578,7 +15578,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-sol/"
@@ -15595,7 +15595,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15613,7 +15613,7 @@
    "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 60,
+   "lluvia_prob_pct": 33,
    "rafagas_kmh": 51.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-joao-pessoa-tambau/"
@@ -15630,7 +15630,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15648,7 +15648,7 @@
    "olas_m": 1.2,
    "agua_c": 29.7,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49.3,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-lucena-bonsucesso/"
@@ -15665,7 +15665,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15683,7 +15683,7 @@
    "olas_m": 1.2,
    "agua_c": 29.7,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49.3,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-lucena-costinha/"
@@ -15700,7 +15700,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15718,7 +15718,7 @@
    "olas_m": 1.2,
    "agua_c": 29.7,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49.3,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-lucena-fagundes/"
@@ -15735,7 +15735,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15753,7 +15753,7 @@
    "olas_m": 1.2,
    "agua_c": 29.7,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49.3,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-lucena-gameleira/"
@@ -15770,7 +15770,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15788,7 +15788,7 @@
    "olas_m": 1.2,
    "agua_c": 29.7,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49.3,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-lucena-lucena/"
@@ -15805,7 +15805,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15823,7 +15823,7 @@
    "olas_m": 1.2,
    "agua_c": 29.7,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 54,
    "rafagas_kmh": 49.3,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-lucena-ponta-de-lucena/"
@@ -15840,7 +15840,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15875,7 +15875,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15910,7 +15910,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 77,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15945,7 +15945,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15963,7 +15963,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 37,
    "rafagas_kmh": 43.9,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-pitimbu-barra-do-abiai/"
@@ -15980,7 +15980,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -15998,7 +15998,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 37,
    "rafagas_kmh": 43.9,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-pitimbu-coqueiros/"
@@ -16015,7 +16015,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16033,7 +16033,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 37,
    "rafagas_kmh": 43.9,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-pitimbu-guarita/"
@@ -16050,7 +16050,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16068,7 +16068,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 37,
    "rafagas_kmh": 43.9,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-pitimbu-pitimbu/"
@@ -16085,7 +16085,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16103,7 +16103,7 @@
    "olas_m": 1.1,
    "agua_c": 29.8,
    "sensacion_c": 34.7,
-   "lluvia_prob_pct": 57,
+   "lluvia_prob_pct": 37,
    "rafagas_kmh": 43.9,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/pb-pitimbu-praia-bela/"
@@ -16120,7 +16120,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16138,7 +16138,7 @@
    "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 48.6,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-rio-tinto-barra-de-mamanguape/"
@@ -16155,7 +16155,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16173,7 +16173,7 @@
    "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 48.6,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-rio-tinto-praia-de-campina/"
@@ -16190,7 +16190,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "SUDEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16208,7 +16208,7 @@
    "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 48.6,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pb-rio-tinto-praia-de-oiteiro/"
@@ -16225,7 +16225,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16260,7 +16260,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16295,7 +16295,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16310,7 +16310,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 29.7,
    "sensacion_c": 33.8,
    "lluvia_prob_pct": 92,
@@ -16330,7 +16330,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16345,7 +16345,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 29.7,
    "sensacion_c": 33.8,
    "lluvia_prob_pct": 92,
@@ -16365,7 +16365,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16380,10 +16380,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.7,
    "sensacion_c": 34.3,
-   "lluvia_prob_pct": 55,
+   "lluvia_prob_pct": 35,
    "rafagas_kmh": 46.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-itamaraca-praia-de-jaguaribe/"
@@ -16400,7 +16400,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16415,10 +16415,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.7,
    "sensacion_c": 34.3,
-   "lluvia_prob_pct": 55,
+   "lluvia_prob_pct": 35,
    "rafagas_kmh": 46.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-itamaraca-praia-de-pilar/"
@@ -16435,7 +16435,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16450,10 +16450,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.7,
    "sensacion_c": 34.3,
-   "lluvia_prob_pct": 55,
+   "lluvia_prob_pct": 35,
    "rafagas_kmh": 46.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-itamaraca-praia-do-forte/"
@@ -16580,7 +16580,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16598,7 +16598,7 @@
    "olas_m": 1.4,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 45.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-olinda-praia-de-bairro-novo/"
@@ -16633,7 +16633,7 @@
    "olas_m": 1.4,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 45.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-olinda-praia-de-rio-doce/"
@@ -16650,7 +16650,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16668,7 +16668,7 @@
    "olas_m": 1.4,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 45.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-olinda-praia-do-carmo/"
@@ -16703,7 +16703,7 @@
    "olas_m": 1.4,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 45.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-olinda-praia-dos-milagres/"
@@ -16735,10 +16735,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 29.5,
    "sensacion_c": 34,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 47.9,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-paulista-praia-de-maria-farinha/"
@@ -16775,10 +16775,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 29.5,
    "sensacion_c": 34,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 47.9,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/pe-paulista-praia-do-janga/"
@@ -16795,7 +16795,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 82,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -16815,10 +16815,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.3,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 47.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/pe-recife-praia-de-boa-viagem/"
@@ -16850,10 +16850,10 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.4,
    "agua_c": 29.8,
    "sensacion_c": 34.3,
-   "lluvia_prob_pct": 72,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 47.5,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/pe-recife-praia-do-pina/"
@@ -16870,7 +16870,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-23",
    "fuente_agua": "CPRH, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16885,7 +16885,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.6,
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 96,
@@ -16980,7 +16980,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -16995,10 +16995,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 46.1,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/al-barra-de-santo-antonio-praia-de-barra-de-santo-antonio/"
@@ -17015,7 +17015,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -17030,10 +17030,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.8,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 46.1,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/al-barra-de-santo-antonio-praia-de-mare-mansa/"
@@ -17065,10 +17065,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.2,
    "sensacion_c": 34.3,
-   "lluvia_prob_pct": 66,
+   "lluvia_prob_pct": 75,
    "rafagas_kmh": 47.9,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/al-barra-de-sao-miguel-praia-da-barra-de-sao-miguel/"
@@ -17100,10 +17100,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.2,
    "sensacion_c": 34.3,
-   "lluvia_prob_pct": 66,
+   "lluvia_prob_pct": 75,
    "rafagas_kmh": 47.9,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/al-barra-de-sao-miguel-praia-de-atalaia/"
@@ -17138,7 +17138,7 @@
    "olas_m": 1,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 20,
+   "lluvia_prob_pct": 25,
    "rafagas_kmh": 50.8,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/al-coruripe-praia-da-lagoa-do-pau/"
@@ -17173,7 +17173,7 @@
    "olas_m": 1,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 20,
+   "lluvia_prob_pct": 25,
    "rafagas_kmh": 50.8,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/al-coruripe-praia-de-miai-de-baixo/"
@@ -17208,7 +17208,7 @@
    "olas_m": 1,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 20,
+   "lluvia_prob_pct": 25,
    "rafagas_kmh": 50.8,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/al-coruripe-praia-de-miai-de-cima/"
@@ -17243,7 +17243,7 @@
    "olas_m": 1,
    "agua_c": 29.4,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 20,
+   "lluvia_prob_pct": 25,
    "rafagas_kmh": 50.8,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/al-coruripe-praia-do-pontal-de-coruripe/"
@@ -17275,10 +17275,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.2,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 20,
+   "lluvia_prob_pct": 25,
    "rafagas_kmh": 51.5,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/al-feliz-deserto-praia-de-feliz-deserto/"
@@ -17315,7 +17315,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.7,
    "sensacion_c": 34.2,
    "lluvia_prob_pct": 96,
@@ -17355,10 +17355,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-da-avenida/"
@@ -17375,7 +17375,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 77,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -17395,10 +17395,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-da-pajucara/"
@@ -17430,10 +17430,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-da-ponta-verde/"
@@ -17450,7 +17450,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 79,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -17475,10 +17475,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-de-cruz-das-almas/"
@@ -17495,7 +17495,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -17510,10 +17510,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-de-garca-torta/"
@@ -17530,7 +17530,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -17545,10 +17545,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-de-guaxuma/"
@@ -17565,7 +17565,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -17580,10 +17580,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-de-ipioca/"
@@ -17600,7 +17600,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -17615,10 +17615,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-de-jacarecica/"
@@ -17635,7 +17635,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -17650,10 +17650,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-de-jatiuca/"
@@ -17670,7 +17670,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -17685,10 +17685,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-de-ponta-verde/"
@@ -17705,7 +17705,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 4,
@@ -17735,10 +17735,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.5,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 48.2,
    "uv": 8.6,
    "url": "https://playabrasil.com/playas/al-maceio-praia-do-pontal-da-barra/"
@@ -17770,7 +17770,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 34.6,
    "lluvia_prob_pct": 96,
@@ -17805,7 +17805,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 34.6,
    "lluvia_prob_pct": 96,
@@ -17825,7 +17825,7 @@
    "motivos": [
     "agua apta en 4 de sus 7 puntos"
    ],
-   "puntaje": 57,
+   "puntaje": 58,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 4,
@@ -17870,7 +17870,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 34.6,
    "lluvia_prob_pct": 96,
@@ -17905,7 +17905,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 34.6,
    "lluvia_prob_pct": 96,
@@ -17940,7 +17940,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 34.6,
    "lluvia_prob_pct": 96,
@@ -17985,10 +17985,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.3,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 66,
+   "lluvia_prob_pct": 75,
    "rafagas_kmh": 46.4,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/al-marechal-deodoro-praia-do-frances/"
@@ -18020,10 +18020,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.3,
    "sensacion_c": 34.2,
-   "lluvia_prob_pct": 66,
+   "lluvia_prob_pct": 75,
    "rafagas_kmh": 46.4,
    "uv": 8.7,
    "url": "https://playabrasil.com/playas/al-marechal-deodoro-praia-do-saco/"
@@ -18040,7 +18040,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -18060,10 +18060,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.6,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 44.6,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/al-paripueira-praia-de-paripueira/"
@@ -18080,7 +18080,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18095,10 +18095,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.6,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 86,
+   "lluvia_prob_pct": 82,
    "rafagas_kmh": 44.6,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/al-paripueira-praia-de-sonho-verde/"
@@ -18133,7 +18133,7 @@
    "olas_m": 1.1,
    "agua_c": 29.3,
    "sensacion_c": 34.9,
-   "lluvia_prob_pct": 22,
+   "lluvia_prob_pct": 51,
    "rafagas_kmh": 50.8,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/al-piacabucu-prainha-do-rio-sao-francisco/"
@@ -18150,7 +18150,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18165,7 +18165,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.5,
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 96,
@@ -18185,7 +18185,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18200,7 +18200,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.5,
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 96,
@@ -18220,7 +18220,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18235,7 +18235,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.5,
    "sensacion_c": 33.9,
    "lluvia_prob_pct": 96,
@@ -18275,10 +18275,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.2,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 66,
+   "lluvia_prob_pct": 75,
    "rafagas_kmh": 47.9,
    "uv": 8.9,
    "url": "https://playabrasil.com/playas/al-roteiro-praia-do-gunga/"
@@ -18295,7 +18295,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18310,10 +18310,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.5,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 45.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/al-sao-miguel-dos-milagres-praia-de-porto-da-rua/"
@@ -18330,7 +18330,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "IMA de Alagoas, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18345,10 +18345,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 29.5,
    "sensacion_c": 33.9,
-   "lluvia_prob_pct": 90,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 45.4,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/al-sao-miguel-dos-milagres-praia-s-miguel-dos-milagres/"
@@ -18365,7 +18365,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18400,7 +18400,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18435,7 +18435,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18470,7 +18470,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18505,7 +18505,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18540,7 +18540,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18575,7 +18575,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18610,7 +18610,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18645,7 +18645,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18680,7 +18680,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18698,7 +18698,7 @@
    "olas_m": 1.1,
    "agua_c": 29.2,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 28,
+   "lluvia_prob_pct": 39,
    "rafagas_kmh": 55.4,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/se-barra-dos-coqueiros-praia-da-costa/"
@@ -18715,7 +18715,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -18738,7 +18738,7 @@
    "olas_m": 1.1,
    "agua_c": 29.2,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 28,
+   "lluvia_prob_pct": 39,
    "rafagas_kmh": 55.4,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/se-barra-dos-coqueiros-praia-de-atalaia-nova/"
@@ -18755,7 +18755,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18773,7 +18773,7 @@
    "olas_m": 1.1,
    "agua_c": 29.2,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 28,
+   "lluvia_prob_pct": 39,
    "rafagas_kmh": 55.4,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/se-barra-dos-coqueiros-praia-do-jatoba/"
@@ -18790,7 +18790,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -18808,7 +18808,7 @@
    "olas_m": 1.1,
    "agua_c": 29.2,
    "sensacion_c": 34.8,
-   "lluvia_prob_pct": 28,
+   "lluvia_prob_pct": 39,
    "rafagas_kmh": 55.4,
    "uv": 9.2,
    "url": "https://playabrasil.com/playas/se-barra-dos-coqueiros-praia-do-porto/"
@@ -18840,7 +18840,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 35.4,
    "lluvia_prob_pct": 92,
@@ -18875,7 +18875,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 35.4,
    "lluvia_prob_pct": 92,
@@ -18910,7 +18910,7 @@
     }
    ],
    "unidad_valor": "coliformes termotolerantes cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.4,
    "sensacion_c": 35.4,
    "lluvia_prob_pct": 92,
@@ -18930,7 +18930,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 87,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-22",
    "fuente_agua": "ADEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -18953,7 +18953,7 @@
    "olas_m": 1.2,
    "agua_c": 29,
    "sensacion_c": 34.4,
-   "lluvia_prob_pct": 28,
+   "lluvia_prob_pct": 39,
    "rafagas_kmh": 53.3,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/se-pirambu-praia-de-pirambu/"
@@ -18988,7 +18988,7 @@
    "olas_m": 0.5,
    "agua_c": 28.8,
    "sensacion_c": 35.6,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 84,
    "rafagas_kmh": 39.6,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-alcobaca-alcobaca/"
@@ -19005,7 +19005,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 88,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19020,10 +19020,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1,
    "agua_c": 28.8,
    "sensacion_c": 36.1,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 57,
    "rafagas_kmh": 36.7,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-belmonte-mojiquicaba/"
@@ -19040,7 +19040,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19055,7 +19055,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 35.8,
    "lluvia_prob_pct": 99,
@@ -19075,7 +19075,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19090,7 +19090,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 35.8,
    "lluvia_prob_pct": 99,
@@ -19110,7 +19110,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19125,7 +19125,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 35.8,
    "lluvia_prob_pct": 99,
@@ -19145,7 +19145,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19160,7 +19160,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 35.8,
    "lluvia_prob_pct": 99,
@@ -19180,7 +19180,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 88,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19195,7 +19195,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 29.3,
    "sensacion_c": 35.8,
    "lluvia_prob_pct": 99,
@@ -19215,7 +19215,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19285,7 +19285,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19320,7 +19320,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19355,7 +19355,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19390,7 +19390,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19425,7 +19425,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 86,
+   "puntaje": 87,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19440,10 +19440,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 28.9,
    "sensacion_c": 36.1,
-   "lluvia_prob_pct": 62,
+   "lluvia_prob_pct": 59,
    "rafagas_kmh": 36.7,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/ba-canavieiras-costa-canavieiras/"
@@ -19478,7 +19478,7 @@
    "olas_m": 0.7,
    "agua_c": 29.2,
    "sensacion_c": 35.8,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 76,
    "rafagas_kmh": 39.6,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-caravelas-caravelas/"
@@ -19513,7 +19513,7 @@
    "olas_m": 1,
    "agua_c": 29.1,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 93,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 49.3,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/ba-conde-barra-de-itariri/"
@@ -19548,7 +19548,7 @@
    "olas_m": 1,
    "agua_c": 29.1,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 93,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 49.3,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/ba-conde-siribinha/"
@@ -19583,7 +19583,7 @@
    "olas_m": 1,
    "agua_c": 29.1,
    "sensacion_c": 35.3,
-   "lluvia_prob_pct": 93,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 49.3,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/ba-conde-sitio-do-conde/"
@@ -19600,7 +19600,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19615,10 +19615,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 29.3,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 92,
+   "lluvia_prob_pct": 96,
    "rafagas_kmh": 49.3,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/ba-entre-rios-porto-sauipe/"
@@ -19635,7 +19635,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 81,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19650,10 +19650,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.4,
+   "olas_m": 1.3,
    "agua_c": 29.3,
    "sensacion_c": 34.5,
-   "lluvia_prob_pct": 92,
+   "lluvia_prob_pct": 96,
    "rafagas_kmh": 49.3,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/ba-entre-rios-subauma/"
@@ -19670,7 +19670,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 82,
+   "puntaje": 83,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -19685,10 +19685,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.2,
    "agua_c": 29.2,
    "sensacion_c": 35,
-   "lluvia_prob_pct": 96,
+   "lluvia_prob_pct": 98,
    "rafagas_kmh": 49.3,
    "uv": 9.3,
    "url": "https://playabrasil.com/playas/ba-esplanada-baixios/"
@@ -20178,7 +20178,7 @@
    "olas_m": 1.1,
    "agua_c": 29.1,
    "sensacion_c": 34.9,
-   "lluvia_prob_pct": 96,
+   "lluvia_prob_pct": 98,
    "rafagas_kmh": 40.7,
    "uv": 9.4,
    "url": "https://playabrasil.com/playas/ba-itacare-concha/"
@@ -20213,7 +20213,7 @@
    "olas_m": 1.1,
    "agua_c": 29.1,
    "sensacion_c": 34.9,
-   "lluvia_prob_pct": 96,
+   "lluvia_prob_pct": 98,
    "rafagas_kmh": 40.7,
    "uv": 9.4,
    "url": "https://playabrasil.com/playas/ba-itacare-itacare/"
@@ -20245,7 +20245,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.5,
    "agua_c": 28.9,
    "sensacion_c": 36.3,
    "lluvia_prob_pct": 100,
@@ -20280,7 +20280,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.5,
    "agua_c": 28.9,
    "sensacion_c": 36.3,
    "lluvia_prob_pct": 100,
@@ -20315,7 +20315,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.5,
    "agua_c": 28.9,
    "sensacion_c": 36.3,
    "lluvia_prob_pct": 100,
@@ -20335,7 +20335,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20385,7 +20385,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 0.9,
    "agua_c": 28.9,
    "sensacion_c": 36.4,
    "lluvia_prob_pct": 100,
@@ -20420,7 +20420,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 0.9,
    "agua_c": 28.9,
    "sensacion_c": 36.4,
    "lluvia_prob_pct": 100,
@@ -20440,7 +20440,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 83,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20730,7 +20730,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 91,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20748,7 +20748,7 @@
    "olas_m": 0.8,
    "agua_c": 30.2,
    "sensacion_c": 35.7,
-   "lluvia_prob_pct": 76,
+   "lluvia_prob_pct": 72,
    "rafagas_kmh": 44.3,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-mucuri-mucuri/"
@@ -20765,7 +20765,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20783,7 +20783,7 @@
    "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 35.7,
-   "lluvia_prob_pct": 76,
+   "lluvia_prob_pct": 72,
    "rafagas_kmh": 42.5,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-nova-vicosa-nova-vicosa/"
@@ -20800,7 +20800,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20818,7 +20818,7 @@
    "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 35.7,
-   "lluvia_prob_pct": 76,
+   "lluvia_prob_pct": 72,
    "rafagas_kmh": 42.5,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-nova-vicosa-pontal-da-barra/"
@@ -20835,7 +20835,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20850,10 +20850,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 28.1,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 85,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-porto-seguro-aracaipe/"
@@ -20870,7 +20870,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20885,10 +20885,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 28.1,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 85,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-porto-seguro-coqueiros/"
@@ -20905,7 +20905,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20920,10 +20920,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 28.1,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 85,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-porto-seguro-mucuge/"
@@ -20940,7 +20940,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20955,10 +20955,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 28.1,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 85,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-porto-seguro-mundai/"
@@ -20975,7 +20975,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -20990,10 +20990,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 28.1,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 85,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-porto-seguro-nativos/"
@@ -21010,7 +21010,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 92,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -21025,10 +21025,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.6,
    "agua_c": 28.1,
    "sensacion_c": 35.4,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 85,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-porto-seguro-taperapua/"
@@ -21063,7 +21063,7 @@
    "olas_m": 0.8,
    "agua_c": 28.8,
    "sensacion_c": 36.1,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 95,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-prado-cumuruxatiba/"
@@ -21098,7 +21098,7 @@
    "olas_m": 0.8,
    "agua_c": 28.8,
    "sensacion_c": 36.1,
-   "lluvia_prob_pct": 85,
+   "lluvia_prob_pct": 95,
    "rafagas_kmh": 39.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/ba-prado-prado/"
@@ -21255,7 +21255,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -21400,7 +21400,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -21470,7 +21470,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -21615,7 +21615,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -21650,7 +21650,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -21690,7 +21690,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -21800,7 +21800,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -21835,7 +21835,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -21945,7 +21945,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -22161,7 +22161,7 @@
     "agua apta en 1 de sus 2 puntos",
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 54,
+   "puntaje": 55,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -22306,7 +22306,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -22376,7 +22376,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 89,
+   "puntaje": 91,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "INEMA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -22394,7 +22394,7 @@
    "olas_m": 0.9,
    "agua_c": 27.8,
    "sensacion_c": 36,
-   "lluvia_prob_pct": 73,
+   "lluvia_prob_pct": 61,
    "rafagas_kmh": 38.5,
    "uv": 9.5,
    "url": "https://playabrasil.com/playas/ba-santa-cruz-cabralia-coroa-vermelha/"
@@ -22569,7 +22569,7 @@
    "olas_m": 1.1,
    "agua_c": 28.4,
    "sensacion_c": 36.2,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 88,
    "rafagas_kmh": 37.1,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/ba-una-lencois/"
@@ -22601,10 +22601,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 28.9,
    "sensacion_c": 35,
-   "lluvia_prob_pct": 96,
+   "lluvia_prob_pct": 98,
    "rafagas_kmh": 41.8,
    "uv": 9.1,
    "url": "https://playabrasil.com/playas/ba-urucuca-pe-de-serra-cca/"
@@ -22671,7 +22671,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22706,7 +22706,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22741,7 +22741,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22776,7 +22776,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22811,7 +22811,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22846,7 +22846,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22881,7 +22881,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22916,7 +22916,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22951,7 +22951,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -22986,7 +22986,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -23021,7 +23021,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -23056,7 +23056,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 0.8,
    "agua_c": 28.9,
    "sensacion_c": 36.2,
    "lluvia_prob_pct": 100,
@@ -23094,7 +23094,7 @@
    "olas_m": 0.9,
    "agua_c": 26.9,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 45.4,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-aracruz-barra-do-riacho/"
@@ -23111,7 +23111,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-02",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 4,
@@ -23144,7 +23144,7 @@
    "olas_m": 0.9,
    "agua_c": 26.9,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 45.4,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-aracruz-barra-do-sahy/"
@@ -23161,7 +23161,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-02",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23179,7 +23179,7 @@
    "olas_m": 0.9,
    "agua_c": 26.9,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 45.4,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-aracruz-praia-do-saue/"
@@ -23196,7 +23196,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-02",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23214,7 +23214,7 @@
    "olas_m": 0.9,
    "agua_c": 26.9,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 45.4,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-aracruz-praia-dos-padres/"
@@ -23231,7 +23231,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 88,
    "fecha_muestra": "2026-12-02",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23249,7 +23249,7 @@
    "olas_m": 0.9,
    "agua_c": 26.9,
    "sensacion_c": 35.5,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 99,
    "rafagas_kmh": 45.4,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-aracruz-praia-formosa/"
@@ -23299,7 +23299,7 @@
    "olas_m": 0.8,
    "agua_c": 29.6,
    "sensacion_c": 35.6,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 78,
    "rafagas_kmh": 42.1,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-linhares-pontal-do-ipiranga/"
@@ -23334,7 +23334,7 @@
    "olas_m": 0.8,
    "agua_c": 29.6,
    "sensacion_c": 35.6,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 78,
    "rafagas_kmh": 42.1,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-linhares-povoacao/"
@@ -23351,7 +23351,7 @@
    "motivos": [
     "agua apta en 2 de sus 3 puntos"
    ],
-   "puntaje": 71,
+   "puntaje": 70,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -23379,7 +23379,7 @@
    "olas_m": 0.8,
    "agua_c": 29.6,
    "sensacion_c": 35.6,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 78,
    "rafagas_kmh": 42.1,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/es-linhares-regencia/"
@@ -23396,7 +23396,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -23436,7 +23436,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -23476,7 +23476,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23511,7 +23511,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -23551,7 +23551,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23586,7 +23586,7 @@
    "motivos": [
     "agua apta en 6 de sus 7 puntos"
    ],
-   "puntaje": 85,
+   "puntaje": 84,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 6,
@@ -23651,7 +23651,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 4,
@@ -23701,7 +23701,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23736,7 +23736,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -23811,7 +23811,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 93,
+   "puntaje": 92,
    "fecha_muestra": "2026-12-24",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23881,7 +23881,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -23916,7 +23916,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -23956,7 +23956,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -23996,7 +23996,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24031,7 +24031,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -24071,7 +24071,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24106,7 +24106,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24176,7 +24176,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 94,
+   "puntaje": 93,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24246,7 +24246,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24281,7 +24281,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24316,7 +24316,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24351,7 +24351,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24386,7 +24386,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -24426,7 +24426,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -24466,7 +24466,7 @@
    "motivos": [
     "agua apta en 3 de sus 4 puntos"
    ],
-   "puntaje": 81,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -24516,7 +24516,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -24591,7 +24591,7 @@
    "motivos": [
     "agua apta en 2 de sus 3 puntos"
    ],
-   "puntaje": 76,
+   "puntaje": 75,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -24636,7 +24636,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24741,7 +24741,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -24816,7 +24816,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24886,7 +24886,7 @@
    "motivos": [
     "agua apta en el último control"
    ],
-   "puntaje": 96,
+   "puntaje": 95,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "cada municipio, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24936,7 +24936,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -24956,7 +24956,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-07",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -24971,7 +24971,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25006,7 +25006,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25041,7 +25041,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25061,7 +25061,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-07",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -25076,7 +25076,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25096,7 +25096,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-07",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -25111,7 +25111,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25146,7 +25146,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25166,7 +25166,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-07",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -25181,7 +25181,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25216,7 +25216,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25236,7 +25236,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-07",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -25256,7 +25256,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25291,7 +25291,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25311,7 +25311,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 90,
+   "puntaje": 89,
    "fecha_muestra": "2026-12-07",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -25326,7 +25326,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 30.1,
    "sensacion_c": 47.6,
    "lluvia_prob_pct": 0,
@@ -25831,7 +25831,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22,
    "sensacion_c": 27.7,
    "lluvia_prob_pct": 0,
@@ -25866,7 +25866,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22,
    "sensacion_c": 27.7,
    "lluvia_prob_pct": 0,
@@ -25901,7 +25901,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22,
    "sensacion_c": 27.7,
    "lluvia_prob_pct": 0,
@@ -25922,7 +25922,7 @@
     "mar fuerte para nadar",
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-11-25",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -25937,7 +25937,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22,
    "sensacion_c": 27.7,
    "lluvia_prob_pct": 0,
@@ -25958,7 +25958,7 @@
     "mar fuerte para nadar",
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-11-25",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -25973,7 +25973,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22,
    "sensacion_c": 27.7,
    "lluvia_prob_pct": 0,
@@ -25994,7 +25994,7 @@
     "mar fuerte para nadar",
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 82,
+   "puntaje": 81,
    "fecha_muestra": "2026-11-25",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -26009,7 +26009,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22,
    "sensacion_c": 27.7,
    "lluvia_prob_pct": 0,
@@ -26459,7 +26459,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26499,7 +26499,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26554,7 +26554,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26589,7 +26589,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26624,7 +26624,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26659,7 +26659,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26694,7 +26694,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26729,7 +26729,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26764,7 +26764,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1.1,
+   "olas_m": 1.2,
    "agua_c": 22,
    "sensacion_c": 38.9,
    "lluvia_prob_pct": 0,
@@ -26934,7 +26934,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 89,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-08",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -26974,7 +26974,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 89,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-08",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -27119,7 +27119,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 89,
+   "puntaje": 90,
    "fecha_muestra": "2026-12-08",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -27450,7 +27450,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 79,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-09",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -27490,7 +27490,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 79,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-09",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -27525,7 +27525,7 @@
    "motivos": [
     "mar fuerte para nadar"
    ],
-   "puntaje": 79,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-09",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -28125,7 +28125,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-11-30",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -28140,7 +28140,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.1,
    "agua_c": 30.8,
    "sensacion_c": 43.8,
    "lluvia_prob_pct": 0,
@@ -28175,7 +28175,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.1,
    "agua_c": 30.8,
    "sensacion_c": 43.8,
    "lluvia_prob_pct": 0,
@@ -28195,7 +28195,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-11-30",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -28210,7 +28210,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.1,
    "agua_c": 30.8,
    "sensacion_c": 43.8,
    "lluvia_prob_pct": 0,
@@ -28245,7 +28245,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.1,
    "agua_c": 30.8,
    "sensacion_c": 43.8,
    "lluvia_prob_pct": 0,
@@ -28280,7 +28280,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.1,
    "agua_c": 30.8,
    "sensacion_c": 43.8,
    "lluvia_prob_pct": 0,
@@ -28300,7 +28300,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-11-30",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -28315,7 +28315,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.1,
    "agua_c": 30.8,
    "sensacion_c": 43.8,
    "lluvia_prob_pct": 0,
@@ -28335,7 +28335,7 @@
    "motivos": [
     "la medición tiene más de 3 semanas"
    ],
-   "puntaje": 88,
+   "puntaje": 87,
    "fecha_muestra": "2026-11-30",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -28350,7 +28350,7 @@
     }
    ],
    "unidad_valor": "coliformes o enterococos cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.1,
    "agua_c": 30.8,
    "sensacion_c": 43.8,
    "lluvia_prob_pct": 0,
@@ -28840,7 +28840,7 @@
    "motivos": [
     "agua apta en 1 de sus 3 puntos"
    ],
-   "puntaje": 46,
+   "puntaje": 47,
    "fecha_muestra": "2026-12-15",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -28920,7 +28920,7 @@
    "motivos": [
     "agua apta en 1 de sus 3 puntos"
    ],
-   "puntaje": 46,
+   "puntaje": 47,
    "fecha_muestra": "2026-12-15",
    "fuente_agua": "INEA, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29355,7 +29355,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29390,7 +29390,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29425,7 +29425,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29460,7 +29460,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29495,7 +29495,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29530,7 +29530,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -29570,7 +29570,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29605,7 +29605,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -29650,7 +29650,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29685,7 +29685,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -29720,7 +29720,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-25",
    "fuente_agua": "IAT, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30200,7 +30200,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30215,7 +30215,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 1.2,
    "agua_c": 24.3,
    "sensacion_c": 41.5,
    "lluvia_prob_pct": 98,
@@ -30235,7 +30235,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30250,7 +30250,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.3,
    "agua_c": 24.3,
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
@@ -30270,7 +30270,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30285,7 +30285,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.3,
    "agua_c": 24.3,
    "sensacion_c": 34.5,
    "lluvia_prob_pct": 100,
@@ -30305,7 +30305,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 3,
@@ -30330,10 +30330,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.8,
    "sensacion_c": 38.9,
-   "lluvia_prob_pct": 98,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 51.8,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-capao-da-canoa-capao-da-canoa/"
@@ -30350,7 +30350,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30365,10 +30365,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.8,
    "sensacion_c": 38.9,
-   "lluvia_prob_pct": 98,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 51.8,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-capao-da-canoa-capao-novo/"
@@ -30385,7 +30385,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30400,10 +30400,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.8,
    "sensacion_c": 38.9,
-   "lluvia_prob_pct": 98,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 51.8,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-capao-da-canoa-parque-nautico/"
@@ -30420,7 +30420,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30435,10 +30435,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.8,
    "sensacion_c": 38.9,
-   "lluvia_prob_pct": 98,
+   "lluvia_prob_pct": 97,
    "rafagas_kmh": 51.8,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-capao-da-canoa-praia-araca/"
@@ -30455,7 +30455,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 78,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 4,
@@ -30485,7 +30485,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.3,
    "agua_c": 23.8,
    "sensacion_c": 37.8,
    "lluvia_prob_pct": 100,
@@ -30505,7 +30505,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30520,7 +30520,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.4,
    "sensacion_c": 39,
    "lluvia_prob_pct": 100,
@@ -30540,7 +30540,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30555,7 +30555,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.4,
    "sensacion_c": 39,
    "lluvia_prob_pct": 100,
@@ -30575,7 +30575,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30590,7 +30590,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.4,
    "sensacion_c": 39,
    "lluvia_prob_pct": 100,
@@ -30610,7 +30610,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30625,7 +30625,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.3,
    "agua_c": 24.2,
    "sensacion_c": 36.3,
    "lluvia_prob_pct": 100,
@@ -30645,7 +30645,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30660,7 +30660,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1,
+   "olas_m": 1.3,
    "agua_c": 24.2,
    "sensacion_c": 36.3,
    "lluvia_prob_pct": 100,
@@ -30680,7 +30680,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 80,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30695,7 +30695,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.2,
    "agua_c": 23.4,
    "sensacion_c": 38,
    "lluvia_prob_pct": 100,
@@ -30715,7 +30715,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30730,7 +30730,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 1.2,
    "agua_c": 23.9,
    "sensacion_c": 35.8,
    "lluvia_prob_pct": 100,
@@ -30750,7 +30750,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 87,
+   "puntaje": 85,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 6,
@@ -30790,7 +30790,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 1,
    "agua_c": 24.4,
    "sensacion_c": 28.1,
    "lluvia_prob_pct": 100,
@@ -30811,7 +30811,7 @@
     "lluvia: esperá 24 horas",
     "mar fuerte para nadar"
    ],
-   "puntaje": 73,
+   "puntaje": 71,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30826,7 +30826,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 24.2,
    "sensacion_c": 26.9,
    "lluvia_prob_pct": 100,
@@ -30847,7 +30847,7 @@
     "lluvia: esperá 24 horas",
     "mar fuerte para nadar"
    ],
-   "puntaje": 73,
+   "puntaje": 71,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30862,7 +30862,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 24.2,
    "sensacion_c": 26.9,
    "lluvia_prob_pct": 100,
@@ -30882,7 +30882,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 89,
+   "puntaje": 86,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -30902,12 +30902,12 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 0.9,
    "agua_c": 24.3,
    "sensacion_c": 28.1,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 94.3,
-   "uv": 3.5,
+   "uv": 3.2,
    "url": "https://playabrasil.com/playas/rs-sao-jose-do-norte-baln-do-mar-grosso/"
   },
   {
@@ -30957,7 +30957,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -30972,10 +30972,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 1,
    "agua_c": 24.7,
    "sensacion_c": 43.7,
-   "lluvia_prob_pct": 88,
+   "lluvia_prob_pct": 90,
    "rafagas_kmh": 48.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-torres-praia-da-cal/"
@@ -30992,7 +30992,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31007,10 +31007,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 1,
    "agua_c": 24.7,
    "sensacion_c": 43.7,
-   "lluvia_prob_pct": 88,
+   "lluvia_prob_pct": 90,
    "rafagas_kmh": 48.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-torres-praia-dos-molhes/"
@@ -31027,7 +31027,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31042,10 +31042,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 1,
    "agua_c": 24.7,
    "sensacion_c": 43.7,
-   "lluvia_prob_pct": 88,
+   "lluvia_prob_pct": 90,
    "rafagas_kmh": 48.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-torres-praia-grande/"
@@ -31062,7 +31062,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31077,10 +31077,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 1,
    "agua_c": 24.7,
    "sensacion_c": 43.7,
-   "lluvia_prob_pct": 88,
+   "lluvia_prob_pct": 90,
    "rafagas_kmh": 48.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-torres-praia-itapeva-sul/"
@@ -31097,7 +31097,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 85,
+   "puntaje": 81,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31112,10 +31112,10 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.7,
+   "olas_m": 1,
    "agua_c": 24.7,
    "sensacion_c": 43.7,
-   "lluvia_prob_pct": 88,
+   "lluvia_prob_pct": 90,
    "rafagas_kmh": 48.2,
    "uv": 9.6,
    "url": "https://playabrasil.com/playas/rs-torres-prainha/"
@@ -31132,7 +31132,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31147,7 +31147,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 1.1,
    "agua_c": 24.3,
    "sensacion_c": 37.3,
    "lluvia_prob_pct": 100,
@@ -31167,7 +31167,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31182,7 +31182,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 1.1,
    "agua_c": 24.3,
    "sensacion_c": 37.3,
    "lluvia_prob_pct": 100,
@@ -31202,7 +31202,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 86,
+   "puntaje": 82,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 2,
@@ -31222,7 +31222,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.8,
+   "olas_m": 1.1,
    "agua_c": 24.3,
    "sensacion_c": 37.3,
    "lluvia_prob_pct": 100,
@@ -31242,7 +31242,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31257,7 +31257,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.3,
    "agua_c": 23.9,
    "sensacion_c": 37.6,
    "lluvia_prob_pct": 100,
@@ -31277,7 +31277,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31292,7 +31292,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.3,
    "agua_c": 23.9,
    "sensacion_c": 37.6,
    "lluvia_prob_pct": 100,
@@ -31312,7 +31312,7 @@
    "motivos": [
     "lluvia: esperá 24 horas"
    ],
-   "puntaje": 84,
+   "puntaje": 79,
    "fecha_muestra": "2026-12-21",
    "fuente_agua": "FEPAM, vía PraiaLimpa",
    "puntos_aptos": 1,
@@ -31327,7 +31327,7 @@
     }
    ],
    "unidad_valor": "E. coli cada 100 ml",
-   "olas_m": 0.9,
+   "olas_m": 1.3,
    "agua_c": 23.9,
    "sensacion_c": 37.6,
    "lluvia_prob_pct": 100,
@@ -31366,7 +31366,7 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 25.2,
-   "lluvia_prob_pct": 34,
+   "lluvia_prob_pct": 96,
    "rafagas_kmh": 68,
    "uv": 7.8,
    "url": "https://playabrasil.com/playas/bue-berazategui-balneario-de-hudson/"
@@ -31402,9 +31402,9 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 26,
-   "lluvia_prob_pct": 47,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 68.4,
-   "uv": 6.5,
+   "uv": 6.8,
    "url": "https://playabrasil.com/playas/bue-berisso-la-balandra/"
   },
   {
@@ -31438,9 +31438,9 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 26,
-   "lluvia_prob_pct": 47,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 68.4,
-   "uv": 6.5,
+   "uv": 6.8,
    "url": "https://playabrasil.com/playas/bue-berisso-palo-blanco/"
   },
   {
@@ -31474,9 +31474,9 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 26,
-   "lluvia_prob_pct": 47,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 68.4,
-   "uv": 6.5,
+   "uv": 6.8,
    "url": "https://playabrasil.com/playas/bue-berisso-playa-municipal/"
   },
   {
@@ -31507,10 +31507,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.6,
+   "olas_m": 1.8,
    "agua_c": 20.1,
    "sensacion_c": 14.8,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 47.5,
    "uv": 8.4,
    "url": "https://playabrasil.com/playas/bue-chapadmalal-chapadmalal/"
@@ -31543,10 +31543,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.3,
    "agua_c": 22.6,
    "sensacion_c": 15.7,
-   "lluvia_prob_pct": 81,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 52.9,
    "uv": 8.9,
    "url": "https://playabrasil.com/playas/bue-coronel-dorrego-marisol/"
@@ -31579,7 +31579,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.2,
+   "olas_m": 1.1,
    "agua_c": 23.1,
    "sensacion_c": 17.1,
    "lluvia_prob_pct": 100,
@@ -31618,9 +31618,9 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 24.9,
-   "lluvia_prob_pct": 37,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 60.8,
-   "uv": 6.2,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/bue-ensenada-punta-lara-la-pergola/"
   },
   {
@@ -31654,9 +31654,9 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 24.9,
-   "lluvia_prob_pct": 37,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 60.8,
-   "uv": 6.2,
+   "uv": 7,
    "url": "https://playabrasil.com/playas/bue-ensenada-punta-lara-parador-4/"
   },
   {
@@ -31688,10 +31688,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.9,
    "agua_c": 20,
    "sensacion_c": 14.4,
-   "lluvia_prob_pct": 75,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 52.2,
    "uv": 8,
    "url": "https://playabrasil.com/playas/bue-general-alvarado-centinela-del-mar/"
@@ -31725,10 +31725,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.9,
    "agua_c": 20,
    "sensacion_c": 14.4,
-   "lluvia_prob_pct": 75,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 52.2,
    "uv": 8,
    "url": "https://playabrasil.com/playas/bue-general-alvarado-mar-del-sud/"
@@ -31763,10 +31763,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.9,
    "agua_c": 20,
    "sensacion_c": 14.4,
-   "lluvia_prob_pct": 75,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 52.2,
    "uv": 8,
    "url": "https://playabrasil.com/playas/bue-general-alvarado-miramar/"
@@ -31800,10 +31800,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 20.1,
    "sensacion_c": 14.3,
-   "lluvia_prob_pct": 68,
+   "lluvia_prob_pct": 65,
    "rafagas_kmh": 50.8,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/bue-loberia-arenas-verdes/"
@@ -31840,7 +31840,7 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 26.1,
-   "lluvia_prob_pct": 47,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 63,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-magdalena-atalaya/"
@@ -31877,7 +31877,7 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 26.1,
-   "lluvia_prob_pct": 47,
+   "lluvia_prob_pct": 94,
    "rafagas_kmh": 63,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-magdalena-balneario-magdalena/"
@@ -31911,10 +31911,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22.1,
    "sensacion_c": 14.5,
-   "lluvia_prob_pct": 76,
+   "lluvia_prob_pct": 67,
    "rafagas_kmh": 67.3,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-mar-chiquita-mar-chiquita/"
@@ -31948,10 +31948,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22.1,
    "sensacion_c": 14.5,
-   "lluvia_prob_pct": 76,
+   "lluvia_prob_pct": 67,
    "rafagas_kmh": 67.3,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-mar-chiquita-mar-de-cobo/"
@@ -31985,10 +31985,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.7,
+   "olas_m": 1.8,
    "agua_c": 22.1,
    "sensacion_c": 14.5,
-   "lluvia_prob_pct": 76,
+   "lluvia_prob_pct": 67,
    "rafagas_kmh": 67.3,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-mar-chiquita-santa-clara-del-mar/"
@@ -32006,7 +32006,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32022,10 +32022,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-balneario-alfonsina/"
@@ -32043,7 +32043,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32059,10 +32059,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-balneario-marbella/"
@@ -32080,7 +32080,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32096,10 +32096,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-balneario-paseo-hermitage/"
@@ -32117,7 +32117,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32133,10 +32133,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-britney-beach/"
@@ -32154,7 +32154,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32170,10 +32170,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-bristol/"
@@ -32191,7 +32191,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32207,10 +32207,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-camet/"
@@ -32228,7 +32228,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32244,10 +32244,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-constitucion-norte/"
@@ -32265,7 +32265,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32281,10 +32281,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-constitucion-sur/"
@@ -32302,7 +32302,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32318,10 +32318,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-franca/"
@@ -32339,7 +32339,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32355,10 +32355,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-grande/"
@@ -32376,7 +32376,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32392,10 +32392,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-las-delicias/"
@@ -32413,7 +32413,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32429,10 +32429,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-las-toscas/"
@@ -32450,7 +32450,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32466,10 +32466,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-punta-iglesia/"
@@ -32487,7 +32487,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32503,10 +32503,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-roja/"
@@ -32524,7 +32524,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32540,10 +32540,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-varese/"
@@ -32561,7 +32561,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32577,10 +32577,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-playa-violeta/"
@@ -32598,7 +32598,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32614,10 +32614,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-punta-mogotes/"
@@ -32635,7 +32635,7 @@
     "calidad «excelente» según el municipio, diciembre de 2026",
     "mar fuerte para nadar"
    ],
-   "puntaje": 76,
+   "puntaje": 72,
    "fecha_muestra": "2026-12-29",
    "fuente_agua": "Obras Sanitarias de Mar del Plata",
    "fuente_url": "https://www.osmgp.gov.ar/osse/banabilidad/",
@@ -32651,10 +32651,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.8,
+   "olas_m": 1.9,
    "agua_c": 20.3,
    "sensacion_c": 14.6,
-   "lluvia_prob_pct": 70,
+   "lluvia_prob_pct": 86,
    "rafagas_kmh": 67.3,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-mar-del-plata-waikiki/"
@@ -32761,7 +32761,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.6,
+   "olas_m": 1.7,
    "agua_c": 20.2,
    "sensacion_c": 14.4,
    "lluvia_prob_pct": 69,
@@ -32799,7 +32799,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.6,
+   "olas_m": 1.7,
    "agua_c": 20.2,
    "sensacion_c": 14.4,
    "lluvia_prob_pct": 69,
@@ -32837,7 +32837,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.6,
+   "olas_m": 1.7,
    "agua_c": 20.2,
    "sensacion_c": 14.4,
    "lluvia_prob_pct": 69,
@@ -32875,7 +32875,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.6,
+   "olas_m": 1.7,
    "agua_c": 20.2,
    "sensacion_c": 14.4,
    "lluvia_prob_pct": 69,
@@ -32913,10 +32913,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-aguas-verdes/"
@@ -32951,10 +32951,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-azul/"
@@ -32989,10 +32989,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-chica/"
@@ -33027,10 +33027,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-del-este/"
@@ -33065,10 +33065,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-costa-esmeralda/"
@@ -33103,10 +33103,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-la-lucila-del-mar/"
@@ -33141,10 +33141,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-las-toninas/"
@@ -33179,10 +33179,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-mar-de-ajo/"
@@ -33217,10 +33217,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-mar-del-tuyu/"
@@ -33255,10 +33255,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-nueva-atlantis/"
@@ -33293,10 +33293,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-punta-medanos/"
@@ -33331,10 +33331,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-san-bernardo/"
@@ -33369,10 +33369,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-san-clemente-del-tuyu/"
@@ -33407,10 +33407,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 24.4,
    "sensacion_c": 19.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 80,
    "rafagas_kmh": 66.6,
    "uv": 7.3,
    "url": "https://playabrasil.com/playas/bue-partido-de-la-costa-santa-teresita/"
@@ -33442,7 +33442,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 22.6,
    "sensacion_c": 17.7,
    "lluvia_prob_pct": 98,
@@ -33477,7 +33477,7 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 0.6,
+   "olas_m": 0.7,
    "agua_c": 22.6,
    "sensacion_c": 17.7,
    "lluvia_prob_pct": 98,
@@ -33496,6 +33496,7 @@
    "veredicto": "sin_dato",
    "motivos": [
     "no encontramos un análisis de agua publicado",
+    "mar fuerte para nadar",
     "mucho viento"
    ],
    "puntaje": null,
@@ -33514,10 +33515,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 21,
    "sensacion_c": 14.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 73.8,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-pinamar-carilo/"
@@ -33533,6 +33534,7 @@
    "veredicto": "sin_dato",
    "motivos": [
     "no encontramos un análisis de agua publicado",
+    "mar fuerte para nadar",
     "mucho viento"
    ],
    "puntaje": null,
@@ -33551,10 +33553,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 21,
    "sensacion_c": 14.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 73.8,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-pinamar-ostende/"
@@ -33570,6 +33572,7 @@
    "veredicto": "sin_dato",
    "motivos": [
     "no encontramos un análisis de agua publicado",
+    "mar fuerte para nadar",
     "mucho viento"
    ],
    "puntaje": null,
@@ -33588,10 +33591,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 21,
    "sensacion_c": 14.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 73.8,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-pinamar-pinamar/"
@@ -33607,6 +33610,7 @@
    "veredicto": "sin_dato",
    "motivos": [
     "no encontramos un análisis de agua publicado",
+    "mar fuerte para nadar",
     "mucho viento"
    ],
    "puntaje": null,
@@ -33625,10 +33629,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.7,
    "agua_c": 21,
    "sensacion_c": 14.9,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 73.8,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-pinamar-valeria-del-mar/"
@@ -33665,7 +33669,7 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 27.4,
-   "lluvia_prob_pct": 84,
+   "lluvia_prob_pct": 98,
    "rafagas_kmh": 68.8,
    "uv": 6.3,
    "url": "https://playabrasil.com/playas/bue-punta-indio-punta-del-indio/"
@@ -33701,7 +33705,7 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 25.4,
-   "lluvia_prob_pct": 34,
+   "lluvia_prob_pct": 96,
    "rafagas_kmh": 70.6,
    "uv": 7.7,
    "url": "https://playabrasil.com/playas/bue-quilmes-ribera-de-quilmes/"
@@ -33737,7 +33741,7 @@
    "olas_m": 1.2,
    "agua_c": 20.9,
    "sensacion_c": 16.4,
-   "lluvia_prob_pct": 78,
+   "lluvia_prob_pct": 85,
    "rafagas_kmh": 55.1,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/bue-san-cayetano-balneario-san-cayetano/"
@@ -33773,9 +33777,9 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 28,
-   "lluvia_prob_pct": 33,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 62.6,
-   "uv": 4.5,
+   "uv": 4.3,
    "url": "https://playabrasil.com/playas/bue-san-isidro-costa-de-san-isidro/"
   },
   {
@@ -33807,10 +33811,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.6,
    "agua_c": 21.4,
    "sensacion_c": 16.1,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 52.6,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/bue-tres-arroyos-claromeco/"
@@ -33844,10 +33848,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.6,
    "agua_c": 21.4,
    "sensacion_c": 16.1,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 52.6,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/bue-tres-arroyos-dunamar/"
@@ -33881,10 +33885,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.6,
    "agua_c": 21.4,
    "sensacion_c": 16.1,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 52.6,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/bue-tres-arroyos-orense/"
@@ -33918,10 +33922,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.5,
+   "olas_m": 1.6,
    "agua_c": 21.4,
    "sensacion_c": 16.1,
-   "lluvia_prob_pct": 82,
+   "lluvia_prob_pct": 92,
    "rafagas_kmh": 52.6,
    "uv": 8.8,
    "url": "https://playabrasil.com/playas/bue-tres-arroyos-reta/"
@@ -33957,7 +33961,7 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 28.7,
-   "lluvia_prob_pct": 33,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 60.5,
    "uv": 6.7,
    "url": "https://playabrasil.com/playas/bue-vicente-lopez-costa-de-vicente-lopez/"
@@ -33990,10 +33994,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.5,
    "agua_c": 21.9,
    "sensacion_c": 14.8,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 68.8,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-villa-gesell-las-gaviotas/"
@@ -34026,10 +34030,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.5,
    "agua_c": 21.9,
    "sensacion_c": 14.8,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 68.8,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-villa-gesell-mar-azul/"
@@ -34062,10 +34066,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.5,
    "agua_c": 21.9,
    "sensacion_c": 14.8,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 68.8,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-villa-gesell-mar-de-las-pampas/"
@@ -34099,10 +34103,10 @@
     }
    ],
    "unidad_valor": "enterococos cada 100 ml",
-   "olas_m": 1.3,
+   "olas_m": 1.5,
    "agua_c": 21.9,
    "sensacion_c": 14.8,
-   "lluvia_prob_pct": 94,
+   "lluvia_prob_pct": 73,
    "rafagas_kmh": 68.8,
    "uv": 7,
    "url": "https://playabrasil.com/playas/bue-villa-gesell-villa-gesell/"
@@ -34138,7 +34142,7 @@
    "olas_m": null,
    "agua_c": null,
    "sensacion_c": 28.8,
-   "lluvia_prob_pct": 33,
+   "lluvia_prob_pct": 100,
    "rafagas_kmh": 60.5,
    "uv": 6.7,
    "url": "https://playabrasil.com/playas/caba-buenos-aires-costanera-norte/"
@@ -34322,7 +34326,7 @@
    "sensacion_c": 28.3,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 49.7,
-   "uv": 3.2,
+   "uv": 2.2,
    "url": "https://playabrasil.com/playas/cor-monte-caseros-monte-caseros/"
   },
   {
@@ -34359,7 +34363,7 @@
    "sensacion_c": 28.1,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 53.3,
-   "uv": 4.7,
+   "uv": 3,
    "url": "https://playabrasil.com/playas/er-chajari-balneario-santa-ana/"
   },
   {
@@ -34694,7 +34698,7 @@
    "sensacion_c": 27.6,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 55.8,
-   "uv": 4.2,
+   "uv": 3.5,
    "url": "https://playabrasil.com/playas/er-federacion-playa-baly/"
   },
   {
@@ -34731,7 +34735,7 @@
    "sensacion_c": 27.6,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 55.8,
-   "uv": 4.2,
+   "uv": 3.5,
    "url": "https://playabrasil.com/playas/er-federacion-playa-grande/"
   },
   {
@@ -34847,7 +34851,7 @@
    "sensacion_c": 28.6,
    "lluvia_prob_pct": 100,
    "rafagas_kmh": 50.8,
-   "uv": 3.9,
+   "uv": 3.6,
    "url": "https://playabrasil.com/playas/er-puerto-yerua-puerto-yerua/"
   },
   {

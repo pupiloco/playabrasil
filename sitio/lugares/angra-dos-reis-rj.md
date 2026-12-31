@@ -1,20 +1,20 @@
 # Playas de Angra dos Reis, 2026-12-30
 
-Actualizado 2026-12-30T16:58:57-03:00. Última muestra de agua: 2026-12-07.
+Actualizado 2026-12-30T21:40:11-03:00. Última muestra de agua: 2026-12-07.
 
 ## Angra dos Reis (RJ)
 
-- Brava: Con cuidado (90/100). la medición tiene más de 3 semanas. Olas 0,6 m. Muestra 2026-12-07.
-- Garatucaia: Con cuidado (90/100). la medición tiene más de 3 semanas. Olas 0,6 m. Muestra 2026-12-07.
-- Itinga: Con cuidado (90/100). la medición tiene más de 3 semanas. Olas 0,6 m. Muestra 2026-12-07.
-- Laboratório: Con cuidado (90/100). la medición tiene más de 3 semanas. Olas 0,6 m. Muestra 2026-12-07.
-- Praia Grande: Con cuidado (90/100). la medición tiene más de 3 semanas. Olas 0,6 m. Muestra 2026-12-07.
-- Vermelha: Con cuidado (90/100). la medición tiene más de 3 semanas. Olas 0,6 m. Muestra 2026-12-07.
-- Bonfim: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,6 m. Muestra 2026-12-07.
-- Costeirinha: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,6 m. Muestra 2026-12-07.
-- Frade: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,6 m. Muestra 2026-12-07.
-- Jacuecanga: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,6 m. Muestra 2026-12-07.
-- Mambucaba: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,6 m. Muestra 2026-12-07.
-- Retiro: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,6 m. Muestra 2026-12-07.
+- Brava: Con cuidado (89/100). la medición tiene más de 3 semanas. Olas 0,7 m. Muestra 2026-12-07.
+- Garatucaia: Con cuidado (89/100). la medición tiene más de 3 semanas. Olas 0,7 m. Muestra 2026-12-07.
+- Itinga: Con cuidado (89/100). la medición tiene más de 3 semanas. Olas 0,7 m. Muestra 2026-12-07.
+- Laboratório: Con cuidado (89/100). la medición tiene más de 3 semanas. Olas 0,7 m. Muestra 2026-12-07.
+- Praia Grande: Con cuidado (89/100). la medición tiene más de 3 semanas. Olas 0,7 m. Muestra 2026-12-07.
+- Vermelha: Con cuidado (89/100). la medición tiene más de 3 semanas. Olas 0,7 m. Muestra 2026-12-07.
+- Bonfim: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,7 m. Muestra 2026-12-07.
+- Costeirinha: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,7 m. Muestra 2026-12-07.
+- Frade: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,7 m. Muestra 2026-12-07.
+- Jacuecanga: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,7 m. Muestra 2026-12-07.
+- Mambucaba: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,7 m. Muestra 2026-12-07.
+- Retiro: No te metas al agua. impropia por coliformes o enterococos en su único punto, según el control del 7/12. Olas 0,7 m. Muestra 2026-12-07.
 
 Fuente: https://playabrasil.com/lugares/angra-dos-reis-rj/

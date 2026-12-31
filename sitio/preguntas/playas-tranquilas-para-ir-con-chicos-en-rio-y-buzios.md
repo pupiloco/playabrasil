@@ -10,7 +10,7 @@ Actualizado: 2026-12-30
 |---|---|---|---|---|
 | [Ferradura](https://playabrasil.com/playas/ferradura/) | Búzios | Andá | 0,6 m | 23 °C |
 | [Forno](https://playabrasil.com/playas/forno/) | Búzios | Andá | 0,6 m | 23 °C |
-| [Vermelha](https://playabrasil.com/playas/vermelha/) | Río | Andá | 0,5 m | 28 °C |
+| [Vermelha](https://playabrasil.com/playas/vermelha/) | Río | Andá | 0,4 m | 28 °C |
 | [Azeda](https://playabrasil.com/playas/azeda/) | Búzios | Andá | 0,6 m | 23 °C |
 | [Ossos](https://playabrasil.com/playas/ossos/) | Búzios | Andá | 0,6 m | 23 °C |
 | [Tartaruga](https://playabrasil.com/playas/tartaruga/) | Búzios | Andá | 0,6 m | 23 °C |
